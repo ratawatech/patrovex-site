@@ -1,7 +1,7 @@
 {
   "path": "/resources/buying-guard-software/",
   "title": "Questions to ask before you buy guard software",
-  "description": "Questions to ask a guard software vendor about attendance proof, patrol records, payroll and client reports, with the answer Patrovex would give.",
+  "description": "Questions to ask a guard software vendor about attendance records, patrol records, payroll and client reports, with the answer Patrovex would give.",
   "h1": "Questions to ask before you buy guard software",
   "lede": "Every vendor shows the same polished dashboard. These questions get past it. Each one has the answer we would give, so two products can be put side by side on the same points.",
   "blocks": [
@@ -15,7 +15,7 @@
       ]
     },
     {
-      "h2": "On patrol proof",
+      "h2": "On patrol records",
       "bullets": [
         "Does a scan record the checkpoint and the time? In Patrovex every scan is a row with both.",
         "Can a guard scan the same tag twice for credit? No. The first scan counts.",
@@ -63,15 +63,42 @@
     }
   ],
   "claims": [
-    {"text": "Clock-in is checked against the site geofence and refused outside it.", "screen": "App: Sites, geofence; /features/"},
-    {"text": "Lateness is recorded in minutes and early clock-ins are flagged.", "screen": "App: guard view, My timesheet; Dashboard"},
-    {"text": "The guard's own view shows the last seven days.", "screen": "App: /me/, My timesheet"},
-    {"text": "A patrol scan records the checkpoint and the time, the first scan counts, and a skipped checkpoint leaves the tour incomplete.", "screen": "App: Patrols, tour history and tour detail"},
-    {"text": "Checkpoints use a printed code scanned from the phone, with no reader hardware.", "screen": "App: Patrols, routes; /pricing/"},
-    {"text": "Payruns come from approved attendance, overtime starts at a setting, and invoices come from a final payrun with margin shown.", "screen": "App: Payroll and Invoices"},
-    {"text": "A client report link opens without a login, expires and can be revoked, and incident photos stay private.", "screen": "App: Reports, Daily activity report"},
-    {"text": "Exports of guards, sites, shifts, attendance, incidents and patrol history are available on request.", "screen": "/pricing/, data question; no in-app export button"},
-    {"text": "Chat, visitor management and lone worker monitoring are not built, and the app takes no payment and sends no email to a client.", "screen": "/features/, What Patrovex does not do yet"}
+    {
+      "text": "Clock-in is checked against the site geofence and refused outside it.",
+      "screen": "App: Sites, geofence; /features/"
+    },
+    {
+      "text": "Lateness is recorded in minutes and early clock-ins are flagged.",
+      "screen": "App: guard view, My timesheet; Dashboard"
+    },
+    {
+      "text": "The guard's own view shows the last seven days.",
+      "screen": "App: /me/, My timesheet"
+    },
+    {
+      "text": "A patrol scan records the checkpoint and the time, the first scan counts, and a skipped checkpoint leaves the tour incomplete.",
+      "screen": "App: Patrols, tour history and tour detail"
+    },
+    {
+      "text": "Checkpoints use a printed code scanned from the phone, with no reader hardware.",
+      "screen": "App: Patrols, routes; /pricing/"
+    },
+    {
+      "text": "Payruns come from approved attendance, overtime starts at a setting, and invoices come from a final payrun with margin shown.",
+      "screen": "App: Payroll and Invoices"
+    },
+    {
+      "text": "A client report link opens without a login, expires and can be revoked, and incident photos stay private.",
+      "screen": "App: Reports, Daily activity report"
+    },
+    {
+      "text": "Exports of guards, sites, shifts, attendance, incidents and patrol history are available on request.",
+      "screen": "/pricing/, data question; no in-app export button"
+    },
+    {
+      "text": "Chat, visitor management and lone worker monitoring are not built, and the app takes no payment and sends no email to a client.",
+      "screen": "/features/, What Patrovex does not do yet"
+    }
   ],
   "sources": [
     "https://patrovex-site.netlify.app/features/",
@@ -82,9 +109,21 @@
     "https://patrovex.netlify.app/patrol/"
   ],
   "excluded": [
-    {"item": "Naming or comparing competitor products", "why": "A comparison page needs current, checked facts about each rival. That research is a separate job, and a loose claim about a named competitor is a legal risk."},
-    {"item": "A buyer's checklist as a downloadable PDF", "why": "No file or email capture exists behind it yet."},
-    {"item": "Security or data handling promises", "why": "Only what is already published on the privacy page, nothing new."},
-    {"item": "A trial signup", "why": "There is no self serve signup. The demo is the trial."}
+    {
+      "item": "Naming or comparing competitor products",
+      "why": "A comparison page needs current, checked facts about each rival. That research is a separate job, and a loose claim about a named competitor is a legal risk."
+    },
+    {
+      "item": "A buyer's checklist as a downloadable PDF",
+      "why": "No file or email capture exists behind it yet."
+    },
+    {
+      "item": "Security or data handling promises",
+      "why": "Only what is already published on the privacy page, nothing new."
+    },
+    {
+      "item": "A trial signup",
+      "why": "There is no self serve signup. The demo is the trial."
+    }
   ]
 }

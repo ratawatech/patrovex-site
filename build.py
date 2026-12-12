@@ -77,7 +77,7 @@ def footer():
   <div class="wrap footer-grid">
     <div>
       <div class="brand" style="font-size:17px">Patrovex</div>
-      <p class="small muted" style="margin-top:8px;max-width:280px">Scheduling, attendance and proof of patrol for security companies.</p>
+      <p class="small muted" style="margin-top:8px;max-width:280px">Scheduling, attendance and patrol records for security companies.</p>
       <p class="small muted">Built by Ratawa Technologies, Zirakpur, Punjab, India.</p>
     </div>
     %s
@@ -473,7 +473,7 @@ page(
 page(
     "/about/",
     "About Patrovex and Ratawa Technologies",
-    "Patrovex is guard scheduling, attendance and proof of patrol software, built by Ratawa Technologies in Zirakpur, Punjab.",
+    "Patrovex is guard scheduling, attendance and patrol record software, built by Ratawa Technologies in Zirakpur, Punjab.",
     "About Patrovex",
     "Patrovex is built by Ratawa Technologies, a small software company in Zirakpur, Punjab. It exists because guard software usually gets one of three people wrong.",
     [

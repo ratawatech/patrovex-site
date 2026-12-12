@@ -1,7 +1,7 @@
 {
   "path": "/resources/geofenced-clock-in/",
   "title": "Geofenced clock-in: a place with the time",
-  "description": "Why a guard's clock-in is checked against the site geofence, what happens outside it, and how a timesheet in minutes settles a pay argument.",
+  "description": "Why a guard's clock-in is checked against the site geofence, what happens outside it, and how a timesheet in minutes answers a pay question.",
   "h1": "A timesheet needs a place, not just a time",
   "lede": "A time clock answers when. It does not answer where, and most arguments about guard hours are arguments about where. A guard who clocks in from the bus is paid from the bus, and the office finds out at month end.",
   "blocks": [
@@ -47,11 +47,26 @@
     }
   ],
   "claims": [
-    {"text": "The geofence is the circle a guard must be inside to clock in, and each site has its own.", "screen": "App: Sites, site record"},
-    {"text": "A clock-in outside the geofence is refused and the distance from the site is shown.", "screen": "App: guard view, My shift; detail on /features/"},
-    {"text": "Late is recorded in minutes against the rostered start, and early clock-ins are flagged.", "screen": "App: guard view, My timesheet; Dashboard, Late"},
-    {"text": "The guard sees the last seven days of clock-ins as rows.", "screen": "App: /me/, My timesheet"},
-    {"text": "A late clock-in appears on the alerts board.", "screen": "App: Alerts, shift alerts; Dashboard, Late"}
+    {
+      "text": "The geofence is the circle a guard must be inside to clock in, and each site has its own.",
+      "screen": "App: Sites, site record"
+    },
+    {
+      "text": "A clock-in outside the geofence is refused and the distance from the site is shown.",
+      "screen": "App: guard view, My shift; detail on /features/"
+    },
+    {
+      "text": "Late is recorded in minutes against the rostered start, and early clock-ins are flagged.",
+      "screen": "App: guard view, My timesheet; Dashboard, Late"
+    },
+    {
+      "text": "The guard sees the last seven days of clock-ins as rows.",
+      "screen": "App: /me/, My timesheet"
+    },
+    {
+      "text": "A late clock-in appears on the alerts board.",
+      "screen": "App: Alerts, shift alerts; Dashboard, Late"
+    }
   ],
   "sources": [
     "https://patrovex.netlify.app/sites/",
@@ -60,9 +75,21 @@
     "https://patrovex-site.netlify.app/features/"
   ],
   "excluded": [
-    {"item": "Continuous GPS tracking or route replay", "why": "Not built. The app checks the position at clock-in and clock-out only."},
-    {"item": "Biometric or selfie verification at clock-in", "why": "Not built."},
-    {"item": "Statements about how much time theft the geofence prevents", "why": "No measured figure, and a made up percentage would be the first thing a buyer checks."},
-    {"item": "Advice on whether a deduction is lawful", "why": "That depends on the province or state and belongs with an employment lawyer, not a product page."}
+    {
+      "item": "Continuous GPS tracking or route replay",
+      "why": "Not built. The app checks the position at clock-in and clock-out only."
+    },
+    {
+      "item": "Biometric or selfie verification at clock-in",
+      "why": "Not built."
+    },
+    {
+      "item": "Statements about how much time theft the geofence prevents",
+      "why": "No measured figure, and a made up percentage would be the first thing a buyer checks."
+    },
+    {
+      "item": "Advice on whether a deduction is lawful",
+      "why": "That depends on the province or state and belongs with an employment lawyer, not a product page."
+    }
   ]
 }

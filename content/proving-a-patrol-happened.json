@@ -1,9 +1,9 @@
 {
   "path": "/resources/proving-a-patrol-happened/",
-  "title": "Proving a patrol happened: checkpoint records",
+  "title": "Showing a patrol happened: checkpoint records",
   "description": "What a checkpoint scan record shows, what it cannot show, and how to set up a guard tour so the record holds up when a client asks.",
-  "h1": "Proving a patrol happened",
-  "lede": "A client does not argue about a tour that has a time against every checkpoint. They argue about one that does not. Here is what a scan record can prove, what it cannot, and how to set a route so the record survives the question.",
+  "h1": "Showing a patrol happened",
+  "lede": "A client does not argue about a tour that has a time against every checkpoint. They argue about one that does not. Here is what a scan record shows, what it cannot show, and how to set a route so the record holds up when a client asks.",
   "blocks": [
     {
       "h2": "What the app records",
@@ -12,14 +12,14 @@
         "A tour records each scan with the time it happened.",
         "Tour history shows the checkpoints scanned against the checkpoints expected, and marks a tour incomplete when one was skipped.",
         "The first scan of a checkpoint counts. Walking past it twice does not double it.",
-        "The site keeps the last twenty tours, and any tour opens to show each checkpoint and the time it was scanned."
+        "The tour history lists the last twenty tours at a site, and any tour opens to show each checkpoint and the time it was scanned. The twenty is a display limit, not a retention rule: tour records are kept."
       ]
     },
     {
-      "h2": "What that record proves, and what it does not",
+      "h2": "What that record shows, and what it does not",
       "p": [
-        "It proves that a person carrying that phone scanned that tag at that time. It does not prove the guard looked at what the checkpoint is meant to watch, and it does not prove they walked the whole fence line between two tags. No software proves attention.",
-        "That is still worth a lot. Most disputes are not about attention. They are about whether anyone went at all, and when. A scan against every checkpoint with a time on it settles that in one screen."
+        "It shows that a phone signed in to that guard's account scanned that tag at that time. That is evidence of a checkpoint event, and it is the part a client can check. It is not proof of who was standing there, it does not show whether the guard looked at what the checkpoint watches, and it does not show that they walked the fence line between two tags. No software records attention.",
+        "That is still worth a lot. Most disputes are not about attention. They are about whether anyone went at all, and when. A scan against every checkpoint with a time on it is usually the first thing that answers that, and often the end of the question. It is evidence, not a guarantee: a client can still read a scan one way and the guard another, which is why the explanation is worth having ready."
       ]
     },
     {
@@ -47,12 +47,30 @@
     }
   ],
   "claims": [
-    {"text": "A route is the list of checkpoints a guard walks, and each checkpoint gets one tag code.", "screen": "App: Patrols, routes at a site"},
-    {"text": "The guard picks the route, scans each checkpoint tag, then closes the tour.", "screen": "App: Patrols, Run a tour"},
-    {"text": "Tour history keeps the last 20 tours at a site and opens to show each checkpoint and the time it was scanned.", "screen": "App: Patrols, Tour history"},
-    {"text": "A tour is marked incomplete when a checkpoint was not scanned.", "screen": "App: Patrols, tour detail"},
-    {"text": "The first scan of a checkpoint counts, so a second scan does not double it.", "screen": "App: Patrols, tour detail; stated on /features/"},
-    {"text": "A daily report link opens without a login, expires and can be revoked.", "screen": "App: Reports, Daily activity report, Create client link"}
+    {
+      "text": "A route is the list of checkpoints a guard walks, and each checkpoint gets one tag code.",
+      "screen": "App: Patrols, routes at a site"
+    },
+    {
+      "text": "The guard picks the route, scans each checkpoint tag, then closes the tour.",
+      "screen": "App: Patrols, Run a tour"
+    },
+    {
+      "text": "Tour history keeps the last 20 tours at a site and opens to show each checkpoint and the time it was scanned.",
+      "screen": "App: Patrols, Tour history"
+    },
+    {
+      "text": "A tour is marked incomplete when a checkpoint was not scanned.",
+      "screen": "App: Patrols, tour detail"
+    },
+    {
+      "text": "The first scan of a checkpoint counts, so a second scan does not double it.",
+      "screen": "App: Patrols, tour detail; stated on /features/"
+    },
+    {
+      "text": "A daily report link opens without a login, expires and can be revoked.",
+      "screen": "App: Reports, Daily activity report, Create client link"
+    }
   ],
   "sources": [
     "https://patrovex.netlify.app/patrol/",
@@ -60,9 +78,21 @@
     "https://patrovex-site.netlify.app/features/"
   ],
   "excluded": [
-    {"item": "NFC, BLE or GPS checkpoint hardware", "why": "The app reads a tag code scanned from the phone. No other hardware is built or sold."},
-    {"item": "Live guard tracking on a map", "why": "Not built. There is no position trail through a shift."},
-    {"item": "Claims about how much patrol proof reduces insurance or liability", "why": "No verified basis, and it would read as legal advice."},
-    {"item": "A customer who caught a false claim with the app", "why": "No named customer exists."}
+    {
+      "item": "NFC, BLE or GPS checkpoint hardware",
+      "why": "The app reads a tag code scanned from the phone. No other hardware is built or sold."
+    },
+    {
+      "item": "Live guard tracking on a map",
+      "why": "Not built. There is no position trail through a shift."
+    },
+    {
+      "item": "Claims about how much patrol proof reduces insurance or liability",
+      "why": "No verified basis, and it would read as legal advice."
+    },
+    {
+      "item": "A customer who caught a false claim with the app",
+      "why": "No named customer exists."
+    }
   ]
 }

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Features: what Patrovex does today</title>
+<meta name="description" content="What Patrovex does today: scheduling, geofenced attendance, licence and shift alerts, patrol checkpoint scans, incident reports with a client link, payroll and invoices.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">Patrovex</a>
+    <nav class="top">
+      <a href="/features/">Features</a>
+      <a href="/pricing/" class="hide-sm">Pricing</a>
+      <a href="/#contact" class="hide-sm">Contact</a>
+      <a class="cta" href="https://patrovex.netlify.app/login/">Open the demo</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" style="padding:56px 0 34px">
+  <div class="wrap">
+    <h1 style="font-size:34px">What Patrovex does today</h1>
+    <p class="lede">Written from the working app, not from a roadmap. Everything on this page is in the demo you can open right now. There is a short list at the bottom of what is not built yet.</p>
+  </div>
+</div>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="grid g2">
+      <div class="card">
+        <div class="kicker">Scheduling</div>
+        <h3>The week, per guard</h3>
+        <ul class="ticks">
+          <li>A grid of guards down the side, days across the top</li>
+          <li>Drag a shift to another guard or another day and it saves</li>
+          <li>A shift that would double-book a guard is refused, with the clashing shift named</li>
+          <li>Shifts longer than sixteen hours are caught before they are saved</li>
+          <li>Guards with an expired or missing licence are marked on the grid</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Attendance</div>
+        <h3>Clock in where the work is</h3>
+        <ul class="ticks">
+          <li>Clock in and out from the guard's phone</li>
+          <li>The position is checked against the site geofence; outside it, clock-in is refused and the distance is shown</li>
+          <li>On time or late, recorded in minutes against the rostered start</li>
+          <li>Early clock-ins are flagged too, so a guard cannot quietly bank hours</li>
+          <li>A seven day timesheet per guard: site, in, out, hours, and the difference from the roster</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Alerts</div>
+        <h3>The things that go wrong, in one place</h3>
+        <ul class="ticks">
+          <li>Licence missing, expired, or expiring within thirty days</li>
+          <li>A shift that started with nobody clocked in</li>
+          <li>A shift starting within thirty minutes</li>
+          <li>A late clock-in, with the minutes</li>
+          <li>Duties that turn warning, due now, then missed</li>
+          <li>The board refreshes itself every thirty seconds</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Patrols</div>
+        <h3>Proof that the walk happened</h3>
+        <ul class="ticks">
+          <li>Routes with an ordered list of checkpoints</li>
+          <li>One tag code per checkpoint, scanned on the phone</li>
+          <li>A tour records each scan with a time</li>
+          <li>History shows checkpoints scanned against expected, and marks a tour incomplete</li>
+          <li>The first scan of a checkpoint counts; walking past twice does not double it</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Incidents and client reports</div>
+        <h3>What happened, and what the client is told</h3>
+        <ul class="ticks">
+          <li>Log an incident with a type, a severity, what was done, and photos</li>
+          <li>Photos stay private to the company</li>
+          <li>Build a daily report for one site: shifts, who clocked in, incidents</li>
+          <li>Share it as a link the client opens without a login</li>
+          <li>The link expires, and can be revoked</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Payroll and invoices</div>
+        <h3>The same hours, both directions</h3>
+        <ul class="ticks">
+          <li>Payruns built from approved attendance, per guard and per site</li>
+          <li>Overtime after eight hours in a shift</li>
+          <li>Client invoices from the same hours, with the margin against pay</li>
+          <li>A flag when a site has no client attached, so hours are not billed to nobody</li>
+          <li>Amounts in one currency for the company</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <section>
+    <div class="wrap">
+      <h2>What Patrovex does not do yet</h2>
+      <p class="muted" style="max-width:700px">We would rather say it plainly than let you find out in a demo. These are not built:</p>
+      <div class="grid g3" style="margin-top:20px">
+        <div class="card"><h3>Chat and messaging</h3><p class="muted">No in-app chat between office and guards. Alerts are on the board, not pushed to a phone.</p></div>
+        <div class="card"><h3>Visitor management</h3><p class="muted">No visitor sign-in, badges or front desk log.</p></div>
+        <div class="card"><h3>Lone worker monitoring</h3><p class="muted">No check-in timers or escalation for a guard working alone.</p></div>
+      </div>
+      <p class="small muted" style="margin-top:18px">Payroll and invoicing are working screens with real arithmetic, but no payment is taken and nothing is emailed to a client from inside the app. The client report is a link you send yourself.</p>
+    </div>
+  </section>
+</div>
+
+<section class="tight">
+  <div class="wrap">
+    <h2>See it against your own week</h2>
+    <p class="muted" style="max-width:620px">The demo opens a seeded security company with guards, sites, a week of shifts, patrol routes and incidents. No password, nothing to install.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
+      <a class="btn btn-primary" href="https://patrovex.netlify.app/login/">Open the live demo</a>
+      <a class="btn" href="/pricing/">See pricing</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <span>Patrovex by Ratawa Technologies, 2026.</span>
+    <span>
+      <a href="/features/">Features</a> &nbsp; <a href="/pricing/">Pricing</a> &nbsp;
+      <a href="https://patrovex.netlify.app/login/">Live demo</a> &nbsp;
+      <a href="mailto:hello@ratawatechnologies.com">hello@ratawatechnologies.com</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

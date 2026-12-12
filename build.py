@@ -754,8 +754,10 @@ for u in urls:
 sm.append("</urlset>")
 open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
 if PREVIEW_NOINDEX:
-    # A preview build asks search engines to stay away and points at no sitemap.
-    open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nDisallow: /\n")
+    # Preview build: pages carry a noindex meta, so robots.txt must NOT disallow
+    # crawling, or a crawler could never fetch a page and see the noindex. No
+    # sitemap line either, since these URLs are not meant to be advertised.
+    open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nAllow: /\n")
 else:
     open(os.path.join(OUT, "robots.txt"), "w").write(
         "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
@@ -766,5 +768,21 @@ shutil.copyfile(os.path.join(ROOT, "styles.css"), os.path.join(OUT, "styles.css"
 STATIC = os.path.join(ROOT, "static")
 if os.path.isdir(STATIC):
     shutil.copytree(STATIC, OUT, dirs_exist_ok=True)
+# Preview builds must not leave any page without the noindex meta: the hand-written
+# pages in src/ and the printable downloads are copied in, not built by page().
+if PREVIEW_NOINDEX:
+    stamped = 0
+    for dirpath, _dirnames, filenames in os.walk(OUT):
+        for name in filenames:
+            if not name.endswith(".html"):
+                continue
+            fp = os.path.join(dirpath, name)
+            doc = open(fp, encoding="utf-8").read()
+            if 'name="robots"' in doc or "</head>" not in doc:
+                continue
+            open(fp, "w", encoding="utf-8").write(doc.replace("</head>", ROBOTS_META + "</head>", 1))
+            stamped += 1
+    print("preview noindex stamped on %d copied pages" % stamped)
+
 print("generated %d pages into dist" % len(urls))
 

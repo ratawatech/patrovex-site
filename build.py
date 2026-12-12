@@ -10,6 +10,11 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
 SITE = "https://patrovex-site.netlify.app"
+
+# Preview-only noindex. Off unless PREVIEW_NOINDEX=1, so the production build
+# keeps exactly the metadata it has today: same canonicals, same sitemap, indexable.
+PREVIEW_NOINDEX = os.environ.get("PREVIEW_NOINDEX") == "1"
+ROBOTS_META = '<meta name="robots" content="noindex, nofollow">\n' if PREVIEW_NOINDEX else ''
 DEMO = "https://patrovex.netlify.app/login/"
 
 NAV = [
@@ -52,6 +57,11 @@ FOOTER_COMPANY = [
     ("/privacy/", "Privacy"),
 ]
 
+# Trust, help and housekeeping links. Defined in utility_pages.py so that file
+# owns its own pages and this list stays in one place.
+import utility_pages
+FOOTER_TRUST = utility_pages.TRUST_LINKS
+
 
 def header(active):
     # On a phone the bar cannot hold six links plus the button, so the inline links
@@ -93,12 +103,13 @@ def footer():
     %s
     %s
     %s
+    %s
   </div>
   <div class="wrap" style="margin-top:26px;border-top:1px solid var(--line);padding-top:18px;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between">
     <span>Patrovex by Ratawa Technologies, 2026.</span>
     <span><a href="mailto:hello@ratawatechnologies.com">hello@ratawatechnologies.com</a> &nbsp; <a href="%s">Live demo</a></span>
   </div>
-</footer>""" % (col("Product", FOOTER_PRODUCT), col("Industries", FOOTER_INDUSTRY), col("Company", FOOTER_COMPANY), DEMO)
+</footer>""" % (col("Product", FOOTER_PRODUCT), col("Industries", FOOTER_INDUSTRY), col("Company", FOOTER_COMPANY), col("Trust", FOOTER_TRUST), DEMO)
 
 
 def page(path, title, description, h1, lede, blocks, active, extra_head=""):
@@ -165,7 +176,7 @@ def page(path, title, description, h1, lede, blocks, active, extra_head=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%s</title>
 <meta name="description" content="%s">
-<link rel="canonical" href="%s%s">
+%s<link rel="canonical" href="%s%s">
 
 <link rel="stylesheet" href="/styles.css">
 %s</head>
@@ -175,7 +186,7 @@ def page(path, title, description, h1, lede, blocks, active, extra_head=""):
 %s
 </body>
 </html>
-""" % (title, description, SITE, path, extra_head, header(active), "\n".join(body), footer())
+""" % (title, description, ROBOTS_META, SITE, path, extra_head, header(active), "\n".join(body), footer())
 
     out = os.path.join(OUT, path.strip("/"), "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -723,6 +734,12 @@ for rel in ["index.html", "features/index.html", "pricing/index.html"]:
     src = re.sub(r"<footer class=\"site\">.*?</footer>", footer(), src, flags=re.S)
     open(fp, "w").write(src)
 
+# ---------------------------------------------------------------- utility, trust and navigation pages
+# Security, cookies, help, authors, demo guide, accessibility, the HTML sitemap
+# and the 404 page live in utility_pages.py. It runs after every other page so
+# the sitemap can list the whole build.
+utility_pages.build(page, OUT, header, footer, DEMO)
+
 # ---------------------------------------------------------------- sitemap and robots
 urls = []
 for dirpath, dirnames, filenames in os.walk(OUT):
@@ -736,8 +753,12 @@ for u in urls:
     sm.append("  <url><loc>%s%s</loc></url>" % (SITE, u))
 sm.append("</urlset>")
 open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
-open(os.path.join(OUT, "robots.txt"), "w").write(
-    "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
+if PREVIEW_NOINDEX:
+    # A preview build asks search engines to stay away and points at no sitemap.
+    open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nDisallow: /\n")
+else:
+    open(os.path.join(OUT, "robots.txt"), "w").write(
+        "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
 
 shutil.copyfile(os.path.join(ROOT, "styles.css"), os.path.join(OUT, "styles.css"))
 

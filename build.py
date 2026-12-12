@@ -493,18 +493,19 @@ page(
 page(
     "/privacy/",
     "Privacy at Patrovex",
-    "What this website and the Patrovex demo collect, and how to ask us to delete it.",
+    "What this website collects, what the demo does, how company data is separated, and who can open a client report link.",
     "Privacy",
-    "Short, because there is not much to say yet.",
+    "Short, and specific about the three different things that hold data.",
     [
         {"h2": "This website", "p": "The marketing site is a set of static pages with no tracking script and no analytics. We add nothing that follows you between sites, and there is no cookie banner because there is nothing to consent to."},
-        {"h2": "The demo", "p": "Opening the demo signs you in as an anonymous user and shows a seeded company. No email address is needed. If you sign in with the demo admin account instead, that email address is stored in the account record so you can sign in again."},
-        {"h2": "Asking us to delete something", "p": "Email <a href='mailto:hello@ratawatechnologies.com' style='color:var(--brand);font-weight:600'>hello@ratawatechnologies.com</a> and say what to remove. If it is a demo record, we delete it and confirm."},
-        {"kind": "band", "h2": "Customer data", "p": "If you become a customer, every row in the database carries the company it belongs to, and the database refuses to return one company's rows to another company's login. The terms for that come with your contract, not from this page.", "cta": True},
+        {"h2": "The demo company", "p": "The demo is shared. Anyone who opens it lands in the same seeded company, and anything typed there, a clock-in, an incident, an edit to a guard, is visible to the next person who opens it. Do not put real guard names, real site addresses or real incidents into the demo."},
+        {"h2": "A real company's data", "p": "Every row in the database carries the company it belongs to, and the database refuses to return one company's rows to another company's login. A manager only sees the companies they belong to. Incident photos sit in a private store, one folder per company, and a login from another company cannot read them or write into them."},
+        {"h2": "Client report links", "p": "A daily client report is deliberately public. The link carries a long random token, needs no login, and shows one site for one day. It expires after thirty days and can be revoked at any time. Treat it like a document you are handing over: anyone who has the link can open it."},
+        {"h2": "Asking us to remove something", "p": "Email <a href='mailto:hello@ratawatechnologies.com' style='color:var(--brand);font-weight:600'>hello@ratawatechnologies.com</a> and say what to remove. If it is a demo record, we delete it and confirm."},
+        {"kind": "band", "h2": "If you become a customer", "p": "The terms that cover your company's data come with your contract, not from this page. If you need a data processing agreement or a security questionnaire answered before you sign, ask, and we will answer in writing.", "cta": True},
     ],
     "/about/",
 )
-
 
 # ---------------------------------------------------------------- hand-written pages
 import re

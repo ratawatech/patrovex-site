@@ -54,12 +54,15 @@ FOOTER_COMPANY = [
 
 
 def header(active):
-    # On a phone the bar cannot hold six links plus the button, so the links step
-    # aside below 720px and the footer carries navigation. The demo button stays.
+    # On a phone the bar cannot hold six links plus the button, so the inline links
+    # step aside below 720px and a Menu disclosure takes over. It is a <details>
+    # element, so it opens with a keyboard and reads correctly to a screen reader
+    # without any JavaScript. The demo button is always visible.
     links = "".join(
         '<a href="%s" class="hide-sm%s">%s</a>' % (href, ' on' if href == active else "", label)
         for href, label in NAV
     )
+    panel = "".join('<a href="%s">%s</a>' % (href, label) for href, label in NAV)
     return """<header class="site">
   <div class="wrap">
     <a class="brand" href="/">Patrovex</a>
@@ -67,8 +70,12 @@ def header(active):
       %s
       <a class="cta" href="%s">Open the demo</a>
     </nav>
+    <details class="menu">
+      <summary aria-label="Open the menu">Menu</summary>
+      <div class="menu-panel">%s</div>
+    </details>
   </div>
-</header>""" % (links, DEMO)
+</header>""" % (links, DEMO, panel)
 
 
 def footer():

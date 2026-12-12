@@ -54,6 +54,16 @@ footer.site{background:#fff;border-top:1px solid var(--line);padding:34px 0;colo
 footer.site .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 footer.site a{color:#374151}
 footer.site a:hover{color:var(--brand)}
+
+/* Phone menu: a <details> disclosure so it works without JavaScript. */
+.menu{display:none;position:relative;margin-left:8px}
+.menu summary{list-style:none;cursor:pointer;font-weight:600;font-size:15px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:#374151;white-space:nowrap}
+.menu summary::-webkit-details-marker{display:none}
+.menu[open] summary{border-color:var(--brand);color:var(--brand)}
+.menu-panel{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.10);padding:6px;display:flex;flex-direction:column;min-width:190px;z-index:30}
+.menu-panel a{padding:9px 11px;border-radius:8px;color:#374151;font-weight:500}
+.menu-panel a:hover{background:#f3f4f6;color:var(--brand)}
+
 @media (max-width:720px){
   h1{font-size:30px}
   header.site .wrap{gap:12px}
@@ -61,6 +71,7 @@ footer.site a:hover{color:var(--brand)}
   nav.top{gap:14px;font-size:14px}
   nav.top a.hide-sm{display:none}
   nav.top{margin-left:auto}
+  .menu{display:block}
   section{padding:44px 0}
   .hero{padding:48px 0 40px}
 }
@@ -76,3 +87,10 @@ nav.top a.on{color:var(--brand)}
 .footer-grid li a:hover{color:var(--brand)}
 @media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+@media (max-width:420px){
+  .brand{font-size:17px}
+  nav.top a.cta{padding:7px 10px;font-size:13px;white-space:nowrap}
+  .menu summary{padding:7px 10px;font-size:14px}
+  header.site .wrap{gap:8px}
+}

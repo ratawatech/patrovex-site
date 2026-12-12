@@ -178,25 +178,27 @@ def build(page, out_dir, header, footer, demo):
     page(
         "/demo-guide/",
         "How to use the Patrovex demo | Patrovex",
-        "The demo is the real application with a seeded security company: seven guards, five sites, a week of shifts, patrol routes and incidents. What to try first, and the two things to know.",
+        "The demo is the real application with a seeded security company: guards, sites, a week of shifts, patrol routes and incidents. What to look at first, and the two things to know.",
         "Five minutes in the demo",
         "The demo is the working application with a seeded security company. No password, nothing to install, and nothing to sign up for.",
         [
             {"h2": "What you land in", "bullets": [
-                "A seeded company with guards and sites: seven and five in the demo seed, and anyone can edit them",
+                "A seeded company with guards and sites, and the week's shifts on the grid",
                 "A week of shifts on the grid, with the week before and the week after",
                 "Patrol routes with a code for each checkpoint",
                 "Duties for the day, and incidents already logged against the week",
             ]},
-            {"h2": "Try this, in this order", "bullets": [
-                "Drag a shift from one guard to another, and watch it save on the drop",
-                "Try to put a second shift on a guard who is already working, and read the refusal",
-                "Open the alerts board and see the licences, the missed clock-ins and the duties",
-                "Clock a guard in, then try it again from outside the site geofence",
-                "Open a patrol tour and scan a checkpoint, then look at the tour history",
-                "Log an incident with a photo, then build the client report for that site and open the link",
-                "Build a payrun from the week's attendance, then invoice the same hours to the client",
+            {"h2": "Look at this, in this order", "bullets": [
+                "The week grid: shifts down the side, days across the top, and who is on at a glance",
+                "One shift, opened: the guard, the site, the hours, and the licence on the guard's record",
+                "The alerts board: licences close to expiry, shifts nobody clocked in for, duties due",
+                "The guard's screen: today's shift, the site, the clock in button and the patrol tags to scan",
+                "A patrol tour: the checkpoints, the scans recorded against them, and the ones that were missed",
+                "An incident: what was logged, the action taken, and the photos attached to it",
+                "A client report for one site and one day, opened as the client sees it, with no login",
+                "A payrun built from that week's attendance, and the client invoice made from the same hours",
             ]},
+            {"h2": "Nothing here asks you to change a record", "p": "The demo company is shared, so this page only walks you through reading it. Every screen above opens on records that are already there. If you want to watch a change happen, a shift dragged, a clock-in refused, a payrun built, the demo call does that on a company set up for you, and the isolated demo build is where write examples belong."},
             {"kind": "band", "h2": "Two things to know", "bullets": [
                 "It is shared and public. Everyone who opens the demo lands in the same company and sees the same records, so do not type a real guard's name, a real site address, a real incident or anything a client would not want a stranger to read.",
                 "No payment is taken anywhere in the product, and nothing is emailed to a client from inside it. You send the client report link yourself.",

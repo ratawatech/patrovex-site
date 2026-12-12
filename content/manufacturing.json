@@ -1,0 +1,81 @@
+{
+  "path": "/industries/manufacturing/",
+  "title": "Security for factories and industrial plants | Patrovex",
+  "description": "Gatehouse shifts across a three shift day, plant rounds with scanned checkpoints, incident records, and hours that reconcile against the client invoice.",
+  "h1": "A gatehouse, a plant, and three shifts a day",
+  "lede": "When a plant runs around the clock, the guard post runs with it. The two things that go wrong are a shift that was not covered and a round that was not walked, and both stay quiet until a client asks.",
+  "blocks": [
+    {
+      "h2": "Roster the gatehouse, not the plant",
+      "p": "The gatehouse is a fixed post with a fixed handover, three times a day. That is the part of the roster that has to be right before anything else is added.",
+      "bullets": [
+        "Gatehouse shifts per day, with the guard named against each one",
+        "The handover gap between shifts is visible on the week grid before the day starts",
+        "A guard with an expired licence or none on file is marked on the grid, not discovered at the gate",
+        "A shift that would double-book a guard is refused, with the clashing shift named"
+      ]
+    },
+    {
+      "h2": "The night round",
+      "p": "The night round is where a plant is exposed: perimeter fence, solvent or paint store, loading bays, boiler room, the yard where trailers wait.",
+      "bullets": [
+        "A route with the checkpoints in walking order, and a target time for the walk",
+        "The guard scans each tag on the phone, and every scan carries a time",
+        "Tour history shows checkpoints scanned against expected, per tour, per site",
+        "A tour with a missing checkpoint is marked incomplete, which is the fact the plant manager asks about"
+      ]
+    },
+    {
+      "h2": "Traffic at the gate",
+      "p": "Patrovex does not keep a visitor or contractor register, and a factory page is the wrong place to pretend otherwise. What it keeps is the guard's record when something goes wrong at the gate: an unauthorised approach, a damaged barrier, a vehicle that should not have been in the yard. That record is an incident with a type, a severity, the action taken and a photo, and it sits next to the shift it happened on."
+    },
+    {
+      "h2": "What it does not cover",
+      "p": "Worth knowing before it is promised to a plant manager.",
+      "bullets": [
+        "No visitor, contractor or vehicle register",
+        "No weighbridge or dock scheduling, and no warehouse system integration",
+        "No access control, turnstile or barrier integration",
+        "No lone worker check-in timers"
+      ]
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Schedule and read a week of gatehouse shifts, including the handover. Open Patrols to see a plant route and a tour history. Open Payroll to see how the same hours become a payrun and a client invoice, with the margin between them."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Shifts are rostered per day and per guard, with double bookings refused.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "Patrol routes hold ordered checkpoints and tour history marks incomplete tours.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "Payruns and client invoices read the same attendance hours and show the margin.",
+      "screen": "https://patrovex.netlify.app/payroll/"
+    },
+    {
+      "text": "Incidents carry kind, severity, action taken and photos.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/payroll/",
+    "https://patrovex.netlify.app/reports/"
+  ],
+  "excluded": [
+    {
+      "item": "Visitor and contractor management",
+      "why": "Not built. Said plainly on the page rather than implied."
+    },
+    {
+      "item": "Named plants or operators",
+      "why": "No customer to name."
+    }
+  ]
+}

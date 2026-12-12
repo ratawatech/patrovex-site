@@ -1,0 +1,84 @@
+{
+  "path": "/resources/guard-company-kpis/",
+  "title": "The numbers a guard company can actually pull",
+  "description": "Coverage, late minutes, missed clock-ins, licence days, tour completion and margin: the six numbers Patrovex keeps, and what each one is good for.",
+  "h1": "Six numbers worth checking every morning",
+  "lede": "These are the numbers the app already keeps, the question each one answers, and the ones it is honest to ignore. Read them in the order below and the morning check takes five minutes.",
+  "blocks": [
+    {
+      "h2": "1. Coverage: did the shift happen",
+      "p": "Coverage compares what was rostered with what was clocked in. The dashboard shows it as a count, with a state of covered or partly covered. The number that matters is not the percentage, it is the shift that started with nobody clocked in, because that is a client standing at a door with no guard behind it."
+    },
+    {
+      "h2": "2. Late, in minutes",
+      "p": "Late is recorded in minutes against the rostered start, not as a tick. Ten minutes is a conversation. Fifty minutes is a different conversation. Early clock-ins are flagged too, because an unpaid twenty minutes is how a guard ends up leaving for a company that pays for the time.",
+      "bullets": [
+        "Late minutes per guard, per shift, read from the alerts board",
+        "Early clock-ins shown as early, so hours are not quietly banked",
+        "The same minutes are what the payrun and the invoice are built from, so the number does not change between screens"
+      ]
+    },
+    {
+      "h2": "3. Licence days",
+      "p": "Every guard record carries a licence number and an expiry date, and the list shows the days remaining. A licence that has already expired shows as days ago. A guard with nothing on file shows as not on file. The alert bands are thirty and sixty days, which is roughly the time it takes to get a renewal through and back."
+    },
+    {
+      "h2": "4. Tour completion",
+      "p": "A tour is complete when every checkpoint on the route has been scanned. The history shows what was scanned against what was expected, so a missed door is a fact rather than an argument. Read it per site, not as a company average: one site with a bad week disappears inside a good average."
+    },
+    {
+      "h2": "5. Open incidents",
+      "p": "The count of incidents still marked open, and what they are. The app does not escalate anything by itself, so this number is a to do list, not a notification. If an incident has been open for a week, the record is the problem, not the event."
+    },
+    {
+      "h2": "6. Hours, overtime and margin",
+      "p": "The payrun gives hours and overtime per guard and per site. The invoice is built from the same hours, so the margin between what the site pays and what the guard earns is a real number and not an estimate. When a site has no client attached, the payrun flags it, because hours billed to nobody are how a month ends up short."
+    },
+    {
+      "h2": "What not to measure",
+      "p": "Three things look like numbers and are not: a patrol route drawn on a map (the app records scans at checkpoints, not the path between them), a client satisfaction score (nothing in the app collects one), and response time to an alarm (there is no alarm integration). Put a number on any of those and you are measuring the spreadsheet, not the work."
+    },
+    {
+      "h2": "The five minute morning check",
+      "bullets": [
+        "Dashboard first: coverage, late, missed clock-ins, open incidents, licences due",
+        "Alerts second: anything that started uncovered, and any duty that has gone missed",
+        "Payroll last, and only in the days before a payrun closes"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The dashboard shows shifts today, covered, late, missed clock-ins, open incidents and licences due in 60 days.",
+      "screen": "https://patrovex.netlify.app/dashboard/"
+    },
+    {
+      "text": "Alerts include late clock-ins with minutes, shifts that started with nobody clocked in, and licence expiry.",
+      "screen": "https://patrovex.netlify.app/alerts/"
+    },
+    {
+      "text": "Patrol tour history shows checkpoints scanned against expected.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "Payruns show hours and overtime per guard and site, and invoices use the same hours.",
+      "screen": "https://patrovex.netlify.app/payroll/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/dashboard/",
+    "https://patrovex.netlify.app/alerts/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/payroll/"
+  ],
+  "excluded": [
+    {
+      "item": "Industry benchmarks",
+      "why": "No verified source for what a good coverage or tour completion rate is, and an invented benchmark is worse than none."
+    },
+    {
+      "item": "Client satisfaction and response times",
+      "why": "The app does not record them."
+    }
+  ]
+}

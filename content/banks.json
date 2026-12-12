@@ -1,0 +1,80 @@
+{
+  "path": "/industries/banks/",
+  "title": "Security for bank branches and offices | Patrovex",
+  "description": "Opening and closing cover, branch rounds with scanned checkpoints, an incident log, and a daily report the branch manager can read without a login.",
+  "h1": "Opening cover, closing cover, and the record in between",
+  "lede": "A branch has two moments that matter, opening and closing, and a lot of quiet hours between them. The guard company's proof is that the post was manned at both ends and the round happened in the middle.",
+  "blocks": [
+    {
+      "h2": "Two moments, one roster",
+      "p": "Opening and closing cover are the shifts a branch notices. Build them first, then the rest of the day around them.",
+      "bullets": [
+        "Opening and closing shifts on the week grid, per branch, with the guard named against each",
+        "A shift that would double-book a guard is refused, and the clashing shift is named",
+        "Anything longer than sixteen hours is caught before it saves",
+        "A guard with an expired licence, or no licence on file, is marked on the grid before the week starts"
+      ]
+    },
+    {
+      "h2": "The round inside the branch",
+      "p": "The interior round is short and easy to skip: lobby, ATM lobby, rear door, staff room, car park. A route with checkpoints makes the skip visible.",
+      "bullets": [
+        "A route per branch, with the checkpoints in the order the guard walks them",
+        "One tag code per checkpoint, scanned on the phone as the guard reaches it",
+        "The office sees the time of every scan, and a tour with a missing checkpoint is marked incomplete",
+        "History is kept per site, so a branch's record does not get mixed with the branch next door"
+      ]
+    },
+    {
+      "h2": "An incident log the branch can read",
+      "p": "A branch manager wants the plain account, not the guard's abbreviations. Type, severity, what was seen, what was done, and a photo where it helps. The daily report for that branch goes out as a link: no account, opens on a phone, prints to PDF, expires after thirty days and can be revoked."
+    },
+    {
+      "h2": "What it does not cover",
+      "p": "Worth knowing before it is promised to a bank's facilities team.",
+      "bullets": [
+        "No alarm monitoring, no CCTV and no dispatch",
+        "No cash-in-transit scheduling or escort records",
+        "No key, fob or vault registers",
+        "No regulatory attestation. The record is operational evidence, not a compliance certificate"
+      ]
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Schedule and look at a week of opening and closing shifts. Open Sites to see a branch geofence, then Patrols to see a route and its history. Open Reports, then Daily client report, to see what the branch manager would receive."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The schedule refuses a double booking and catches shifts over sixteen hours.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "Expired or missing licences are marked on the schedule grid and listed in alerts.",
+      "screen": "https://patrovex.netlify.app/alerts/"
+    },
+    {
+      "text": "Patrol tour history is per site and marks an incomplete tour.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "A daily client report link needs no login and expires.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/reports/"
+  ],
+  "excluded": [
+    {
+      "item": "Alarm response and monitoring",
+      "why": "Not built, and a branch page is exactly where someone would assume it."
+    },
+    {
+      "item": "Named banks",
+      "why": "No customer to name."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "path": "/resources/post-orders/",
+  "title": "Turning a post order into duties with times",
+  "description": "A post order is a list of jobs. A duty is one of those jobs with a site, a guard and a due time, so it can go missing visibly instead of quietly.",
+  "h1": "From post order to a duty that has a time",
+  "lede": "A post order is a document that lives in a folder and gets read once, by the guard who was there when it was written. The parts that matter operationally are the ones with a clock on them: lock the yard at ten, check the boiler at two, hand over at quarter to seven.",
+  "blocks": [
+    {
+      "h2": "What belongs on the post order",
+      "p": "A post order is written for a person standing at a door at three in the morning. It has four parts, and only one of them can be turned into a duty.",
+      "bullets": [
+        "The fixed posts and their hours, which belong on the roster, not in the document",
+        "The jobs with a time and a place, which belong in the app as duties",
+        "The jobs with no time, such as how to greet a visitor or what to do about a parked car, which stay as written instructions",
+        "The escalation list: who to call, in what order, and what counts as urgent"
+      ]
+    },
+    {
+      "h2": "What becomes a duty",
+      "p": "A duty carries three things: the site it belongs to, the guard who owns it, and the time it is due. That is the whole model. If a line on the post order cannot be given a time, it is an instruction, not a duty, and forcing it into the app makes the list longer without making the shift clearer."
+    },
+    {
+      "h2": "How the day reads",
+      "p": "Duties sit on the alerts board next to shift and licence alerts, and they move through three states: warning fifteen minutes before the due time, due now at five minutes, and missed after that. The guard sees today's duties on their phone and marks one done with a tap. The board refreshes every thirty seconds, so the office sees a missed duty while the shift is still running."
+    },
+    {
+      "h2": "Writing the duty line",
+      "bullets": [
+        "Start with the verb: lock, check, escort, log, unlock",
+        "Name one place, not the building: the rear gate, not the site",
+        "Give one time, and make it the time the job has to be done, not the time the guard usually does it",
+        "Leave out adjectives. A duty is not diligent or thorough; it is done or it is missed"
+      ]
+    },
+    {
+      "h2": "What it does not do",
+      "p": "The app does not store the post order document, does not hold a per site checklist template, and does not attach a photo or a note to a completed duty. A duty is a time, a place and a person, and that is all the record holds. If the post order needs to be attached to a site, it still lives in a folder for now."
+    },
+    {
+      "h2": "Read it in the demo",
+      "p": "Open Alerts, add a duty for a site and a guard with a due time a few minutes ahead, and watch it move from upcoming to warning to due now. Then open the guard view to see the same duty on the phone."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Duties have a site, a guard and a due time, and states of warning, due now and missed.",
+      "screen": "https://patrovex.netlify.app/alerts/"
+    },
+    {
+      "text": "A duty can be added from the alerts screen.",
+      "screen": "https://patrovex.netlify.app/alerts/"
+    },
+    {
+      "text": "The guard sees today's duties on the phone and marks one done.",
+      "screen": "https://patrovex.netlify.app/me/"
+    },
+    {
+      "text": "Alerts refresh every 30 seconds.",
+      "screen": "https://patrovex.netlify.app/alerts/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/alerts/",
+    "https://patrovex.netlify.app/me/",
+    "https://patrovex-site.netlify.app/guard-app/"
+  ],
+  "excluded": [
+    {
+      "item": "Post order document templates",
+      "why": "No document storage in the app, and a template we cannot host would be a download that goes nowhere."
+    },
+    {
+      "item": "Recurring duties",
+      "why": "Not built; each duty is added on its own."
+    }
+  ]
+}

@@ -80,7 +80,7 @@
         <h3>What happened, and what the client is told</h3>
         <ul class="ticks">
           <li>Log an incident with a type, a severity, what was done, and photos</li>
-          <li>Photos attached to the incident, kept with it in the app</li>
+          <li>Photos attached to the incident record</li>
           <li>Build a daily report for one site: shifts, who clocked in, incidents</li>
           <li>Share it as a link the client opens without a login</li>
           <li>The link expires, and can be revoked</li>
@@ -91,10 +91,56 @@
         <h3>The same hours, both directions</h3>
         <ul class="ticks">
           <li>Payruns built from approved attendance, per guard and per site</li>
-          <li>Overtime after eight hours in a shift</li>
+          <li>Overtime after the threshold you set, eight hours in the demo</li>
           <li>Client invoices from the same hours, with the margin against pay</li>
           <li>A flag when a site has no client attached, so hours are not billed to nobody</li>
           <li>Amounts in one currency for the company</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Dashboard</div>
+        <h3><a href="/dashboard/" style="color:inherit">Is today covered?</a></h3>
+        <ul class="ticks">
+          <li>Shifts today and how many guards are rostered</li>
+          <li>Who has clocked in, who is late, and any shift that started uncovered</li>
+          <li>Open incidents and licences due within sixty days</li>
+          <li>The board reads itself again every minute</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Sites</div>
+        <h3><a href="/sites-and-geofences/" style="color:inherit">A place, a client and a circle</a></h3>
+        <ul class="ticks">
+          <li>Client, address, geofence radius and coordinates per site</li>
+          <li>Clock-in checked against that circle, with the distance shown when it fails</li>
+          <li>Shifts, patrols, incidents and reports all hang off the site</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Duties</div>
+        <h3><a href="/duties/" style="color:inherit">Jobs with a time on them</a></h3>
+        <ul class="ticks">
+          <li>A duty is a site, a guard and a due time</li>
+          <li>Warning fifteen minutes before, due now at five, missed after</li>
+          <li>The guard ticks one off on their phone</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Clients</div>
+        <h3><a href="/clients/" style="color:inherit">A record, not a login</a></h3>
+        <ul class="ticks">
+          <li>Contact, the sites you guard for them, and the shifts booked in the last fourteen days</li>
+          <li>The daily report is a link the client opens without an account</li>
+          <li>Invoices read the same hours as the payrun</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Guards</div>
+        <h3><a href="/guard-records/" style="color:inherit">Licence, role and phone</a></h3>
+        <ul class="ticks">
+          <li>Phone, role, licence number and expiry on one record</li>
+          <li>Days remaining shown against each licence</li>
+          <li>Expired and missing licences marked on the week grid</li>
         </ul>
       </div>
     </div>
@@ -118,8 +164,9 @@
 
 <section class="tight">
   <div class="wrap">
-    <h2>See it against your own week</h2>
+    <h2>See the seeded week for yourself</h2>
     <p class="muted" style="max-width:620px">The demo opens a seeded security company with guards, sites, a week of shifts, patrol routes and incidents. No password, nothing to install.</p>
+    <p class="small muted" style="max-width:620px">The demo is a shared company with synthetic guards, sites and incidents. Do not type real names, addresses or incident details into it.</p>
     <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
       <a class="btn btn-primary" href="https://patrovex.netlify.app/login/">Open the live demo</a>
       <a class="btn" href="/pricing/">See pricing</a>

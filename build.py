@@ -109,6 +109,7 @@ def page(path, title, description, h1, lede, blocks, active, extra_head=""):
         body.append('<p class="lede">%s</p>' % lede)
     body.append('<div class="cta-row"><a class="btn btn-primary" href="%s">Open the live demo</a>'
                 '<a class="btn" href="/book-a-demo/">Book a demo</a></div>' % DEMO)
+    body.append('<p class="small muted" style="margin-top:10px;max-width:620px">The demo is a shared company seeded with synthetic guards, sites and incidents. Do not type real names, addresses or incident details into it.</p>')
     body.append("</div></div>")
 
     for block in blocks:
@@ -320,12 +321,12 @@ product_page(
 product_page(
     "/payroll-and-invoices/",
     "Payruns and client invoices from the same hours | Patrovex",
-    "Build a payrun from approved attendance with overtime after eight hours, then invoice the client from the same hours and see the margin.",
+    "Build a payrun from approved attendance with overtime from the threshold you set, then invoice the client from the same hours and see the margin.",
     "The same hours, both directions",
     "Attendance is already recorded. Payroll and invoicing read the same rows, so the hours you pay for are the hours you bill.",
     [
         "Payruns built from approved attendance, with hours per guard and per site",
-        "Overtime after eight hours in a shift, at the multiplier you set",
+        "Overtime after the threshold you set, at the multiplier you set",
         "Client invoices built from the same hours, with the margin against pay shown",
         "A flag when a site has no client attached, so hours are not billed to nobody",
         "One currency for the company, set once",
@@ -358,6 +359,110 @@ product_page(
     ],
 )
 
+product_page(
+    "/dashboard/",
+    "Dashboard: is today covered? | Patrovex",
+    "One board for the morning question: shifts today, who has clocked in, who is late, open incidents and licences running out.",
+    "Is today covered?",
+    "Six numbers read from the company's own rows, refreshed every minute. The dashboard exists so a manager does not open five screens to answer one question before the first call of the day.",
+    [
+        "Shifts today, and how many guards are rostered against them",
+        "Covered: how many rostered guards have clocked in, and whether the day is covered or partly covered",
+        "Late: who clocked in late today, with the minutes on the alerts board",
+        "Missed clock-ins: a shift that started with nobody clocked in",
+        "Open incidents, with the reports screen a click away",
+        "Licences due within sixty days, split into expired and none on file",
+        "Today's shifts as a table: time, site, guard, state",
+        "A licence renewal list, and a notification centre with an unread count",
+    ],
+    [
+        "The dashboard is today only. The month lives in payroll and in the reports screen.",
+        "Nothing is pushed to a phone or emailed. The board is a screen somebody opens.",
+        "Every manager in the company sees the same board. There are no per-branch views.",
+    ],
+)
+
+product_page(
+    "/sites-and-geofences/",
+    "Sites and geofences: where a clock-in counts | Patrovex",
+    "Each site is a record: the client, the address, and the geofence radius a guard must be inside to clock in. Shifts, patrols and reports hang off it.",
+    "A site is a place, a client and a circle",
+    "Sites is where the company's places of work live. Everything else points at one: the shift, the clock-in, the patrol route, the incident, the daily report.",
+    [
+        "Each site holds the client it belongs to, the address, the geofence radius and the coordinates",
+        "The geofence is the circle a guard must be inside to clock in. The radius is set per site; the demo runs between 100 and 200 metres",
+        "A clock-in outside the fence is refused, and the distance is shown, so nobody argues about it later",
+        "Shifts, patrol routes, incidents and daily reports are all per site",
+        "A site with no client attached is flagged on the payrun, so hours are not billed to nobody",
+        "Edit a site when the property changes, and the fence moves with it",
+    ],
+    [
+        "The fence is a circle with a radius. There are no polygons and no map view.",
+        "No site documents or post orders attached to the record.",
+        "No per-site guard list outside the roster.",
+    ],
+)
+
+product_page(
+    "/duties/",
+    "Duties with a due time | Patrovex",
+    "Add a duty with a site, a guard and a due time. The alerts board turns it warning, due now and missed, and the guard sees today's duties on their phone.",
+    "Duties that have a time on them",
+    "A post order is a list of jobs. A duty is one of those jobs with a site, a guard and a due time, so it can go wrong visibly instead of quietly.",
+    [
+        "A duty carries the site, the guard and the time it is due",
+        "Warning fifteen minutes before, due now at five minutes, missed after",
+        "Duties sit on the same board as shift and licence alerts, refreshed every thirty seconds",
+        "The guard sees today's duties on their phone and marks one done with a tap",
+        "Add a duty from the alerts screen in a few fields",
+    ],
+    [
+        "No recurring duties or duty templates. Each duty is added on its own.",
+        "No photo or note attached to a completed duty.",
+        "No push notification when a duty comes due. The board is a screen somebody opens.",
+    ],
+)
+
+product_page(
+    "/clients/",
+    "Client records: contact, sites, report link | Patrovex",
+    "Each client record holds the contact, the sites you guard for them and the shifts booked in the last fourteen days. No client login, just a report link.",
+    "A client is a record, not a login",
+    "Patrovex keeps the client as a record the office uses, and gives the client a report link instead of an account: nothing to forget, nothing to reset.",
+    [
+        "A client record with the contact name, phone and email",
+        "The sites you guard for that client, and the shifts booked on them in the last fourteen days",
+        "The daily report for a client's site is a link: no account, opens on a phone, expires after thirty days, can be revoked",
+        "Invoices read the same hours as the payrun, so the client's bill and the guard's pay come from one set of rows",
+        "The screen says it plainly: no client login yet",
+    ],
+    [
+        "No client portal or login.",
+        "No contract, rate card or service level fields on the client record.",
+        "Nothing is emailed to a client from inside the app. You send the link yourself.",
+    ],
+)
+
+product_page(
+    "/guard-records/",
+    "Guard records: licence, role and phone | Patrovex",
+    "The roster record for each guard: phone, role, licence number and expiry, and whether they are active. The schedule and the alerts read the same record.",
+    "The guard record the rest of the app reads",
+    "A guard is not just a name on a grid. The licence decides which posts they can take, and the expiry date is the thing that quietly stops a shift.",
+    [
+        "Name, phone, role (supervisor or guard) and active status",
+        "Licence number and expiry, with the days remaining shown against each guard",
+        "A licence that has lapsed shows the days since it did; a guard with nothing on file shows not on file",
+        "Guards can be deactivated from the same roster",
+        "The schedule marks an expired or missing licence on the grid, and the alerts board lists every licence inside thirty and sixty days",
+    ],
+    [
+        "No document upload. The licence is a number and a date, not a scanned card.",
+        "No per-guard pay rate on the record. Pay rules are set for the company.",
+        "No guard photos or emergency contacts.",
+    ],
+)
+
 # ---------------------------------------------------------------- industries index
 def load_content():
     items = []
@@ -383,20 +488,21 @@ _industry_cards = [
     ("Residential and condos", "Concierge and patrol shifts, an incident log the property manager can read, and a report that goes out without a login. <a href='/industries/residential/' style='color:var(--brand);font-weight:600'>Residential and condos</a>"),
     ("Warehousing and logistics", "Gatehouse shifts, yard patrols, loading bay incidents, and hours that reconcile against the invoice. <a href='/industries/warehousing/' style='color:var(--brand);font-weight:600'>Warehousing and logistics</a>"),
 ]
-for _c in CONTENT:
+_industries = [_c for _c in CONTENT if _c["path"].startswith("/industries/")]
+for _c in _industries:
     _industry_cards.append((_c["h1"], _c["description"] + " <a href='%s' style='color:var(--brand);font-weight:600'>Read more</a>" % _c["path"]))
 
 page(
     "/industries/",
     "Industries: where Patrovex can help | Patrovex",
-    "Security companies running construction sites, residential buildings, warehouses, offices, garages, hotels, campuses and events use Patrovex for geofenced clock-in, patrol proof and a client report.",
+    "Guard companies covering construction, residential buildings, warehouses, offices, garages, hotels, campuses, events, hospitals, airports, banks and plants use Patrovex.",
     "Where Patrovex can help",
     "Patrovex is built for the security company, not for one industry. These are the kinds of site where the screens we have answer the job most directly.",
     [
         {"cards": _industry_cards[:3]},
-        {"h2": "Also written up", "p": "Each of these describes the same product against a different kind of site. Nothing on them is specific to a customer, because we do not have any yet."},
+        {"h2": "Also written up", "p": "Each of these describes the same product against a different kind of site. None of them is written around a named customer."},
         {"cards": _industry_cards[3:]},
-        {"kind": "band", "h2": "If your sites are not on this list", "p": "The product does not change by industry. If you run guards on shifts at fixed sites, it fits. Open the demo and try your own week against it.", "cta": True},
+        {"kind": "band", "h2": "If your sites are not on this list", "p": "The product does not change by industry. If you run guards on shifts at fixed sites, it fits. Open the demo and compare the seeded week with your own roster.", "cta": True},
     ],
     "/industries/",
 )
@@ -405,7 +511,7 @@ for _c in CONTENT:
     page(
         _c["path"], _c["title"], _c["description"], _c["h1"], _c["lede"],
         [b for b in _c["blocks"]],
-        "/industries/",
+        "/industries/" if _c["path"].startswith("/industries/") else "/resources/",
     )
 
 page(
@@ -493,7 +599,7 @@ page(
             "The manager gets the week, the alerts, the incidents and the money",
             "The client gets a report link that expires",
         ]},
-        {"kind": "band", "h2": "How we work", "p": "We would rather show you the working product than a slide. The demo is the real application with a seeded company: seven guards, five sites, a week of shifts, patrol routes and incidents. No password, nothing to install.", "cta": True},
+        {"kind": "band", "h2": "How we work", "p": "We would rather show you the working product than a slide. The demo is the real application with a seeded company: guards, sites, a week of shifts, patrol routes and incidents. No password, nothing to install.", "cta": True},
         {"h2": "Where it is going", "p": "The list of what is not built yet is on the features page, in plain words. If one of those is the thing you need, tell us, and we will tell you honestly whether it is close."},
     ],
     "/about/",

@@ -1,0 +1,70 @@
+{
+  "path": "/resources/overtime-and-pay-maths/",
+  "title": "Overtime and the pay maths behind a payrun",
+  "description": "Where overtime starts in Patrovex, how a payrun is built from approved attendance, and three errors that make a payrun wrong.",
+  "h1": "The maths between a clock-out and a payrun",
+  "lede": "Payroll is where a small roster mistake becomes a real argument. The arithmetic is not hard. The hard part is that it has to start from hours somebody has approved, and the same hours have to be the ones the client is billed for.",
+  "blocks": [
+    {
+      "h2": "Where the hours come from",
+      "p": "A payrun is built from approved attendance. That means the clock in and clock out records that a manager has looked at, not the roster. A guard who was rostered for eight hours and worked six is paid for six, and the two hours are a coverage problem, not a pay problem.",
+      "bullets": [
+        "Hours per guard and per site for the period",
+        "Overtime hours shown separately from ordinary hours",
+        "A payrun that can be opened to see where each guard's hours came from"
+      ]
+    },
+    {
+      "h2": "Where overtime starts",
+      "p": "In Patrovex, overtime starts at a threshold and a multiplier the company sets on the pay rules screen. The demo company is configured at eight hours and one and a half times, so a twelve hour shift in the demo is eight ordinary hours and four overtime hours: fourteen paid hours, not eighteen, because the multiplier applies to the four extra hours and not to the whole shift. Neither number is a rule the app imposes on you; where you are decides what overtime you actually owe."
+    },
+    {
+      "h2": "The invoice side of the same hours",
+      "p": "The client invoice reads the same attendance rows. That is the point of doing both in one place: the hours you pay for are the hours you bill, and the margin is visible per site instead of being reconstructed at month end. If a site has no client attached, the payrun flags it, because those hours cannot be invoiced to anyone."
+    },
+    {
+      "h2": "Three errors that make a payrun wrong",
+      "bullets": [
+        "Approving attendance without reading it. A clock-in outside the geofence is refused, but a clock-in at the right place can still be the wrong guard, and only a person catches that.",
+        "Moving a shift after the payrun is built. The payrun reads attendance, so a roster change after the period closes does not quietly fix the money.",
+        "Paying a long shift as all ordinary hours. A twelve hour shift has four overtime hours in it, and the guard will notice the difference on payday."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": "It does not issue payslips, take a payment, withhold tax, or calculate deductions. It produces the arithmetic and the record that an accountant or a payroll bureau works from. One currency per company, set once, with nothing converted."
+    },
+    {
+      "h2": "Read it in the demo",
+      "p": "Open Payroll and look at the payrun: guards, hours, overtime, total pay. Open a payrun detail to see where the hours came from, then look at the invoice built from the same period. The pay rules screen is where the currency and the overtime threshold are set."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Payruns are built from approved attendance with hours and overtime per guard and site.",
+      "screen": "https://patrovex.netlify.app/payroll/"
+    },
+    {
+      "text": "Overtime applies at 1.5x after 8 hours in a shift, set in pay rules.",
+      "screen": "https://patrovex.netlify.app/payroll/"
+    },
+    {
+      "text": "Client invoices read the same hours and show the margin; a site with no client is flagged.",
+      "screen": "https://patrovex.netlify.app/payroll/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/payroll/",
+    "https://patrovex-site.netlify.app/payroll-and-invoices/"
+  ],
+  "excluded": [
+    {
+      "item": "Tax and statutory deductions",
+      "why": "Not built, and the rules differ by province and country."
+    },
+    {
+      "item": "Payslip generation",
+      "why": "Not built."
+    }
+  ]
+}

@@ -14,7 +14,7 @@
         },
         {
           "title": "2. The payrun",
-          "body": "A period, the guards in it, hours and overtime, and a total for pay. Overtime runs at 1.5x after eight hours in a shift."
+          "body": "A period, the guards in it, hours and overtime, and a total for pay. Overtime runs at the threshold and multiplier on the pay rules screen, which the demo company has set to eight hours and 1.5x."
         },
         {
           "title": "3. The invoice",
@@ -69,7 +69,7 @@
       "screen": "App: Payroll"
     },
     {
-      "text": "Overtime is calculated at 1.5x after eight hours in a shift, and the pay rules screen holds the currency and where overtime starts.",
+      "text": "The pay rules screen holds the currency, where overtime starts and its multiplier; the demo company is set to eight hours and 1.5x.",
       "screen": "App: Payroll, pay rules"
     },
     {

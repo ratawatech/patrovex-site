@@ -1,0 +1,89 @@
+{
+  "path": "/industries/healthcare/",
+  "title": "Security for hospitals and clinics | Patrovex",
+  "description": "Guard shifts at hospital entrances, after-hours rounds with scanned checkpoints, incident records with photos, and a daily report the facilities team can read.",
+  "h1": "Guard cover in a building that never closes",
+  "lede": "A hospital runs its own day: a staff changeover, outpatients through the morning, the emergency department all night. A contract guard company covers the doors and the rounds, and the record has to hold up when someone reviews it six weeks later.",
+  "blocks": [
+    {
+      "h2": "The posts, and the changeover",
+      "p": "Hospital cover is built around fixed posts rather than a patrol. What breaks is the ten minutes at shift change, when one guard has left and the next has not arrived.",
+      "bullets": [
+        "Posts named by entrance: main reception, staff entrance, emergency department, staff car park",
+        "Each post is a site record with its own address and geofence, unless one fence should cover the whole building",
+        "The week grid shows the changeover gap before the day starts, not after the client calls",
+        "A clock-in outside the geofence is refused and the distance is shown, so the question of whether the guard was on site is answered by the record"
+      ]
+    },
+    {
+      "h2": "The round at three in the morning",
+      "p": "The after-hours round is where a hospital site is most exposed: plant rooms, the pharmacy door, the loading dock, the stairwells nobody walks during the day.",
+      "bullets": [
+        "A route is an ordered list of checkpoints, each with a short code printed on a tag",
+        "The guard scans each tag on their phone as they reach it, and every scan is stamped with a time",
+        "The tour history shows checkpoints scanned against expected, and a tour with a missing checkpoint is marked incomplete",
+        "The first scan of a checkpoint counts; walking past the same door twice does not pad the record"
+      ]
+    },
+    {
+      "h2": "An incident note that can be read later",
+      "p": "A hospital incident is read by people who were not there, often weeks later. Record the type, the severity, what the guard saw, and what they did, in the guard's own words. Photos help when the thing is physical: a forced door, a spill, damage to a vehicle. A photo is attached to the incident it belongs to, so the record and the picture stay together."
+    },
+    {
+      "h2": "What it does not cover",
+      "p": "Worth knowing before it is promised to a facilities team.",
+      "bullets": [
+        "No patient, visitor or staff records. Nothing in the app is a clinical or medical record.",
+        "No access control, badge or door system integration",
+        "No alarm monitoring or dispatch",
+        "No lone worker check-in timers for a guard working alone"
+      ]
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Schedule to see a week of posts and the changeover. Open Sites to see how the geofence is set for a building. Then open Patrols and a past tour to see the checkpoints and the time each one was scanned, and Reports to see what a hospital incident looks like when it is written down."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The week grid supports shifts per guard and per day, with double bookings refused and expired licences marked.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "Sites carry a client, address, geofence radius and coordinates.",
+      "screen": "https://patrovex.netlify.app/sites/"
+    },
+    {
+      "text": "Patrol routes have ordered checkpoints, and tour history shows scans against expected.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "Incidents record kind, severity, description, action taken and photos, filtered by site, type and status.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    },
+    {
+      "text": "A daily client report can be shared as a link that needs no login.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/sites/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/reports/"
+  ],
+  "excluded": [
+    {
+      "item": "Patient and visitor records",
+      "why": "The app has no such records, and a hospital page that implies them would be wrong in a serious way."
+    },
+    {
+      "item": "Regulator or accreditation claims",
+      "why": "No certification exists to cite."
+    },
+    {
+      "item": "Statistics about hospital security incidents",
+      "why": "Nothing verified to cite."
+    }
+  ]
+}

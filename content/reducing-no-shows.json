@@ -1,0 +1,81 @@
+{
+  "path": "/resources/reducing-no-shows/",
+  "title": "When a guard does not turn up",
+  "description": "What a no-show looks like in the app before the client notices, the three roster errors behind most of them, and what Patrovex cannot do about it.",
+  "h1": "The no-show, caught before the client calls",
+  "lede": "A no-show often starts on the schedule, days before the shift: a roster built on an assumption that he could work a double, that the site was twenty minutes away, that the licence was still valid. Three assumptions, three checks.",
+  "blocks": [
+    {
+      "h2": "The three roster errors",
+      "p": "Three mistakes are worth catching on the schedule, days before the shift.",
+      "bullets": [
+        "A double booking. The grid refuses it and names the shift it clashes with, so the mistake is caught at the drop.",
+        "A shift longer than sixteen hours. Caught before it saves, which is the shift a guard agrees to and then cannot physically work.",
+        "An expired licence, or none on file. Marked on the grid and listed in the licence alerts at thirty and sixty days, so the guard is not sent to a site that will turn them away."
+      ]
+    },
+    {
+      "h2": "What the app tells you, and when",
+      "bullets": [
+        "The dashboard shows coverage for today: how many rostered guards have clocked in, and a state of covered or partly covered",
+        "Alerts show a shift starting within thirty minutes, and a shift that started with nobody clocked in",
+        "A late clock-in shows the minutes, so you know whether it is a delay or a gap",
+        "The dashboard refreshes every minute and the alerts board every thirty seconds while it is open"
+      ]
+    },
+    {
+      "h2": "The call you still have to make",
+      "p": "Patrovex does not offer open shift claiming, does not send an SMS to a guard, and does not call anyone. When a shift is uncovered, the app tells you and a person fixes it. That is a limit worth saying out loud, because a product that quietly implies auto-backfill is worse than one that says no."
+    },
+    {
+      "h2": "What actually reduces no-shows",
+      "bullets": [
+        "Build the week posts first and people second, so a gap is a known gap and not a surprise",
+        "Keep the guard's licence and phone number current, because both are what a replacement call needs",
+        "Pay the hours the guard actually worked, including the early minutes, so the roster stays worth turning up for",
+        "Tell the guard the site address in the app, not in a message that scrolls away"
+      ]
+    },
+    {
+      "h2": "What would help that is not built",
+      "p": "Open shift claiming, where a guard picks up an unassigned shift from their phone. Push notifications to the guard's phone. SMS. None of these exist yet, and none of them should be promised to a client in a demo."
+    },
+    {
+      "h2": "Read it in the demo",
+      "p": "Open Schedule and try to double-book a guard; the grid refuses and names the clash. Open the dashboard and read the coverage card, then open Alerts and look at the shift alerts and the late clock-ins."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The schedule refuses a double booking and catches shifts over sixteen hours.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "Expired and missing licences are marked on the grid and in alerts.",
+      "screen": "https://patrovex.netlify.app/alerts/"
+    },
+    {
+      "text": "The dashboard shows coverage for today and refreshes every minute.",
+      "screen": "https://patrovex.netlify.app/dashboard/"
+    },
+    {
+      "text": "Shift alerts include a shift starting within 30 minutes and a shift that started with nobody clocked in.",
+      "screen": "https://patrovex.netlify.app/alerts/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/dashboard/",
+    "https://patrovex.netlify.app/alerts/"
+  ],
+  "excluded": [
+    {
+      "item": "Open shift claiming and auto-backfill",
+      "why": "Not built; the guide says so where it would be tempting to imply otherwise."
+    },
+    {
+      "item": "No-show statistics",
+      "why": "Nothing verified to cite."
+    }
+  ]
+}

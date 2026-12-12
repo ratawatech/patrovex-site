@@ -1,7 +1,7 @@
 {
   "path": "/resources/",
   "title": "Guides for security company owners | Patrovex",
-  "description": "Plain guides on patrol proof, geofenced clock-in, payroll from attendance and client reports, written from the working app rather than a roadmap.",
+  "description": "Plain guides on patrol proof, geofenced clock-in, payroll from attendance, client reports and the numbers a guard company can pull.",
   "h1": "Guides for running a guard company",
   "lede": "Short writing about the parts of the job that go wrong quietly: a tour nobody walked, a timesheet that cannot be defended, a payrun built on guesses, a first week that ends with a resignation. Every guide is written from the screens in the working app, and every claim on it can be checked in the demo.",
   "blocks": [
@@ -47,6 +47,26 @@
         {
           "title": "Questions to ask before you buy guard software",
           "body": "A short list of questions with the answer we would give, so two products can be compared on the same points."
+        },
+        {
+          "title": "Six numbers worth checking every morning",
+          "body": "Coverage, late minutes, licence days, tour completion, open incidents and margin: what each number is good for, and the ones it is honest to ignore.",
+          "href": "/resources/guard-company-kpis/"
+        },
+        {
+          "title": "The maths between a clock-out and a payslip",
+          "body": "Where overtime starts, how a payrun is built from approved attendance, and the three errors that make a payslip wrong.",
+          "href": "/resources/overtime-and-pay-maths/"
+        },
+        {
+          "title": "From post order to a duty that has a time",
+          "body": "Which lines on a post order become duties with a due time, and which ones stay as written instructions.",
+          "href": "/resources/post-orders/"
+        },
+        {
+          "title": "The no-show, caught before the client calls",
+          "body": "The three roster errors behind most missed shifts, what the app tells you and when, and what it still cannot do.",
+          "href": "/resources/reducing-no-shows/"
         }
       ]
     },
@@ -111,6 +131,22 @@
     {
       "label": "Questions to ask before you buy guard software",
       "href": "/resources/buying-guard-software/"
+    },
+    {
+      "label": "Six numbers worth checking every morning",
+      "href": "/resources/guard-company-kpis/"
+    },
+    {
+      "label": "The maths between a clock-out and a payslip",
+      "href": "/resources/overtime-and-pay-maths/"
+    },
+    {
+      "label": "From post order to a duty that has a time",
+      "href": "/resources/post-orders/"
+    },
+    {
+      "label": "The no-show, caught before the client calls",
+      "href": "/resources/reducing-no-shows/"
     }
   ],
   "claims": [

@@ -1,0 +1,542 @@
+#!/usr/bin/env python3
+"""Generate the Patrovex marketing site pages from one template.
+
+Every page carries its own title, description, one h1, a link back to the demo,
+and the same header and footer. Run: python3 build.py
+"""
+import os, html
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(ROOT, "src")
+OUT = os.path.join(ROOT, "dist")
+DEMO = "https://patrovex.netlify.app/login/"
+
+NAV = [
+    ("/features/", "Features"),
+    ("/industries/", "Industries"),
+    ("/pricing/", "Pricing"),
+    ("/about/", "About"),
+    ("/contact/", "Contact"),
+]
+
+FOOTER_PRODUCT = [
+    ("/scheduling/", "Scheduling"),
+    ("/attendance/", "Attendance and clock in"),
+    ("/alerts/", "Alerts"),
+    ("/patrols/", "Patrols"),
+    ("/incident-reports/", "Incident reports"),
+    ("/client-reports/", "Client reports"),
+    ("/payroll-and-invoices/", "Payroll and invoices"),
+    ("/guard-app/", "The guard app"),
+]
+FOOTER_INDUSTRY = [
+    ("/industries/construction/", "Construction sites"),
+    ("/industries/residential/", "Residential and condos"),
+    ("/industries/warehousing/", "Warehousing and logistics"),
+]
+FOOTER_COMPANY = [
+    ("/about/", "About"),
+    ("/contact/", "Contact"),
+    ("/book-a-demo/", "Book a demo"),
+    ("/faq/", "FAQ"),
+    ("/pricing/", "Pricing"),
+    ("/privacy/", "Privacy"),
+]
+
+
+def header(active):
+    links = "".join(
+        '<a href="%s"%s>%s</a>' % (href, ' class="on"' if href == active else "", label)
+        for href, label in NAV
+    )
+    return """<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">Patrovex</a>
+    <nav class="top">
+      %s
+      <a class="cta" href="%s">Open the demo</a>
+    </nav>
+  </div>
+</header>""" % (links, DEMO)
+
+
+def footer():
+    def col(title, items):
+        lis = "".join('<li><a href="%s">%s</a></li>' % (h, l) for h, l in items)
+        return '<div><h4>%s</h4><ul>%s</ul></div>' % (title, lis)
+
+    return """<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand" style="font-size:17px">Patrovex</div>
+      <p class="small muted" style="margin-top:8px;max-width:280px">Scheduling, attendance and proof of patrol for security companies.</p>
+      <p class="small muted">Built by Ratawa Technologies, Zirakpur, Punjab, India.</p>
+    </div>
+    %s
+    %s
+    %s
+  </div>
+  <div class="wrap" style="margin-top:26px;border-top:1px solid var(--line);padding-top:18px;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between">
+    <span>Patrovex by Ratawa Technologies, 2026.</span>
+    <span><a href="mailto:hello@ratawatechnologies.com">hello@ratawatechnologies.com</a> &nbsp; <a href="%s">Live demo</a></span>
+  </div>
+</footer>""" % (col("Product", FOOTER_PRODUCT), col("Industries", FOOTER_INDUSTRY), col("Company", FOOTER_COMPANY), DEMO)
+
+
+def page(path, title, description, h1, lede, blocks, active, extra_head=""):
+    body = []
+    body.append('<div class="hero" style="padding:54px 0 28px"><div class="wrap">')
+    body.append("<h1>%s</h1>" % h1)
+    if lede:
+        body.append('<p class="lede">%s</p>' % lede)
+    body.append('<div class="cta-row"><a class="btn btn-primary" href="%s">Open the live demo</a>'
+                '<a class="btn" href="/book-a-demo/">Book a demo</a></div>' % DEMO)
+    body.append("</div></div>")
+
+    for block in blocks:
+        kind = block.get("kind", "section")
+        if kind == "band":
+            body.append('<div class="band"><section class="tight"><div class="wrap">')
+        elif kind == "section":
+            body.append('<section class="tight"><div class="wrap">')
+        else:
+            body.append('<section class="tight"><div class="wrap">')
+        if block.get("h2"):
+            body.append("<h2>%s</h2>" % block["h2"])
+        if block.get("p"):
+            body.append('<p class="muted" style="max-width:700px">%s</p>' % block["p"])
+        if block.get("bullets"):
+            body.append('<ul class="ticks" style="margin-top:14px;max-width:760px">')
+            for b in block["bullets"]:
+                body.append("<li>%s</li>" % b)
+            body.append("</ul>")
+        if block.get("cards"):
+            body.append('<div class="grid g3" style="margin-top:20px">')
+            for c in block["cards"]:
+                body.append('<div class="card"><h3>%s</h3><p class="muted">%s</p></div>' % (c[0], c[1]))
+            body.append("</div>")
+        if block.get("note"):
+            body.append('<div class="note" style="margin-top:20px;max-width:760px">%s</div>' % block["note"])
+        if block.get("cta"):
+            body.append('<p style="margin-top:22px"><a class="btn btn-primary" href="%s">Open the live demo</a> '
+                        '<a class="btn" href="/book-a-demo/">Book a demo</a></p>' % DEMO)
+        if kind == "band":
+            body.append("</div></section></div>")
+        else:
+            body.append("</div></section>")
+
+    doc = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%s</title>
+<meta name="description" content="%s">
+<link rel="canonical" href="https://patrovex-site.netlify.app%s">
+<link rel="stylesheet" href="/styles.css">
+%s</head>
+<body>
+%s
+%s
+%s
+</body>
+</html>
+""" % (title, description, path, extra_head, header(active), "\n".join(body), footer())
+
+    out = os.path.join(OUT, path.strip("/"), "index.html")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, "w") as f:
+        f.write(doc)
+    return out
+
+
+HONEST_TAIL = {
+    "h2": "What it does not do yet",
+    "p": "We would rather you hear it from us than find it in a demo.",
+}
+
+
+def product_page(path, title, desc, h1, lede, bullets, gaps, active="/features/"):
+    return page(path, title, desc, h1, lede, [
+        {"h2": "What it does today", "bullets": bullets},
+        {"kind": "band", "h2": HONEST_TAIL["h2"], "p": HONEST_TAIL["p"], "bullets": gaps, "cta": True},
+    ], active)
+
+
+# ---------------------------------------------------------------- product pages
+product_page(
+    "/scheduling/",
+    "Guard scheduling software: a week grid you can drag | Patrovex",
+    "Schedule guards on a week grid. Drag a shift to another guard or day, block double-bookings, and see expired licences on the roster.",
+    "Drag the week into place",
+    "A week grid of guards and days. Move a shift and it saves. The roster keeps the rules so you do not have to.",
+    [
+        "Guards down the side, the seven days of the week across the top",
+        "Drag a shift onto another guard or another day, and it saves on the drop",
+        "A shift that would double-book a guard is refused, and the shift it clashes with is named",
+        "Anything longer than sixteen hours is caught before it is saved",
+        "A guard with an expired licence, or no licence on file, is marked on the grid",
+        "Previous, This week and Next move the whole board a week at a time",
+    ],
+    [
+        "No repeat patterns yet. Every shift is placed by hand.",
+        "No open shift claiming. A guard cannot pick up an unassigned shift from their phone.",
+    ],
+)
+
+product_page(
+    "/attendance/",
+    "Geofenced clock in and out for guards | Patrovex",
+    "Guards clock in on their phone inside the site geofence. Late is recorded in minutes, early clock-ins are flagged, and every guard has a seven day timesheet.",
+    "Clock in where the work is",
+    "Guards clock in on their own phone. The site geofence decides whether it counts, and the difference from the rostered start is recorded in minutes.",
+    [
+        "Clock in and out from the guard's phone, against the shift they are rostered for",
+        "The position is checked against the site geofence. Outside it, clock-in is refused and the distance is shown, so nobody argues about it later",
+        "On time or late, recorded in minutes against the rostered start",
+        "An early clock-in is shown as early, so hours are not quietly banked",
+        "Clock out closes the row, and the hours worked are on the timesheet",
+        "Each guard has a seven day timesheet: site, in, out, hours, and the difference from the roster",
+    ],
+    [
+        "No offline mode. The phone needs a signal to clock in.",
+        "No face check or photo on clock-in. The geofence and the shift are what the record rests on.",
+    ],
+)
+
+product_page(
+    "/alerts/",
+    "Licence, shift and duty alerts for security companies | Patrovex",
+    "One board for the things that go wrong: licences expiring, shifts that started with nobody clocked in, late clock-ins and duties past their time.",
+    "The things that go wrong, on one board",
+    "A manager should not have to go looking for the problem. Patrovex puts the four things that cost a security company money in one place.",
+    [
+        "Licence missing, expired, or expiring within thirty days, and a second band for sixty",
+        "A shift that started with nobody clocked in",
+        "A shift starting within thirty minutes",
+        "A late clock-in, with the number of minutes",
+        "Duties that turn warning fifteen minutes before they are due, due now at five, and missed after",
+        "The board reads itself again every thirty seconds while it is open",
+    ],
+    [
+        "No push notification to a phone yet. The board is a screen somebody opens.",
+        "No alert routing rules. Everyone who can see the company sees the same board.",
+    ],
+)
+
+product_page(
+    "/patrols/",
+    "Patrol checkpoint tours with a scan history | Patrovex",
+    "Build a route, print a code per checkpoint, and let the guard scan the walk on their phone. The office sees what was scanned, when, and what was missed.",
+    "Proof that the walk happened",
+    "A guard scans a tag at each checkpoint. The tour records the time of every scan, and the office sees what was missed without asking anyone.",
+    [
+        "Routes with an ordered list of checkpoints, and a target time for the walk",
+        "One short code per checkpoint, printed on a tag and stuck where the checkpoint is",
+        "The guard starts a tour on the phone and scans each tag as they reach it",
+        "Every scan is stamped with a time, and a tour is marked complete or incomplete",
+        "History shows checkpoints scanned against expected, per tour, per site",
+        "A checkpoint scanned twice in one tour counts once, so walking past again does not pad the record",
+    ],
+    [
+        "No NFC tags and no GPS breadcrumbs along the route. The proof is the scan at the checkpoint, not the path between them.",
+        "No photo required on a scan.",
+    ],
+)
+
+product_page(
+    "/incident-reports/",
+    "Incident reports with photo evidence | Patrovex",
+    "Log an incident with a type, a severity, what was done and photos. Photos stay private to the company, and the day goes out to the client as one report.",
+    "Write it down while it is fresh",
+    "An incident is a type, a severity, what happened and what was done. The photos stay with it, private to the company.",
+    [
+        "Types that match the job: intrusion, trespass, theft, damage, vandalism, injury, medical, fire, other",
+        "Three severities, so a propped fire door and a fire are not the same line in a report",
+        "A description and the action taken, in the guard's own words",
+        "Photos attached to the incident, stored privately per company",
+        "Filter the log by site and by type",
+        "Open or closed, so the office knows what still needs a call",
+    ],
+    [
+        "No automatic escalation. Nothing is pushed to a client when an incident is logged.",
+        "No incident numbering or custom fields yet.",
+    ],
+)
+
+product_page(
+    "/client-reports/",
+    "Daily client reports without a client login | Patrovex",
+    "Build a day at one site and share it as a link. The client opens it on a phone, no account, and the link expires or can be revoked.",
+    "The client gets a report, not a login",
+    "Most clients want to know one thing: who was on site, and did anything happen. Patrovex answers it with a link, not an account.",
+    [
+        "One site, one day: shifts booked, guards, clock in and clock out, and attendance",
+        "The day's incidents, in plain language, with the action taken",
+        "A prepared-for line carrying the client's name",
+        "Opens in a browser on a phone and prints to PDF from the same screen",
+        "The link expires after thirty days, and can be revoked at any time",
+        "No client account, no password to forget",
+    ],
+    [
+        "Nothing is emailed from the app. You send the link yourself.",
+        "No scheduled sending. A report is built for a day you choose, when you choose.",
+    ],
+)
+
+product_page(
+    "/payroll-and-invoices/",
+    "Payruns and client invoices from the same hours | Patrovex",
+    "Build a payrun from approved attendance with overtime after eight hours, then invoice the client from the same hours and see the margin.",
+    "The same hours, both directions",
+    "Attendance is already recorded. Payroll and invoicing read the same rows, so the hours you pay for are the hours you bill.",
+    [
+        "Payruns built from approved attendance, with hours per guard and per site",
+        "Overtime after eight hours in a shift, at the multiplier you set",
+        "Client invoices built from the same hours, with the margin against pay shown",
+        "A flag when a site has no client attached, so hours are not billed to nobody",
+        "One currency for the company, set once",
+        "A payrun detail that shows where the hours came from",
+    ],
+    [
+        "No payment is taken and no payslip is issued. This is the arithmetic and the record, not a payroll bureau.",
+        "Nothing is sent to a client or an accountant from inside the app.",
+    ],
+)
+
+product_page(
+    "/guard-app/",
+    "The guard app: shift, clock in, duties and patrols | Patrovex",
+    "The guard's whole day on a phone: today's shift, clock in inside the geofence, the next seven days, duties to tick off, patrol tags to scan.",
+    "The guard's whole job on a phone",
+    "A guard should not need training to use this. Open it, see today, clock in, do the walk, write down what happened.",
+    [
+        "Today's shift: the site, the hours, and the site address",
+        "Clock in and out, checked against the geofence",
+        "The next seven days of that guard's roster, with today marked",
+        "A seven day timesheet, so a guard can check their own hours",
+        "Today's duties, with one tap to mark one done",
+        "The patrol tour for the site, scanning each checkpoint as they go",
+        "An incident form, with photos, straight from the phone",
+    ],
+    [
+        "It runs in the phone browser. There is no app store download yet.",
+        "No offline mode and no push notifications.",
+    ],
+)
+
+# ---------------------------------------------------------------- industries index
+page(
+    "/industries/",
+    "Industries: where Patrovex is used | Patrovex",
+    "Security companies running construction sites, residential buildings and warehouses use Patrovex for geofenced clock-in, patrol proof and a client report.",
+    "Where it is used",
+    "Patrovex is built for the security company, not for one industry. These are the three kinds of site where the screens we have answer the job most directly.",
+    [
+        {"cards": [
+            ("Construction sites", "Gate shifts, after-hours patrol rounds, and a daily report to the main contractor. <a href='/industries/construction/' style='color:var(--brand);font-weight:600'>Construction sites</a>"),
+            ("Residential and condos", "Concierge and patrol shifts, an incident log the property manager can read, and a report that goes out without a login. <a href='/industries/residential/' style='color:var(--brand);font-weight:600'>Residential and condos</a>"),
+            ("Warehousing and logistics", "Gatehouse shifts, yard patrols, loading bay incidents, and hours that reconcile against the invoice. <a href='/industries/warehousing/' style='color:var(--brand);font-weight:600'>Warehousing and logistics</a>"),
+        ]},
+        {"kind": "band", "h2": "If your sites are not on this list", "p": "The product does not change by industry. If you run guards on shifts at fixed sites, it fits. Open the demo and try your own week against it.", "cta": True},
+    ],
+    "/industries/",
+)
+
+page(
+    "/industries/construction/",
+    "Security for construction sites: shifts, patrols and reports | Patrovex",
+    "How a security company running construction sites uses Patrovex: geofenced clock-in at the gate, after-hours patrol rounds, incidents with photos, a daily report to the contractor.",
+    "Security on a construction site",
+    "A construction site is a gate, a perimeter, and a lot of plant that should not move at night. The job is shifts covered and rounds walked, and a record the contractor will accept.",
+    [
+        {"h2": "The day on Patrovex", "bullets": [
+            "The gate shift is on the week grid, with the guard's name against it",
+            "The guard clocks in at the gate, inside the site geofence, so the record shows where",
+            "The night patrol is a route with checkpoints: gate, compound, plant yard, rear fence",
+            "Each checkpoint is scanned on the phone, and the tour shows what was walked",
+            "Anything that happened goes in as an incident, with photos",
+            "The main contractor gets a daily report link for their site, no login",
+        ]},
+        {"kind": "band", "h2": "What it does not cover", "p": "Worth knowing before you promise it to a client.", "bullets": [
+            "No visitor or delivery register at the gate",
+            "No plant or key sign-out log",
+            "No lone worker check-in timers",
+        ], "cta": True},
+    ],
+    "/industries/",
+)
+
+page(
+    "/industries/residential/",
+    "Security for residential buildings and gated communities | Patrovex",
+    "How a security company running residential buildings uses Patrovex: concierge and patrol shifts, a scan history for the rounds, an incident log, and a report the property manager can read.",
+    "Security in residential buildings",
+    "Concierge desks, night patrols, and a property manager who wants to know what happened without reading a WhatsApp thread.",
+    [
+        {"h2": "The day on Patrovex", "bullets": [
+            "Concierge and patrol shifts on one week grid, across every building you cover",
+            "Clock in at the building, checked against its geofence",
+            "The night round is a route: lobby, parkade, stairwells, roof door",
+            "Scans show the round happened, and which door was missed",
+            "Resident complaints and damage go in as incidents, with photos",
+            "The property manager gets a daily report link for the building, no login",
+        ]},
+        {"kind": "band", "h2": "What it does not cover", "p": "Worth knowing before you promise it to a building.", "bullets": [
+            "No resident or visitor directory",
+            "No parcel logging",
+            "No key or fob register",
+        ], "cta": True},
+    ],
+    "/industries/",
+)
+
+page(
+    "/industries/warehousing/",
+    "Security for warehouses and logistics yards | Patrovex",
+    "How a security company running warehouses and yards uses Patrovex: gatehouse shifts, yard patrols, loading bay incidents, and hours that reconcile against the invoice.",
+    "Security in warehouses and yards",
+    "A gatehouse, a yard, a loading bay and a shift that has to be covered at three in the morning. The record matters as much as the guard.",
+    [
+        {"h2": "The day on Patrovex", "bullets": [
+            "Gatehouse and yard shifts on the week grid, one guard per post",
+            "Clock in at the gatehouse, inside the geofence",
+            "The yard round is a route: gate, trailer park, loading bays, perimeter fence",
+            "Scans show which bays were checked and when",
+            "Damage and after-hours movement go in as incidents, with photos",
+            "Payruns and the client invoice read the same hours, so the margin is visible",
+        ]},
+        {"kind": "band", "h2": "What it does not cover", "p": "Worth knowing before you promise it to an operator.", "bullets": [
+            "No vehicle or trailer register",
+            "No weighbridge or dock scheduling",
+            "No integration with a warehouse management system",
+        ], "cta": True},
+    ],
+    "/industries/",
+)
+
+# ---------------------------------------------------------------- company pages
+page(
+    "/about/",
+    "About Patrovex and Ratawa Technologies",
+    "Patrovex is guard scheduling, attendance and proof of patrol software, built by Ratawa Technologies in Zirakpur, Punjab.",
+    "About Patrovex",
+    "Patrovex is built by Ratawa Technologies, a small software company in Zirakpur, Punjab. It exists because guard software usually gets one of three people wrong.",
+    [
+        {"h2": "The split we build around", "p": "A security company has three audiences and they want different things. The guard wants to know where to be and to get paid for the hours worked. The manager wants to know the shift is covered and the round was walked. The client wants to know what happened at their building, without being given another login.", "bullets": [
+            "The guard gets a phone screen with today, clock in, duties and the patrol",
+            "The manager gets the week, the alerts, the incidents and the money",
+            "The client gets a report link that expires",
+        ]},
+        {"kind": "band", "h2": "How we work", "p": "We would rather show you the working product than a slide. The demo is the real application with a seeded company: seven guards, five sites, a week of shifts, patrol routes and incidents. No password, nothing to install.", "cta": True},
+        {"h2": "Where it is going", "p": "The list of what is not built yet is on the features page, in plain words. If one of those is the thing you need, tell us, and we will tell you honestly whether it is close."},
+    ],
+    "/about/",
+)
+
+page(
+    "/contact/",
+    "Contact Patrovex",
+    "Email hello@ratawatechnologies.com to talk about Patrovex, or open the live demo and look around first.",
+    "Contact",
+    "One address, and a person reads it.",
+    [
+        {"h2": "Email", "p": "<a href='mailto:hello@ratawatechnologies.com' style='color:var(--brand);font-weight:600'>hello@ratawatechnologies.com</a>"},
+        {"h2": "What helps in the first email", "bullets": [
+            "How many guards you run, and across how many sites",
+            "What you use today, a spreadsheet, a WhatsApp group, or another product",
+            "The one thing that goes wrong most often",
+        ]},
+        {"kind": "band", "h2": "Or just look", "p": "The demo opens a seeded company with no password. Every screen on this site is live in it.", "cta": True},
+    ],
+    "/contact/",
+)
+
+page(
+    "/book-a-demo/",
+    "Book a Patrovex demo",
+    "A short walkthrough of Patrovex against your own sites. Email hello@ratawatechnologies.com to set a time.",
+    "Book a demo",
+    "Thirty minutes, your sites, no slides. We open the product and you tell us where it does not fit.",
+    [
+        {"h2": "How it runs", "bullets": [
+            "You send the email, we reply with two or three times",
+            "We open the demo company, then set up one of your real sites in front of you",
+            "You see a guard clock in, a round scanned, an incident logged and the client report",
+            "You ask what it cannot do, and we answer",
+        ]},
+        {"h2": "Start here", "p": "<a class='btn btn-primary' href='mailto:hello@ratawatechnologies.com?subject=Patrovex%20demo'>Email for a demo</a>"},
+        {"kind": "band", "h2": "Not ready to talk", "p": "That is fine. The demo is the whole product with a seeded company, and it needs no password.", "cta": True},
+    ],
+    "/contact/",
+)
+
+page(
+    "/faq/",
+    "Patrovex questions, answered plainly",
+    "Straight answers about Patrovex: hardware, client logins, offline use, data export, currency, and what is not built yet.",
+    "Questions, answered plainly",
+    "The ones people actually ask on a first call.",
+    [
+        {"h2": "Do we need to buy hardware?", "p": "No. Guards use the phone they already carry. A patrol checkpoint is a short code printed on a label, stuck where the checkpoint is. A cheap label printer is enough, and a plain printed sheet works too."},
+        {"h2": "Does a client need an account?", "p": "No. A client gets a link to a daily report for their site. It opens in a browser, prints to PDF, expires after thirty days, and can be revoked."},
+        {"h2": "Can one login run two companies?", "p": "Yes. A login can belong to more than one company and switch between them, which suits a group with two operating companies."},
+        {"h2": "What happens to our data if we leave?", "p": "It is your data. Ask and we will pull it out for you: guards, sites, shifts, attendance, incidents and patrol history, in files you can open elsewhere. It is a manual export today, not a button in the app."},
+        {"h2": "Does it work offline?", "p": "No. The guard's phone needs a signal to clock in or scan a checkpoint. If your sites have no coverage, say so early, because this matters."},
+        {"h2": "Which currency?", "p": "One currency per company, set once. The demo uses Canadian dollars. Nothing is converted and no payment is taken anywhere in the product."},
+        {"h2": "Is there an app in the store?", "p": "Not yet. It runs in the phone browser, which means nothing to install and updates the moment we ship. A store app is a later decision."},
+        {"h2": "What is not built?", "p": "Chat, visitor management, lone worker monitoring, alarm response, and NFC tags. The features page lists them so nobody is surprised in a demo."},
+    ],
+    "/about/",
+)
+
+page(
+    "/privacy/",
+    "Privacy at Patrovex",
+    "What this website and the Patrovex demo collect, and how to ask us to delete it.",
+    "Privacy",
+    "Short, because there is not much to say yet.",
+    [
+        {"h2": "This website", "p": "The marketing site is a set of static pages with no tracking script and no analytics. We add nothing that follows you between sites, and there is no cookie banner because there is nothing to consent to."},
+        {"h2": "The demo", "p": "Opening the demo signs you in as an anonymous user and shows a seeded company. No email address is needed. If you sign in with the demo admin account instead, that email address is stored in the account record so you can sign in again."},
+        {"h2": "Asking us to delete something", "p": "Email <a href='mailto:hello@ratawatechnologies.com' style='color:var(--brand);font-weight:600'>hello@ratawatechnologies.com</a> and say what to remove. If it is a demo record, we delete it and confirm."},
+        {"kind": "band", "h2": "Customer data", "p": "If you become a customer, every row in the database carries the company it belongs to, and the database refuses to return one company's rows to another company's login. The terms for that come with your contract, not from this page.", "cta": True},
+    ],
+    "/about/",
+)
+
+
+# ---------------------------------------------------------------- hand-written pages
+import re
+import shutil
+for rel in ["index.html", "features/index.html", "pricing/index.html"]:
+    src_fp = os.path.join(SRC, rel)
+    if not os.path.exists(src_fp):
+        continue
+    fp = os.path.join(OUT, rel)
+    os.makedirs(os.path.dirname(fp), exist_ok=True)
+    shutil.copyfile(src_fp, fp)
+    src = open(fp).read()
+    src = re.sub(r"<header class=\"site\">.*?</header>", header("/features/" if rel.startswith("features") else "/pricing/" if rel.startswith("pricing") else "/"), src, flags=re.S)
+    src = re.sub(r"<footer class=\"site\">.*?</footer>", footer(), src, flags=re.S)
+    open(fp, "w").write(src)
+
+# ---------------------------------------------------------------- sitemap and robots
+urls = []
+for dirpath, dirnames, filenames in os.walk(OUT):
+    if "index.html" in filenames:
+        rel = os.path.relpath(dirpath, OUT)
+        path = "/" if rel == "." else "/" + rel.replace(os.sep, "/") + "/"
+        urls.append(path)
+urls.sort()
+sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+for u in urls:
+    sm.append("  <url><loc>https://patrovex-site.netlify.app%s</loc></url>" % u)
+sm.append("</urlset>")
+open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
+open(os.path.join(OUT, "robots.txt"), "w").write(
+    "User-agent: *\nAllow: /\n\nSitemap: https://patrovex-site.netlify.app/sitemap.xml\n")
+
+shutil.copyfile(os.path.join(ROOT, "styles.css"), os.path.join(OUT, "styles.css"))
+print("generated %d pages into dist" % len(urls))
+

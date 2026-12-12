@@ -1,0 +1,79 @@
+{
+  "path": "/resources/guard-onboarding/",
+  "title": "A guard's first week: onboarding that sticks",
+  "description": "What to set up before a guard's first shift, what to show them at the gate, and how the first payslip decides whether they trust the timesheet.",
+  "h1": "A guard's first week",
+  "lede": "Most of what makes a new guard stay is not software. It is who meets them at the gate, what they are told about the site, and whether their hours are right on the first payslip. The app's job is to make that last part true.",
+  "blocks": [
+    {
+      "h2": "Before the first shift",
+      "bullets": [
+        "Add the guard record with their phone number, their role, and the licence number and expiry date. The guards screen counts the licences expiring within sixty days, so the renewal list exists from day one.",
+        "The app stores the licence number and expiry. It does not check the licence with a regulator, so the check is still yours.",
+        "Add the site if it is new, with the address, the coordinates and the geofence. Walk the boundary once before a guard relies on it.",
+        "Put their first week on the grid and check the week as a whole, not one shift at a time."
+      ]
+    },
+    {
+      "h2": "Day one at the gate",
+      "bullets": [
+        "Walk the site with them. The post order, the doors, the blind corners, the place where the last guard had trouble.",
+        "Stand at the boundary and explain the geofence: the clock-in only works inside it, and outside it the phone shows the distance from the site. A guard who understands why it refused is not offended by it.",
+        "Show them the checkpoint tags and where each one is on the route. A tag they have never seen is a checkpoint that gets skipped.",
+        "Open the guard view with them: today's shift, the next seven days, the timesheet, the day's duties. It is the whole product on a phone and it opens in the browser."
+      ]
+    },
+    {
+      "h2": "The phone, honestly",
+      "p": [
+        "There is no in-app chat and no message pushed to a guard's phone. Alerts sit on the office board. That means the briefing happens in person or on a call, and the guard should know how to reach the office and when to.",
+        "It also means the app will not nag a guard about a missed checkpoint. The tour history is read by the office, and the conversation about a missed tour is a conversation."
+      ]
+    },
+    {
+      "h2": "The first payslip decides the rest",
+      "p": [
+        "If the first payslip is right, the guard trusts the timesheet. If it is short by an hour, they will keep their own note of every shift for the next six months, and you will have two records to argue with instead of one.",
+        "So sit with them at the end of week one and read the timesheet together: site, in, out, hours, and the difference from the roster. If a clock-in was late because the site gate was locked, say so before payroll runs rather than after."
+      ]
+    },
+    {
+      "h2": "The first month",
+      "bullets": [
+        "Read the timesheet weekly while the habits are still forming. Late and early clock-ins are both flagged, and a pattern in the first month is easier to talk about than one in the sixth.",
+        "Look at the tour history for their first two tours. A missed checkpoint in week one is training. The same missed checkpoint in month three is something else.",
+        "Read the incidents they log. A guard who writes nothing for a month on a site that always has something to write about is either lucky or not looking.",
+        "Keep the conversation about the flags, not the person. You have the dates; use them."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "It does not send an invitation or an email to a guard, and there is no training material, handbook or document library inside it. The office adds the guard record, and everything else about the first week is done by people."
+      ]
+    }
+  ],
+  "claims": [
+    {"text": "A guard record holds the phone, role, licence number, expiry and status.", "screen": "App: Guards"},
+    {"text": "The guards screen counts the licences expiring within 60 days.", "screen": "App: Guards"},
+    {"text": "The geofence is the circle a guard must be inside to clock in, and it is set on the site record.", "screen": "App: Sites"},
+    {"text": "The guard view shows today's shift, the next seven days, the timesheet and the day's duties.", "screen": "App: /me/"},
+    {"text": "Late and early clock-ins are flagged, and the timesheet shows site, in, out and hours for the last seven days.", "screen": "App: guard view, My timesheet"},
+    {"text": "Tour history shows checkpoints scanned against expected and marks a tour incomplete.", "screen": "App: Patrols, tour history"},
+    {"text": "There is no in-app chat and no notification pushed to a guard's phone; alerts are on the office board.", "screen": "App: Alerts; stated on /features/"},
+    {"text": "Nothing is emailed to a guard from inside the app.", "screen": "App: Guards and /features/"}
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/guards/",
+    "https://patrovex.netlify.app/sites/",
+    "https://patrovex.netlify.app/me/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Employee invitations, account emails or self serve signup", "why": "Not built and not verified. The office adds the guard record; nothing is emailed from the app."},
+    {"item": "Training modules, handbooks or document storage", "why": "Not built."},
+    {"item": "Licence verification with a regulator", "why": "Not built. The app stores the number and the expiry date only."},
+    {"item": "Statements about turnover or retention", "why": "Nothing measured, and a retention percentage would be invented."}
+  ]
+}

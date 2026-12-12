@@ -1,0 +1,111 @@
+{
+  "path": "/resources/guard-payroll-from-attendance/",
+  "title": "Payroll from attendance, invoices from the same hours",
+  "description": "How a guard payrun is built from approved attendance, where overtime starts, and how the client invoice and its margin come from the same rows.",
+  "h1": "Payroll from attendance, invoices from the same hours",
+  "lede": "Most guard companies keep two sets of numbers: one for what guards are paid, one for what the client is billed. When they come from different spreadsheets, the margin on a contract is an opinion. Patrovex builds both from one set of attendance rows.",
+  "blocks": [
+    {
+      "h2": "The chain, one row at a time",
+      "cards": [
+        {
+          "title": "1. Attendance",
+          "body": "Clock-ins and clock-outs, with the site, the time and the minutes late or early. A shift nobody clocked into is not an hour that pays."
+        },
+        {
+          "title": "2. The payrun",
+          "body": "A period, the guards in it, hours and overtime, and a total for pay. Overtime runs at 1.5x after eight hours in a shift."
+        },
+        {
+          "title": "3. The invoice",
+          "body": "Raised from a final payrun, at each site's contract rate. Margin is billed minus guard pay, on the same hours."
+        }
+      ]
+    },
+    {
+      "h2": "Where overtime starts is a setting, not a guess",
+      "p": [
+        "The pay rules screen holds the currency for every amount in payroll and invoices, and the point where overtime starts. Change either and the next payrun uses the new number.",
+        "Those are settings, not advice. Your province or state decides the overtime you actually owe, and the app applies the figure you enter. It does not look up the rule for you, and it does not file anything."
+      ]
+    },
+    {
+      "h2": "The site with hours and no client",
+      "p": [
+        "A site can carry hours before it has a client attached, and those hours are the ones that never reach an invoice. The payrun flags a site with no client, so the hours are either billed or written off on purpose instead of disappearing."
+      ]
+    },
+    {
+      "h2": "What it does not do",
+      "bullets": [
+        "It does not pay anyone. No money leaves the app, and no bank or payroll provider is connected.",
+        "It does not email the invoice to a client. You download or print it and send it yourself.",
+        "It does not withhold tax, calculate contributions or file a return.",
+        "It does not keep a second currency. Amounts are in one currency for the company."
+      ]
+    },
+    {
+      "h2": "Reading a payrun before it is final",
+      "bullets": [
+        "Hours per site against the roster. A site with fewer hours than it had shifts is a site where someone did not clock in.",
+        "A guard on the roster with no hours at all. That is either a leave day nobody recorded or a shift nobody worked.",
+        "Overtime only where it is owed. A shift entered at fourteen hours will produce six hours of it, and the roster is the place to fix that, not the payrun.",
+        "The site with no client attached, before the invoice run leaves it behind."
+      ]
+    },
+    {
+      "h2": "A month end that takes an hour",
+      "bullets": [
+        "Check the timesheet exceptions first: late clock-ins, early clock-ins and shifts with no clock-in. These are the rows that change a total.",
+        "Build the payrun for the period and read it per guard and per site before it is final.",
+        "Finalise it, then raise the invoices from it. The margin appears beside the invoice, so a contract that is losing money shows up while there is still time to price the renewal properly.",
+        "Send the invoice yourself and mark it. Nothing in the app chases a client for you."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Payruns are built from approved attendance, and client invoices are raised from the same hours.",
+      "screen": "App: Payroll"
+    },
+    {
+      "text": "Overtime is calculated at 1.5x after eight hours in a shift, and the pay rules screen holds the currency and where overtime starts.",
+      "screen": "App: Payroll, pay rules"
+    },
+    {
+      "text": "Invoices are billed from a final payrun at each site's contract rate, and margin is billed minus guard pay.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "A payrun flags a site with no client attached, so its hours are not billed to nobody.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "No payment is taken and nothing is emailed to a client from inside the app.",
+      "screen": "App: Payroll and Invoices; stated on /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/payroll/",
+    "https://patrovex.netlify.app/payroll/invoices/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A saving in admin hours per month",
+      "why": "No measured figure from a real company. Any number here would be invented."
+    },
+    {
+      "item": "Guarantees about payroll accuracy or compliance",
+      "why": "The app does arithmetic on the attendance it holds. It does not file, withhold or certify anything."
+    },
+    {
+      "item": "A named customer who cut payroll time",
+      "why": "No customer has agreed to be named."
+    },
+    {
+      "item": "Tax, withholding or year end guidance",
+      "why": "Jurisdiction specific and not something the product does."
+    }
+  ]
+}

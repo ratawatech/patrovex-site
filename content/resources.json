@@ -1,0 +1,137 @@
+{
+  "path": "/resources/",
+  "title": "Guides for security company owners | Patrovex",
+  "description": "Plain guides on patrol proof, geofenced clock-in, payroll from attendance and client reports, written from the working app rather than a roadmap.",
+  "h1": "Guides for running a guard company",
+  "lede": "Short writing about the parts of the job that go wrong quietly: a tour nobody walked, a timesheet that cannot be defended, a payrun built on guesses, a first week that ends with a resignation. Every guide is written from the screens in the working app, and every claim on it can be checked in the demo.",
+  "blocks": [
+    {
+      "h2": "The guides",
+      "cards": [
+        {
+          "title": "Proving a patrol happened",
+          "body": "What a checkpoint scan record shows, what it cannot show, and how to set a route up so the record holds when a client asks."
+        },
+        {
+          "title": "A timesheet needs a place, not just a time",
+          "body": "Why a clock-in is checked against the site geofence, what happens when a guard is outside it, and how minutes beat a tick box."
+        },
+        {
+          "title": "Payroll from attendance, invoices from the same hours",
+          "body": "How a payrun is built from approved attendance, where overtime starts, and how the client invoice and its margin come from the same rows."
+        },
+        {
+          "title": "What belongs in a client daily report",
+          "body": "The four numbers a client actually checks, what goes beside them, and why the report is a link instead of a login."
+        },
+        {
+          "title": "Roster mistakes that cost money",
+          "body": "Double bookings, sixteen hour shifts and expired licences: the errors that are cheap on the board and expensive on a payslip."
+        },
+        {
+          "title": "Building a week of shifts that holds",
+          "body": "The order to build a roster in, the rules that stop the usual mistakes, and what to do with the gaps you cannot fill."
+        },
+        {
+          "title": "Writing an incident report a client can use",
+          "body": "What to record at the scene, the words that cost money, and how the report reaches a client without a login."
+        },
+        {
+          "title": "Running several sites without losing the week",
+          "body": "One record per site and per client, the checks each morning, and where the per-site numbers come from at month end."
+        },
+        {
+          "title": "A guard's first week",
+          "body": "What to set up before the first shift, what to show them at the gate, and why the first payslip decides the rest."
+        },
+        {
+          "title": "Questions to ask before you buy guard software",
+          "body": "A short list of questions with the answer we would give, so two products can be compared on the same points."
+        }
+      ]
+    },
+    {
+      "h2": "How these are written",
+      "p": [
+        "Each guide describes something the app does today. Where the app does not do a thing, the guide says so in the same place it says what the app does, because a reader who finds the gap later stops trusting the rest.",
+        "There is no customer story on this site yet. When there is a company willing to be named, it will be a real one with a real site, and not before."
+      ]
+    },
+    {
+      "h2": "The app behind the guides",
+      "p": [
+        "The demo opens a seeded security company with guards, sites, a week of shifts, patrol routes and incidents. No password, nothing to install, nothing to sign."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Proving a patrol happened",
+      "href": "/resources/proving-a-patrol-happened/"
+    },
+    {
+      "label": "A timesheet needs a place, not just a time",
+      "href": "/resources/geofenced-clock-in/"
+    },
+    {
+      "label": "Payroll from attendance, invoices from the same hours",
+      "href": "/resources/guard-payroll-from-attendance/"
+    },
+    {
+      "label": "What belongs in a client daily report",
+      "href": "/resources/client-daily-report/"
+    },
+    {
+      "label": "Roster mistakes that cost money",
+      "href": "/resources/roster-mistakes/"
+    },
+    {
+      "label": "Building a week of shifts that holds",
+      "href": "/resources/shift-scheduling/"
+    },
+    {
+      "label": "Writing an incident report a client can use",
+      "href": "/resources/writing-incident-reports/"
+    },
+    {
+      "label": "Running several sites without losing the week",
+      "href": "/resources/multi-site-management/"
+    },
+    {
+      "label": "A guard's first week",
+      "href": "/resources/guard-onboarding/"
+    },
+    {
+      "label": "Questions to ask before you buy guard software",
+      "href": "/resources/buying-guard-software/"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The demo opens a seeded company without a password.",
+      "screen": "App: /login/, live demo entry"
+    },
+    {
+      "text": "The app has screens for dashboard, schedule, guards, sites, clients, alerts, reports, patrols, payroll and a guard view.",
+      "screen": "App: top navigation on any signed-in screen"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/login/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Customer stories and quotes",
+      "why": "No customer has agreed to be named."
+    },
+    {
+      "item": "Statistics about the industry",
+      "why": "Nothing verified to cite, and an invented figure is worse than no figure."
+    },
+    {
+      "item": "A newsletter signup or gated download",
+      "why": "No mailing list exists behind it."
+    }
+  ]
+}

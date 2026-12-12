@@ -14,6 +14,7 @@ DEMO = "https://patrovex.netlify.app/login/"
 NAV = [
     ("/features/", "Features"),
     ("/industries/", "Industries"),
+    ("/resources/", "Guides"),
     ("/pricing/", "Pricing"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
@@ -41,6 +42,7 @@ FOOTER_INDUSTRY = [
     ("/industries/mobile-patrol-services/", "Mobile patrol services"),
 ]
 FOOTER_COMPANY = [
+    ("/resources/", "Guides"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/book-a-demo/", "Book a demo"),
@@ -110,7 +112,10 @@ def page(path, title, description, h1, lede, blocks, active, extra_head=""):
         if block.get("h2"):
             body.append("<h2>%s</h2>" % block["h2"])
         if block.get("p"):
-            body.append('<p class="muted" style="max-width:700px">%s</p>' % block["p"])
+            _p = block["p"]
+            if isinstance(_p, list):
+                _p = "</p><p>".join(str(x) for x in _p if x)
+            body.append('<p class="muted" style="max-width:700px">%s</p>' % _p)
         if block.get("bullets"):
             body.append('<ul class="ticks" style="margin-top:14px;max-width:760px">')
             for b in block["bullets"]:
@@ -119,7 +124,18 @@ def page(path, title, description, h1, lede, blocks, active, extra_head=""):
         if block.get("cards"):
             body.append('<div class="grid g3" style="margin-top:20px">')
             for c in block["cards"]:
-                body.append('<div class="card"><h3>%s</h3><p class="muted">%s</p></div>' % (c[0], c[1]))
+                if isinstance(c, dict):
+                    _h = c.get("title") or c.get("h") or c.get("heading") or ""
+                    _b = c.get("body") or c.get("p") or c.get("text") or ""
+                    _href = c.get("href") or c.get("path") or ""
+                else:
+                    _h, _b = c[0], c[1] if len(c) > 1 else ""
+                    _href = c[2] if len(c) > 2 else ""
+                if not _href:
+                    _href = TITLE_TO_PATH.get((_h or "").strip().lower(), "")
+                if _href:
+                    _h = "<a href='%s' style='color:var(--brand)'>%s</a>" % (_href, _h)
+                body.append('<div class="card"><h3>%s</h3><p class="muted">%s</p></div>' % (_h, _b))
             body.append("</div>")
         if block.get("note"):
             body.append('<div class="note" style="margin-top:20px;max-width:760px">%s</div>' % block["note"])
@@ -346,6 +362,10 @@ def load_content():
 
 
 CONTENT = load_content()
+TITLE_TO_PATH = {}
+for _c in CONTENT:
+    TITLE_TO_PATH[(_c.get("h1") or "").strip().lower()] = _c["path"]
+    TITLE_TO_PATH[(_c.get("title") or "").strip().lower()] = _c["path"]
 
 _industry_cards = [
     ("Construction sites", "Gate shifts, after-hours patrol rounds, and a daily report to the main contractor. <a href='/industries/construction/' style='color:var(--brand);font-weight:600'>Construction sites</a>"),

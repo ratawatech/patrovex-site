@@ -1,0 +1,59 @@
+{
+  "path": "/industries/retail-sites/",
+  "title": "Retail security guard software | Patrovex",
+  "description": "Check guard coverage at retail sites and keep incident notes in one place for the security supervisor and store contact.",
+  "h1": "Guard coverage and incident records for retail sites",
+  "lede": "A store manager asking about a damaged door needs a different answer from a district manager asking which stores had cover. Patrovex gives contract security teams a roster and a site incident log so those questions do not get mixed together.",
+  "blocks": [
+    {
+      "h2": "Check coverage when the trading day changes",
+      "p": "Add stores as separate sites if they need separate rosters and reports. Schedule the guard hours the store has asked for, such as opening cover, a delivery window or a late close. When a store changes its closing time, update the guard shift on the weekly board. On the day, check the dashboard for late and missed clock-ins before confirming that cover is in place."
+    },
+    {
+      "h2": "Keep the incident note factual",
+      "p": "Record the location, a plain account of what the guard observed and the action they took. Add a photo if it helps explain a physical issue and your site instructions allow it. For example, a photo can show a broken door closer. Put unconfirmed information in context rather than stating a guess as fact. Keep the store’s own investigation and escalation procedures separate."
+    },
+    {
+      "h2": "Give the store the report for its own date",
+      "p": "Choose the store and date in Daily client report and review the coverage and incident summary before you share the link. If a district manager asks what happened across several locations, check each relevant site rather than treating one store’s report as a chain-wide summary."
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Schedule and Dashboard to compare planned coverage with attendance. Then open Incident reports and Daily client report to see what the site record contains and what you would share with the client."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The weekly board supports assigned shifts and roster changes.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "Dashboard shows late and missed clock-ins.",
+      "screen": "https://patrovex.netlify.app/dashboard/"
+    },
+    {
+      "text": "Incident entries support site, description, action taken and photos.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    },
+    {
+      "text": "Daily client reports are selected by site and date and show coverage and incidents.",
+      "screen": "https://patrovex.netlify.app/reports/daily/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/",
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/dashboard/",
+    "https://patrovex.netlify.app/reports/",
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/alerts/",
+    "https://patrovex-site.netlify.app/incident-reports/",
+    "https://patrovex-site.netlify.app/client-reports/",
+    "https://novagems.com/information-centre/retail-security-loss-prevention/"
+  ],
+  "excluded": [
+    "No theft detection or prevention claims, inventory reconciliation, camera integrations, case management, chain-wide reporting, or retail customer claims.",
+    "Photo guidance is an example for the operator, not a Patrovex data-handling or retention claim."
+  ]
+}

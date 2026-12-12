@@ -1,0 +1,64 @@
+{
+  "path": "/industries/worship-venues/",
+  "title": "Guard scheduling for places of worship | Patrovex",
+  "description": "Plan contracted guard shifts around services and gatherings, check arrivals, and keep a separate record of site rounds and incidents.",
+  "h1": "Guard shifts and patrols for places of worship",
+  "lede": "A place of worship may need a paid guard for its busiest gatherings and none on other days. If you provide those guards, use Patrovex for their assigned hours and site rounds. Keep the congregation’s volunteer rota and emergency plans separate.",
+  "blocks": [
+    {
+      "h2": "Roster the guard hours, not the service calendar",
+      "p": "Work from the hours agreed with the venue contact. The guard might need to arrive before the first gathering, stay between services and finish after people leave. Enter the contracted hours on the weekly schedule. Check each week for one-off services or cancellations and adjust the shifts by hand. Patrovex does not read a worship calendar or automatically create recurring shifts."
+    },
+    {
+      "h2": "Check arrival and closing rounds separately",
+      "p": "A phone clock-in within the site geofence gives the office an arrival record. If the contract also calls for an exterior or closing round, make that a separate checkpoint tour. The supervisor can compare the scans against the expected stops. Keep the checkpoint list to places the guard is assigned to check, such as a grounds gate or a service entrance."
+    },
+    {
+      "h2": "Give the venue contact a useful closeout",
+      "p": "Use the incident log for an issue the guard encountered and the action they took. An entry about a broken exterior light, for example, can tell the venue contact what needs checking tomorrow. Choose that site and date for the daily report, review it, then share the link with the venue contact yourself. Keep urgent follow-up on the channels the venue already uses."
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Schedule for the guard’s assigned hours, Patrols for a round, and Daily client report for the coverage and incident summary. None of these screens needs a member or volunteer list to show how the guard workflow works."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Schedule supports manually placed and reassigned guard shifts, not repeat patterns.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "The site geofence is checked at clock-in.",
+      "screen": "https://patrovex.netlify.app/sites/"
+    },
+    {
+      "text": "Patrol history compares expected checkpoints and recorded scans.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "Incident entries let the guard record the issue and action taken.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    },
+    {
+      "text": "The daily site report is built for a selected date and shared by link by the operator.",
+      "screen": "https://patrovex.netlify.app/reports/daily/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/",
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/sites/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/reports/",
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/attendance/",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/incident-reports/",
+    "https://patrovex-site.netlify.app/client-reports/",
+    "https://novagems.com/church-security/"
+  ],
+  "excluded": [
+    "No member or volunteer management, automatic scheduling from an event calendar, security planning certification, threat detection, dispatch, or claims about actual places of worship using Patrovex."
+  ]
+}

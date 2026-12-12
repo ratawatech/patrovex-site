@@ -1,0 +1,73 @@
+{
+  "path": "/resources/shift-scheduling/",
+  "title": "Building a week of shifts that holds",
+  "description": "How to build a guard roster in the right order, the rules that stop the usual mistakes, and what to do when the week does not fit.",
+  "h1": "Building a week of shifts that holds",
+  "lede": "A roster is not names against a grid. It is three promises: to the client that the post is covered, to the guard that the hours are real, and to the office that the week can be invoiced. Build it in that order and most of the week takes care of itself.",
+  "blocks": [
+    {
+      "h2": "Build the week in this order",
+      "bullets": [
+        "Posts first, not people. Write down which posts need a body and for which hours, including the ones that only exist on a Friday night.",
+        "Nights and weekends next. They are the shifts that break, and filling them last is how a Saturday ends up with a name that cannot work it.",
+        "Then guards, by licence and by whether they have worked the site before. A guard who knows the loading bay needs less supervision than one who does not.",
+        "Then the gaps you cannot fill, written down openly. A gap you know about on Wednesday is a call to another company. A gap you find out about at 6am is a lost client."
+      ]
+    },
+    {
+      "h2": "The grid in the app",
+      "p": [
+        "Schedule opens on the week with guards down the side and days across the top. Drag a shift to another guard or another day and it saves where you drop it. The week moves with Previous, This week and Next, and a new shift is added from the same screen.",
+        "Because the grid is the same rows the dashboard and payroll read, moving a shift changes what the dashboard shows on the next refresh and what the payrun can pay. There is no second copy to keep in step."
+      ]
+    },
+    {
+      "h2": "The rules that stop the usual mistakes",
+      "bullets": [
+        "A shift that would double book a guard is refused, and the clashing shift is named, so the fix is on the grid rather than in a phone call at shift start.",
+        "A shift longer than sixteen hours is caught before it is saved.",
+        "A guard with a missing or expired licence is marked on the grid, which is where the shift gets assigned.",
+        "The guard sees the next seven days in their own view, so the roster reaches the person it is about."
+      ]
+    },
+    {
+      "h2": "Publish, then keep it honest",
+      "p": [
+        "A roster that changes without telling the guard is a no-show with paperwork. When you move a shift, call the guard. There is no in-app chat and no notification pushed to a guard's phone, so the call is the notification.",
+        "The same applies to a gap. A guard who is asked to cover at 4pm for a 6pm shift will often say yes. The same guard asked at 5:55pm will remember that they were asked at 5:55pm."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "It does not repeat last week's roster for you, suggest cover for a gap, or take leave requests. Those decisions are made by a person looking at the week, and the app holds the result rather than making the choice."
+      ]
+    },
+    {
+      "h2": "Where it sits in the app",
+      "p": [
+        "Schedule for the grid, Guards for licences, Dashboard for whether today is covered. Alerts tells you what has already gone wrong: a shift that started with nobody clocked in, one starting within thirty minutes, a late clock-in."
+      ]
+    }
+  ],
+  "claims": [
+    {"text": "The week grid shows guards down the side and days across the top, and a shift can be dragged to another guard or day.", "screen": "App: Schedule"},
+    {"text": "A shift that would double book a guard is refused, with the clashing shift named.", "screen": "App: Schedule, week grid"},
+    {"text": "A shift longer than sixteen hours is caught before it is saved.", "screen": "App: Schedule, new shift"},
+    {"text": "A guard with a missing or expired licence is marked on the week grid.", "screen": "App: Schedule, week grid"},
+    {"text": "The guard sees the next seven days in the guard view.", "screen": "App: /me/, My next seven days"},
+    {"text": "Alerts cover a shift that started with nobody clocked in, a shift starting within 30 minutes, and a late clock-in.", "screen": "App: Alerts, shift alerts"}
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/alerts/",
+    "https://patrovex.netlify.app/me/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Repeat shift templates, open shifts or auto fill", "why": "Not built. Reassigning is a drag on the board and a new shift is added one at a time."},
+    {"item": "Leave requests and availability", "why": "Not built. Leave is agreed between the office and the guard, outside the app."},
+    {"item": "A target for how far ahead to publish a roster", "why": "It varies by company and contract, and stating a number would read as a product promise."},
+    {"item": "Advice on maximum hours or rest periods by law", "why": "Jurisdiction specific. The sixteen hour rule is a product guard rail, not a legal standard."}
+  ]
+}

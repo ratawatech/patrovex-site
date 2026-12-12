@@ -1,0 +1,68 @@
+{
+  "path": "/resources/geofenced-clock-in/",
+  "title": "Geofenced clock-in: a place with the time",
+  "description": "Why a guard's clock-in is checked against the site geofence, what happens outside it, and how a timesheet in minutes settles a pay argument.",
+  "h1": "A timesheet needs a place, not just a time",
+  "lede": "A time clock answers when. It does not answer where, and most arguments about guard hours are arguments about where. A guard who clocks in from the bus is paid from the bus, and the office finds out at month end.",
+  "blocks": [
+    {
+      "h2": "What the app checks at clock-in",
+      "bullets": [
+        "The guard clocks in and out from their own phone, on the shift they are rostered for.",
+        "Each site carries a geofence: the circle a guard must be inside to clock in.",
+        "Outside that circle the clock-in is refused, and the phone shows the distance from the site.",
+        "On time or late is recorded in minutes against the rostered start, not as a tick in a box.",
+        "An early clock-in is flagged as well, so hours cannot be banked quietly at the start of a shift.",
+        "The guard's timesheet shows the last seven days, and every clock-in is a row the office can read."
+      ]
+    },
+    {
+      "h2": "Why the place matters more than the punch",
+      "p": [
+        "A punch clock at the gate has one weakness that never goes away: someone else can punch it. A phone in a pocket does not fix that on its own either, because a phone can be handed over. What the geofence does fix is the commoner case, the guard who clocks in while still travelling and arrives forty minutes later.",
+        "With the check in place, that guard gets a refusal at the phone before the shift starts. Without it, the office gets a forty minute deduction to explain a month later, and a guard who feels accused of something the software allowed."
+      ]
+    },
+    {
+      "h2": "Setting the circle",
+      "bullets": [
+        "Set it to the property, not to the gate. A tight circle around one entrance will refuse a guard who is on site but working at the far end.",
+        "Too wide is worse than tight. A circle that reaches the road outside includes the coffee shop across it.",
+        "Walk the boundary once with a phone and a real shift before you rely on it.",
+        "On a site with two entrances, either widen the circle to hold both or make each entrance its own site record."
+      ]
+    },
+    {
+      "h2": "What it does not do",
+      "p": [
+        "It checks the place at clock-in and clock-out. It does not follow the guard around the site, and there is no position trail through the shift. If you need to know where a guard is at 3am, this is not that product, and a guard who wants to defeat a phone check can still hand the phone to someone standing inside the circle.",
+        "What it does give you is a timesheet where every row has a time, a site and a position that was inside the fence, and a late clock-in that arrives on the alerts board the same night instead of in a payroll query weeks later."
+      ]
+    },
+    {
+      "h2": "Where it sits in the app",
+      "p": [
+        "The site record holds the address, the coordinates and the geofence. The guard works from My shift, which is the whole product on a phone: today's shift, the next seven days, the timesheet and the day's duties. The office reads late clock-ins on the dashboard and in alerts."
+      ]
+    }
+  ],
+  "claims": [
+    {"text": "The geofence is the circle a guard must be inside to clock in, and each site has its own.", "screen": "App: Sites, site record"},
+    {"text": "A clock-in outside the geofence is refused and the distance from the site is shown.", "screen": "App: guard view, My shift; detail on /features/"},
+    {"text": "Late is recorded in minutes against the rostered start, and early clock-ins are flagged.", "screen": "App: guard view, My timesheet; Dashboard, Late"},
+    {"text": "The guard sees the last seven days of clock-ins as rows.", "screen": "App: /me/, My timesheet"},
+    {"text": "A late clock-in appears on the alerts board.", "screen": "App: Alerts, shift alerts; Dashboard, Late"}
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/sites/",
+    "https://patrovex.netlify.app/me/",
+    "https://patrovex.netlify.app/alerts/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Continuous GPS tracking or route replay", "why": "Not built. The app checks the position at clock-in and clock-out only."},
+    {"item": "Biometric or selfie verification at clock-in", "why": "Not built."},
+    {"item": "Statements about how much time theft the geofence prevents", "why": "No measured figure, and a made up percentage would be the first thing a buyer checks."},
+    {"item": "Advice on whether a deduction is lawful", "why": "That depends on the province or state and belongs with an employment lawyer, not a product page."}
+  ]
+}

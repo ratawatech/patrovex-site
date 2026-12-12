@@ -1,0 +1,76 @@
+{
+  "path": "/resources/multi-site-management/",
+  "title": "Running several sites without losing the week",
+  "description": "How to keep one record per site and per client, what to check each morning, and where the per-site numbers come from at month end.",
+  "h1": "Running several sites without losing the week",
+  "lede": "One site is a job. Six sites is a business with six front doors, and the week only works if you can see all of them at once without holding any of it in your head.",
+  "blocks": [
+    {
+      "h2": "One record per site, one per client",
+      "bullets": [
+        "A site record holds the client, the address, the coordinates and the geofence. The geofence is the circle a guard must be inside to clock in.",
+        "A client record holds the contact, the phone and email, the sites you guard for them, and the shifts booked on those sites in the last fourteen days.",
+        "A client with three sites is one client record and three site records. That is the shape that makes a client report, an invoice and a patrol history line up later."
+      ]
+    },
+    {
+      "h2": "The morning question",
+      "p": [
+        "The dashboard opens with one question: is today covered? It shows the shifts today, whether every shift has a guard rostered, the gaps, and who is late. That takes a minute for one site or six.",
+        "Then the three per-site checks that matter: a site with no guard clocked in, a site where a tour was left incomplete, and a site with a late clock-in that has not been explained. Alerts already holds the first and third, and patrol history holds the second."
+      ]
+    },
+    {
+      "h2": "Where sites differ, and where they should not",
+      "bullets": [
+        "The geofence is set per site, because a warehouse yard and a lobby tower are not the same shape.",
+        "Patrol routes belong to a site. A route is the list of checkpoints a guard walks, and each checkpoint gets one tag.",
+        "The daily report is per site and per day. A client with three sites gets three links.",
+        "Payrun hours are read per site, and the invoice is raised per site at that site's contract rate."
+      ]
+    },
+    {
+      "h2": "The site with hours and no client",
+      "p": [
+        "Sites get added before the contract is signed, and hours get worked before anyone attaches a client. The payrun flags a site with no client attached, so those hours are either billed or written off on purpose instead of quietly missing an invoice.",
+        "That flag is the cheapest check in the month. A site that has been running for six weeks with no client attached is six weeks of margin nobody billed."
+      ]
+    },
+    {
+      "h2": "A week that holds across sites",
+      "bullets": [
+        "A guard working two sites in one day is still one guard. The grid refuses a double booking and names the clashing shift, which is the mistake that happens most when several sites share a small pool of guards.",
+        "Travel time between sites is real and the app does not calculate it. Build it into the shift when you set the hours, or the guard will build it into their lateness.",
+        "One manager can run several sites from the same board, because the schedule, the dashboard and the alerts all read the same rows."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no map view of all your sites, no travel time calculation between them, and no client login. The client gets a report link for one site and one day, and nothing else."
+      ]
+    }
+  ],
+  "claims": [
+    {"text": "A site record holds the client, address, coordinates and geofence.", "screen": "App: Sites"},
+    {"text": "A client record holds contact details, the sites guarded and the shifts booked in the last 14 days.", "screen": "App: Clients"},
+    {"text": "The dashboard shows shifts today, coverage, gaps and late guards.", "screen": "App: Dashboard"},
+    {"text": "Patrol routes and tour history belong to a site, and each checkpoint gets one tag.", "screen": "App: Patrols, site selector"},
+    {"text": "Payrun hours are read per site, and an invoice is raised per site at its contract rate.", "screen": "App: Payroll, payrun detail and Invoices"},
+    {"text": "A site with hours and no client attached is flagged so its hours are not billed to nobody.", "screen": "App: Payroll, payrun detail"},
+    {"text": "The client report is per site and per day, opens without a login, and there is no client login.", "screen": "App: Reports, Daily activity report; Clients screen note"}
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/sites/",
+    "https://patrovex.netlify.app/clients/",
+    "https://patrovex.netlify.app/dashboard/",
+    "https://patrovex.netlify.app/payroll/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A map view of all sites or live guard positions", "why": "Not built. There is no position trail through a shift."},
+    {"item": "Travel time or route calculation between sites", "why": "Not built."},
+    {"item": "Per-site manager permissions", "why": "Unverified. I did not test role scoping, so the page makes no claim about who can see which site."},
+    {"item": "A per-site profit and loss", "why": "Only hours, billed, guard cost and margin per invoice exist. A full P and L is not in the app."}
+  ]
+}

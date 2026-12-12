@@ -1,0 +1,68 @@
+{
+  "path": "/resources/proving-a-patrol-happened/",
+  "title": "Proving a patrol happened: checkpoint records",
+  "description": "What a checkpoint scan record shows, what it cannot show, and how to set up a guard tour so the record holds up when a client asks.",
+  "h1": "Proving a patrol happened",
+  "lede": "A client does not argue about a tour that has a time against every checkpoint. They argue about one that does not. Here is what a scan record can prove, what it cannot, and how to set a route so the record survives the question.",
+  "blocks": [
+    {
+      "h2": "What the app records",
+      "bullets": [
+        "Each checkpoint on a route gets one tag code. The guard scans the code from the phone.",
+        "A tour records each scan with the time it happened.",
+        "Tour history shows the checkpoints scanned against the checkpoints expected, and marks a tour incomplete when one was skipped.",
+        "The first scan of a checkpoint counts. Walking past it twice does not double it.",
+        "The site keeps the last twenty tours, and any tour opens to show each checkpoint and the time it was scanned."
+      ]
+    },
+    {
+      "h2": "What that record proves, and what it does not",
+      "p": [
+        "It proves that a person carrying that phone scanned that tag at that time. It does not prove the guard looked at what the checkpoint is meant to watch, and it does not prove they walked the whole fence line between two tags. No software proves attention.",
+        "That is still worth a lot. Most disputes are not about attention. They are about whether anyone went at all, and when. A scan against every checkpoint with a time on it settles that in one screen."
+      ]
+    },
+    {
+      "h2": "Setting a route so the record holds",
+      "bullets": [
+        "Put tags where the work happens, not only at the gate. The fire door, the loading bay and the far corner of the car park are the places a client asks about.",
+        "Order the checkpoints the way a guard actually walks them. A route in a strange order is a route that gets skipped.",
+        "Keep the count small enough to finish in the shift and large enough that no long stretch of the site is unaccounted for. Six to twelve on an ordinary site is a workable starting range, and the right number is the one where the gap between two tags is not the part of the site you worry about.",
+        "Print a spare copy of any tag that sits where it can be painted over or knocked off.",
+        "One route per site is usually enough. A large site with a separate night walk may need two."
+      ]
+    },
+    {
+      "h2": "What the client gets",
+      "p": [
+        "The daily report carries the day's incidents, and the tour history shows what was scanned and what was missed. Both can be handed over without giving the client a login: the report is a link that expires and can be revoked.",
+        "When a tour is incomplete, say so before the client finds it. A missed checkpoint that arrives with an explanation is a shift that went wrong. The same missed checkpoint discovered by the client is a reason to look for another company."
+      ]
+    },
+    {
+      "h2": "Where it sits in the app",
+      "p": [
+        "Patrols. Pick the site, add a route, give each checkpoint its tag code, then print the codes. The guard opens the app, picks the route, scans each tag and closes the tour. The office reads the tour history for that site."
+      ]
+    }
+  ],
+  "claims": [
+    {"text": "A route is the list of checkpoints a guard walks, and each checkpoint gets one tag code.", "screen": "App: Patrols, routes at a site"},
+    {"text": "The guard picks the route, scans each checkpoint tag, then closes the tour.", "screen": "App: Patrols, Run a tour"},
+    {"text": "Tour history keeps the last 20 tours at a site and opens to show each checkpoint and the time it was scanned.", "screen": "App: Patrols, Tour history"},
+    {"text": "A tour is marked incomplete when a checkpoint was not scanned.", "screen": "App: Patrols, tour detail"},
+    {"text": "The first scan of a checkpoint counts, so a second scan does not double it.", "screen": "App: Patrols, tour detail; stated on /features/"},
+    {"text": "A daily report link opens without a login, expires and can be revoked.", "screen": "App: Reports, Daily activity report, Create client link"}
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "NFC, BLE or GPS checkpoint hardware", "why": "The app reads a tag code scanned from the phone. No other hardware is built or sold."},
+    {"item": "Live guard tracking on a map", "why": "Not built. There is no position trail through a shift."},
+    {"item": "Claims about how much patrol proof reduces insurance or liability", "why": "No verified basis, and it would read as legal advice."},
+    {"item": "A customer who caught a false claim with the app", "why": "No named customer exists."}
+  ]
+}

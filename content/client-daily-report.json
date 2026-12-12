@@ -1,0 +1,112 @@
+{
+  "path": "/resources/client-daily-report/",
+  "title": "What belongs in a client daily report",
+  "description": "The four numbers a security client checks first, what goes beside them, and why the daily report is a link that expires instead of a login.",
+  "h1": "What belongs in a client daily report",
+  "lede": "Clients rarely read a long report. They check three things: was the site covered, who was there, and did anything happen. A report that answers those in one screen gets read. One that buries them in a spreadsheet gets filed.",
+  "blocks": [
+    {
+      "h2": "The numbers at the top",
+      "bullets": [
+        "Shifts booked for the day at that site.",
+        "Guards who were on site, which is not always the same number.",
+        "On time, counted from the clock-in against the rostered start.",
+        "Late, and no clock-in at all. These two are the ones a client reads twice."
+      ]
+    },
+    {
+      "h2": "What goes beside them",
+      "bullets": [
+        "The incidents logged that day, with the type and what was done about it.",
+        "A short note for the client, in your words, for the thing that needs context.",
+        "The site and the day, printed at the top, so a forwarded copy still says which site it covers."
+      ]
+    },
+    {
+      "h2": "A link, not a login",
+      "p": [
+        "A client does not want an account, a password and a portal to learn. The report creates a link for one site and one day. It opens in a browser, prints to PDF, expires, and can be revoked if it goes to the wrong address.",
+        "That last part matters more than it sounds. A link you can withdraw is a link you can send to a client contact without wondering where it will be forwarded."
+      ]
+    },
+    {
+      "h2": "Making it part of the contract",
+      "bullets": [
+        "Agree a time in the contract and send at that time. A report that lands at 7am gets read with the first coffee. A monthly summary gets filed.",
+        "One site per link. A client with three sites gets three links, which is what their site manager actually wants.",
+        "Send the exception days by hand. A day with a missed clock-in deserves a line from you before the client opens the report.",
+        "Keep the incidents in plain language. The client is not reading a police report, they are checking whether their building was looked after."
+      ]
+    },
+    {
+      "h2": "The first month with a new client",
+      "bullets": [
+        "Send it on the quiet days too. A report that only appears after an incident reads as an alarm, and the client starts to dread the link.",
+        "One line of context beats a paragraph. If a guard was twenty minutes late because the site gate was locked, say that, and say what changed.",
+        "Ask which number they look at first, then make sure that number is right before the report goes out. It is usually late clock-ins, and it is sometimes guards on site.",
+        "Keep the link for the day only. A client who can open last month's report at will starts comparing days that were never meant to be compared."
+      ]
+    },
+    {
+      "h2": "What it does not do",
+      "p": [
+        "The app does not email the report for you, and there is no client portal with a login. You create the link and send it yourself. Photos on an incident stay private to the company; they are not on the client report."
+      ]
+    },
+    {
+      "h2": "Where it sits in the app",
+      "p": [
+        "Reports, then Daily activity report. Pick the site and the day, add a note, then print or save as PDF, or create the client link."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The daily report shows shifts booked, guards on site, on time, late and no clock-in.",
+      "screen": "App: Reports, Daily activity report"
+    },
+    {
+      "text": "A site and a day are chosen, with an optional note for the client.",
+      "screen": "App: Reports, Daily activity report"
+    },
+    {
+      "text": "The report can be printed or saved as PDF, and a client link can be created.",
+      "screen": "App: Reports, Daily activity report, Print / Save PDF and Create client link"
+    },
+    {
+      "text": "The client link opens without a login, expires, and can be revoked.",
+      "screen": "App: Reports, Create client link; stated on /features/"
+    },
+    {
+      "text": "Incident photos stay private to the company and are not on the client report.",
+      "screen": "App: Reports, incident record; stated on /features/"
+    },
+    {
+      "text": "Nothing is emailed to the client from inside the app.",
+      "screen": "App: Reports; stated on /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex.netlify.app/reports/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A client portal with logins",
+      "why": "Not built. The Clients screen says plainly that there is no client login yet."
+    },
+    {
+      "item": "Automatic scheduled email of the report",
+      "why": "Not built. No mail is sent from inside the app."
+    },
+    {
+      "item": "A sample report from a real client site",
+      "why": "Would expose a real company's data, and a made up one would be an invented customer."
+    },
+    {
+      "item": "Claims about client retention",
+      "why": "Nothing measured."
+    }
+  ]
+}

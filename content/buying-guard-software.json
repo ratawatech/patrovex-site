@@ -1,0 +1,90 @@
+{
+  "path": "/resources/buying-guard-software/",
+  "title": "Questions to ask before you buy guard software",
+  "description": "Questions to ask a guard software vendor about attendance proof, patrol records, payroll and client reports, with the answer Patrovex would give.",
+  "h1": "Questions to ask before you buy guard software",
+  "lede": "Every vendor shows the same polished dashboard. These questions get past it. Each one has the answer we would give, so two products can be put side by side on the same points.",
+  "blocks": [
+    {
+      "h2": "On attendance",
+      "bullets": [
+        "Can a guard clock in from home? The answer should be no, or the vendor should tell you why the position does not matter to them. Patrovex checks the phone against the site geofence and refuses a clock-in outside it.",
+        "Is lateness recorded in minutes or as a tick box? A tick box cannot price a shift. Patrovex records the minutes against the rostered start.",
+        "Can a guard bank hours by clocking in early? Early clock-ins are flagged in Patrovex, the same as late ones.",
+        "Can I read a guard's last week without building a report? Patrovex shows seven days per guard in the guard's own view."
+      ]
+    },
+    {
+      "h2": "On patrol proof",
+      "bullets": [
+        "Does a scan record the checkpoint and the time? In Patrovex every scan is a row with both.",
+        "Can a guard scan the same tag twice for credit? No. The first scan counts.",
+        "What does the history show when a checkpoint was skipped? The tour is marked incomplete, and the checkpoint is missing from the list against what was expected.",
+        "What hardware does a checkpoint need? In Patrovex a printed code. No reader to buy, no battery to fail."
+      ]
+    },
+    {
+      "h2": "On pay and billing",
+      "bullets": [
+        "Does the payrun read from attendance, or from a total someone typed? Patrovex builds it from approved attendance.",
+        "Where does overtime start, and can I change it? Patrovex has a pay rules screen for the start of overtime and the currency.",
+        "Does the client invoice use the same hours as the payrun, and can I see the margin? In Patrovex the invoice comes from a final payrun at the site's contract rate, with margin as billed minus pay.",
+        "What happens to a site with no client attached? Patrovex flags it, so the hours are not billed to nobody."
+      ]
+    },
+    {
+      "h2": "On the client side",
+      "bullets": [
+        "Can a client see the day without an account? In Patrovex, yes: a report link for one site and one day.",
+        "Does that link expire, and can I withdraw it? In Patrovex both.",
+        "Are incident photos on the client report? In Patrovex they are not. Photos stay with the company."
+      ]
+    },
+    {
+      "h2": "On your data and your exit",
+      "bullets": [
+        "Can I export guards, sites, shifts, attendance, incidents and patrol history? In Patrovex you can ask, and the export is files you can open elsewhere.",
+        "What happens when I stop paying? Your data is yours. A vendor who will not answer this in writing has told you something.",
+        "Who can see my company's data inside the product? In Patrovex, a login belongs to a company, and a client never gets one."
+      ]
+    },
+    {
+      "h2": "Ask what the product does not do",
+      "p": [
+        "This is the question that separates a demo from a sales call. A vendor who cannot list the gaps has not looked at their own product, and you will find the gaps yourself in month two.",
+        "For Patrovex the list is short and specific: no in-app chat, no visitor management, no lone worker monitoring, no payment taken and nothing emailed to a client from inside the app. It is on the features page in the same words."
+      ]
+    },
+    {
+      "h2": "Then open the app, not the video",
+      "p": [
+        "A demo you can drive yourself, with no password and no form, tells you more in ten minutes than an hour of screen share. The Patrovex demo opens a seeded company: guards, sites, a week of shifts, patrol routes and incidents. Nothing is submitted and nothing is sent."
+      ]
+    }
+  ],
+  "claims": [
+    {"text": "Clock-in is checked against the site geofence and refused outside it.", "screen": "App: Sites, geofence; /features/"},
+    {"text": "Lateness is recorded in minutes and early clock-ins are flagged.", "screen": "App: guard view, My timesheet; Dashboard"},
+    {"text": "The guard's own view shows the last seven days.", "screen": "App: /me/, My timesheet"},
+    {"text": "A patrol scan records the checkpoint and the time, the first scan counts, and a skipped checkpoint leaves the tour incomplete.", "screen": "App: Patrols, tour history and tour detail"},
+    {"text": "Checkpoints use a printed code scanned from the phone, with no reader hardware.", "screen": "App: Patrols, routes; /pricing/"},
+    {"text": "Payruns come from approved attendance, overtime starts at a setting, and invoices come from a final payrun with margin shown.", "screen": "App: Payroll and Invoices"},
+    {"text": "A client report link opens without a login, expires and can be revoked, and incident photos stay private.", "screen": "App: Reports, Daily activity report"},
+    {"text": "Exports of guards, sites, shifts, attendance, incidents and patrol history are available on request.", "screen": "/pricing/, data question; no in-app export button"},
+    {"text": "Chat, visitor management and lone worker monitoring are not built, and the app takes no payment and sends no email to a client.", "screen": "/features/, What Patrovex does not do yet"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/pricing/",
+    "https://patrovex.netlify.app/dashboard/",
+    "https://patrovex.netlify.app/payroll/",
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex.netlify.app/patrol/"
+  ],
+  "excluded": [
+    {"item": "Naming or comparing competitor products", "why": "A comparison page needs current, checked facts about each rival. That research is a separate job, and a loose claim about a named competitor is a legal risk."},
+    {"item": "A buyer's checklist as a downloadable PDF", "why": "No file or email capture exists behind it yet."},
+    {"item": "Security or data handling promises", "why": "Only what is already published on the privacy page, nothing new."},
+    {"item": "A trial signup", "why": "There is no self serve signup. The demo is the trial."}
+  ]
+}

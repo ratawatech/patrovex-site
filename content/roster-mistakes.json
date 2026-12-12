@@ -1,0 +1,71 @@
+{
+  "path": "/resources/roster-mistakes/",
+  "title": "Roster mistakes that cost a security company money",
+  "description": "Double bookings, sixteen hour shifts and expired licences: the roster errors that are cheap to catch on the board and expensive on a payslip.",
+  "h1": "Roster mistakes that cost money",
+  "lede": "Almost every roster error is cheap to catch on the board and expensive to catch on a payslip. These are the ones that come up most, and where the app stops them.",
+  "blocks": [
+    {
+      "h2": "A guard in two places at once",
+      "p": [
+        "It happens on a Friday afternoon with two sites short. A shift gets dropped onto a guard who is already working, and the clash is discovered when the guard calls to ask which site to go to.",
+        "In the app, a shift that would double book a guard is refused, and the clashing shift is named. The fix takes ten seconds on the board instead of a phone call at shift start."
+      ]
+    },
+    {
+      "h2": "A shift longer than a person can work",
+      "p": [
+        "Sixteen hours is the point where the app stops a shift being saved. It is a blunt rule and it is meant to be: a seventeen hour shift is usually a mistake in the drag, not a plan. Overtime itself starts at eight hours in a shift, so a long shift is paid properly when it is deliberate."
+      ]
+    },
+    {
+      "h2": "A licence that expired last month",
+      "bullets": [
+        "Each guard record holds the licence number and its expiry date.",
+        "The guards screen counts the licences expiring within sixty days, so the renewal list is a number you can see, not a file you remember.",
+        "A guard with a missing or expired licence is marked on the week grid, which is where the shift gets assigned.",
+        "An alert is raised for a licence missing, expired or expiring soon."
+      ]
+    },
+    {
+      "h2": "A site with nobody on it",
+      "p": [
+        "The dashboard opens with one question: is today covered? It shows the shifts today, the gaps, and the shifts that started with nobody clocked in. An alert fires when a shift started with nobody on it, and when a shift is due to start within thirty minutes.",
+        "That thirty minute window is the useful part. A gap found half an hour before the shift can still be filled by a call. A gap found at the end of the night cannot."
+      ]
+    },
+    {
+      "h2": "The quiet one: hours banked early",
+      "p": [
+        "A guard who clocks in twenty minutes early every shift adds up to a day and a half a month, and nobody notices because nothing looks wrong. Early clock-ins are flagged the same way late ones are, so the pattern shows up as a pattern."
+      ]
+    },
+    {
+      "h2": "Where it sits in the app",
+      "p": [
+        "Schedule for the week grid, Guards for licences, Dashboard for today, Alerts for what has already gone wrong. All four read the same rows, so a shift moved on the grid changes the dashboard on the next refresh."
+      ]
+    }
+  ],
+  "claims": [
+    {"text": "A shift that would double book a guard is refused, with the clashing shift named.", "screen": "App: Schedule, week grid"},
+    {"text": "Shifts longer than sixteen hours are caught before they are saved.", "screen": "App: Schedule, new shift"},
+    {"text": "A guard with a missing or expired licence is marked on the week grid.", "screen": "App: Schedule, week grid"},
+    {"text": "The guards screen counts licences expiring within 60 days and holds each licence expiry.", "screen": "App: Guards"},
+    {"text": "The dashboard shows shifts today, coverage, gaps and late guards, and refreshes every minute.", "screen": "App: Dashboard"},
+    {"text": "An alert fires for a shift that started with nobody clocked in, and for one starting within 30 minutes.", "screen": "App: Alerts, shift alerts"},
+    {"text": "Early clock-ins are flagged, as late ones are.", "screen": "App: guard view, My timesheet; stated on /features/"}
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/guards/",
+    "https://patrovex.netlify.app/dashboard/",
+    "https://patrovex.netlify.app/alerts/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A no-show rate or overtime figure from the industry", "why": "Nothing verified to cite."},
+    {"item": "Automatic shift cover or an open shift marketplace", "why": "Not built as an automated fill. Reassigning is a drag on the board."},
+    {"item": "Advice on maximum shift lengths by jurisdiction", "why": "That is a legal question per province or state, and the app's sixteen hour rule is a product guard rail, not a legal standard."}
+  ]
+}

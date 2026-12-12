@@ -1,0 +1,47 @@
+{
+  "path": "/industries/parking-garages/",
+  "title": "Parking garage patrol software | Patrovex",
+  "description": "Set up parking patrol checkpoints, review scans by round, and record incidents with photos for the site supervisor.",
+  "h1": "Checkpoint patrols for parking garages",
+  "lede": "A guard can clock in at a garage without visiting every level. Keep arrival and patrol as separate records: one for the shift, the other for the checkpoints the guard scanned.",
+  "blocks": [
+    {
+      "h2": "Build a round the supervisor can review",
+      "p": "Choose the stops required by the contract and give each checkpoint a name the supervisor will recognize. A round might have a ground-level entrance, an upper level and a pedestrian exit. Set those stops up as an ordered route for the site. Each checkpoint gets its own tag."
+    },
+    {
+      "h2": "Read the result, not a vague patrol note",
+      "p": "When the guard starts a tour, they scan each checkpoint tag on a phone and close the round when finished. The tour history shows which stops were scanned and when. If a required stop has no scan, check with the guard before writing it up as a missed inspection. An incomplete tour does not tell you why a scan is absent."
+    },
+    {
+      "h2": "Record a problem separately from a scan",
+      "p": "A checkpoint scan is not a condition report. If the guard finds a damaged fixture or a spill, they can write down what they saw, note the action taken and attach a photo to the incident. The office can check the incident without treating every scan as an inspection result."
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Patrols and read a saved tour next to its route. Compare the required checkpoint list with the scan times. Then open Incident reports to see where an exception would go."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Site routes contain ordered tagged checkpoints; tour history shows scans and times.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "The incident log supports a description, action taken and photos.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/reports/",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/incident-reports/",
+    "https://novagems.com/parking-lot-security/"
+  ],
+  "excluded": [
+    "No parking enforcement, plate recognition, garage floor-level GPS, vehicle gate integration, or camera monitoring claims.",
+    "Scans are records, not proof of what was inspected."
+  ]
+}

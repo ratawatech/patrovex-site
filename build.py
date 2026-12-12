@@ -4,7 +4,7 @@
 Every page carries its own title, description, one h1, a link back to the demo,
 and the same header and footer. Run: python3 build.py
 """
-import os, html
+import os, html, json
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
@@ -33,6 +33,12 @@ FOOTER_INDUSTRY = [
     ("/industries/construction/", "Construction sites"),
     ("/industries/residential/", "Residential and condos"),
     ("/industries/warehousing/", "Warehousing and logistics"),
+    ("/industries/office-buildings/", "Office buildings"),
+    ("/industries/parking-garages/", "Parking garages"),
+    ("/industries/hotels/", "Hotels"),
+    ("/industries/campuses/", "Campuses"),
+    ("/industries/event-venues/", "Event venues"),
+    ("/industries/mobile-patrol-services/", "Mobile patrol services"),
 ]
 FOOTER_COMPANY = [
     ("/about/", "About"),
@@ -326,22 +332,50 @@ product_page(
 )
 
 # ---------------------------------------------------------------- industries index
+def load_content():
+    items = []
+    cdir = os.path.join(ROOT, "content")
+    if not os.path.isdir(cdir):
+        return items
+    for name in sorted(os.listdir(cdir)):
+        if not name.endswith(".json"):
+            continue
+        with open(os.path.join(cdir, name)) as f:
+            items.append(json.load(f))
+    return items
+
+
+CONTENT = load_content()
+
+_industry_cards = [
+    ("Construction sites", "Gate shifts, after-hours patrol rounds, and a daily report to the main contractor. <a href='/industries/construction/' style='color:var(--brand);font-weight:600'>Construction sites</a>"),
+    ("Residential and condos", "Concierge and patrol shifts, an incident log the property manager can read, and a report that goes out without a login. <a href='/industries/residential/' style='color:var(--brand);font-weight:600'>Residential and condos</a>"),
+    ("Warehousing and logistics", "Gatehouse shifts, yard patrols, loading bay incidents, and hours that reconcile against the invoice. <a href='/industries/warehousing/' style='color:var(--brand);font-weight:600'>Warehousing and logistics</a>"),
+]
+for _c in CONTENT:
+    _industry_cards.append((_c["h1"], _c["description"] + " <a href='%s' style='color:var(--brand);font-weight:600'>Read more</a>" % _c["path"]))
+
 page(
     "/industries/",
-    "Industries: where Patrovex is used | Patrovex",
-    "Security companies running construction sites, residential buildings and warehouses use Patrovex for geofenced clock-in, patrol proof and a client report.",
-    "Where it is used",
-    "Patrovex is built for the security company, not for one industry. These are the three kinds of site where the screens we have answer the job most directly.",
+    "Industries: where Patrovex can help | Patrovex",
+    "Security companies running construction sites, residential buildings, warehouses, offices, garages, hotels, campuses and events use Patrovex for geofenced clock-in, patrol proof and a client report.",
+    "Where Patrovex can help",
+    "Patrovex is built for the security company, not for one industry. These are the kinds of site where the screens we have answer the job most directly.",
     [
-        {"cards": [
-            ("Construction sites", "Gate shifts, after-hours patrol rounds, and a daily report to the main contractor. <a href='/industries/construction/' style='color:var(--brand);font-weight:600'>Construction sites</a>"),
-            ("Residential and condos", "Concierge and patrol shifts, an incident log the property manager can read, and a report that goes out without a login. <a href='/industries/residential/' style='color:var(--brand);font-weight:600'>Residential and condos</a>"),
-            ("Warehousing and logistics", "Gatehouse shifts, yard patrols, loading bay incidents, and hours that reconcile against the invoice. <a href='/industries/warehousing/' style='color:var(--brand);font-weight:600'>Warehousing and logistics</a>"),
-        ]},
+        {"cards": _industry_cards[:3]},
+        {"h2": "Also written up", "p": "Each of these describes the same product against a different kind of site. Nothing on them is specific to a customer, because we do not have any yet."},
+        {"cards": _industry_cards[3:]},
         {"kind": "band", "h2": "If your sites are not on this list", "p": "The product does not change by industry. If you run guards on shifts at fixed sites, it fits. Open the demo and try your own week against it.", "cta": True},
     ],
     "/industries/",
 )
+
+for _c in CONTENT:
+    page(
+        _c["path"], _c["title"], _c["description"], _c["h1"], _c["lede"],
+        [b for b in _c["blocks"]],
+        "/industries/",
+    )
 
 page(
     "/industries/construction/",

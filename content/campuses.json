@@ -1,0 +1,60 @@
+{
+  "path": "/industries/campuses/",
+  "title": "Campus security guard software | Patrovex",
+  "description": "Coordinate contract guard shifts and checkpoint tours across campus buildings, and review site-level attendance and incidents.",
+  "h1": "Guard coverage across campus buildings",
+  "lede": "A campus might be one contract but several different assignments. The library closing shift, a residence patrol and evening cover at an annex should be easy to tell apart when the office checks what happened.",
+  "blocks": [
+    {
+      "h2": "Decide what needs its own site record",
+      "p": "Use separate sites for buildings or grounds that need different rosters or a separate daily report. Choose those boundaries with the campus contact before setting up the roster. A campus-wide geofence confirms a clock-in within the boundary; it does not tell you which room or floor a guard is on."
+    },
+    {
+      "h2": "Give each round a route that matches the assignment",
+      "p": "A library closing round and an exterior round can have different checkpoint lists. Set up those routes separately so the supervisor can compare the scans with the right list. When the history is incomplete, start by checking which checkpoint had no scan and asking why."
+    },
+    {
+      "h2": "Keep the campus handover at site level",
+      "p": "Use the site and date filters for the daily report so the contact can see scheduled coverage, attendance and incidents for the relevant location. Keep your usual campus escalation process for anything that needs immediate attention. A daily link is a record to share, not a dispatch channel."
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Sites first to see how locations are defined. Then look at Patrols and Daily client report to see where the selected site changes the record."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Sites have a geofence checked against guard clock-in.",
+      "screen": "https://patrovex.netlify.app/sites/"
+    },
+    {
+      "text": "Shifts are assigned in a weekly roster.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "Routes and tour history are organized by site.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "The report can be selected by site and date and includes attendance and incidents.",
+      "screen": "https://patrovex.netlify.app/reports/daily/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/",
+    "https://patrovex.netlify.app/sites/",
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex-site.netlify.app/attendance/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/client-reports/",
+    "https://novagems.com/campus-security-software/",
+    "https://novagems.com/education-security/"
+  ],
+  "excluded": [
+    "No school safety, student data, emergency broadcast, campus policing or compliance claims.",
+    "Geofenced attendance does not establish the guard’s exact position inside a site."
+  ]
+}

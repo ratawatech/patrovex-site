@@ -1,0 +1,65 @@
+{
+  "path": "/industries/hotels/",
+  "title": "Hotel security guard software | Patrovex",
+  "description": "Give the hotel night shift a roster, checkpoint tour records, and an incident summary for the duty manager.",
+  "h1": "Guard coverage for hotels after hours",
+  "lede": "The hotel duty manager should not have to chase the outgoing guard for a rundown of the night. Patrovex keeps the guard roster, patrol records and incident notes in places the security supervisor can check at handover.",
+  "blocks": [
+    {
+      "h2": "Start with the relief shift",
+      "p": "Put the hotel on the weekly schedule and make clear who takes over and when. At relief time, check the roster against attendance before assuming the desk or patrol is covered. If the relief guard is late or has not clocked in, the supervisor can see that on the dashboard and make the follow-up call."
+    },
+    {
+      "h2": "Keep routine rounds out of the incident log",
+      "p": "Use a checkpoint tour for the locations in the hotel’s patrol instructions. That leaves scan times in the tour history. If the guard needs to report a blocked passage or property damage, write a separate incident with the action taken. Whoever comes on next can distinguish a scanned point from a problem that still needs attention."
+    },
+    {
+      "h2": "Prepare a handover the hotel can open",
+      "p": "Pick the property and reporting date for the daily client report. Review the attendance and incident summary before you share the link with the hotel contact. The report is a day view, so check the dates when a handover spans midnight. Keep the hotel’s own guest-handling and escalation procedures in place."
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Start on Dashboard, open a tour under Patrols, then open Daily client report. Those are three separate records: shift attendance, checkpoint scans and the report you share."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The weekly schedule shows guard assignments and shift times.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "Dashboard tracks late and missed clock-ins.",
+      "screen": "https://patrovex.netlify.app/dashboard/"
+    },
+    {
+      "text": "Patrol history shows timestamped checkpoint scans.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "Incident entry records an account and action taken.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    },
+    {
+      "text": "The daily report is grouped by site and date and can be shared by link.",
+      "screen": "https://patrovex.netlify.app/reports/daily/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/",
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/dashboard/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/reports/",
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/alerts/",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/incident-reports/",
+    "https://patrovex-site.netlify.app/client-reports/",
+    "https://novagems.com/hotels-security-software/"
+  ],
+  "excluded": [
+    "No guest records, keycard or hotel property-management integration, emergency dispatch, or hotel customer claims.",
+    "No claim that one daily report automatically joins an overnight shift across two dates."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "path": "/industries/event-venues/",
+  "title": "Event venue guard scheduling software | Patrovex",
+  "description": "Plan guard shifts for event venues, spot missed starts, and give the venue contact a report for the day.",
+  "h1": "Guard scheduling for event venues",
+  "lede": "An event roster looks fine on paper until a staggered start or a last-minute reassignment changes who is ready when the venue opens. Use Patrovex for the guard shifts and attendance so the venue team can keep its own event plan separate.",
+  "blocks": [
+    {
+      "h2": "Roster each phase of the day",
+      "p": "Build the actual shifts the contract calls for: setup, doors-open coverage and closeout, for example. Stagger the start times instead of putting everyone on a single all-day shift. If the event moves a start time or a guard becomes unavailable, update the weekly roster and brief the affected guards through your usual channels."
+    },
+    {
+      "h2": "Check arrivals before the busiest handoff",
+      "p": "Set up the venue as a site before the event. Guards check in on their phones against their rostered shifts and the site geofence. The supervisor can check late and missed clock-ins on the dashboard and follow up. A guard who has checked in is on the attendance record; someone still has to confirm the post assignment on the ground."
+    },
+    {
+      "h2": "Close out the date with the venue contact",
+      "p": "Use the incident log for what happened and how the team handled it. At closeout, choose the site and day on the client report, review it, and send the link yourself. It gives the venue a record of guard attendance and reported incidents, separate from a ticket count or crowd report."
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Use Schedule and Dashboard side by side. Then find the daily report and look at how coverage and incidents are shown to the client."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The weekly roster supports shift changes and reassignments.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "A guard clocks in by phone for a rostered shift within the site geofence.",
+      "screen": "https://patrovex.netlify.app/sites/"
+    },
+    {
+      "text": "Dashboard shows late and missed clock-ins.",
+      "screen": "https://patrovex.netlify.app/dashboard/"
+    },
+    {
+      "text": "Incident records capture what happened and action taken.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    },
+    {
+      "text": "A daily site report can be shared manually by link.",
+      "screen": "https://patrovex.netlify.app/reports/daily/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/",
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/sites/",
+    "https://patrovex.netlify.app/dashboard/",
+    "https://patrovex.netlify.app/reports/",
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/attendance/",
+    "https://patrovex-site.netlify.app/alerts/",
+    "https://patrovex-site.netlify.app/incident-reports/",
+    "https://patrovex-site.netlify.app/client-reports/",
+    "https://novagems.com/event-security-services/"
+  ],
+  "excluded": [
+    "No crowd monitoring, credential scanning, ticketing integration, venue communications, or automatic reassignment claims."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "path": "/industries/office-buildings/",
+  "title": "Security guard software for office buildings | Patrovex",
+  "description": "Schedule guards across office buildings, check which shifts have started, and give property managers a daily report for their site.",
+  "h1": "Guard scheduling and reporting for office buildings",
+  "lede": "An office client usually wants two answers before the morning gets busy: did the opening shift start, and did anything happen overnight? Patrovex gives contract security teams a way to answer both without calling every post.",
+  "blocks": [
+    {
+      "h2": "Set up the roster by building",
+      "p": "Put each building on the schedule as a site. Give shifts names your guards and supervisors already use, such as lobby or evening relief, if those are how you organize the roster. When someone calls out, reassign the shift on the weekly board. See the change in the roster before you tell the client there is cover."
+    },
+    {
+      "h2": "Check the handoff against attendance",
+      "p": "A scheduled name tells you who was expected. A geofenced clock-in tells you that the guard checked in within the site boundary. At handoff, look at both. The dashboard shows late and missed clock-ins so the supervisor can follow up. A check-in is not proof that someone spent the entire shift at the lobby desk."
+    },
+    {
+      "h2": "Give facilities the record for their building",
+      "p": "If a guard logs an incident, record what they saw and what they did as separate pieces of information. At the end of the day, choose the building and date on the daily report. Share the report link with the facilities contact yourself. They can see the attendance and incident summary without opening a Patrovex account."
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Schedule, Dashboard, and Daily client report. Compare what was rostered with what the attendance and report actually show. The demo uses sample company data."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The weekly board supports assigning and reassigning shifts.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "Clock-in is checked against the site geofence.",
+      "screen": "https://patrovex.netlify.app/sites/"
+    },
+    {
+      "text": "The dashboard shows late and missed clock-ins.",
+      "screen": "https://patrovex.netlify.app/dashboard/"
+    },
+    {
+      "text": "Incident reports support a description and action taken.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    },
+    {
+      "text": "A site-and-date report includes coverage and incidents and has a link the manager shares.",
+      "screen": "https://patrovex.netlify.app/reports/daily/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/",
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/sites/",
+    "https://patrovex.netlify.app/dashboard/",
+    "https://patrovex.netlify.app/reports/",
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/attendance/",
+    "https://patrovex-site.netlify.app/alerts/",
+    "https://patrovex-site.netlify.app/incident-reports/",
+    "https://patrovex-site.netlify.app/client-reports/",
+    "https://novagems.com/corporate-security/"
+  ],
+  "excluded": [
+    "Visitor registration, access control and badge management are not verified Patrovex capabilities.",
+    "No claim of guard presence at a particular post throughout a shift."
+  ]
+}

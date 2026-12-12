@@ -1,0 +1,52 @@
+{
+  "path": "/industries/mobile-patrol-services/",
+  "title": "Software for mobile patrol services | Patrovex",
+  "description": "Use site-based checkpoint tours to review what your roving guards scanned during each property visit.",
+  "h1": "Checkpoint records for mobile patrol services",
+  "lede": "When one guard visits several properties on a shift, keep a record for each property. Patrovex is for the checkpoints at the stops, not the drive between them.",
+  "blocks": [
+    {
+      "h2": "Set up each contracted property on its own",
+      "p": "Add each property as a site and give it a route based on what the contract calls for there. Name the checkpoints the way the client and supervisor already refer to them. If two clients ask for different checks, keep distinct routes rather than using one general list for all properties."
+    },
+    {
+      "h2": "Read the history property by property",
+      "p": "The guard starts the relevant tour and scans the tags at that property. In the office, select the site and open the tour to compare the expected and scanned checkpoints and their times. Follow up on an incomplete round before you count it as complete. The history is a record of scans, not a live map of the guard’s location."
+    },
+    {
+      "h2": "Keep patrol history and the client report separate",
+      "p": "If there is an incident on the visit, file it against the property and record the action taken. The daily client report covers attendance and incidents for the selected site and day. Use Patrols for the checkpoint history itself. Don’t promise that a daily report link includes the full run sheet across every client stop."
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Patrols, look at the site selector, and open a tour in the history. Compare the checkpoints and times with the route. That is the record a supervisor can use to follow up on a round."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrols provides site selection, named routes and timestamped checkpoint history.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "The incident log records an incident at the relevant site and action taken.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    },
+    {
+      "text": "Daily reports cover one selected site and date and show attendance and incidents.",
+      "screen": "https://patrovex.netlify.app/reports/daily/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/reports/",
+    "https://patrovex.netlify.app/reports/daily/",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/incident-reports/",
+    "https://patrovex-site.netlify.app/client-reports/",
+    "https://novagems.com/information-centre/mobile-patrol-services/"
+  ],
+  "excluded": [
+    "No GPS breadcrumbs, dispatch, turn-by-turn navigation, vehicle tracking, roaming clock-in, lone-worker monitoring or automatic per-stop billing claims."
+  ]
+}

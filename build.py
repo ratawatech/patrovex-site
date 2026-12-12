@@ -9,6 +9,7 @@ import os, html, json
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
+SITE = "https://patrovex-site.netlify.app"
 DEMO = "https://patrovex.netlify.app/login/"
 
 NAV = [
@@ -154,7 +155,8 @@ def page(path, title, description, h1, lede, blocks, active, extra_head=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%s</title>
 <meta name="description" content="%s">
-<link rel="canonical" href="https://patrovex-site.netlify.app%s">
+<link rel="canonical" href="%s%s">
+
 <link rel="stylesheet" href="/styles.css">
 %s</head>
 <body>
@@ -163,7 +165,7 @@ def page(path, title, description, h1, lede, blocks, active, extra_head=""):
 %s
 </body>
 </html>
-""" % (title, description, path, extra_head, header(active), "\n".join(body), footer())
+""" % (title, description, SITE, path, extra_head, header(active), "\n".join(body), footer())
 
     out = os.path.join(OUT, path.strip("/"), "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -586,11 +588,11 @@ for dirpath, dirnames, filenames in os.walk(OUT):
 urls.sort()
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u in urls:
-    sm.append("  <url><loc>https://patrovex-site.netlify.app%s</loc></url>" % u)
+    sm.append("  <url><loc>%s%s</loc></url>" % (SITE, u))
 sm.append("</urlset>")
 open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
 open(os.path.join(OUT, "robots.txt"), "w").write(
-    "User-agent: *\nAllow: /\n\nSitemap: https://patrovex-site.netlify.app/sitemap.xml\n")
+    "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
 
 shutil.copyfile(os.path.join(ROOT, "styles.css"), os.path.join(OUT, "styles.css"))
 print("generated %d pages into dist" % len(urls))

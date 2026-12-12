@@ -9,7 +9,7 @@
       "h2": "The guides",
       "cards": [
         {
-          "title": "Proving a patrol happened",
+          "title": "Showing a patrol happened",
           "body": "What a checkpoint scan record shows, what it cannot show, and how to set a route up so the record holds when a client asks."
         },
         {

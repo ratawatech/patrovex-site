@@ -50,7 +50,7 @@
     {
       "h2": "What it does not do",
       "p": [
-        "The app does not email the report for you, and there is no client portal with a login. You create the link and send it yourself. Photos on an incident are stored in the company's own folder, and this link shows that day's incident photos to whoever holds it."
+        "The app does not email the report for you, and there is no client portal with a login. You create the link and send it yourself. Photos on an incident are attached to it, and this link shows that day's incident photos to whoever holds it."
       ]
     },
     {

@@ -280,9 +280,9 @@ product_page(
 product_page(
     "/incident-reports/",
     "Incident reports with photos | Patrovex",
-    "Log an incident with a type, a severity, what was done and photos. Photos are stored in the company's own folder, and the day goes out to the client as one report.",
+    "Log an incident with a type, a severity, what was done and photos. Photos are attached to the incident, and the day goes out to the client as one report.",
     "Write it down while it is fresh",
-    "An incident is a type, a severity, what happened and what was done. Photos are stored in the company's own folder, and the daily report link shows that day's incident photos to whoever holds it.",
+    "An incident is a type, a severity, what happened and what was done. Photos are attached to the incident, and the daily report link shows that day's incident photos to whoever holds it.",
     [
         "Types that match the job: intrusion, trespass, theft, damage, vandalism, injury, medical, fire, other",
         "Three severities, so a propped fire door and a fire are not the same line in a report",
@@ -308,7 +308,7 @@ product_page(
         "The day's incidents, in plain language, with the action taken",
         "A prepared-for line carrying the client's name",
         "Opens in a browser on a phone and prints to PDF from the same screen",
-        "The link expires after thirty days, and can be revoked at any time",
+        "The link expires after thirty days, and can be revoked at any time. Revoking closes the report page; photo links a client already has can keep working until they expire",
         "No client account, no password to forget",
     ],
     [
@@ -544,7 +544,7 @@ page(
     "The ones people actually ask on a first call.",
     [
         {"h2": "Do we need to buy hardware?", "p": "No. Guards use the phone they already carry. A patrol checkpoint is a short code printed on a label, stuck where the checkpoint is. A cheap label printer is enough, and a plain printed sheet works too."},
-        {"h2": "Does a client need an account?", "p": "No. A client gets a link to a daily report for their site. It opens in a browser, prints to PDF, expires after thirty days, and can be revoked."},
+        {"h2": "Does a client need an account?", "p": "No. A client gets a link to a daily report for their site. It opens in a browser, prints to PDF, expires after thirty days, and can be revoked. Revoking closes the report page; photo links already handed out can keep working until they expire."},
         {"h2": "Can one login run two companies?", "p": "Yes. A login can belong to more than one company and switch between them, which suits a group with two operating companies."},
         {"h2": "What happens to our data if we leave?", "p": "It is your data. Ask and we will pull it out for you: guards, sites, shifts, attendance, incidents and patrol history, in files you can open elsewhere. It is a manual export today, not a button in the app."},
         {"h2": "Does it work offline?", "p": "No. The guard's phone needs a signal to clock in or scan a checkpoint. If your sites have no coverage, say so early, because this matters."},
@@ -565,7 +565,7 @@ page(
         {"h2": "This website", "p": "The marketing site is a set of static pages with no tracking script and no analytics. We add nothing that follows you between sites, and there is no cookie banner because there is nothing to consent to."},
         {"h2": "The demo company", "p": "The demo is shared. Anyone who opens it lands in the same seeded company, and anything typed there, a clock-in, an incident, an edit to a guard, is visible to the next person who opens it. Do not put real guard names, real site addresses or real incidents into the demo."},
         {"h2": "A real company's data", "p": "Every row in the database carries the company it belongs to, and the database refuses to return one company's rows to another company's login. A manager only sees the companies they belong to. Incident photos sit in a private store, one folder per company, and a login from another company cannot read them or write into them."},
-        {"h2": "Client report links", "p": "A daily client report is deliberately public. The link carries a long random token, needs no login, and shows one site for one day. It expires after thirty days and can be revoked at any time. Treat it like a document you are handing over: anyone who has the link can open it."},
+        {"h2": "Client report links", "p": "A daily client report is deliberately public. The link carries a long random token, needs no login, and shows one site for one day. It expires after thirty days and can be revoked at any time; revoking closes the report page, though photo links already handed out can keep working until they expire. Treat it like a document you are handing over: anyone who has the link can open it."},
         {"h2": "Asking us to remove something", "p": "Email <a href='mailto:hello@ratawatechnologies.com' style='color:var(--brand);font-weight:600'>hello@ratawatechnologies.com</a> and say what to remove. If it is a demo record, we delete it and confirm."},
         {"kind": "band", "h2": "If you become a customer", "p": "The terms that cover your company's data come with your contract, not from this page. If you need a data processing agreement or a security questionnaire answered before you sign, ask, and we will answer in writing.", "cta": True},
     ],

@@ -268,10 +268,10 @@ product_page(
 
 product_page(
     "/incident-reports/",
-    "Incident reports with photo evidence | Patrovex",
-    "Log an incident with a type, a severity, what was done and photos. Photos stay private to the company, and the day goes out to the client as one report.",
+    "Incident reports with photos | Patrovex",
+    "Log an incident with a type, a severity, what was done and photos. Photos are stored in the company's own folder, and the day goes out to the client as one report.",
     "Write it down while it is fresh",
-    "An incident is a type, a severity, what happened and what was done. The photos stay with it, private to the company.",
+    "An incident is a type, a severity, what happened and what was done. Photos are stored in the company's own folder, and the daily report link shows that day's incident photos to whoever holds it.",
     [
         "Types that match the job: intrusion, trespass, theft, damage, vandalism, injury, medical, fire, other",
         "Three severities, so a propped fire door and a fire are not the same line in a report",

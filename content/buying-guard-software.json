@@ -37,7 +37,7 @@
       "bullets": [
         "Can a client see the day without an account? In Patrovex, yes: a report link for one site and one day.",
         "Does that link expire, and can I withdraw it? In Patrovex both.",
-        "Are incident photos on the client report? In Patrovex they are not. Photos stay with the company."
+        "Are incident photos on the client report? Yes. The daily report link shows that day's incident photos to whoever holds the link."
       ]
     },
     {
@@ -88,7 +88,7 @@
       "screen": "App: Payroll and Invoices"
     },
     {
-      "text": "A client report link opens without a login, expires and can be revoked, and incident photos stay private.",
+      "text": "A client report link opens without a login, expires and can be revoked, and it shows that day's incident photos to whoever holds it.",
       "screen": "App: Reports, Daily activity report"
     },
     {

@@ -50,7 +50,7 @@
     {
       "h2": "What it does not do",
       "p": [
-        "The app does not email the report for you, and there is no client portal with a login. You create the link and send it yourself. Photos on an incident stay private to the company; they are not on the client report."
+        "The app does not email the report for you, and there is no client portal with a login. You create the link and send it yourself. Photos on an incident are stored in the company's own folder, and this link shows that day's incident photos to whoever holds it."
       ]
     },
     {
@@ -78,7 +78,7 @@
       "screen": "App: Reports, Create client link; stated on /features/"
     },
     {
-      "text": "Incident photos stay private to the company and are not on the client report.",
+      "text": "Incident photos are stored per company, and the daily report link shows that day's incident photos.",
       "screen": "App: Reports, incident record; stated on /features/"
     },
     {

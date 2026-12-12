@@ -11,7 +11,7 @@
         "A type: unauthorised access, trespass, theft, property damage, vandalism and the rest of the list.",
         "A severity, so a broken window and a break-in are not filed as the same event.",
         "What was done about it.",
-        "Photos, which stay private to the company and do not appear on the client report."
+        "Photos, which are stored in the company's own folder. The daily report link shows that day's incident photos, so only send it to someone you would show them to."
       ]
     },
     {
@@ -57,7 +57,7 @@
   "claims": [
     {"text": "An incident records a type, a severity, what was done and photos.", "screen": "App: Reports, Log an incident"},
     {"text": "Incident types include unauthorised access, trespass, theft, property damage and vandalism.", "screen": "App: Reports, type filter"},
-    {"text": "Incident photos stay private to the company and are not on the client report.", "screen": "App: Reports; stated on /features/"},
+    {"text": "Incident photos are stored per company, and the daily report link shows that day's incident photos.", "screen": "App: Reports; stated on /features/"},
     {"text": "The daily activity report pulls the day's incidents for a site into a link a client can open without a login.", "screen": "App: Reports, Daily activity report"},
     {"text": "The client link expires and can be revoked.", "screen": "App: Reports, Create client link"},
     {"text": "Nothing is emailed to the client from inside the app.", "screen": "App: Reports; stated on /features/"}

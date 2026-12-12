@@ -18,7 +18,7 @@
     {
       "h2": "What that record shows, and what it does not",
       "p": [
-        "It shows that a phone signed in to that guard's account scanned that tag at that time. That is evidence of a checkpoint event, and it is the part a client can check. It is not proof of who was standing there, it does not show whether the guard looked at what the checkpoint watches, and it does not show that they walked the fence line between two tags. No software records attention.",
+        "It shows that the tag was scanned, and the time it was scanned, recorded against that tour. That is evidence of a checkpoint event, and it is the part a client can check. It is not proof of who was standing there, it does not show whether the guard looked at what the checkpoint watches, and it does not show that they walked the fence line between two tags. No software records attention.",
         "That is still worth a lot. Most disputes are not about attention. They are about whether anyone went at all, and when. A scan against every checkpoint with a time on it is usually the first thing that answers that, and often the end of the question. It is evidence, not a guarantee: a client can still read a scan one way and the guard another, which is why the explanation is worth having ready."
       ]
     },

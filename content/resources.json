@@ -62,6 +62,13 @@
       "p": [
         "The demo opens a seeded security company with guards, sites, a week of shifts, patrol routes and incidents. No password, nothing to install, nothing to sign."
       ]
+    },
+    {
+      "h2": "Printable forms",
+      "p": [
+        "Three blank A4 forms for the records a guard still writes by hand: a security incident report, a shift handover sheet and a patrol activity log. They complement the guides above rather than repeat them, and the times on them are written by hand.",
+        "<a href='/resources/forms/' style='color:var(--brand);font-weight:600'>Open the printable forms</a>."
+      ]
     }
   ],
   "links": [

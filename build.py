@@ -54,8 +54,10 @@ FOOTER_COMPANY = [
 
 
 def header(active):
+    # On a phone the bar cannot hold six links plus the button, so the links step
+    # aside below 720px and the footer carries navigation. The demo button stays.
     links = "".join(
-        '<a href="%s"%s>%s</a>' % (href, ' class="on"' if href == active else "", label)
+        '<a href="%s" class="hide-sm%s">%s</a>' % (href, ' on' if href == active else "", label)
         for href, label in NAV
     )
     return """<header class="site">
@@ -563,6 +565,36 @@ page(
     "/about/",
 )
 
+# ---------------------------------------------------------------- printable forms
+page(
+    "/resources/forms/",
+    "Printable guard forms: incident report, shift handover, patrol log | Patrovex",
+    "Three blank A4 forms a security company can print and use today: a security incident report, a shift handover sheet and a patrol activity log. Free to download, no email needed.",
+    "Printable forms for the paper part of the job",
+    "Not every post runs everything on a phone. These three blank forms cover the records a guard still writes by hand. They sit alongside the guides: the guides explain the workflow, the forms are the page you fill in.",
+    [
+        {"h2": "What these are, and what they are not", "p": [
+            "Each one is a single A4 page, blank, with the fields a security company normally keeps on paper. Print them, fill them in by hand, file them however your site already files paperwork.",
+            "A paper form is not the app. Nothing on these pages is captured automatically: the times, the dates and the signatures are written by hand, there is no timestamp a system records, no photo attached to a record, nothing synced and no access control over who reads a completed form. If you need a record that a client can check from a link, that is the app, not the form.",
+            "Adapt the wording to your site, your contract and your local requirements. These are operational templates, not legal advice.",
+        ]},
+        {"h2": "Security incident report", "p": [
+            "One page for what happened, in order, with times, who was involved, what was done, who was notified and where any evidence is held. There is a matching guide on what to record and what to leave out: <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>Writing an incident report a client can use</a>.",
+            "<a href='/downloads/incident-report-template.pdf' style='color:var(--brand);font-weight:600'>Download the incident report form (PDF)</a> or <a href='/downloads/incident-report-template.html' style='color:var(--brand);font-weight:600'>open the HTML version</a> to print from a browser.",
+        ]},
+        {"h2": "Shift handover sheet", "p": [
+            "One page to complete at the end of a shift: post status, what happened, what is still open for the incoming guard, keys and equipment handed over, and instructions from the site manager or client, with both signatures.",
+            "<a href='/downloads/shift-handover-sheet.pdf' style='color:var(--brand);font-weight:600'>Download the shift handover sheet (PDF)</a> or <a href='/downloads/shift-handover-sheet.html' style='color:var(--brand);font-weight:600'>open the HTML version</a>.",
+        ]},
+        {"h2": "Patrol activity log", "p": [
+            "One page for a paper round: a row per checkpoint with the time written in, then a second table for anything found, the action taken and who it went to. For the phone version of the same job, read <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>Showing a patrol happened</a>.",
+            "<a href='/downloads/patrol-activity-log.pdf' style='color:var(--brand);font-weight:600'>Download the patrol activity log (PDF)</a> or <a href='/downloads/patrol-activity-log.html' style='color:var(--brand);font-weight:600'>open the HTML version</a>.",
+        ]},
+        {"kind": "band", "h2": "Want the record without the paperwork", "p": "The working demo shows the same three jobs inside the app: an incident logged with photos, a tour recorded checkpoint by checkpoint, and a shift that a manager can see on one board. No password and no sign-up.", "cta": True},
+    ],
+    "/resources/",
+)
+
 # ---------------------------------------------------------------- hand-written pages
 import re
 import shutil
@@ -595,5 +627,10 @@ open(os.path.join(OUT, "robots.txt"), "w").write(
     "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
 
 shutil.copyfile(os.path.join(ROOT, "styles.css"), os.path.join(OUT, "styles.css"))
+
+# Printable downloads live in static/ and are copied in as-is.
+STATIC = os.path.join(ROOT, "static")
+if os.path.isdir(STATIC):
+    shutil.copytree(STATIC, OUT, dirs_exist_ok=True)
 print("generated %d pages into dist" % len(urls))
 

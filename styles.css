@@ -56,8 +56,11 @@ footer.site a{color:#374151}
 footer.site a:hover{color:var(--brand)}
 @media (max-width:720px){
   h1{font-size:30px}
+  header.site .wrap{gap:12px}
+  .brand{white-space:nowrap}
   nav.top{gap:14px;font-size:14px}
   nav.top a.hide-sm{display:none}
+  nav.top{margin-left:auto}
   section{padding:44px 0}
   .hero{padding:48px 0 40px}
 }

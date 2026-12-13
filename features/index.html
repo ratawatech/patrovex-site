@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Features: what Patrovex does today</title>
+<meta name="description" content="What Patrovex does today: scheduling, geofenced attendance, licence and shift alerts, patrol checkpoint scans, incident reports with a client link, payroll and invoices.">
+<link rel="canonical" href="https://patrovex-site.netlify.app/features/">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Patrovex</a>
+    <nav class="top">
+      <a href="../features/index.html" class="hide-sm on">Features</a><a href="../industries/index.html" class="hide-sm">Industries</a><a href="../resources/index.html" class="hide-sm">Guides</a><a href="../pricing/index.html" class="hide-sm">Pricing</a><a href="../about/index.html" class="hide-sm">About</a><a href="../contact/index.html" class="hide-sm">Contact</a>
+      <a class="cta" href="https://patrovex.netlify.app/login/">Open the demo</a>
+    </nav>
+    <details class="menu">
+      <summary aria-label="Open the menu">Menu</summary>
+      <div class="menu-panel"><a href="../features/index.html">Features</a><a href="../industries/index.html">Industries</a><a href="../resources/index.html">Guides</a><a href="../pricing/index.html">Pricing</a><a href="../about/index.html">About</a><a href="../contact/index.html">Contact</a></div>
+    </details>
+  </div>
+</header>
+
+<div class="hero" style="padding:56px 0 34px">
+  <div class="wrap">
+    <h1 style="font-size:34px">What Patrovex does today</h1>
+    <p class="lede">Written from the working app, not from a roadmap. Everything on this page is in the demo you can open right now. There is a short list at the bottom of what is not built yet.</p>
+    <p class="small muted" style="margin-top:14px">The demo is shared and public: anyone who opens it lands in the same seeded company, so please keep real client, staff and payroll details out of it.</p>
+  </div>
+</div>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="grid g2">
+      <div class="card">
+        <div class="kicker">Scheduling</div>
+        <h3>The week, per guard</h3>
+        <ul class="ticks">
+          <li>A grid of guards down the side, days across the top</li>
+          <li>Drag a shift to another guard or another day and it saves</li>
+          <li>A shift that would double-book a guard is refused, with the clashing shift named</li>
+          <li>Shifts longer than sixteen hours are caught before they are saved</li>
+          <li>Guards with an expired or missing licence are marked on the grid</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Attendance</div>
+        <h3>Clock in where the work is</h3>
+        <ul class="ticks">
+          <li>Clock in and out from the guard's phone</li>
+          <li>The position is checked against the site geofence; outside it, clock-in is refused and the distance is shown</li>
+          <li>On time or late, recorded in minutes against the rostered start</li>
+          <li>Early clock-ins are flagged too, so a guard cannot quietly bank hours</li>
+          <li>A seven day timesheet per guard: site, in, out, hours, and the difference from the roster</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Alerts</div>
+        <h3>The things that go wrong, in one place</h3>
+        <ul class="ticks">
+          <li>Licence missing, expired, or expiring within thirty days</li>
+          <li>A shift that started with nobody clocked in</li>
+          <li>A shift starting within thirty minutes</li>
+          <li>A late clock-in, with the minutes</li>
+          <li>Duties that turn warning, due now, then missed</li>
+          <li>The board refreshes itself every thirty seconds</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Patrols</div>
+        <h3>Proof that the walk happened</h3>
+        <ul class="ticks">
+          <li>Routes with an ordered list of checkpoints</li>
+          <li>One tag code per checkpoint, scanned on the phone</li>
+          <li>A tour records each scan with a time</li>
+          <li>History shows checkpoints scanned against expected, and marks a tour incomplete</li>
+          <li>The first scan of a checkpoint counts; walking past twice does not double it</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Incidents and client reports</div>
+        <h3>What happened, and what the client is told</h3>
+        <ul class="ticks">
+          <li>Log an incident with a type, a severity, what was done, and photos</li>
+          <li>Photos attached to the incident record</li>
+          <li>Build a daily report for one site: shifts, who clocked in, incidents</li>
+          <li>Share it as a link the client opens without a login</li>
+          <li>The link expires, and can be revoked</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Payroll and invoices</div>
+        <h3>The same hours, both directions</h3>
+        <ul class="ticks">
+          <li>Payruns built from approved attendance, per guard and per site</li>
+          <li>Overtime after the threshold you set, eight hours in the demo</li>
+          <li>Client invoices from the same hours, with the margin against pay</li>
+          <li>A flag when a site has no client attached, so hours are not billed to nobody</li>
+          <li>Amounts in one currency for the company</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Dashboard</div>
+        <h3><a href="../dashboard/index.html" style="color:inherit">Is today covered?</a></h3>
+        <ul class="ticks">
+          <li>Shifts today and how many guards are rostered</li>
+          <li>Who has clocked in, who is late, and any shift that started uncovered</li>
+          <li>Open incidents and licences due within sixty days</li>
+          <li>The board reads itself again every minute</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Sites</div>
+        <h3><a href="../sites-and-geofences/index.html" style="color:inherit">A place, a client and a circle</a></h3>
+        <ul class="ticks">
+          <li>Client, address, geofence radius and coordinates per site</li>
+          <li>Clock-in checked against that circle, with the distance shown when it fails</li>
+          <li>Shifts, patrols, incidents and reports all hang off the site</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Duties</div>
+        <h3><a href="../duties/index.html" style="color:inherit">Jobs with a time on them</a></h3>
+        <ul class="ticks">
+          <li>A duty is a site, a guard and a due time</li>
+          <li>Warning fifteen minutes before, due now at five, missed after</li>
+          <li>The guard ticks one off on their phone</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Clients</div>
+        <h3><a href="../clients/index.html" style="color:inherit">A record, not a login</a></h3>
+        <ul class="ticks">
+          <li>Contact, the sites you guard for them, and the shifts booked in the last fourteen days</li>
+          <li>The daily report is a link the client opens without an account</li>
+          <li>Invoices read the same hours as the payrun</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Guards</div>
+        <h3><a href="../guard-records/index.html" style="color:inherit">Licence, role and phone</a></h3>
+        <ul class="ticks">
+          <li>Phone, role, licence number and expiry on one record</li>
+          <li>Days remaining shown against each licence</li>
+          <li>Expired and missing licences marked on the week grid</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <section>
+    <div class="wrap">
+      <h2>What Patrovex does not do yet</h2>
+      <p class="muted" style="max-width:700px">We would rather say it plainly than let you find out in a demo. These are not built:</p>
+      <div class="grid g3" style="margin-top:20px">
+        <div class="card"><h3>Chat and messaging</h3><p class="muted">No in-app chat between office and guards. Alerts are on the board, not pushed to a phone.</p></div>
+        <div class="card"><h3>Visitor management</h3><p class="muted">No visitor sign-in, badges or front desk log.</p></div>
+        <div class="card"><h3>Lone worker monitoring</h3><p class="muted">No check-in timers or escalation for a guard working alone.</p></div>
+      </div>
+      <p class="small muted" style="margin-top:18px">Payroll and invoicing are working screens with real arithmetic, but no payment is taken and nothing is emailed to a client from inside the app. The client report is a link you send yourself.</p>
+    </div>
+  </section>
+</div>
+
+<section class="tight">
+  <div class="wrap">
+    <h2>See the seeded week for yourself</h2>
+    <p class="muted" style="max-width:620px">The demo opens a seeded security company with guards, sites, a week of shifts, patrol routes and incidents. No password, nothing to install.</p>
+    <p class="small muted" style="max-width:620px">The demo is a shared company with synthetic guards, sites and incidents. Do not type real names, addresses or incident details into it.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
+      <a class="btn btn-primary" href="https://patrovex.netlify.app/login/">Open the live demo</a>
+      <a class="btn" href="../pricing/index.html">See pricing</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand" style="font-size:17px">Patrovex</div>
+      <p class="small muted" style="margin-top:8px;max-width:280px">Scheduling, attendance and patrol records for security companies.</p>
+      <p class="small muted">Built by Ratawa Technologies, Zirakpur, Punjab, India.</p>
+    </div>
+    <div><h4>Product</h4><ul><li><a href="../scheduling/index.html">Scheduling</a></li><li><a href="../attendance/index.html">Attendance and clock in</a></li><li><a href="../alerts/index.html">Alerts</a></li><li><a href="../patrols/index.html">Patrols</a></li><li><a href="../incident-reports/index.html">Incident reports</a></li><li><a href="../client-reports/index.html">Client reports</a></li><li><a href="../payroll-and-invoices/index.html">Payroll and invoices</a></li><li><a href="../guard-app/index.html">The guard app</a></li></ul></div>
+    <div><h4>Industries</h4><ul><li><a href="../industries/construction/index.html">Construction sites</a></li><li><a href="../industries/residential/index.html">Residential and condos</a></li><li><a href="../industries/warehousing/index.html">Warehousing and logistics</a></li><li><a href="../industries/office-buildings/index.html">Office buildings</a></li><li><a href="../industries/parking-garages/index.html">Parking garages</a></li><li><a href="../industries/hotels/index.html">Hotels</a></li><li><a href="../industries/campuses/index.html">Campuses</a></li><li><a href="../industries/event-venues/index.html">Event venues</a></li><li><a href="../industries/mobile-patrol-services/index.html">Mobile patrol services</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="../resources/index.html">Guides</a></li><li><a href="../about/index.html">About</a></li><li><a href="../contact/index.html">Contact</a></li><li><a href="../book-a-demo/index.html">Book a demo</a></li><li><a href="../faq/index.html">FAQ</a></li><li><a href="../pricing/index.html">Pricing</a></li><li><a href="../privacy/index.html">Privacy</a></li></ul></div>
+    <div><h4>Trust</h4><ul><li><a href="../security/index.html">Security</a></li><li><a href="../demo-guide/index.html">Demo guide</a></li><li><a href="../help/index.html">Help</a></li><li><a href="../accessibility/index.html">Accessibility</a></li><li><a href="../cookies/index.html">Cookies</a></li><li><a href="../authors/index.html">Who writes this</a></li><li><a href="../sitemap/index.html">Sitemap</a></li></ul></div>
+  </div>
+  <div class="wrap" style="margin-top:26px;border-top:1px solid var(--line);padding-top:18px;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between">
+    <span>Patrovex by Ratawa Technologies, 2026.</span>
+    <span><a href="mailto:hello@ratawatechnologies.com">hello@ratawatechnologies.com</a> &nbsp; <a href="https://patrovex.netlify.app/login/">Live demo</a></span>
+  </div>
+</footer>
+</body>
+</html>

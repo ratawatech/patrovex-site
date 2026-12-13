@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overtime and the pay maths behind a payrun</title>
+<meta name="description" content="Where overtime starts in Patrovex, how a payrun is built from approved attendance, and three errors that make a payrun wrong.">
+<link rel="canonical" href="https://patrovex-site.netlify.app/resources/overtime-and-pay-maths/">
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">Patrovex</a>
+    <nav class="top">
+      <a href="../../features/index.html" class="hide-sm">Features</a><a href="../../industries/index.html" class="hide-sm">Industries</a><a href="../../resources/index.html" class="hide-sm on">Guides</a><a href="../../pricing/index.html" class="hide-sm">Pricing</a><a href="../../about/index.html" class="hide-sm">About</a><a href="../../contact/index.html" class="hide-sm">Contact</a>
+      <a class="cta" href="https://patrovex.netlify.app/login/">Open the demo</a>
+    </nav>
+    <details class="menu">
+      <summary aria-label="Open the menu">Menu</summary>
+      <div class="menu-panel"><a href="../../features/index.html">Features</a><a href="../../industries/index.html">Industries</a><a href="../../resources/index.html">Guides</a><a href="../../pricing/index.html">Pricing</a><a href="../../about/index.html">About</a><a href="../../contact/index.html">Contact</a></div>
+    </details>
+  </div>
+</header>
+<div class="hero" style="padding:54px 0 28px"><div class="wrap">
+<h1>The maths between a clock-out and a payrun</h1>
+<p class="lede">Payroll is where a small roster mistake becomes a real argument. The arithmetic is not hard. The hard part is that it has to start from hours somebody has approved, and the same hours have to be the ones the client is billed for.</p>
+<div class="cta-row"><a class="btn btn-primary" href="https://patrovex.netlify.app/login/">Open the live demo</a><a class="btn" href="../../book-a-demo/index.html">Book a demo</a></div>
+<p class="small muted" style="margin-top:10px;max-width:620px">The demo is a shared company seeded with synthetic guards, sites and incidents. Do not type real names, addresses or incident details into it.</p>
+</div></div>
+<section class="tight"><div class="wrap">
+<h2>Where the hours come from</h2>
+<p class="muted" style="max-width:700px">A payrun is built from approved attendance. That means the clock in and clock out records that a manager has looked at, not the roster. A guard who was rostered for eight hours and worked six is paid for six, and the two hours are a coverage problem, not a pay problem.</p>
+<ul class="ticks" style="margin-top:14px;max-width:760px">
+<li>Hours per guard and per site for the period</li>
+<li>Overtime hours shown separately from ordinary hours</li>
+<li>A payrun that can be opened to see where each guard's hours came from</li>
+</ul>
+</div></section>
+<section class="tight"><div class="wrap">
+<h2>Where overtime starts</h2>
+<p class="muted" style="max-width:700px">In Patrovex, overtime starts at a threshold and a multiplier the company sets on the pay rules screen. The demo company is configured at eight hours and one and a half times, so a twelve hour shift in the demo is eight ordinary hours and four overtime hours: fourteen paid hours, not eighteen, because the multiplier applies to the four extra hours and not to the whole shift. Neither number is a rule the app imposes on you; where you are decides what overtime you actually owe.</p>
+</div></section>
+<section class="tight"><div class="wrap">
+<h2>The invoice side of the same hours</h2>
+<p class="muted" style="max-width:700px">The client invoice reads the same attendance rows. That is the point of doing both in one place: the hours you pay for are the hours you bill, and the margin is visible per site instead of being reconstructed at month end. If a site has no client attached, the payrun flags it, because those hours cannot be invoiced to anyone.</p>
+</div></section>
+<section class="tight"><div class="wrap">
+<h2>Three errors that make a payrun wrong</h2>
+<ul class="ticks" style="margin-top:14px;max-width:760px">
+<li>Approving attendance without reading it. A clock-in outside the geofence is refused, but a clock-in at the right place can still be the wrong guard, and only a person catches that.</li>
+<li>Moving a shift after the payrun is built. The payrun reads attendance, so a roster change after the period closes does not quietly fix the money.</li>
+<li>Paying a long shift as all ordinary hours. A twelve hour shift has four overtime hours in it, and the guard will notice the difference on payday.</li>
+</ul>
+</div></section>
+<section class="tight"><div class="wrap">
+<h2>What the app does not do</h2>
+<p class="muted" style="max-width:700px">It does not issue payslips, take a payment, withhold tax, or calculate deductions. It produces the arithmetic and the record that an accountant or a payroll bureau works from. One currency per company, set once, with nothing converted.</p>
+</div></section>
+<section class="tight"><div class="wrap">
+<h2>Read it in the demo</h2>
+<p class="muted" style="max-width:700px">Open Payroll and look at the payrun: guards, hours, overtime, total pay. Open a payrun detail to see where the hours came from, then look at the invoice built from the same period. The pay rules screen is where the currency and the overtime threshold are set.</p>
+</div></section>
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand" style="font-size:17px">Patrovex</div>
+      <p class="small muted" style="margin-top:8px;max-width:280px">Scheduling, attendance and patrol records for security companies.</p>
+      <p class="small muted">Built by Ratawa Technologies, Zirakpur, Punjab, India.</p>
+    </div>
+    <div><h4>Product</h4><ul><li><a href="../../scheduling/index.html">Scheduling</a></li><li><a href="../../attendance/index.html">Attendance and clock in</a></li><li><a href="../../alerts/index.html">Alerts</a></li><li><a href="../../patrols/index.html">Patrols</a></li><li><a href="../../incident-reports/index.html">Incident reports</a></li><li><a href="../../client-reports/index.html">Client reports</a></li><li><a href="../../payroll-and-invoices/index.html">Payroll and invoices</a></li><li><a href="../../guard-app/index.html">The guard app</a></li></ul></div>
+    <div><h4>Industries</h4><ul><li><a href="../../industries/construction/index.html">Construction sites</a></li><li><a href="../../industries/residential/index.html">Residential and condos</a></li><li><a href="../../industries/warehousing/index.html">Warehousing and logistics</a></li><li><a href="../../industries/office-buildings/index.html">Office buildings</a></li><li><a href="../../industries/parking-garages/index.html">Parking garages</a></li><li><a href="../../industries/hotels/index.html">Hotels</a></li><li><a href="../../industries/campuses/index.html">Campuses</a></li><li><a href="../../industries/event-venues/index.html">Event venues</a></li><li><a href="../../industries/mobile-patrol-services/index.html">Mobile patrol services</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="../../resources/index.html">Guides</a></li><li><a href="../../about/index.html">About</a></li><li><a href="../../contact/index.html">Contact</a></li><li><a href="../../book-a-demo/index.html">Book a demo</a></li><li><a href="../../faq/index.html">FAQ</a></li><li><a href="../../pricing/index.html">Pricing</a></li><li><a href="../../privacy/index.html">Privacy</a></li></ul></div>
+    <div><h4>Trust</h4><ul><li><a href="../../security/index.html">Security</a></li><li><a href="../../demo-guide/index.html">Demo guide</a></li><li><a href="../../help/index.html">Help</a></li><li><a href="../../accessibility/index.html">Accessibility</a></li><li><a href="../../cookies/index.html">Cookies</a></li><li><a href="../../authors/index.html">Who writes this</a></li><li><a href="../../sitemap/index.html">Sitemap</a></li></ul></div>
+  </div>
+  <div class="wrap" style="margin-top:26px;border-top:1px solid var(--line);padding-top:18px;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between">
+    <span>Patrovex by Ratawa Technologies, 2026.</span>
+    <span><a href="mailto:hello@ratawatechnologies.com">hello@ratawatechnologies.com</a> &nbsp; <a href="https://patrovex.netlify.app/login/">Live demo</a></span>
+  </div>
+</footer>
+</body>
+</html>

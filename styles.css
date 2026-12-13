@@ -56,11 +56,22 @@ footer.site a{color:#374151}
 footer.site a:hover{color:var(--brand)}
 
 /* Phone menu: a <details> disclosure so it works without JavaScript. */
+nav.top details.drop{position:relative}
+nav.top details.drop>summary{list-style:none;cursor:pointer;color:#374151;font-weight:500;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+nav.top details.drop>summary::-webkit-details-marker{display:none}
+nav.top details.drop>summary::after{content:"";width:6px;height:6px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.55}
+nav.top details.drop>summary:hover,nav.top details.drop[open]>summary,nav.top details.drop>summary.on{color:var(--brand)}
+.drop-panel{position:absolute;left:-16px;top:calc(100% + 16px);background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 44px rgba(0,0,0,.13);padding:10px;display:grid;gap:2px;min-width:250px;max-height:70vh;overflow:auto;z-index:40}
+.drop-panel a{padding:9px 11px;border-radius:8px;color:#374151;font-weight:500;white-space:nowrap}
+.drop-panel a:hover{background:#f3f4f6;color:var(--brand)}
+.drop-panel a.panel-hub{font-weight:700;color:var(--brand);border-bottom:1px solid var(--line);border-radius:0;margin-bottom:6px;padding-bottom:11px}
+.menu-head{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700;padding:10px 11px 2px}
+.menu-panel{max-height:min(70vh,520px);overflow:auto}
 .menu{display:none;position:relative;margin-left:8px}
 .menu summary{list-style:none;cursor:pointer;font-weight:600;font-size:15px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:#374151;white-space:nowrap}
 .menu summary::-webkit-details-marker{display:none}
 .menu[open] summary{border-color:var(--brand);color:var(--brand)}
-.menu-panel{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.10);padding:6px;display:flex;flex-direction:column;min-width:190px;z-index:30}
+.menu-panel{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.10);padding:6px;display:flex;flex-direction:column;min-width:190px;width:min(86vw,320px);z-index:30}
 .menu-panel a{padding:9px 11px;border-radius:8px;color:#374151;font-weight:500}
 .menu-panel a:hover{background:#f3f4f6;color:var(--brand)}
 
@@ -69,7 +80,7 @@ footer.site a:hover{color:var(--brand)}
   header.site .wrap{gap:12px}
   .brand{white-space:nowrap}
   nav.top{gap:14px;font-size:14px}
-  nav.top a.hide-sm{display:none}
+  nav.top a.hide-sm,nav.top details.hide-sm{display:none}
   nav.top{margin-left:auto}
   .menu{display:block}
   section{padding:44px 0}

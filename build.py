@@ -81,6 +81,20 @@ def _label(slug):
     return slug.replace("-", " ").capitalize()
 
 
+# Overnight expansion batches declare their own group in the content file, so a
+# writer never has to edit this file or the hub. Unknown groups fall through to
+# "More guides" rather than disappearing.
+NEW_GROUPS = [
+    ("scheduling", "Scheduling, shifts and attendance",
+     "Filling the week, covering gaps and keeping the attendance record straight."),
+    ("payroll", "Payroll, invoicing and compliance",
+     "Turning approved hours into pay, invoices and the records an auditor asks for."),
+    ("reporting-ops", "Client reporting and operations",
+     "What the client is told and when, and the site paperwork behind it."),
+]
+NEW_MENU_LABELS = {"scheduling": "Scheduling and shifts", "payroll": "Payroll and invoicing",
+                   "reporting-ops": "Client reporting"}
+
 MENU_LABELS = {"schedule": "Schedule and cover", "pay": "Attendance and pay",
                "incidents": "Patrols and reports", "site": "Run a site",
                "people": "Guards and supervision", "buying": "Buying software",
@@ -142,6 +156,7 @@ def _menus():
     Every guide is still reachable from the hub, which the site check verifies."""
     inds = list(FOOTER_INDUSTRY)
     guides = [(("/resources/#%s" % gid), MENU_LABELS.get(gid, label)) for gid, label, _blurb, _slugs in TASK_GROUPS]
+    guides.extend([(("/resources/#%s" % gid), NEW_MENU_LABELS.get(gid, label)) for gid, label, _blurb in NEW_GROUPS])
     guides.append(("/resources/#reporting", "Reporting and admin"))
     if any(item["path"].startswith("/operations/") for item in CONTENT):
         guides.append(("/operations/", "Site operating guides"))
@@ -679,6 +694,21 @@ def guides_hub_blocks(entry):
             href = c[2] if len(c) > 2 else TITLE_TO_PATH.get((c[0] or "").strip().lower(), "")
         if href:
             by_href[href] = c
+    # Any guide page that is not carded anywhere on the hub yet gets a card here, so
+    # a writer's batch shows up without editing the shared hub file.
+    carded_anywhere = set()
+    for _block in entry.get("blocks", []):
+        for _card in _block.get("cards") or []:
+            if isinstance(_card, dict):
+                carded_anywhere.add(_card.get("href") or TITLE_TO_PATH.get((_card.get("title") or "").strip().lower(), ""))
+            elif isinstance(_card, (list, tuple)) and _card:
+                carded_anywhere.add(_card[2] if len(_card) > 2 else TITLE_TO_PATH.get((_card[0] or "").strip().lower(), ""))
+    carded_anywhere |= set(by_href)
+    for _c in CONTENT:
+        _path = _c.get("path", "")
+        if _path.startswith("/resources/") and _path != "/resources/" and _path not in carded_anywhere:
+            by_href[_path] = {"title": _c.get("h1") or _c.get("title") or _path,
+                              "body": _c.get("description", ""), "href": _path}
     if _ops and "/operations/" not in by_href:
         by_href["/operations/"] = {"title": "Site operating guides",
                                    "body": "Seventeen kinds of site, from data centres to marinas, and the routine a guard and a supervisor work at each one.",
@@ -694,6 +724,18 @@ def guides_hub_blocks(entry):
         if group:
             out.append({"id": gid, "h2": title, "p": blurb, "cards": group})
             jump.append((gid, title))
+    declared = {}
+    for _c in CONTENT:
+        if _c.get("group") and _c.get("path"):
+            declared.setdefault(_c["group"], set()).add(_c["path"])
+    for gid, title, blurb in NEW_GROUPS:
+        group = [by_href[h] for h in sorted(declared.get(gid, set())) if h in by_href and h not in used]
+        if group:
+            out.append({"id": gid, "h2": title, "p": blurb, "cards": group})
+            jump.append((gid, title))
+            for h in sorted(declared.get(gid, set())):
+                if h in by_href:
+                    used.add(h)
     leftover = [c for h, c in by_href.items() if h not in used and h != "/operations/"]
     if leftover:
         out.append({"id": "more", "h2": "More guides", "cards": leftover})

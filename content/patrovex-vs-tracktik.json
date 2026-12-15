@@ -1,0 +1,80 @@
+{
+  "path": "/resources/patrovex-vs-tracktik/",
+  "group": "comparisons",
+  "title": "Patrovex vs TrackTik: guard operations compared | Patrovex",
+  "description": "TrackTik records checkpoints by QR code, NFC tag or geolocation and prepares billing and payroll. Patrovex covers a narrower day, and this page says which gaps matter.",
+  "h1": "TrackTik covers more of the back office than Patrovex does",
+  "lede": "TrackTik is Trackforce's security operations platform, sold on the breadth of what it connects. Patrovex covers a smaller set of the same working day. This page sets the two side by side, including the places where Patrovex simply does not have the feature.",
+  "blocks": [
+    {
+      "h2": "What TrackTik is built to do",
+      "p": [
+        "TrackTik is described by its owner as one platform running from the guard on post to the invoice in an ERP. The guard management pages list guard tours, incident reports and daily activity reports, time and attendance, lone worker protection, visitor management, dispatch, and post orders sent to the guard's phone with a record that they were received.",
+        "Checkpoints can be recorded by QR code, NFC tag or geolocation. Report types are built from configurable templates. Alerts are raised on a missed tour, a missed checkpoint, or a guard asking for help. Billing and payroll preparation sit at the far end, feeding an accounting system rather than stopping at a document."
+      ]
+    },
+    {
+      "h2": "Where TrackTik does more than Patrovex",
+      "bullets": [
+        "Checkpoints: TrackTik accepts a QR code, an NFC tag or a location fix at the checkpoint. Patrovex records a QR scan and nothing else, with no NFC tag and no trail between checkpoints.",
+        "Report shapes: an administrator can build report types and templates in TrackTik. Patrovex has one incident form with fixed fields, a type, a severity, what happened, what was done and photos.",
+        "Post orders: TrackTik pushes site instructions to the guard's phone and records that they were received. Patrovex shows a duty with a due time, and has no message channel at all.",
+        "Lone worker, visitors and dispatch: each appears on TrackTik's own pages. None of the three exists in Patrovex.",
+        "Money: TrackTik prepares payroll and billing for an ERP. Patrovex builds a payrun and a client invoice from the same approved hours and prints the invoice as a PDF. It takes no payment and issues no payslip."
+      ]
+    },
+    {
+      "h2": "The same jobs inside Patrovex",
+      "p": [
+        "On the operational side the two overlap more than the feature lists suggest. Patrovex runs a week grid where a shift is dragged into place, a double booking is refused with the clashing shift named, and anything over sixteen hours is stopped before it saves. A guard clocks in on their phone inside the site geofence, and outside it the clock-in is refused with the distance shown. A seven day timesheet exists for every guard, and a manager approves hours before they become pay.",
+        "A patrol is a route with an ordered list of checkpoints and a printed code at each one. Every scan carries a time, a tour closes as complete or incomplete, and the history shows what was scanned against what was expected. Incidents carry photos, and the day goes to the client as a link for one site and one day that expires and can be revoked. One login can belong to more than one company."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind, in plain terms",
+      "bullets": [
+        "No NFC tags, no GPS trail along a route, and no photo required at a checkpoint.",
+        "No configurable report templates and no custom incident fields.",
+        "No post orders on the phone beyond a duty with a due time, and no office to guard chat.",
+        "No lone worker monitoring, visitor register, dispatch board or alarm response.",
+        "No feed into payroll or accounting software, and no map of sites or guards.",
+        "No offline capture. A phone without a signal cannot clock in or scan."
+      ]
+    },
+    {
+      "h2": "The difference is how much there is to set up",
+      "p": "TrackTik asks to be configured: tour types, report templates, post orders, alert rules, and the mapping to a back office. That work buys a system that can match each contract. Patrovex ships with a short list of settings, the geofence radius, the overtime threshold and multiplier, the currency, the guards and the sites, and it will not bend far beyond them. A supervisor can be shown Patrovex in an afternoon. A TrackTik rollout is a project with an owner.",
+      "note": "Neither shape is wrong. The cost of a system is the setup plus every month of using it, not the feature count on a page."
+    },
+    {
+      "h2": "How to decide between them",
+      "p": [
+        "Three questions settle most of it. Does a guard need a tag other than a printed code? Does a client need a report shaped to their contract? Does an accountant need the hours in their own system? A yes to any of those puts weight on the TrackTik list. A no to all three moves the decision to setup time, training, and how fast a supervisor sees that a post is uncovered.",
+        "Score both against one real week of your roster rather than against the pages. The <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>evaluation scorecard</a> gives you the rows, and <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>showing a patrol happened</a> explains what a scan record can and cannot prove."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Try the week, not the list",
+      "p": "The demo company in Patrovex opens without a password, so you can put a shift on the grid, clock a guard in and close a tour before you speak to anyone. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built and what is not, and <a href='/resources/buying-guard-software/' style='color:var(--brand);font-weight:600'>the buying questions</a> are worth asking of both products on the same call.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "TrackTik records checkpoints by QR code, NFC tag or geolocation, and offers configurable report templates, post orders, lone worker, visitor management and dispatch.", "source": "https://www.trackforce.com/products/tracktik/guard-management/"},
+    {"text": "TrackTik connects guard activity to payroll preparation and billing for an ERP.", "source": "https://www.trackforce.com/products/tracktik/"},
+    {"text": "Patrovex has a QR only patrol record, a fixed incident form, no chat, no client login and no offline capture.", "source": "https://patrovex-site.netlify.app/features/"}
+  ],
+  "sources": [
+    "https://www.trackforce.com/products/tracktik/",
+    "https://www.trackforce.com/products/tracktik/guard-management/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/patrols/"
+  ],
+  "excluded": [
+    {"item": "TrackTik prices and plan tiers", "why": "Not published on the pages read, and a comparison should not guess at a quote."},
+    {"item": "Customer counts and uptime figures", "why": "Vendor marketing numbers that this site does not repeat."},
+    {"item": "Any claim about TrackTik support quality", "why": "No public evidence, and not something a page can settle."}
+  ]
+}

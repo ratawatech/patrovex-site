@@ -1,0 +1,73 @@
+{
+  "path": "/resources/patrovex-vs-praetor/",
+  "group": "comparisons",
+  "title": "Patrovex vs Praetor: two views of site operations | Patrovex",
+  "description": "Praetor runs posts, patrol assurance, incident response and a live map across sites. Patrovex keeps one company's roster, hours and invoice, with no map and no AI.",
+  "h1": "Praetor watches the estate, Patrovex keeps the week",
+  "lede": "Praetor is sold as a security operations platform with a live picture of posts, patrols and assets, and an incident response workflow on top. Patrovex is a record for one company: the roster, the clock-in, the walk, the hours and the invoice. They overlap on the shift and part company above it.",
+  "blocks": [
+    {
+      "h2": "What Praetor puts on one screen",
+      "p": [
+        "The Praetor pages describe shifts and posts, patrol assurance with checkpoints and proof, incident response, a common operating picture with a map across sites, access control, and client reporting. The product is pitched at proving every patrol and keeping every post, patrol and asset on one live picture.",
+        "That is an operations view: a supervisor watching several sites at once, with an incident routed through a response rather than only recorded."
+      ]
+    },
+    {
+      "h2": "Where Praetor is ahead of Patrovex",
+      "bullets": [
+        "A live picture: Praetor shows posts, patrols and assets on a map. Patrovex has no map and no live location.",
+        "Incident response: Praetor runs an incident through a response. Patrovex records the incident, its severity, the action taken and photos, and escalates nothing.",
+        "Access control: Praetor lists it. Patrovex has no door, gate or card integration.",
+        "Multi-site oversight: Praetor is built for watching several sites together. Patrovex has a per-site view and a today board, and no estate view.",
+        "Client reporting: Praetor lists client reporting as a feature. Patrovex gives the client a link to one day at one site."
+      ]
+    },
+    {
+      "h2": "Where Patrovex does the unglamorous part",
+      "p": [
+        "The week grid, the geofenced clock-in, the seven day timesheet, the approval step, the payrun with overtime and the client invoice from the same approved hours are all in Patrovex. So is the QR tour with a scan history, the incident form with photos, and a login that can switch between companies.",
+        "For a company whose problem is that the hours do not add up and the invoice is built by hand, that is the work that changes a month. A live map is a different kind of value, and it is not a substitute."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind",
+      "p": [
+        "No map, no live tracking, no incident response workflow, no access control and no asset register. No AI of any kind, and no configurable reporting. A company that needs to watch a post in real time, or route an alarm to a responder, will not find it here.",
+        "Patrovex also has no client login, so the client-facing side is a link and not a view. The <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>client access guide</a> is the honest description of that limit."
+      ]
+    },
+    {
+      "h2": "Which problem are you buying for",
+      "p": [
+        "A live picture answers a question about the present: what is happening now, and who is responding. A payrun answers a question about the past: what was worked, what is owed, and what the client is billed. Both matter, and they are rarely the same purchase.",
+        "If the pressure comes from clients asking for proof and visibility, Praetor's pages describe more of that. If the pressure comes from the office reconciling hours every month, Patrovex is aimed at it directly."
+      ]
+    },
+    {
+      "h2": "How to compare them",
+      "p": "Ask each vendor to walk one incident from the moment it is logged to the moment it appears in a client report, and one shift from the roster to the invoice. Whichever product stalls first tells you what it was built for. The <a href='/resources/guard-software-demo-agenda/' style='color:var(--brand);font-weight:600'>demo agenda</a> and the <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>scorecard</a> keep the two calls on the same ground."
+    },
+    {
+      "kind": "band",
+      "h2": "Follow one shift end to end",
+      "p": "In the Patrovex demo, open without a password, put a shift on the grid and follow it through the clock-in, the approval and the invoice. Then ask Praetor to show the same shift on its map.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Praetor describes shifts and posts, patrol assurance, incident response, a common operating picture with a map, access control and client reporting.", "source": "https://praetor.ai/"},
+    {"text": "Patrovex has no map view, no live tracking and no incident escalation.", "source": "https://patrovex-site.netlify.app/features/"}
+  ],
+  "sources": [
+    "https://praetor.ai/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/incident-reports/",
+    "https://patrovex-site.netlify.app/dashboard/"
+  ],
+  "excluded": [
+    {"item": "Praetor prices", "why": "Their pricing page exists but this batch does not compare prices."},
+    {"item": "AI capability claims", "why": "Not something a marketing page can verify, so nothing is asserted either way."},
+    {"item": "Customer names from their page", "why": "Not this site's evidence to repeat."}
+  ]
+}

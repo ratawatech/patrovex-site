@@ -1,0 +1,75 @@
+{
+  "path": "/resources/patrovex-vs-guardspro/",
+  "group": "comparisons",
+  "title": "Patrovex vs GuardsPro: the feature list against the work | Patrovex",
+  "description": "GuardsPro lists a client portal, invoicing, dispatch, visitor management and payroll integrations. Patrovex does a smaller set of jobs, and this page marks the line between them.",
+  "h1": "GuardsPro offers more modules, and Patrovex offers fewer settings",
+  "lede": "GuardsPro publishes one of the longer feature lists in this market: client portal, invoicing, dispatch, visitor management, panic button, payroll integrations and more. Patrovex does a shorter list well enough to run a day. The useful comparison is which of those modules you would actually switch on.",
+  "blocks": [
+    {
+      "h2": "What GuardsPro lists",
+      "p": [
+        "The GuardsPro features page runs through a wide inventory: time clock and attendance with live notifications, geofencing, a dispatcher for calls from several sources, idle alerts, a panic button, shift templates, open shifts, shift confirmation by the guard, time off, shift exchange, custom report templates, visitor manager, tasks, invoices and estimates, payroll integrations, map integration, post orders, attendance reconciliation, skills, departments, an in-app messenger, vehicle patrol, checklists, a client web portal and a client mobile app.",
+        "That is a system assembled for companies that want most of the back office in one place, including the client-facing side and the money."
+      ]
+    },
+    {
+      "h2": "Where GuardsPro is ahead of Patrovex",
+      "bullets": [
+        "Client access: GuardsPro lists a client web portal and a client mobile app. Patrovex has neither, and offers a report link for one site and one day.",
+        "Invoicing and estimates: GuardsPro builds invoices and estimates. Patrovex builds an invoice from approved hours and prints a PDF, with no estimate and no payment.",
+        "Payroll integrations: GuardsPro lists integrations with payroll. Patrovex has no integration and exports nothing by itself.",
+        "Dispatch and panic button: both are on the GuardsPro list. Patrovex has no dispatch board and no alarm.",
+        "Visitors, post orders, checklists: all three are GuardsPro features. Patrovex has duties with a due time and nothing else on the phone.",
+        "Shift exchange and open shifts: GuardsPro lets guards confirm, exchange and pick up shifts. In Patrovex every shift is placed by hand and a guard cannot claim one."
+      ]
+    },
+    {
+      "h2": "What Patrovex actually does",
+      "p": [
+        "The product covers one path: a week grid with double-booking and long-shift checks and licence flags, a geofenced clock-in, a seven day timesheet, approval before hours become pay, a QR checkpoint tour with a scan history, incidents with photos, a payrun and a client invoice from the same approved hours, a report link, and a login that can hold more than one company.",
+        "There is no module to enable and no configuration beyond the geofence radius, the overtime rule, the currency, the guards and the sites. That is the whole product, and the <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> says so, including the parts that do not exist."
+      ]
+    },
+    {
+      "h2": "Breadth has a cost, and so does its absence",
+      "p": [
+        "A long feature list is not free at the point of use. Every module has to be set up, taught and kept current, and a company that switches on a client portal and a dispatch board has taken on two more places where a record can go stale. The question is not whether GuardsPro can do more. It can. The question is how many of those modules your operation will actually run in the first month.",
+        "Patrovex has the opposite risk. A company that needs a client login or a visitor register will find the wall quickly, and no amount of simplicity makes up for a missing requirement. If two or more items from the GuardsPro list are on your must-have sheet, the shortlist should start there."
+      ]
+    },
+    {
+      "h2": "A fair way to cut the list down",
+      "p": "Take your last month of work and mark every job that needed a screen: filling a shift, proving a walk, recording an incident, approving hours, sending the client a record, invoicing. Then mark which of those jobs a guard or a manager did twice or more. The modules that survive are the ones worth comparing. The <a href='/resources/guard-software-requirements-brief/' style='color:var(--brand);font-weight:600'>requirements brief</a> is a way to write that down, and <a href='/resources/guard-software-vendor-due-diligence/' style='color:var(--brand);font-weight:600'>vendor due diligence</a> covers the questions that do not appear on a feature page."
+    },
+    {
+      "h2": "Where each one fits",
+      "p": [
+        "GuardsPro fits a company that wants the client portal, the dispatch desk, the visitor register and invoicing under one login, and will do the setup. Patrovex fits a company that wants the schedule, the attendance record, the patrol record, the payrun and the invoice, and will send the client a link rather than give them an account.",
+        "Neither is a small decision. Run both against one week, and ask each vendor to show the same three jobs: a missed checkpoint, a client opening the record, and hours arriving in an invoice. The <a href='/resources/guard-software-demo-agenda/' style='color:var(--brand);font-weight:600'>demo agenda</a> keeps the calls comparable."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Count the modules you will use",
+      "p": "The Patrovex demo company is open without a password. Walk the five screens a supervisor uses in a morning, then compare that with the modules you marked as must-have. The <a href='/pricing/' style='color:var(--brand);font-weight:600'>pricing page</a> explains what a plan covers.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "GuardsPro lists a client web portal, client mobile app, invoices, estimates, payroll integrations, dispatcher, panic button, visitor manager, post orders, checklists, open shifts and shift exchange.", "source": "https://www.guardspro.com/features"},
+    {"text": "GuardsPro lists time clock, attendance, geofencing and live notifications.", "source": "https://www.guardspro.com/features"},
+    {"text": "Patrovex has no client portal, no open shift claiming and no repeat patterns on the roster.", "source": "https://patrovex-site.netlify.app/features/"}
+  ],
+  "sources": [
+    "https://www.guardspro.com/features",
+    "https://www.guardspro.com/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/scheduling/"
+  ],
+  "excluded": [
+    {"item": "GuardsPro prices", "why": "Not used on this page, and a guess would mislead a buyer."},
+    {"item": "A ranking of the two products", "why": "A ranking would need evidence this site does not have."},
+    {"item": "Claims about GuardsPro support", "why": "Nothing public to check it against."}
+  ]
+}

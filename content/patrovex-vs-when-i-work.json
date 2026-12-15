@@ -1,0 +1,72 @@
+{
+  "path": "/resources/patrovex-vs-when-i-work/",
+  "group": "comparisons",
+  "title": "Patrovex vs When I Work: hourly teams and guard posts | Patrovex",
+  "description": "When I Work handles scheduling, open shifts, team chat and attendance for hourly staff. Patrovex adds the checkpoint tour, the incident record and the client report link.",
+  "h1": "When I Work fills the roster, Patrovex keeps the post record",
+  "lede": "When I Work is a scheduling and attendance app for hourly teams: open shifts, team messaging, time off, GPS restrictions on the clock and live attendance. Patrovex schedules guards and then records what happens on the post. The choice depends on which of those two jobs is failing.",
+  "blocks": [
+    {
+      "h2": "What When I Work does",
+      "p": [
+        "The When I Work pages describe a schedule built in minutes with open shifts that the team can claim, shift reminders and announcements, early clock-in prevention and GPS location restrictions so a clock starts only on site, time tracking, live attendance, time-off requests, and team messaging inside the app.",
+        "It is built for hourly work across retail, hospitality, healthcare and similar operations, and it is sold as one app for schedules, attendance and team chat."
+      ]
+    },
+    {
+      "h2": "Where When I Work is ahead of Patrovex",
+      "bullets": [
+        "Open shifts: a team can claim a shift in When I Work. In Patrovex every shift is placed by hand and a guard cannot claim one.",
+        "Messaging: When I Work carries team chat and announcements. Patrovex has no chat and no push notification.",
+        "Time off: When I Work handles requests. Patrovex has no time-off record.",
+        "Clock restrictions: When I Work prevents an early clock-in and restricts the clock by location. Patrovex records an early clock-in as early rather than blocking it, and refuses only a clock-in outside the fence.",
+        "Reminders: When I Work sends shift reminders. Nothing in Patrovex reaches a phone on its own."
+      ]
+    },
+    {
+      "h2": "What Patrovex records that a scheduler does not",
+      "p": [
+        "A guard post is not only a shift. It has a route with checkpoints that must be scanned in order, a patrol history that shows what was missed, an incident form with photos, a licence that decides who can take the post, and a client who wants the day without an account.",
+        "Patrovex carries those: a QR tour with a scan history, incidents with a type and a severity, licence expiry marked on the roster, a geofenced clock-in with the distance shown when refused, a seven day timesheet, approval, a payrun and a client invoice from the same approved hours, and a report link for one site and one day. On When I Work's own pages, a checkpoint tour and a client incident report are not among the features described."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind",
+      "p": [
+        "No open shift claiming, no team chat, no announcements, no time-off workflow, no shift reminders and no early clock-in block. Patrovex is also unable to send anything from the app, so every reminder and every client report is a message a person sends.",
+        "A company whose main pain is filling shifts at short notice will get more from When I Work's open shift flow than from anything on this page. <a href='/resources/last-minute-cover-availability/' style='color:var(--brand);font-weight:600'>The short-notice cover guide</a> is the manual process that has to stand in for it."
+      ]
+    },
+    {
+      "h2": "Where they meet",
+      "p": [
+        "Both produce a schedule, a clock-in and a record of attendance. Both handle several sites. For a small guard company, the honest question is whether the roster is the hard part or the record after the shift is. If two people spend a morning a week filling gaps, the roster is the hard part. If the client keeps asking what happened on a shift, the record is."
+      ]
+    },
+    {
+      "h2": "How to choose",
+      "p": "Run a week of your own roster in both. Count how long it takes to fill a gap, then count what the client receives at the end of the day. The <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>evaluation scorecard</a> holds the two counts side by side, and <a href='/resources/guard-software-demo-agenda/' style='color:var(--brand);font-weight:600'>the demo agenda</a> keeps the calls on the same script."
+    },
+    {
+      "kind": "band",
+      "h2": "Start with the gap you have",
+      "p": "The Patrovex demo opens without a password. Build a week, leave one shift uncovered and see what the board shows, then decide whether the gap is the roster or the record.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "When I Work describes open shifts, shift reminders and announcements, early clock-in prevention, GPS location restrictions, time tracking, live attendance, time off and team messaging.", "source": "https://www.wheniwork.com/"},
+    {"text": "Patrovex has no open shift claiming, no chat and no push notifications.", "source": "https://patrovex-site.netlify.app/features/"}
+  ],
+  "sources": [
+    "https://www.wheniwork.com/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/attendance/"
+  ],
+  "excluded": [
+    {"item": "When I Work prices", "why": "Out of scope for this batch."},
+    {"item": "A statement that When I Work cannot do patrols", "why": "Their pages do not describe one; the page says that and no more."},
+    {"item": "Customer quotes from their page", "why": "Not this site's evidence to repeat."}
+  ]
+}

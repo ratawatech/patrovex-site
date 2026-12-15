@@ -1,0 +1,74 @@
+{
+  "path": "/resources/patrovex-vs-novagems/",
+  "group": "comparisons",
+  "title": "Patrovex vs Novagems: what each one covers | Patrovex",
+  "description": "Novagems covers scheduling, live GPS tracking, post orders, client reports and payroll management. Patrovex covers a narrower day with a payrun and an invoice attached.",
+  "h1": "Novagems and Patrovex start from the same week",
+  "lede": "Novagems is the closest like-for-like in this list: a guard company product with scheduling, attendance, patrols, reports and pay in one place. The overlap is real, so the comparison comes down to which parts of the week each one handles and how much of it you have to configure.",
+  "blocks": [
+    {
+      "h2": "What Novagems puts in one product",
+      "p": [
+        "The Novagems home page lists scheduling, task management, GPS tracking and geofencing, clock in and clock out, a digital timesheet, alerts and notifications, task and post orders, client reports, timesheets and payroll management, and customizable dashboards, all managed from a mobile app as well as the office screen.",
+        "It also describes automation around the schedule and a live view of guards by location. The shape is a full operations product for a guard company, with the client-facing report built in and a dashboard the company can arrange for itself."
+      ]
+    },
+    {
+      "h2": "Where Novagems is ahead of Patrovex",
+      "bullets": [
+        "Location: Novagems tracks guards by GPS and uses geofencing around a site. Patrovex checks a clock-in against a site radius and keeps no live location at all.",
+        "Dashboards: Novagems offers customizable dashboards. Patrovex has one today board and no way to arrange it.",
+        "Post orders and tasks: Novagems lists task and post orders. Patrovex has a duty with a due time and no instructions attached.",
+        "Alerts: Novagems lists alerts and notifications. Patrovex has an alerts board that a person opens, with no push notification.",
+        "Payroll management: Novagems lists timesheets and payroll management. Patrovex builds a payrun and an invoice and stops there."
+      ]
+    },
+    {
+      "h2": "Where Patrovex holds its own",
+      "p": [
+        "The two meet on the roster and the money. Patrovex runs a week grid where a shift is dragged into place, a double booking is refused, a shift over sixteen hours is caught, and a guard with a lapsed licence is marked. Attendance is a geofenced clock-in with the difference from the rostered start recorded in minutes, and a seven day timesheet for each guard.",
+        "After approval, the same hours feed a payrun with overtime at your threshold and a client invoice with margin against pay shown, and the invoice prints as a PDF. A login can hold more than one company and switch between them. Those are concrete, and they are the parts a small company uses every week."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind",
+      "p": [
+        "Patrovex cannot show where a guard is now, cannot follow a route between checkpoints, cannot push an alert to a phone, and cannot arrange a dashboard. The patrol record is a QR scan with a time. The incident form is fixed. There is no client login, only a report link for one site and one day, and nothing is emailed or texted from the app.",
+        "The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists each of those limits next to the feature it belongs to, so a demo does not turn into a surprise."
+      ]
+    },
+    {
+      "h2": "The comparison a buyer should actually run",
+      "p": [
+        "Put both products against one week and count the screens a supervisor opens. In Novagems the supervisor can watch location, read a dashboard and send a task. In Patrovex the supervisor sees a board of things that went wrong, a roster and a scan history, and has to pick up the phone for the rest.",
+        "Then count the screens a guard opens. Both use the phone browser or an app, both check the clock-in against a place, and both put a tour on the same device. If the guard's day is the deciding factor, the difference is small. If the supervisor's day is, Novagems has more to look at."
+      ]
+    },
+    {
+      "h2": "How to decide",
+      "p": "Choose Novagems if live location, post orders and a configurable dashboard are on your must-have list, because Patrovex does not have them. Choose Patrovex if the week you need to fix is the roster, the clock-in, the approval, the payrun and the invoice, and you want a short setup with a client link instead of a portal. The <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>evaluation scorecard</a> is the fair way to settle it, and <a href='/resources/guard-software-requirements-brief/' style='color:var(--brand);font-weight:600'>the requirements brief</a> keeps the must-haves separate from the nice-to-haves."
+    },
+    {
+      "kind": "band",
+      "h2": "Look at the same week in both",
+      "p": "The Patrovex demo is open without a password. Build one week, clock a guard in, approve the hours and print the invoice. Then ask Novagems to show the same week on their dashboard.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Novagems lists scheduling, task management, GPS tracking and geofencing, clock in and out, digital timesheet, alerts and notifications, task and post orders, client reports, timesheets and payroll management, and customizable dashboards.", "source": "https://www.novagems.com/"},
+    {"text": "Patrovex checks a clock-in against a site geofence and keeps no live location.", "source": "https://patrovex-site.netlify.app/attendance/"},
+    {"text": "Patrovex has no push notifications and its alerts are a board a person opens.", "source": "https://patrovex-site.netlify.app/alerts/"}
+  ],
+  "sources": [
+    "https://www.novagems.com/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/alerts/",
+    "https://patrovex-site.netlify.app/attendance/"
+  ],
+  "excluded": [
+    {"item": "Novagems prices and savings claims", "why": "Their page carries a savings estimate; this site does not repeat or compute it."},
+    {"item": "Customer counts and uptime", "why": "Vendor marketing numbers."},
+    {"item": "A claim that Novagems has no client portal", "why": "Not settled by the pages read, so it is left out rather than guessed."}
+  ]
+}

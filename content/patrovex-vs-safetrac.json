@@ -1,0 +1,71 @@
+{
+  "path": "/resources/patrovex-vs-safetrac/",
+  "group": "comparisons",
+  "title": "Patrovex vs Safetrac: breadth against a smaller scope | Patrovex",
+  "description": "Safetrac runs payroll exports, compliance rules, e-sign onboarding, training and automated reports. Patrovex keeps one company's week and says plainly what it leaves out.",
+  "h1": "Safetrac is a wider product, and the gap is not a wording problem",
+  "lede": "Safetrac's pages describe a guard company run end to end: GPS patrols, scheduling, payroll exports, compliance rules by location, e-sign onboarding, licence tracking, write-ups, training courses and automated reports. Patrovex covers the roster, the record and the money, and stops. This page marks the line without softening it.",
+  "blocks": [
+    {
+      "h2": "What Safetrac lists",
+      "p": [
+        "Live GPS tracking with a patrol trail per shift, QR checkpoints, photos stamped with time and location, steps counted while on the clock, automated scheduling with a coverage assistant, patrol reminders pushed to the phone, relief confirmation, and a flag when a post is abandoned.",
+        "On the office side: compliance rules set for each location, scheduled against worked totals, payroll export to named payroll providers, e-sign onboarding documents, licence expiry tracking, automatic write-ups for lateness or a missed patrol, daily activity reports sent at each property's hour, incident reports with photo, video and a location fix, analytics, group chats, announcements and training courses."
+      ]
+    },
+    {
+      "h2": "Where Safetrac is ahead of Patrovex",
+      "bullets": [
+        "Payroll export: Safetrac exports to named payroll providers in their own import layout. Patrovex produces a payrun and an invoice and exports nothing.",
+        "Compliance rules: overtime, double time and break rules can be set for each location. Patrovex has one overtime threshold and multiplier for the company.",
+        "Onboarding and documents: Safetrac sends documents for e-sign and tracks licences and permits. Patrovex records a licence number and an expiry date and nothing else.",
+        "Automatic write-ups: a late arrival or a missed patrol files a form in Safetrac. Patrovex shows the exception and leaves the form to you.",
+        "Report delivery: daily activity reports go out at each property's hour. Patrovex builds a link and you send it.",
+        "Training: Safetrac builds and assigns courses. Patrovex has none."
+      ]
+    },
+    {
+      "h2": "What Patrovex covers",
+      "p": [
+        "One company's week: a roster grid with double-booking and long-shift checks, licence expiry on the grid, a geofenced clock-in, a seven day timesheet for each guard, approval, a payrun and a client invoice from the same hours, a QR tour with a scan history, incidents with photos, a client report link and a login that can hold more than one company.",
+        "The scope is small on purpose, and the <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists the gaps beside the features so a buyer sees them before a demo. Nothing here is a claim that Patrovex does more than it does."
+      ]
+    },
+    {
+      "h2": "The gaps that matter most",
+      "p": [
+        "Payroll export and compliance rules are the two that decide real money. A company with staff in more than one jurisdiction, or with a client contract that sets break rules, needs the rules applied where the hours are calculated. Patrovex applies one overtime rule and one currency, and an accountant has to handle the rest.",
+        "The third is documentation. Licences, permits, onboarding and write-ups are the paperwork a labour inspection asks for, and Safetrac keeps it in the same product as the shifts. Patrovex keeps the licence date and leaves the documents to a file share. <a href='/resources/guard-document-register/' style='color:var(--brand);font-weight:600'>The guard document register</a> is how to hold that outside the product without losing it."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is not behind",
+      "p": "The daily record itself is comparable: a clock-in checked against a place, a timesheet a manager approves, a tour proved checkpoint by checkpoint, an incident with photos, and hours that become both a payrun and an invoice. A small company that has been running on spreadsheets will not find the core of Patrovex thin. It will find the edges thin, and the edges are where Safetrac's pages are longest."
+    },
+    {
+      "h2": "How to decide",
+      "p": "Write down the rules that decide pay: overtime, breaks, differentials, deductions. If more than one rule applies to your guards, a product with rules by location is the safer buy, and Patrovex is not that product. If one rule covers everyone, the calculation is simple enough to hold, and the comparison moves to setup, training and how quickly a supervisor sees a gap. The <a href='/resources/payroll-change-log/' style='color:var(--brand);font-weight:600'>payroll change log</a> is how to keep a single rule honest as it changes."
+    },
+    {
+      "kind": "band",
+      "h2": "Test the rule before the feature list",
+      "p": "Take your most complicated pay rule and try to apply it in the demo, which opens without a password. If it does not fit, that is the answer, and no other feature changes it.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Safetrac describes GPS patrol trails, QR checkpoints, stamped photos, automated scheduling, compliance rules by location, payroll export to named providers, e-sign, licence tracking, automatic write-ups, daily activity reports and training.", "source": "https://safetrac.io/"},
+    {"text": "Patrovex applies one overtime threshold and one currency, and exports nothing.", "source": "https://patrovex-site.netlify.app/payroll-and-invoices/"}
+  ],
+  "sources": [
+    "https://safetrac.io/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/payroll-and-invoices/",
+    "https://patrovex-site.netlify.app/faq/"
+  ],
+  "excluded": [
+    {"item": "Safetrac prices", "why": "Out of scope for this batch."},
+    {"item": "Their named payroll providers as an endorsement", "why": "Listed as fact about their product, not as a recommendation."},
+    {"item": "Any claim about compliance accuracy", "why": "Rules depend on jurisdiction and the contract."}
+  ]
+}

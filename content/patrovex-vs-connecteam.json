@@ -1,0 +1,73 @@
+{
+  "path": "/resources/patrovex-vs-connecteam/",
+  "group": "comparisons",
+  "title": "Patrovex vs Connecteam: workforce app or guard software | Patrovex",
+  "description": "Connecteam runs scheduling, time tracking, forms and team chat for hourly staff. Patrovex adds the checkpoint tour, the incident record and the client report link.",
+  "h1": "Connecteam runs a shift team, Patrovex records a guard post",
+  "lede": "Connecteam is a general employee app: scheduling, time clock, tasks, digital forms, chat and HR for teams that do not sit at a desk. Patrovex is narrower and guard-specific. The comparison is less about features than about which jobs a general app leaves to you.",
+  "blocks": [
+    {
+      "h2": "What Connecteam covers",
+      "p": [
+        "The Connecteam pages describe scheduling with a schedule built from a prompt, one-tap clock-ins with location verification and automatic clock-outs, tasks and digital forms completed on a phone with photos and signatures, team chat with read receipts, HR records, and a live view of attendance and labour cost.",
+        "It is built for hourly teams across many industries, and it is priced and shaped to be set up by a manager without help. The breadth is the point: one app for the roster, the hours, the paperwork and the messages."
+      ]
+    },
+    {
+      "h2": "Where Connecteam is ahead of Patrovex",
+      "bullets": [
+        "Messaging: Connecteam has chat with read receipts and announcements. Patrovex has no chat and no push notification.",
+        "Forms: Connecteam builds digital forms with photos and signatures. Patrovex has one fixed incident form.",
+        "HR: Connecteam keeps HR records. Patrovex keeps a guard's phone, role, licence and expiry.",
+        "Labour cost: Connecteam shows attendance and labour cost live. Patrovex shows a payrun and margin after approval.",
+        "Scheduling: Connecteam builds a schedule from a prompt and handles last-minute changes. Patrovex places every shift by hand."
+      ]
+    },
+    {
+      "h2": "What a general app does not know about a guard post",
+      "p": [
+        "A guard's day has three things a general workforce app does not model: a patrol route with checkpoints that must be scanned in order, an incident that has a type, a severity and photos attached to a site, and a client who wants a record of the day without an account.",
+        "Patrovex is built around those. The route is a list of checkpoints with a printed code at each one and a scan history that compares scanned with expected. The incident carries a type, a severity, what was done and photos. The day goes to the client as a link for one site and one day that expires and can be revoked. On Connecteam's own pages, a checkpoint tour and a client incident report are not among the features described."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind",
+      "p": [
+        "Everything a general app does beyond scheduling and clock-in is missing: no chat, no form builder, no HR records, no announcements, no read receipts, no labour cost view. A company that wants one app for messages, forms and hours will find Patrovex too narrow, and rightly so.",
+        "There is also no client login and no email or text from the app. The report link is the only client surface, and the <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>client access guide</a> explains what that can and cannot do."
+      ]
+    },
+    {
+      "h2": "The overlap is real, and it is the cheap part",
+      "p": [
+        "Scheduling and a location-checked clock-in are the parts both products do. If that is all you need, a general app is likely to be cheaper to run and easier to teach, and there is no reason to buy a guard product for it. The reason to buy Patrovex is the patrol record, the incident record and the client report, plus the payrun and the invoice built from the same hours.",
+        "That is a narrower pitch, and it is the honest one. <a href='/resources/geofenced-clock-in/' style='color:var(--brand);font-weight:600'>The geofenced clock-in guide</a> explains why a location check on its own does not settle a pay question."
+      ]
+    },
+    {
+      "h2": "How to choose",
+      "p": "List the jobs a guard does in a shift and mark which ones produce a record a client might ask for. If the answer is the patrol and the incident, a guard product earns its place. If the answer is the hours alone, a workforce app covers it. The <a href='/resources/guard-software-requirements-brief/' style='color:var(--brand);font-weight:600'>requirements brief</a> is a way to write the list down before either demo."
+    },
+    {
+      "kind": "band",
+      "h2": "Compare the record, not the roster",
+      "p": "The Patrovex demo opens without a password. Walk a route and log an incident, then open the client report link and ask whether a general workforce app would have produced either.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Connecteam describes scheduling, one-tap clock-ins with location verification, tasks and digital forms, team chat with read receipts, HR and a live attendance view.", "source": "https://www.connecteam.com/"},
+    {"text": "Patrovex has no chat, no push notifications and one fixed incident form.", "source": "https://patrovex-site.netlify.app/features/"}
+  ],
+  "sources": [
+    "https://www.connecteam.com/",
+    "https://www.connecteam.com/features/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/patrols/"
+  ],
+  "excluded": [
+    {"item": "Connecteam prices", "why": "Out of scope for this batch."},
+    {"item": "A statement that Connecteam cannot do patrols", "why": "Their pages do not describe one; the page says that and no more."},
+    {"item": "Industry comparisons of labour cost", "why": "No evidence this site can stand behind."}
+  ]
+}

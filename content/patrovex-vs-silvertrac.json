@@ -1,0 +1,74 @@
+{
+  "path": "/resources/patrovex-vs-silvertrac/",
+  "group": "comparisons",
+  "title": "Patrovex vs Silvertrac: patrol and reporting compared | Patrovex",
+  "description": "Silvertrac pairs checkpoint tours with a client portal and a message board. Patrovex records the same walk with QR scans and a report link, and skips the portal.",
+  "h1": "Silvertrac is built around the tour and what the client sees",
+  "lede": "Silvertrac, part of the Trackforce group, sells itself on the patrol record and on giving the client something to look at. Patrovex records a patrol with QR scans and sends the client a link. The two agree on the job and differ on the plumbing.",
+  "blocks": [
+    {
+      "h2": "What Silvertrac puts on the page",
+      "p": [
+        "The product page leads with checkpoint scanning, unlimited checkpoints, each carrying its own step-by-step instructions, GPS and geofencing with a notification when a patrol goes off course, and patrol routes arranged to keep an officer moving. Incidents are captured with photos and other media, and daily activity reports roll officer interactions into one document.",
+        "The rest of the page is about the office and the client: task management assigned by location or to a named officer, a two-way message board connecting officers with dispatch, a shift pass-down carrying post orders and emergency contacts at the start of a shift, mobile patrol, parking management, and a client portal."
+      ]
+    },
+    {
+      "h2": "Where Silvertrac is ahead of Patrovex",
+      "bullets": [
+        "Instructions at the checkpoint: each Silvertrac checkpoint can carry its own steps, so the guard reads the procedure where the work happens. Patrovex has a route and a code, with no instructions attached to the scan.",
+        "Location along the route: Silvertrac tracks officer location and flags a patrol that leaves its course. Patrovex knows when a checkpoint was scanned and nothing about the path between checkpoints.",
+        "The client portal: Silvertrac gives the client a login. Patrovex deliberately does not, and sends a report link for one site and one day instead.",
+        "Messaging and pass-down: Silvertrac connects officers and dispatch in the app and hands over post orders at the start of a shift. Patrovex has neither.",
+        "Parking and mobile patrol: both are on the Silvertrac page. Neither is a Patrovex feature."
+      ]
+    },
+    {
+      "h2": "Where Patrovex covers the same ground",
+      "p": [
+        "A Patrovex patrol is a route with an ordered list of checkpoints, a target time for the walk, and a printed code stuck at each checkpoint. The guard starts the tour on the phone and scans as they go. Every scan is stamped with a time, a tour closes as complete or incomplete, and the history shows checkpoints scanned against expected, for each tour and each site. A checkpoint scanned twice in one tour counts once.",
+        "Around the patrol, Patrovex holds the shift and the money in the same place: a week grid with the roster rules, a geofenced clock-in, a timesheet a manager approves, a payrun and a client invoice from the same hours, and a client report link that carries the day's shifts, attendance and incident photos."
+      ]
+    },
+    {
+      "h2": "The client question is the real fork",
+      "p": [
+        "Silvertrac's client portal and Patrovex's report link answer different questions. A portal suits a client who wants to log in and look whenever they choose, and who will accept an account and a password. A link suits a client who wants the day's record sent to them, and who does not want another login.",
+        "Patrovex cannot offer the first. There is no client account, no client role and no portal. The link covers one site and one day, expires after thirty days, and can be revoked. If a client's procurement expects a login, that is a requirement Patrovex fails, and no amount of wording changes it. The <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>guide to client access without a login</a> sets out what to say when the question comes up."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind, and where it is not",
+      "p": "Patrovex is behind on checkpoint instructions, location tracking, messaging, dispatch, parking and the client portal. It is not behind on the basic proof of a walk: a time-stamped scan record per checkpoint is what both products hand a client, and the difference is the path between the scans. <a href='/resources/patrol-route-design/' style='color:var(--brand);font-weight:600'>Designing a patrol route</a> and <a href='/resources/checkpoint-tag-setup/' style='color:var(--brand);font-weight:600'>checkpoint tags that keep working</a> cover the part both systems depend on."
+    },
+    {
+      "h2": "How to choose",
+      "p": [
+        "If a client will only accept a portal, or a guard needs the procedure at the checkpoint, Silvertrac's page describes both and Patrovex does not. If the need is a defensible record of the walk plus one place for the shift, the hours and the client report, compare the two on how quickly a supervisor can see a missed checkpoint and how the day reaches the client.",
+        "Ask each vendor to show the same three things in a demo: a missed checkpoint, a client opening the record, and the hours from that shift arriving in a payrun. The <a href='/resources/guard-software-demo-agenda/' style='color:var(--brand);font-weight:600'>demo agenda</a> keeps the two calls comparable."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "See the scan record for yourself",
+      "p": "The Patrovex demo company opens without a password. Start a tour, scan a checkpoint and look at what the history keeps. The <a href='/patrols/' style='color:var(--brand);font-weight:600'>patrols page</a> states the limits in the same words the app uses.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Silvertrac offers checkpoint scanning with per-checkpoint instructions, GPS and geofencing patrol alerts, incident reporting, daily activity reports, task management, a message board, shift pass-down, mobile patrol, parking management and a client portal.", "source": "https://www.trackforce.com/products/silvertrac/"},
+    {"text": "Silvertrac is part of the Trackforce group.", "source": "https://www.trackforce.com/products/silvertrac/"},
+    {"text": "Patrovex has no client portal or login, and the report link covers one site and one day.", "source": "https://patrovex-site.netlify.app/clients/"}
+  ],
+  "sources": [
+    "https://www.trackforce.com/products/silvertrac/",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/clients/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Silvertrac pricing", "why": "Not on the pages read, and a comparison should not guess."},
+    {"item": "Claims about ease of use ratings", "why": "Vendor marketing numbers, not evidence this site can stand behind."},
+    {"item": "A statement that Silvertrac has no scheduling", "why": "Scheduling may sit elsewhere in the Trackforce platform, so the page does not claim its absence."}
+  ]
+}

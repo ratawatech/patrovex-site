@@ -1,0 +1,70 @@
+{
+  "path": "/resources/patrovex-vs-patrol-points/",
+  "group": "comparisons",
+  "title": "Patrovex vs Patrol Points: patrol records compared | Patrovex",
+  "description": "Patrol Points runs checkpoint patrols offline, with optional location capture and flexible sequencing. Patrovex scans QR codes online and adds the shift, pay and invoice.",
+  "h1": "Patrol Points works without a signal, and Patrovex does not",
+  "lede": "Patrol Points is a checkpoint system for patrol teams, built around the walk: scanning, sequencing, offline execution and a record the client can see. Patrovex scans a walk too, but it stops when the phone loses signal, and it carries the shift and the hours alongside.",
+  "blocks": [
+    {
+      "h2": "What Patrol Points covers",
+      "p": [
+        "The Patrol Points pages describe smartphone checkpoint scanning, scheduled and unscheduled patrols, optional location capture, online and offline execution with a resume when the connection returns, flexible checkpoint sequencing, faster incident reporting, a patrol overview, schedule and activity visibility, and user management.",
+        "It is aimed at security companies and property teams that need proof of a patrol without buying dedicated hardware. The emphasis is on the patrol itself: placing checkpoints, building routes, dispatching on demand, then reviewing and syncing the record."
+      ]
+    },
+    {
+      "h2": "Where Patrol Points is ahead of Patrovex",
+      "bullets": [
+        "Offline patrols: Patrol Points records a patrol without a connection and syncs later. Patrovex needs a signal for every scan, and a phone with no bars cannot start or continue a tour.",
+        "Location capture: Patrol Points can attach a location to a scan. Patrovex records the time and the checkpoint, and no position.",
+        "Sequencing: Patrol Points allows flexible checkpoint sequencing. Patrovex uses an ordered list, so a guard who needs to change the order is stuck with the route as built.",
+        "Unscheduled patrols: Patrol Points supports a patrol dispatched on demand. In Patrovex a tour belongs to the route and the site, and the office does not dispatch one from a board."
+      ]
+    },
+    {
+      "h2": "Where Patrovex covers more of the day",
+      "p": [
+        "The patrol in Patrovex sits inside a shift. A guard sees today's shift, clocks in against the geofence, sees the next seven days and the duties due, then walks the route and scans each checkpoint. Every scan is stamped with a time, a tour closes complete or incomplete, and the history compares scanned with expected. A checkpoint scanned twice in one tour counts once.",
+        "The same shift produces the hours: a timesheet for each guard, approval by a manager, then a payrun with overtime and a client invoice from the same rows. The client's view of the day is a report link that carries the shifts, the attendance and the incident photos."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind, in the field",
+      "p": [
+        "No offline capture is the sharpest limit. Sites with poor coverage, basements, remote yards and long perimeters are exactly where a patrol record is most valuable, and Patrovex cannot record there. The <a href='/resources/offline-clock-in-records/' style='color:var(--brand);font-weight:600'>guide to clocking in with no signal</a> describes the paper fallback and what has to be entered afterwards, and it is honest about the cost of doing it that way.",
+        "There is also no location on a scan, no flexible order and no dispatch of a one-off patrol. Those are product gaps, not wording problems."
+      ]
+    },
+    {
+      "h2": "The question that decides it",
+      "p": "Ask where the guards actually walk. If any regular route runs through a place with no signal, a patrol product that queues the scan is the safer choice, and Patrol Points describes one. If coverage is reliable, the patrol record is comparable and the decision moves to what surrounds it: the roster, the clock-in, the approval, the payrun and the invoice.",
+      "note": "A patrol record that cannot be captured is worse than no feature at all. Coverage should be tested at the site, not assumed from a map."
+    },
+    {
+      "h2": "How to compare the two",
+      "p": "Walk the same route on both products at one site, with the phone in the same pocket. Then compare what the office has to do afterwards. <a href='/resources/patrol-route-design/' style='color:var(--brand);font-weight:600'>Designing a patrol route</a> and <a href='/resources/checkpoint-tag-setup/' style='color:var(--brand);font-weight:600'>checkpoint tags that keep working</a> cover the setup both systems share, and the <a href='/resources/guard-software-demo-agenda/' style='color:var(--brand);font-weight:600'>demo agenda</a> keeps the two calls on the same script."
+    },
+    {
+      "kind": "band",
+      "h2": "Test the signal before the software",
+      "p": "Take a phone to the worst corner of your site and try to load a page. That single test settles more than a feature comparison. The Patrovex <a href='/patrols/' style='color:var(--brand);font-weight:600'>patrols page</a> says what the product needs.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Patrol Points offers smartphone checkpoint scanning, scheduled and unscheduled patrols, optional location capture, online and offline execution, resume, flexible sequencing and incident reporting.", "source": "https://www.patrolpoints.com/"},
+    {"text": "Patrovex needs a signal to clock in or scan, and has no offline queue.", "source": "https://patrovex-site.netlify.app/faq/"}
+  ],
+  "sources": [
+    "https://www.patrolpoints.com/",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/faq/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Patrol Points prices", "why": "Out of scope for this batch."},
+    {"item": "A claim that Patrovex will add offline capture", "why": "No date is promised, so nothing is announced here."},
+    {"item": "Comparisons of scan accuracy", "why": "Nothing public to check it against."}
+  ]
+}

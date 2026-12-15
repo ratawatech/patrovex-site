@@ -1,0 +1,79 @@
+{
+  "path": "/resources/patrovex-vs-trackforce/",
+  "group": "comparisons",
+  "title": "Patrovex vs Trackforce: platform or one product | Patrovex",
+  "description": "Trackforce sells TrackTik, Silvertrac and GuardTek on one operations platform. Patrovex is a single product, so the honest comparison starts with which one you are quoted.",
+  "h1": "Trackforce is a family of products, and that changes the comparison",
+  "lede": "A shortlist that says Trackforce is not comparing one product with another. The company sells several security products on a shared platform, and the quote you receive will name one of them. Patrovex is a single product with a fixed scope. That difference decides how to read the rest of the comparison.",
+  "blocks": [
+    {
+      "h2": "One company, several products",
+      "p": [
+        "Trackforce describes itself as a physical security operations platform and sells TrackTik, Silvertrac and GuardTek under it. The shared platform pages list schedules and attendance, reporting and analytics, HR and payroll, billing, and lone worker protection as parts of the system, with a margin view that projects pay, billing and margin while a period is still open.",
+        "So the first question on a call is not what Trackforce does. It is which product is being quoted, what it includes, and which of the platform modules cost extra. A buyer who skips that question ends up comparing a brochure for the whole platform with one product's screens."
+      ]
+    },
+    {
+      "h2": "What the platform carries that Patrovex does not",
+      "bullets": [
+        "A payroll and HR module: Trackforce lists HR and payroll on the platform. Patrovex builds a payrun from approved attendance and stops at the arithmetic, with no payslip and no payment.",
+        "Billing with margin: the platform projects pay, billing and margin before the period closes. Patrovex shows margin against pay on the invoice screen for hours already approved.",
+        "Lone worker protection: on the platform list. Patrovex has no lone worker check-in and no alarm response.",
+        "Analytics and a data view: the platform advertises reporting and analytics as a module. Patrovex has a today board, a payrun detail and a scan history, and no warehouse of its own.",
+        "Several products to choose from: a company with an unusual post can be moved between Trackforce products. With Patrovex the answer is yes or no."
+      ]
+    },
+    {
+      "h2": "What Patrovex does, stated the same way",
+      "p": [
+        "Patrovex is one company's record: a week grid with the roster rules built in, a geofenced clock-in, a seven day timesheet for each guard, timesheet approval, QR checkpoint tours with a scan history, incidents with photos, a payrun and a client invoice from the same approved hours, a client report link for one site and one day, and a login that can belong to more than one company.",
+        "The scope is deliberately flat. There is no module to license, no report builder and no integration to configure, which is why a small company can be running it on the day it signs up. The same flatness is the limit: a client with a contract-specific report format will not get it from Patrovex."
+      ]
+    },
+    {
+      "h2": "Where the comparison is uncomfortable for Patrovex",
+      "p": [
+        "On breadth, Patrovex loses. Payroll processing, billing with payment, lone worker, visitor management, dispatch and a configurable report builder are all on the Trackforce platform and none of them is in Patrovex. A company that needs two of those has no reason to keep reading this page.",
+        "The fair ground is narrower: a guard company that wants one schedule, one attendance record, one patrol record and one set of hours that turns into both a payrun and an invoice, without buying and configuring a platform. That is a real need, and it is also a smaller one than the Trackforce pages are written for."
+      ]
+    },
+    {
+      "h2": "Questions that separate a platform from a product",
+      "bullets": [
+        "Which named product is in the quote, and what is left out of it?",
+        "Which modules are included at signature and which are added later?",
+        "Who configures report templates and post orders, and how long does that take?",
+        "What does the guard see on the phone on the first shift, before any configuration?",
+        "If the contract ends, what comes out, in what format, and who does the extraction?",
+        "Can one login see two operating companies, or is that two accounts?"
+      ]
+    },
+    {
+      "h2": "How to run the comparison honestly",
+      "p": "Put the same six questions to both and write the answers in one place, because a platform quote and a product quote rarely line up on paper. The <a href='/resources/guard-software-requirements-brief/' style='color:var(--brand);font-weight:600'>requirements brief</a> turns your own week into rows, <a href='/resources/guard-software-integration-checklist/' style='color:var(--brand);font-weight:600'>the integration checklist</a> covers what has to talk to what, and <a href='/resources/switching-guard-software/' style='color:var(--brand);font-weight:600'>switching guard software</a> covers the records you must be able to take with you."
+    },
+    {
+      "kind": "band",
+      "h2": "Compare one product with one product",
+      "p": "If the quote names TrackTik or Silvertrac, read the page for that product rather than the platform page. The Patrovex <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> is written the same way: what is built, what is not, and what the demo will show you.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Trackforce sells TrackTik, Silvertrac and GuardTek, and lists schedules and attendance, reporting and analytics, HR and payroll, billing and lone worker as platform parts.", "source": "https://www.trackforce.com/"},
+    {"text": "The platform describes margin projection while a period is open.", "source": "https://www.trackforce.com/"},
+    {"text": "Patrovex has no payroll processing, lone worker, visitor management or configurable reports.", "source": "https://patrovex-site.netlify.app/features/"}
+  ],
+  "sources": [
+    "https://www.trackforce.com/",
+    "https://www.trackforce.com/products/",
+    "https://www.trackforce.com/products/tracktik/",
+    "https://www.trackforce.com/products/silvertrac/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Which Trackforce product is best", "why": "That depends on the contract and the post, and no public page settles it."},
+    {"item": "Prices and module fees", "why": "Not published on the pages read, and a guess would mislead."},
+    {"item": "Customer names and case study figures", "why": "Vendor marketing material that this site does not repeat."}
+  ]
+}

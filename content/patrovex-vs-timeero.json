@@ -1,0 +1,88 @@
+{
+  "path": "/resources/patrovex-vs-timeero/",
+  "group": "comparisons",
+  "title": "Patrovex vs Timeero: a time clock against attendance | Patrovex",
+  "description": "Timeero tracks GPS time and mileage offline and exports to payroll software. Patrovex checks a clock-in against a site fence and carries the tour, the incident and the invoice.",
+  "h1": "Timeero measures the hours, Patrovex records the shift",
+  "lede": "Timeero is a GPS time clock for field staff: clock-in, mileage, location history and an export to payroll software, and it works without a connection. Patrovex checks a clock-in against a site and then keeps what happened during the shift. The overlap is the clock and very little after it.",
+  "blocks": [
+    {
+      "h2": "What Timeero does",
+      "p": [
+        "Timeero describes a GPS time clock app with geofencing that can restrict clocking in, reminders to clock in and out, alerts when someone clocks in out of bounds, mileage tracking, location history, custom fields, time cards and reports, and export to payroll software including QuickBooks.",
+        "It works online and offline, and it is built for field employees in general: sales visits, home care, service calls and driving jobs as much as guard work. A guard can log an incident or a delay on the shift in Timeero, and log materials used."
+      ]
+    },
+    {
+      "h2": "Where Timeero is ahead of Patrovex",
+      "bullets": [
+        "Offline: Timeero records time without a connection. Patrovex needs a signal to clock in and cannot queue the record.",
+        "Mileage: Timeero tracks distance for reimbursement. Patrovex has no mileage at all, which matters for a mobile patrol that drives between sites.",
+        "Exports: Timeero exports to payroll software. Patrovex produces a payrun and an invoice and exports nothing.",
+        "Location history: Timeero keeps where an employee was during a shift. Patrovex checks the clock-in point and keeps nothing afterwards.",
+        "Custom fields: Timeero lets a company add fields to a shift. Patrovex has fixed fields."
+      ]
+    },
+    {
+      "h2": "What Patrovex keeps after the clock",
+      "p": [
+        "A shift in Patrovex has a roster behind it and a record in front of it. The week grid refuses a double booking, catches a shift over sixteen hours and marks a lapsed licence. The clock-in is refused outside the site geofence with the distance shown, and a late arrival is recorded in minutes against the rostered start.",
+        "Then the shift produces things a time clock does not: a QR tour with a scan history, an incident with a type, a severity and photos, a timesheet a manager approves, and hours that become a payrun and a client invoice. The client's view is a report link for one site and one day."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind",
+      "p": [
+        "Offline capture, mileage, payroll export, location history and custom fields are all missing. On a site with poor coverage, or a patrol that drives, Timeero's record is the more complete one.",
+        "Patrovex also has no client-facing document beyond the report link, and nothing is emailed. The <a href='/resources/offline-clock-in-records/' style='color:var(--brand);font-weight:600'>guide to recording a clock-in with no signal</a> is the manual workaround, and it is slower than a queue on the phone."
+      ]
+    },
+    {
+      "h2": "Two different records of the same hour",
+      "p": [
+        "A time clock answers where a person was and for how long. A guard record answers what the person did at that place: which checkpoints were scanned, what was found, what the client is told and what the client is billed. Both are useful, and neither replaces the other.",
+        "If your pay disputes are about hours, a time clock is the direct fix. If your client disputes are about whether the walk happened, the time clock has nothing to show, and the patrol record is the answer."
+      ]
+    },
+    {
+      "h2": "How to choose",
+      "p": "Start with the disputes you had last quarter. If they were about minutes and mileage, Timeero addresses them and Patrovex only partly does. If they were about a missed checkpoint or a client asking what happened on a shift, the patrol and incident record is the deciding feature. <a href='/resources/timesheet-approval-and-signoff/' style='color:var(--brand);font-weight:600'>Timesheet approval and signoff</a> covers the step that turns either record into pay, and <a href='/resources/attendance-exception-queue/' style='color:var(--brand);font-weight:600'>sorting attendance exceptions</a> is the screen that catches a clock-in the roster did not expect."
+    },
+    {
+      "kind": "band",
+      "h2": "Follow one hour through both records",
+      "p": "In the Patrovex demo, open without a password, clock a guard in, walk a checkpoint and approve the hours. Then ask what a time clock alone would have kept of that hour.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {
+      "text": "Timeero describes a GPS time clock with geofencing, clock-in reminders and out-of-bounds alerts, mileage tracking, location history, custom fields, reports and payroll export, working online and offline.",
+      "source": "https://timeero.com/time-tracking"
+    },
+    {
+      "text": "Patrovex needs a signal to clock in, has no mileage and exports nothing.",
+      "source": "https://patrovex-site.netlify.app/faq/"
+    }
+  ],
+  "sources": [
+    "https://timeero.com/",
+    "https://timeero.com/time-tracking",
+    "https://patrovex-site.netlify.app/attendance/",
+    "https://patrovex-site.netlify.app/faq/"
+  ],
+  "excluded": [
+    {
+      "item": "Timeero prices",
+      "why": "Out of scope for this batch."
+    },
+    {
+      "item": "A claim that Timeero has no patrol feature",
+      "why": "Their pages describe incident and delay logging; the page does not claim more than that."
+    },
+    {
+      "item": "Mileage rates or tax treatment",
+      "why": "That is advice, not a software comparison."
+    }
+  ]
+}

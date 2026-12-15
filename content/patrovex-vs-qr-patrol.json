@@ -1,0 +1,73 @@
+{
+  "path": "/resources/patrovex-vs-qr-patrol/",
+  "group": "comparisons",
+  "title": "Patrovex vs QR-Patrol: checkpoint tours compared | Patrovex",
+  "description": "QR-Patrol monitors checkpoint tours live from a control centre, with NFC, beacon and QR tags. Patrovex records QR scans and keeps the shift, the hours and the invoice.",
+  "h1": "QR-Patrol watches the tour, Patrovex keeps the shift",
+  "lede": "QR-Patrol is a guard tour and monitoring system: checkpoints on several technologies, tours that follow a strict or a loose schedule, and a centre that watches guards as they work. Patrovex records the same walk as QR scans and puts the shift, the hours and the money around it.",
+  "blocks": [
+    {
+      "h2": "What QR-Patrol is built for",
+      "p": [
+        "QR-Patrol describes itself as a real time, online guard tour system with a monitoring centre. The pages set out the questions the system answers: which tours a guard has to complete, where the checkpoints are, whether a guard scans at will or follows a strict or loose schedule, how often inspections happen, and how incidents reach the centre.",
+        "Checkpoints can be NFC tags, beacons or QR codes, and the guard's location is tracked. The centre sees the tour as it happens rather than reading a log the next morning. That is a monitoring product first, and the office screens exist to serve the centre."
+      ]
+    },
+    {
+      "h2": "Where QR-Patrol is ahead of Patrovex",
+      "bullets": [
+        "Checkpoint technology: QR-Patrol reads NFC tags, beacons and QR codes. Patrovex reads a printed QR code and nothing else.",
+        "Live monitoring: a control centre watches tours in progress. In Patrovex the office sees a scan history after the scans arrive.",
+        "Tour schedules: QR-Patrol offers strict or loose schedules for when a tour should be walked. Patrovex gives a route a target time for the walk, and no schedule of its own.",
+        "Incident routing: QR-Patrol sends incidents to the centre. Patrovex logs an incident and notifies nobody; nothing is pushed or emailed.",
+        "Location: the guard's position is tracked. Patrovex checks a clock-in against a radius and keeps nothing after it."
+      ]
+    },
+    {
+      "h2": "Where Patrovex does more around the tour",
+      "p": [
+        "Patrovex treats the tour as one part of a shift. The same screen holds today's shift, the clock-in inside the geofence, the next seven days of the roster, duties with a due time, the tour for that site and an incident form. After the shift, the hours go through approval into a payrun and a client invoice, and the day's scans and incidents can be sent to the client as a report link.",
+        "QR-Patrol's pages are about the tour and the centre. If the tour is the whole product you need, that focus is a strength. If the tour is one line in a longer day, the difference is how much of the rest you have to keep somewhere else."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind",
+      "p": [
+        "No NFC, no beacons, no live map, no control centre and no tour scheduling beyond a target time. There is no photo on a scan, no automatic escalation and no push notification. A site that needs a monitoring desk watching tours as they happen is not a site Patrovex can serve on its own.",
+        "The <a href='/resources/patrol-scan-not-on-server/' style='color:var(--brand);font-weight:600'>guide to a scan that does not reach the server</a> is worth reading before either product is chosen, because a scan record is only as good as the moment it syncs."
+      ]
+    },
+    {
+      "h2": "Two different buyers",
+      "p": [
+        "QR-Patrol fits a company that runs a monitoring centre or sells patrol assurance to clients who want to watch. Patrovex fits a company where a supervisor builds the roster, a guard scans a route, and the office needs the hours to become pay and an invoice without a second system.",
+        "If both needs exist, the question is which one hurts more today. A tour that cannot be watched is a client problem. Hours that have to be re-entered by hand are a payroll problem. Neither product solves the other's half."
+      ]
+    },
+    {
+      "h2": "How to compare them",
+      "p": "Ask each vendor to show one tour from start to finish, then ask what happens to the hours after it. The <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>patrol proof guide</a> explains what a client can check, and <a href='/resources/guard-software-integration-checklist/' style='color:var(--brand);font-weight:600'>the integration checklist</a> covers the hand-off to payroll and invoicing if you plan to keep two systems."
+    },
+    {
+      "kind": "band",
+      "h2": "Scan a tour in the demo",
+      "p": "The Patrovex demo company opens without a password. Walk a route, close a tour and see the record, then decide whether a live centre is a requirement or a nice extra.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "QR-Patrol offers guard tour monitoring with NFC, beacon and QR checkpoints, guard location tracking, strict or loose tour schedules and incidents sent to a centre.", "source": "https://www.qrpatrol.com/"},
+    {"text": "Patrovex records QR scans only, with no NFC, no live location and no escalation.", "source": "https://patrovex-site.netlify.app/patrols/"}
+  ],
+  "sources": [
+    "https://www.qrpatrol.com/",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/incident-reports/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "QR-Patrol prices and hardware costs", "why": "Out of scope for this batch."},
+    {"item": "Their customer references", "why": "Not this site's evidence to repeat."},
+    {"item": "A claim about which checkpoint technology is better", "why": "That depends on the site and the tags already installed."}
+  ]
+}

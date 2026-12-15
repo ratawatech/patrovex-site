@@ -1,0 +1,74 @@
+{
+  "path": "/resources/patrovex-vs-officerreports/",
+  "group": "comparisons",
+  "title": "Patrovex vs OfficerReports: tour proof compared | Patrovex",
+  "description": "OfficerReports tracks patrols by QR and by GPS pings, and delivers reports to clients. Patrovex records QR scans with a time and hands the client a link for one day.",
+  "h1": "Two ways to prove a patrol, and two ways to send it",
+  "lede": "OfficerReports started with guard tour tracking and reporting, and its pages describe both: QR checkpoints, GPS tracking of the officer, and reports delivered to the client. Patrovex proves a walk with time-stamped QR scans and gives the client a link. The difference is how much of the path each one keeps.",
+  "blocks": [
+    {
+      "h2": "What OfficerReports describes",
+      "p": [
+        "The guard tour page describes patrols tracked with GPS and QR codes, a live view of guards on patrol, and reports that show when, where and what a guard inspected. A separate feature called Active Security Officer Tracking pings an officer's position at a set interval and draws the movement as a trail, offered as an alternative to scanning codes at all.",
+        "The home page puts reporting, tour tracking and guard scheduling in one product, and says reports are delivered to clients on time. The reporting side is the older part of the product, and the tour tracking is sold alongside it."
+      ]
+    },
+    {
+      "h2": "Where OfficerReports is ahead",
+      "bullets": [
+        "Location during a patrol: OfficerReports tracks where the officer is between checkpoints. Patrovex records the scan and nothing about the walk between scans.",
+        "A patrol without tags: their tracking feature can follow a phone without a code to scan. Patrovex needs a printed code at each checkpoint.",
+        "Client delivery: OfficerReports describes delivering reports to clients. In Patrovex you build the report and send the link yourself, because nothing is emailed from the app.",
+        "A live view: their pages show patrols in real time. Patrovex shows a scan history after the fact."
+      ]
+    },
+    {
+      "h2": "Where Patrovex does the same job differently",
+      "p": [
+        "A Patrovex tour is a route with an ordered list of checkpoints and a target time. Each checkpoint carries a short code printed on a tag. The guard starts the tour on the phone and scans as they reach each point, and every scan is stamped with a time. A tour closes as complete or incomplete, the history shows scanned against expected for each tour and each site, and a checkpoint scanned twice in one tour counts once.",
+        "The same shift record carries the clock-in and the hours: geofenced clock-in, a seven day timesheet, approval, then a payrun and a client invoice from the same approved rows. That is more of the day in one place than a tour product usually holds, and less of the path than a GPS product keeps."
+      ]
+    },
+    {
+      "h2": "The honest gap",
+      "p": [
+        "Patrovex cannot show where a guard walked, cannot follow a phone without a scan, and cannot send a report on a schedule. Those are real differences and they matter at sites where the risk is the route rather than the checkpoint: a large yard, a perimeter road, a mobile patrol that drives between buildings.",
+        "At a site where the risk is a door, a gate or a plant room, the checkpoint scan is the evidence that counts, and both products produce it. The <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>guide to showing a patrol happened</a> is blunt about what a scan record can and cannot settle."
+      ]
+    },
+    {
+      "h2": "What a client actually receives",
+      "p": [
+        "OfficerReports' answer is a report delivered to the client. Patrovex's answer is a link for one site and one day: the shifts booked, the guards, clock-in and clock-out, attendance, and the day's incidents with photos. The link opens in a browser, prints to PDF, expires after thirty days and can be revoked.",
+        "If the client wants a standing document on a schedule, that has to be built and sent by hand in Patrovex. If the client wants to look at one day after a question, the link is the shorter path. <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>What belongs in a client daily report</a> sets out the contents both products are trying to fill."
+      ]
+    },
+    {
+      "h2": "How to choose",
+      "p": "Decide what the proof has to answer. If the question is whether the guard walked the route, and the route is long or outdoor, a location trail is the stronger record and OfficerReports describes one. If the question is whether each checkpoint was visited and when, a scan record answers it, and the choice moves to the rest of the day: scheduling, timesheet approval, pay and invoice. Score the two on the same three jobs with the <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>evaluation scorecard</a>."
+    },
+    {
+      "kind": "band",
+      "h2": "Walk a tour in the demo",
+      "p": "The Patrovex demo opens without a password. Start a tour, scan two checkpoints, then look at what the history keeps and what it does not. The <a href='/patrols/' style='color:var(--brand);font-weight:600'>patrols page</a> states the limits plainly.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "OfficerReports offers GPS and QR guard tour tracking, a live patrol view, reports that show when, where and what was inspected, and guard scheduling.", "source": "https://officerreports.com/guard-tour-tracking-software.html"},
+    {"text": "OfficerReports describes a tracking feature that pings an officer's position at an interval as an alternative to scanning codes.", "source": "https://officerreports.com/guard-tour-tracking-software.html"},
+    {"text": "Patrovex does not email a report and does not track location between checkpoints.", "source": "https://patrovex-site.netlify.app/patrols/"}
+  ],
+  "sources": [
+    "https://officerreports.com/",
+    "https://officerreports.com/guard-tour-tracking-software.html",
+    "https://officerreports.com/solutions.html",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/client-reports/"
+  ],
+  "excluded": [
+    {"item": "OfficerReports pricing and the tour add-on terms", "why": "A price comparison is out of scope for this batch."},
+    {"item": "Customer names and counts from their page", "why": "Vendor marketing numbers that this site does not repeat."},
+    {"item": "A statement that OfficerReports has no scheduling", "why": "Scheduling is on their home page, so the page does not claim its absence."}
+  ]
+}

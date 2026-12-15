@@ -1,0 +1,75 @@
+{
+  "path": "/resources/patrovex-vs-guardtrac/",
+  "group": "comparisons",
+  "title": "Patrovex vs GuardTrac: patrol, pay and client access | Patrovex",
+  "description": "GuardTrac adds an AI calling assistant for missed clock-ins, emailed client reports and a client portal. Patrovex keeps the record and leaves the calls and emails to you.",
+  "h1": "GuardTrac automates the chasing, and Patrovex leaves it to the office",
+  "lede": "GuardTrac sells itself as an all-in-one operation, with a client portal, emailed reports, payroll and billing, and an assistant that calls a guard who has not clocked in. Patrovex keeps the same records but does none of that chasing. Where the chasing is the problem, the difference is the whole decision.",
+  "blocks": [
+    {
+      "h2": "What GuardTrac covers",
+      "p": [
+        "The GuardTrac pages list guard tracking and patrols, scheduling and shift coverage, custom reports and analytics, a client portal and reporting, post orders and site logs, time, payroll and billing, asset tracking, parking enforcement, and an assistant that calls a guard when a clock-in is missed.",
+        "The guard app carries one-tap clock in and out, tours with QR and NFC checkpoints, incident reports, live dispatch chat and in-app messaging. The office side sends clients automatic reports and shows who is on post now."
+      ]
+    },
+    {
+      "h2": "Where GuardTrac is ahead of Patrovex",
+      "bullets": [
+        "Missed clock-in: GuardTrac calls the guard and covers the post by a rule you set. Patrovex puts the missed clock-in on a board and stops there. Nobody is called and nothing is pushed.",
+        "Client reports: GuardTrac emails clients automatic reports. Patrovex builds a link that you send yourself, because nothing leaves the app.",
+        "Client access: GuardTrac has a client portal. Patrovex has a report link for one site and one day and no login.",
+        "Money: GuardTrac lists payroll and billing. Patrovex builds a payrun and an invoice PDF and takes no payment.",
+        "Field tools: GuardTrac lists NFC checkpoints, geofencing, asset tracking and parking enforcement. Patrovex has QR scans and none of the rest.",
+        "Messaging: GuardTrac has dispatch chat and in-app messages. Patrovex has no chat."
+      ]
+    },
+    {
+      "h2": "What Patrovex does instead",
+      "p": [
+        "The record is complete on the Patrovex side, even where the chasing is manual. A week grid with double-booking and long-shift checks and licence flags, a geofenced clock-in with the distance shown when it is refused, a seven day timesheet for each guard, approval before hours become pay, a QR tour with a scan history, incidents with photos, and a payrun and invoice from the same approved hours.",
+        "The board that lists a missed clock-in is refreshed while it is open, so a supervisor who is watching sees the problem within the minute. What Patrovex does not do is act on it. The phone call, the WhatsApp message and the client email are yours."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind",
+      "p": [
+        "No automation of any kind: no call, no email, no text, no push. No client portal, no NFC, no live location, no asset register, no parking enforcement and no dispatch. A company that has built its margin on covering missed shifts quickly will find GuardTrac's assistant more valuable than anything on this page.",
+        "The <a href='/resources/reducing-no-shows/' style='color:var(--brand);font-weight:600'>guide to catching a no-show</a> describes the manual process that has to replace it, and it is more work than a rule in a product."
+      ]
+    },
+    {
+      "h2": "The real question: who makes the call",
+      "p": [
+        "A missed clock-in is a five minute problem or a lost client, depending on who notices. GuardTrac has decided that software should make the first call. Patrovex has decided that a person should see it on a board and decide. Both are defensible, and they cost different things: one costs a subscription feature, the other costs a supervisor's attention every morning.",
+        "For a company with one supervisor and a handful of sites, the board is often enough. For a company covering many sites across a night, an automatic call is worth more than a cleaner screen."
+      ]
+    },
+    {
+      "h2": "How to compare them",
+      "p": "Count the missed clock-ins in your last month and write down what happened after each one. If the answer is a phone call that a person made, price the time. Then compare that with what each product does when the clock-in does not arrive. <a href='/resources/guard-software-roi/' style='color:var(--brand);font-weight:600'>The ROI guide</a> is the framework, and the <a href='/resources/guard-software-demo-agenda/' style='color:var(--brand);font-weight:600'>demo agenda</a> keeps the two calls comparable."
+    },
+    {
+      "kind": "band",
+      "h2": "See what the board shows",
+      "p": "The Patrovex demo opens without a password. Leave a shift unclocked and watch the alerts board, then decide whether a person or a product should make the call.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "GuardTrac lists patrols with QR and NFC checkpoints, scheduling, a client portal, post orders, time, payroll and billing, asset tracking, parking enforcement and an assistant that calls a guard when a clock-in is missed.", "source": "https://www.guardtrac.com/"},
+    {"text": "GuardTrac emails clients automatic reports and offers in-app messaging and dispatch chat.", "source": "https://www.guardtrac.com/"},
+    {"text": "Patrovex sends nothing from the app and has no client portal.", "source": "https://patrovex-site.netlify.app/features/"}
+  ],
+  "sources": [
+    "https://www.guardtrac.com/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/alerts/",
+    "https://patrovex-site.netlify.app/client-reports/"
+  ],
+  "excluded": [
+    {"item": "GuardTrac prices", "why": "Out of scope for this batch."},
+    {"item": "Claims about their AI assistant's accuracy", "why": "Nothing public to check it against."},
+    {"item": "Customer names from their page", "why": "Not this site's evidence to repeat."}
+  ]
+}

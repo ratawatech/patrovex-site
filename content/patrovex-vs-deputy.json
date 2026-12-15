@@ -1,0 +1,73 @@
+{
+  "path": "/resources/patrovex-vs-deputy/",
+  "group": "comparisons",
+  "title": "Patrovex vs Deputy: shift work scheduling compared | Patrovex",
+  "description": "Deputy schedules hourly teams with HR, payroll and compliance built in. Patrovex schedules guards, checks a clock-in against a site and records the patrol and the client report.",
+  "h1": "Deputy schedules a workforce, Patrovex records a post",
+  "lede": "Deputy is a scheduling and payroll product for shift-based businesses of every kind, from restaurants to clinics. Patrovex is smaller and specific to contract security. They overlap on the roster and the clock, and diverge on what a shift has to produce.",
+  "blocks": [
+    {
+      "h2": "What Deputy does",
+      "p": [
+        "Deputy describes scheduling across locations, live wage cost as the schedule is built, shift swaps and clock-ins managed by the team, timesheets, HR records, payroll and compliance, and schedule optimisation that it labels as AI.",
+        "It is built for hourly work in general, and the pages speak to restaurants, retail, healthcare and franchises as readily as to a guard company. Multi-location roll-up and standard processes across sites are part of the pitch."
+      ]
+    },
+    {
+      "h2": "Where Deputy is ahead of Patrovex",
+      "bullets": [
+        "Payroll: Deputy brings payroll and compliance into the product. Patrovex builds a payrun and an invoice and stops at the arithmetic.",
+        "Shift swaps: Deputy lets the team manage swaps and clock-ins. In Patrovex every shift is placed by hand and a guard cannot pick up or exchange one.",
+        "Wage cost: Deputy shows wage cost as the schedule is built. Patrovex shows margin against pay on the invoice, after the hours are approved.",
+        "HR and compliance: Deputy keeps HR records and compliance. Patrovex keeps a phone number, a role and a licence expiry.",
+        "Multiple locations: Deputy rolls up several locations. Patrovex has a per-site view and a today board, and no estate view."
+      ]
+    },
+    {
+      "h2": "What a guard post needs that a general scheduler does not model",
+      "p": [
+        "A shift in a general scheduler is a person, a place and a time. A guard shift also has a patrol route with checkpoints, an incident that may be logged during it, a licence that has to be valid for the post, and a client who expects a record of the day.",
+        "Patrovex puts those on the same shift. The roster marks a guard whose licence has expired or is missing. The guard clocks in against the site geofence, walks the route and scans each checkpoint, and can log an incident with photos. The day goes to the client as a link for one site and one day. Deputy's own pages describe scheduling, time, HR and payroll; a checkpoint tour and a client incident report are not among them."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind",
+      "p": [
+        "No payroll processing, no compliance rules, no HR records, no shift swaps, no open shift claiming, no AI scheduling and no wage cost during the build. Patrovex also cannot send anything: no email, no text, no push. A company that runs several kinds of hourly staff and wants one product for all of them should not buy a guard product for the guard team alone.",
+        "The <a href='/resources/shift-swap-approval/' style='color:var(--brand);font-weight:600'>shift swap guide</a> describes the approval process that has to happen outside the product, and <a href='/resources/early-clock-in-rules/' style='color:var(--brand);font-weight:600'>the early clock-in rules</a> cover the minutes a general time clock tends to ignore."
+      ]
+    },
+    {
+      "h2": "Where the two are close",
+      "p": [
+        "Both build a week of shifts, both record a clock-in, both produce timesheets, and both handle more than one location. For a company whose only problem is that the roster is on a spreadsheet and the hours are on paper, either product fixes it.",
+        "The decision then turns on the record after the shift: what the client receives, and whether the hours become a payrun and an invoice inside the product. Patrovex answers both in its own way and neither is a full payroll service."
+      ]
+    },
+    {
+      "h2": "How to choose",
+      "p": "Ask whether you want one product for every hourly team or one product for the guard operation. The first answer points at Deputy. The second makes the patrol record and the client report the deciding features, and those are on Patrovex. Score the two against a real week with the <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>evaluation scorecard</a>."
+    },
+    {
+      "kind": "band",
+      "h2": "Put a guard shift on the grid",
+      "p": "The Patrovex demo opens without a password. Build a week, clock a guard in and walk the route, then ask whether a general scheduler would have kept any of that.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Deputy describes scheduling across locations, live wage cost, shift swaps, timesheets, HR, payroll and compliance, and schedule optimisation it labels as AI.", "source": "https://www.deputy.com/"},
+    {"text": "Patrovex has no payroll processing, no shift swaps and no open shift claiming.", "source": "https://patrovex-site.netlify.app/features/"}
+  ],
+  "sources": [
+    "https://www.deputy.com/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/patrols/"
+  ],
+  "excluded": [
+    {"item": "Deputy prices", "why": "Out of scope for this batch."},
+    {"item": "A statement that Deputy cannot do patrols", "why": "Their pages do not describe one; the page says that and no more."},
+    {"item": "Comparisons of payroll accuracy", "why": "No evidence this site can stand behind."}
+  ]
+}

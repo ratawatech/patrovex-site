@@ -1,0 +1,72 @@
+{
+  "path": "/resources/patrovex-vs-opspot/",
+  "group": "comparisons",
+  "title": "Patrovex vs Opspot: small-team guard software | Patrovex",
+  "description": "Opspot builds a patrol app and one-click client reports for small security teams. Patrovex adds timesheet approval, a payrun and an invoice from the same hours.",
+  "h1": "Both are aimed at the small company, from different ends",
+  "lede": "Opspot writes for owner-run guard companies and in-house teams, with a patrol app, incident logging on the spot, a client report in one click and a schedule you can reuse. Patrovex also aims small, but it starts at the roster and ends at the invoice.",
+  "blocks": [
+    {
+      "h2": "What Opspot offers",
+      "p": [
+        "The Opspot pages describe a patrol app simple enough that guards do not need a training day, incident logging where the guard is standing, a professional client report produced in one click, a schedule for next week built in minutes and reused, and a setup you can do yourself, with the company offering to move existing data across.",
+        "It runs on the phones guards already carry, and it is pitched at companies that do not have a back office to configure a platform."
+      ]
+    },
+    {
+      "h2": "Where Opspot is ahead of Patrovex",
+      "bullets": [
+        "Reusing a schedule: Opspot builds next week from the last one. In Patrovex every shift is placed by hand, and there is no repeat pattern.",
+        "Sending the report: Opspot produces a client report in one click. Patrovex builds a report link for one site and one day, and you send it yourself, because nothing is emailed from the app.",
+        "Moving data in: Opspot offers to move your data across. In Patrovex an export is a manual request, and there is no import tool.",
+        "A patrol app as the centre: the guard's screen is built around the walk. Patrovex puts the shift, duties and patrol on one screen, which is more to look at."
+      ]
+    },
+    {
+      "h2": "Where Patrovex goes further",
+      "p": [
+        "Patrovex keeps the money in the same record. Hours are approved before they become pay, the payrun applies your overtime threshold and multiplier, and the client invoice is built from the same rows with margin against pay shown. The invoice prints as a PDF, and a site with no client attached is flagged so hours are not billed to nobody.",
+        "Around that: a week grid that refuses a double booking and catches a shift over sixteen hours, licence expiry marked on the roster, a geofenced clock-in with the distance shown when it is refused, a seven day timesheet for each guard, a QR tour with a scan history, incidents with photos, and a login that can hold more than one company."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is behind",
+      "p": [
+        "No repeat patterns on the roster, no one-click sending, no data import and no live location. Nothing is pushed to a guard's phone, and there is no chat. The report link is the only client-facing surface, and it covers one site and one day.",
+        "A company that has been running on Opspot for a year should also expect the move to hurt: the <a href='/resources/switching-guard-software/' style='color:var(--brand);font-weight:600'>switching guide</a> sets out what has to be carried across, and <a href='/resources/record-naming-standards/' style='color:var(--brand);font-weight:600'>a single name for each site</a> is the step that stops a migration turning into a mess."
+      ]
+    },
+    {
+      "h2": "The difference in the month",
+      "p": [
+        "Opspot's week ends with a client report. Patrovex's week ends with a payrun and an invoice as well. If the client report is the bottleneck, Opspot's one-click path is shorter than Patrovex's link. If the payroll and the billing are the bottleneck, Patrovex carries them and Opspot's pages do not describe them.",
+        "Neither product is trying to be the other. The question is which part of the month takes the most hours now."
+      ]
+    },
+    {
+      "h2": "How to choose",
+      "p": "Run one week on each, with the same site and the same guard. Count the clicks between a finished shift and a sent client report, then count the steps between a finished shift and a printed invoice. <a href='/resources/guard-payroll-from-attendance/' style='color:var(--brand);font-weight:600'>Payroll from attendance</a> describes the second path in detail, and the <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>scorecard</a> keeps the comparison honest."
+    },
+    {
+      "kind": "band",
+      "h2": "Start at the roster and finish at the invoice",
+      "p": "The Patrovex demo opens without a password. Do one full loop, from a shift on the grid to a printed invoice, and see whether the extra steps are worth it for your month.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Opspot describes a patrol app, incident logging on site, a one-click client report, a reusable schedule, self setup and help moving data across.", "source": "https://opspot.io/"},
+    {"text": "Patrovex has no repeat patterns and nothing is emailed from the app.", "source": "https://patrovex-site.netlify.app/scheduling/"}
+  ],
+  "sources": [
+    "https://opspot.io/",
+    "https://patrovex-site.netlify.app/scheduling/",
+    "https://patrovex-site.netlify.app/payroll-and-invoices/",
+    "https://patrovex-site.netlify.app/client-reports/"
+  ],
+  "excluded": [
+    {"item": "Opspot prices and trial terms", "why": "Out of scope for this batch."},
+    {"item": "A claim that Opspot has no payroll", "why": "Their pages do not mention it, which is not proof of absence."},
+    {"item": "Customer names", "why": "Not this site's evidence to repeat."}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "path": "/resources/patrovex-vs-belfry/",
+  "group": "comparisons",
+  "title": "Patrovex vs Belfry: scheduling, pay and billing | Patrovex",
+  "description": "Belfry runs payroll, collects invoice payments and gives clients a portal. Patrovex stops at the payrun, the invoice PDF and a report link, and this page says why that matters.",
+  "h1": "Belfry takes the money side further than Patrovex",
+  "lede": "Belfry is built for the back office: scheduling that ranks officers by certification, invoicing that collects payment, payroll with direct deposit and tax filing, and a client portal. Patrovex keeps the same hours in one place but stops short of moving money. That line is where the comparison turns.",
+  "blocks": [
+    {
+      "h2": "What Belfry runs end to end",
+      "p": [
+        "Belfry describes itself as guard management software for companies that need scheduling, payroll, field activity and billing in one system. The scheduling pages show officers ranked for an open shift by certification, site experience, overtime status and pay rate, an offer sent directly or posted to a shift marketplace, and unbilled overtime forecast while the schedule is still being built.",
+        "The field side covers patrols on GPS-verified NFC tags or geofence checkpoints, clock-in checked against location with a flag when a timecard does not match the schedule, and incident reports from the mobile app. The office side covers invoicing with ACH or card payment, payroll run inside Belfry with direct deposit and tax filing, profitability by site and contract, in-app messaging, and a client portal with a live view of incidents and officer activity."
+      ]
+    },
+    {
+      "h2": "Where Belfry is clearly ahead",
+      "bullets": [
+        "Payroll: Belfry runs payroll itself, with direct deposit and tax filing. Patrovex builds a payrun from approved attendance and stops at the arithmetic. No payslip is issued and no payment is made.",
+        "Getting paid: Belfry invoices and accepts payment. Patrovex produces an invoice as a PDF for you to send, and nothing in the app takes or records a payment.",
+        "Client access: Belfry gives the client a portal. Patrovex sends a link to one day at one site, with no account and no login.",
+        "Messaging: Belfry messages officers in the app. Patrovex has no chat and no push notification.",
+        "Filling a shift: Belfry ranks officers by certification and offers the shift, with a marketplace for the rest. Patrovex has a week grid and no offer flow.",
+        "Patrol capture: Belfry scans NFC tags or a geofence. Patrovex scans a printed QR code and records nothing about the path."
+      ]
+    },
+    {
+      "h2": "What Patrovex does with the same week",
+      "p": [
+        "Patrovex starts at the roster and ends at the invoice. A shift is dragged onto the week grid, a double booking is refused, a shift over sixteen hours is stopped, and a guard with a lapsed licence is marked on the grid. The guard clocks in inside the site geofence, a late arrival is recorded in minutes, and the timesheet for each guard covers seven days.",
+        "A manager approves the hours, and the same approved rows feed two places: a payrun with overtime at the threshold and multiplier you set, and a client invoice with margin against pay shown. The invoice prints as a PDF. A site with no client attached is flagged so hours are not billed to nobody. One login can switch between companies."
+      ]
+    },
+    {
+      "h2": "The line Patrovex does not cross",
+      "p": [
+        "Everything after the invoice is outside Patrovex. There is no payment collection, no payslip, no tax filing, no accounting integration and no client portal. A company that wants one system to move money has to look at Belfry or at an accountant's tool alongside Patrovex.",
+        "That is not a small gap. Payroll and payment carry obligations that a marketing page should not blur: tax rules, employment terms and the client contract all sit on top of the hours. Patrovex keeps the record those processes need and leaves the processing to whoever is licensed and paid to do it."
+      ]
+    },
+    {
+      "h2": "Where the two are closer than the lists suggest",
+      "p": "Both put the schedule, the attendance record and the client's view of a shift in one place, and both flag a timecard that does not match the roster. The difference in daily use is who does the work after approval. In Belfry, the payrun and the invoice continue inside the product. In Patrovex, the invoice leaves as a document and the payrun is a working paper for your payroll process. The <a href='/resources/guard-payroll-from-attendance/' style='color:var(--brand);font-weight:600'>guide to payroll from attendance</a> sets out the second path, and <a href='/resources/invoice-fields-for-your-accountant/' style='color:var(--brand);font-weight:600'>the invoice fields your accountant will ask about</a> covers what has to be on the document."
+    },
+    {
+      "h2": "How to choose",
+      "p": [
+        "Ask who runs payroll today. If it is a person with a spreadsheet and an accountant, Patrovex keeps the hours clean and leaves the rest alone. If payroll is the thing you want to stop doing by hand, Belfry's page describes a service Patrovex does not offer.",
+        "Then ask what a client expects. A portal and a report link are different commitments, and the <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>client access guide</a> explains the one Patrovex can keep. Score both on a real week with the <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>evaluation scorecard</a>."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "See where the record ends",
+      "p": "The Patrovex demo opens without a password. Approve a timesheet, build a payrun and print an invoice, then decide whether the edge of the product is the edge of your process. The <a href='/payroll-and-invoices/' style='color:var(--brand);font-weight:600'>payroll and invoices page</a> lists what is not built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Belfry offers certification-based shift ranking, a shift marketplace, NFC or geofence patrols, invoicing with ACH or card payment, in-app payroll with direct deposit and tax filing, and a client portal.", "source": "https://www.belfrysoftware.com/"},
+    {"text": "Belfry flags a timecard that does not match the schedule.", "source": "https://www.belfrysoftware.com/"},
+    {"text": "Patrovex takes no payment, issues no payslip and has no client portal.", "source": "https://patrovex-site.netlify.app/payroll-and-invoices/"}
+  ],
+  "sources": [
+    "https://www.belfrysoftware.com/",
+    "https://www.belfrysoftware.com/scheduling",
+    "https://www.belfrysoftware.com/operations",
+    "https://patrovex-site.netlify.app/payroll-and-invoices/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Belfry prices", "why": "Not on the pages read, and a comparison should not guess at a quote."},
+    {"item": "Payroll tax rules in any country", "why": "That is advice for an accountant, not a software comparison."},
+    {"item": "A claim that Belfry is more accurate", "why": "No public evidence, and accuracy depends on the operation."}
+  ]
+}

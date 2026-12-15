@@ -1,0 +1,88 @@
+{
+  "path": "/resources/patrovex-vs-deggy/",
+  "group": "comparisons",
+  "title": "Patrovex vs Deggy: hardware tours or a phone | Patrovex",
+  "description": "Deggy sells a guard tour system built around a steel pen and a download station, with a phone app alongside. Patrovex uses the guard's own phone and a printed code.",
+  "h1": "One product is hardware, the other is a browser",
+  "lede": "Deggy has been selling guard tour hardware for decades: a steel pen, a download station and checkpoints that do not need a phone signal. Patrovex uses the phone the guard already carries and a printed QR code. That single difference decides most sites.",
+  "blocks": [
+    {
+      "h2": "What Deggy sells",
+      "p": [
+        "Deggy describes a guard tour system with a steel pen and a download station. The pen reads a checkpoint, the station pulls the record across by USB, and the data is available online. There is a smartphone option as well, with navigation to the next checkpoint, AI checkpoint verification, incident reporting and integration with other systems.",
+        "The product is built for sites where the checkpoint has to be physical and the record has to survive a day without a signal. The hardware is the point, and the software organises what the hardware collects."
+      ]
+    },
+    {
+      "h2": "Where Deggy is ahead",
+      "bullets": [
+        "No phone needed at the checkpoint: a pen reads the point and the record is downloaded later. Patrovex needs a phone with a connection for every scan.",
+        "No coverage needed: a basement, a remote yard or a steel structure does not stop the pen. It stops Patrovex.",
+        "Hardware durability: a steel body with no display is hard to break. A phone is not.",
+        "Checkpoint verification: Deggy advertises verification of the checkpoint itself. Patrovex records the code that was scanned and the time.",
+        "Integration: Deggy advertises flexible integration with other systems. Patrovex has no public interface for one."
+      ]
+    },
+    {
+      "h2": "Where Patrovex is the simpler choice",
+      "p": [
+        "Nothing to buy, charge or replace. A checkpoint is a short code printed on a label, stuck where the point is, and the guard scans it with the phone in their pocket. The office builds the route, the guard starts the tour, and each scan carries a time. A tour closes complete or incomplete and the history compares scanned with expected.",
+        "The same phone holds the rest of the shift: today's shift, the geofenced clock-in, the next seven days, duties with a due time and the incident form. After approval, the hours become a payrun and a client invoice. A hardware tour product collects a walk; Patrovex collects the walk and the working day around it."
+      ]
+    },
+    {
+      "h2": "Where Patrovex loses on the site, not the software",
+      "p": [
+        "If a site has no coverage, Patrovex fails at the first scan and there is no fallback inside the product. The paper log and a later entry are the only options, and the <a href='/resources/offline-clock-in-records/' style='color:var(--brand);font-weight:600'>guide to recording a clock-in with no signal</a> says what that costs in time and trust.",
+        "The same applies to a workforce without smartphones, or a client contract that requires a hardware tour system. Those are requirements a phone cannot meet, and no amount of screen design changes it."
+      ]
+    },
+    {
+      "h2": "The cost question, without numbers",
+      "p": [
+        "Hardware carries a cost that software does not: devices, spares, charging or batteries, a download station, and the admin of who holds what. A phone product carries a different cost: coverage, phone damage, and the guard's data plan.",
+        "This site does not publish either vendor's prices, and a comparison built on guessed numbers is worse than none. Ask both for the total for your own site count and guard count, including the hardware and the replacement cycle, and compare the two totals rather than the headline."
+      ]
+    },
+    {
+      "h2": "How to decide",
+      "p": "Test the site first. Walk the worst route with a phone and see whether the page loads at each checkpoint. If it does, a phone product removes a hardware estate you would otherwise maintain, and Patrovex covers the shift as well as the walk. If it does not, a pen and a download station answer a question Patrovex cannot. <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>Showing a patrol happened</a> sets out what each record can prove to a client, and <a href='/resources/checkpoint-tag-setup/' style='color:var(--brand);font-weight:600'>checkpoint tags that keep working</a> covers the label side of a phone tour."
+    },
+    {
+      "kind": "band",
+      "h2": "Try the phone before you buy hardware",
+      "p": "The Patrovex demo opens without a password, and a checkpoint is a printed code. Run one tour at the site that worries you most before deciding that hardware is necessary.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {
+      "text": "Deggy sells a guard tour system with a steel pen, a download station, online data access, a smartphone option, checkpoint verification and incident reporting.",
+      "source": "https://www.deggy.com/"
+    },
+    {
+      "text": "Patrovex requires a connection to clock in or scan, and has no hardware option.",
+      "source": "https://patrovex-site.netlify.app/faq/"
+    }
+  ],
+  "sources": [
+    "https://www.deggy.com/",
+    "https://patrovex-site.netlify.app/patrols/",
+    "https://patrovex-site.netlify.app/faq/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Deggy prices and device costs",
+      "why": "Out of scope for this batch, and a guess would mislead."
+    },
+    {
+      "item": "Their customer counts and years in business",
+      "why": "Vendor marketing numbers that this site does not repeat."
+    },
+    {
+      "item": "A claim that hardware is more reliable",
+      "why": "It depends on the site, the device and the guard."
+    }
+  ]
+}

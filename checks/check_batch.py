@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ROUTE = re.compile(r'/(resources|industries|operations)/[a-z0-9]+(?:-[a-z0-9]+)*/\Z')
-GROUPS = {'scheduling', 'payroll', 'reporting-ops'}
+GROUPS = {'scheduling', 'payroll', 'reporting-ops', 'comparisons'}
 MIN_WORDS, MAX_WORDS = 500, 1300
 TITLE_MAX = 70
 DESC_MIN, DESC_MAX = 110, 180

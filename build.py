@@ -91,6 +91,7 @@ NEW_GROUPS = [
      "Turning approved hours into pay, invoices and the records an auditor asks for."),
     ("reporting-ops", "Client reporting and operations",
      "What the client is told and when, and the site paperwork behind it."),
+    ("comparisons", "Comparisons", "Two options side by side, with the trade-off named."),
 ]
 NEW_MENU_LABELS = {"scheduling": "Scheduling and shifts", "payroll": "Payroll and invoicing",
                    "reporting-ops": "Client reporting"}

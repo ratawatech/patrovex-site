@@ -9,7 +9,7 @@ import os, html, json
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
-SITE = "https://patrovex-site.netlify.app"
+SITE = "https://patrovex-preview.pages.dev"
 
 # Preview-only noindex. Off unless PREVIEW_NOINDEX=1, so the production build
 # keeps exactly the metadata it has today: same canonicals, same sitemap, indexable.
@@ -91,10 +91,15 @@ NEW_GROUPS = [
      "Turning approved hours into pay, invoices and the records an auditor asks for."),
     ("reporting-ops", "Client reporting and operations",
      "What the client is told and when, and the site paperwork behind it."),
+    ("site-operations", "Site operations by trade",
+     "How the routine changes from one kind of site to the next, and what the record has to carry."),
+    ("templates", "Templates and paperwork",
+     "The documents a guard agency keeps, and the question each one answers."),
     ("comparisons", "Comparisons", "Two options side by side, with the trade-off named."),
 ]
 NEW_MENU_LABELS = {"scheduling": "Scheduling and shifts", "payroll": "Payroll and invoicing",
-                   "reporting-ops": "Client reporting"}
+                   "reporting-ops": "Client reporting", "site-operations": "Site operations",
+                   "templates": "Templates"}
 
 MENU_LABELS = {"schedule": "Schedule and cover", "pay": "Attendance and pay",
                "incidents": "Patrols and reports", "site": "Run a site",

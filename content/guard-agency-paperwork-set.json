@@ -1,6 +1,6 @@
 {
   "path": "/resources/guard-agency-paperwork-set/",
-  "group": "reporting-ops",
+  "group": "templates",
   "title": "The paperwork set a guard agency keeps | Patrovex",
   "description": "The documents a small guard company keeps for each site, what each one is for, which question it answers, and where the set usually breaks down.",
   "h1": "The paperwork set a guard agency actually keeps",
@@ -17,17 +17,17 @@
       "h2": "The documents and the question each answers",
       "p": "Each document answers one question well. When two documents answer the same question you end up with two versions of the truth, and the client will quote the one that suits them.",
       "bullets": [
-        "Daily activity report: what happened at the post today, in the order it happened. <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>What belongs in a client daily report</a> covers the summary you send out.",
-        "Incident report: what happened, who was told and what was done. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>Writing an incident report a client can use</a> sets the standard.",
-        "Shift handover sheet: what the next guard must know before taking over. The routine is in <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>a shift handover the next guard can use</a>.",
-        "Patrol checklist: which checkpoints the round must touch, and what to write when one is missed. Start from <a href='/resources/duty-checklist-review/' style='color:var(--brand);font-weight:600'>reviewing a site duty checklist</a>.",
-        "Site risk assessment: what on this site can hurt someone, and what the post does about it.",
+        "<a href=\"/resources/daily-activity-report-template/\">Daily activity report</a>: what happened at the post today, in the order it happened. <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>What belongs in a client daily report</a> covers the summary you send out.",
+        "<a href=\"/resources/incident-report-template-fields/\">Incident report</a>: what happened, who was told and what was done. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>Writing an incident report a client can use</a> sets the standard.",
+        "<a href=\"/resources/shift-handover-sheet-template/\">Shift handover sheet</a>: what the next guard must know before taking over. The routine is in <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>a shift handover the next guard can use</a>.",
+        "<a href=\"/resources/patrol-checklist-template/\">Patrol checklist</a>: which checkpoints the round must touch, and what to write when one is missed. Start from <a href='/resources/duty-checklist-review/' style='color:var(--brand);font-weight:600'>reviewing a site duty checklist</a>.",
+        "<a href=\"/resources/site-risk-assessment-template/\">Site risk assessment</a>: what on this site can hurt someone, and what the post does about it.",
         "Timesheet pack: the records behind a disputed hours figure. <a href='/resources/timesheet-dispute-pack/' style='color:var(--brand);font-weight:600'>What to send when a guard disputes their hours</a> lists the four.",
-        "Service review pack: the month in numbers, plus what you are changing next. See <a href='/resources/monthly-client-service-review/' style='color:var(--brand);font-weight:600'>running a monthly service review</a>.",
-        "Proposal: what you will do, for how many hours, and what the client will receive.",
-        "Handbook: what a new guard is told before the first shift. <a href='/resources/guard-onboarding/' style='color:var(--brand);font-weight:600'>A guard's first week</a> starts in the same place.",
-        "Maintenance log: faults the client owns, and who is chasing each one.",
-        "Inspection report: what a supervisor found on a visit and what they want changed. <a href='/resources/site-visit-log/' style='color:var(--brand);font-weight:600'>Logging site visits</a> is the visit record behind it."
+        "<a href=\"/resources/client-service-review-agenda/\">Service review pack</a>: the month in numbers, plus what you are changing next. See <a href='/resources/monthly-client-service-review/' style='color:var(--brand);font-weight:600'>running a monthly service review</a>.",
+        "<a href=\"/resources/security-services-proposal-template/\">Proposal</a>: what you will do, for how many hours, and what the client will receive.",
+        "<a href=\"/resources/guard-handbook-outline/\">Handbook</a>: what a new guard is told before the first shift. <a href='/resources/guard-onboarding/' style='color:var(--brand);font-weight:600'>A guard's first week</a> starts in the same place.",
+        "<a href=\"/resources/site-maintenance-log-template/\">Maintenance log</a>: faults the client owns, and who is chasing each one.",
+        "<a href=\"/resources/site-inspection-report-template/\">Inspection report</a>: what a supervisor found on a visit and what they want changed. <a href='/resources/site-visit-log/' style='color:var(--brand);font-weight:600'>Logging site visits</a> is the visit record behind it."
       ]
     },
     {

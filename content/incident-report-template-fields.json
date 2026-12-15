@@ -1,6 +1,6 @@
 {
   "path": "/resources/incident-report-template-fields/",
-  "group": "reporting-ops",
+  "group": "templates",
   "title": "Incident report template: the fields to fill | Patrovex",
   "description": "A blank incident report is only as good as its fields. What each one is for, the order to write them in, and the entries that get a report sent back.",
   "h1": "The fields an incident report needs",

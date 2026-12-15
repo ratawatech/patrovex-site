@@ -1,6 +1,6 @@
 {
   "path": "/resources/patrol-checklist-template/",
-  "group": "reporting-ops",
+  "group": "templates",
   "title": "Patrol checklist template that matches the round | Patrovex",
   "description": "How to build a patrol checklist from the route a guard actually walks, what to record at each stop, and the line that turns a tick into evidence.",
   "h1": "A patrol checklist built from the round",

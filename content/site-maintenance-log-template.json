@@ -1,6 +1,6 @@
 {
   "path": "/resources/site-maintenance-log-template/",
-  "group": "reporting-ops",
+  "group": "templates",
   "title": "Site maintenance log template for guard posts | Patrovex",
   "description": "A maintenance log that gets faults fixed: the columns, who owns each line, and how a guard's note at two in the morning becomes a job the client schedules.",
   "h1": "A maintenance log the client will act on",

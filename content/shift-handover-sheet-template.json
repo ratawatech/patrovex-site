@@ -1,6 +1,6 @@
 {
   "path": "/resources/shift-handover-sheet-template/",
-  "group": "reporting-ops",
+  "group": "templates",
   "title": "Shift handover sheet template with a next action | Patrovex",
   "description": "What a shift handover sheet needs on it, in what order, and why the line that says pending is the one that costs a guard company its client.",
   "h1": "A handover sheet with room for the next action",

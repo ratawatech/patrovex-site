@@ -1,6 +1,6 @@
 {
   "path": "/resources/daily-activity-report-template/",
-  "group": "reporting-ops",
+  "group": "templates",
   "title": "Daily activity report template for a guard post | Patrovex",
   "description": "The sections of a daily activity report, what goes in each one, and the habits that make a site log worthless by the end of the week.",
   "h1": "Filling in a daily activity report",

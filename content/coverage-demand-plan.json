@@ -1,0 +1,82 @@
+{
+  "path": "/resources/coverage-demand-plan/",
+  "group": "scheduling",
+  "title": "Map the hours a post needs before you roster | Patrovex",
+  "description": "Turn a contract into hours by post, day and time before building the week, so the roster is built from demand rather than from last week's habit.",
+  "h1": "Map the hours before you build the week",
+  "lede": "Most rosters are copied. A demand map is the thing you copy from, and it is the only way to see that Tuesday needs three people while Sunday needs one.",
+  "blocks": [
+    {
+      "h2": "Build the grid of demand",
+      "p": [
+        "Rows are posts, columns are the days of the week, and each cell holds how many guards have to be on that post at that time. Start with the contract and the client's instructions rather than with the roster you already run, because the roster carries every compromise anybody has ever made.",
+        "For a post that does not have the same demand all day, split the row. A loading bay might need two guards from six in the morning until ten and one for the rest of the day, and that is two rows in the map even if it is one post on the site."
+      ]
+    },
+    {
+      "h2": "Find where demand is not flat",
+      "bullets": [
+        "The client's own operating hours, including the early arrivals nobody mentions until a driver complains.",
+        "Delivery windows and the hour the yard opens, which is usually earlier than the office thinks.",
+        "Shift change on the client's side, when the car park fills and the gate becomes the busiest place on the site.",
+        "Event days, stock takes, shutdowns and audits, which need cover that the normal week never shows.",
+        "The quiet hours, which are the ones that get cut first and the ones where a single guard is genuinely enough."
+      ]
+    },
+    {
+      "h2": "Turn demand into shift shapes",
+      "p": [
+        "Now look at the shapes available to you: eights, twelves, and the split shifts nobody likes. A post that needs two guards for the first four hours and one after is not covered well by two twelve-hour shifts, because the second guard spends most of the shift being unnecessary and the client pays for it.",
+        "The right answer is sometimes a shorter shift for the peak and a single guard after it, and that answer only appears if the map exists. <a href=\"/resources/shift-scheduling/\">Building a week of shifts</a> is the order to work in once the shapes are chosen, and <a href=\"/resources/security-guard-contract-checklist/\">the contract checklist</a> is where the hours you have promised are written down."
+      ]
+    },
+    {
+      "h2": "Check the map against the contract",
+      "p": [
+        "Add up the map and compare it with what the contract says you will provide. The two numbers are often different, and the difference is usually a conversation somebody avoided at signing: hours promised in a schedule that nobody has costed, or a client expectation that arrived by email after the contract.",
+        "Where the map is higher than the contract, you are either providing hours you are not billing or the contract is wrong. Where it is lower, the client is paying for cover they are not getting, and that is worse, because it is invisible until the night it matters."
+      ]
+    },
+    {
+      "h2": "Review it when the site changes",
+      "p": [
+        "The map is not a one-off. A new gate, a change in the client's hours, a building site opening next door, a policy change at the client's head office: each one moves demand. Review it whenever the <a href=\"/resources/post-orders-version-control/\">site instructions change version</a>, and at the contract renewal whether or not anything has been said.",
+        "Keep the old map. The most useful document in a renewal conversation is the one that shows what the post needed two years ago against what it needs now."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "There is no demand view in Patrovex. The <a href=\"/scheduling/\">week grid</a> holds the shifts you place, one for each guard and day, and it will not tell you whether the week matches the contract. The map is a page you keep, and <a href=\"/resources/multi-site-management/\">running several sites</a> is where it pays for itself, because comparing sites on demand is the only fair way to compare their cost."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The week grid holds the shifts that have been placed, guards down the side and days across the top.",
+      "screen": "App: Schedule, week grid"
+    },
+    {
+      "text": "There is no coverage demand view or contract hours comparison in the app.",
+      "screen": "App: Schedule and Dashboard"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/shift-scheduling/",
+    "https://patrovex-site.netlify.app/resources/security-guard-contract-checklist/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "A target ratio of guards to site size",
+      "why": "It depends on the site, the risk assessment and the client's insurer, and a general number would be misleading."
+    },
+    {
+      "item": "Advice on pricing the hours in the map",
+      "why": "Commercial, and it depends on the contract and the local labour market."
+    },
+    {
+      "item": "Automatic demand modelling",
+      "why": "Not built."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "path": "/resources/attendance-correction-evidence/",
+  "group": "scheduling",
+  "title": "What proves an attendance correction was right | Patrovex",
+  "description": "The evidence a corrected timesheet needs: the original row kept intact, who changed it, what they relied on, and how the guard is told before payday.",
+  "h1": "What proves a correction was right",
+  "lede": "Anyone can change a time. The question a guard, a client or an inspector asks is what the change was based on, and the answer has to be a record rather than a memory.",
+  "blocks": [
+    {
+      "h2": "Keep the original",
+      "p": [
+        "A correction is a second record beside the first, not a replacement for it. The original clock time is what the phone said, and it is the only thing that shows the difference between a guard who was late and a clock that was wrong.",
+        "This is where most offices lose the argument. The row is edited, the original is gone, and the conversation becomes one person's memory against another's. If the correction has to be made in a system that overwrites, take a copy of the row before the change: a screenshot with the time it was taken is enough."
+      ]
+    },
+    {
+      "h2": "Four things a correction carries",
+      "bullets": [
+        "Who made it, by name rather than by office.",
+        "What changed, in the smallest terms that describe it: the clock-out moved from one time to another, or the site changed from one record to another.",
+        "What it was based on, which is the evidence below. A correction with no source is an assertion.",
+        "When it was made, and whether the guard had been told at that point."
+      ]
+    },
+    {
+      "h2": "Evidence that holds up",
+      "p": [
+        "The handover sheet written at the time, the supervisor's statement, the client's gate log, a patrol scan after the rostered end, or another guard's clock-in that shows when relief actually arrived. Each of those is independent of the person whose hours are being changed, which is what makes it evidence rather than opinion.",
+        "One source is usually enough for a small correction. Where the change moves money in the guard's favour or against it by more than a few minutes, two sources is the safer standard, and it costs almost nothing to get the second one at the time."
+      ]
+    },
+    {
+      "h2": "Tell the guard before payday",
+      "p": [
+        "A correction the guard discovers on their payslip is a dispute, whatever the evidence says. Tell them when it is made, in writing, with the original time and the corrected one. Most corrections are accepted in a sentence when they arrive before the money does.",
+        "Where the guard disagrees, the two records go side by side and the conversation is about the evidence rather than about trust. <a href=\"/resources/timesheet-dispute-pack/\">The pack for an hours dispute</a> is the next step, and <a href=\"/resources/attendance-exception-queue/\">the exception queue</a> is where a correction should have been triaged in the first place."
+      ]
+    },
+    {
+      "h2": "Why this matters after the payrun",
+      "p": [
+        "Six months later, nobody remembers the night. What remains is a row, a note and a name, and that is either enough or it is not. A client query, an audit, a tribunal or an insurer asking how hours were verified all land on the same question, which is whether the record can explain itself without the person who made it.",
+        "The test is simple enough to apply before you close the correction: could somebody who was not there read this and see why the time changed. If the answer is no, the correction is not finished. <a href=\"/resources/guard-payroll-from-attendance/\">Payroll from attendance</a> is where corrected hours go next, and the <a href=\"/attendance/\">attendance screen</a> is where the original row lives."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "Patrovex records the clock-in and clock-out it was given, and the guard's timesheet shows the site, the times and the difference from the roster. The before and after, and the name against the change, are not on the timesheet: they live in the office record, which is the copy worth keeping."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The timesheet shows the site, the clock-in, the clock-out and the difference from the roster for each shift.",
+      "screen": "App: guard view, My timesheet"
+    },
+    {
+      "text": "The timesheet shows the clock-in, the clock-out and the difference from the roster; the reason for a changed time is an office note.",
+      "screen": "App: guard view, My timesheet"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/attendance-exception-queue/",
+    "https://patrovex-site.netlify.app/resources/timesheet-dispute-pack/",
+    "https://patrovex.netlify.app/attendance/"
+  ],
+  "excluded": [
+    {
+      "item": "A retention period for correction records",
+      "why": "Set by the contract, the insurer and the local record keeping rule."
+    },
+    {
+      "item": "Who is allowed to correct a timesheet",
+      "why": "An employer policy question, and the answer should name a role rather than a person."
+    },
+    {
+      "item": "An audit trail in the app",
+      "why": "Not built."
+    }
+  ]
+}

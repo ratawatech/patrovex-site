@@ -1,0 +1,75 @@
+{
+  "path": "/resources/early-clock-in-rules/",
+  "group": "scheduling",
+  "title": "The time before a shift starts | Patrovex",
+  "description": "A guard who arrives twenty minutes early: whether that time is work, why the app flags it, and the rule to write down before anybody argues about it.",
+  "h1": "The time before the shift starts",
+  "lede": "Arriving early is good practice. Paying for it is a policy decision, and the two get confused the first time somebody asks why the early minutes were not on their pay.",
+  "blocks": [
+    {
+      "h2": "What early means here",
+      "p": [
+        "An early clock-in is a clock-in before the rostered start. The app records it and shows it as early, which is deliberate: hours banked quietly at the start of a shift are the quiet version of the same problem as hours worked past the end.",
+        "The record is not the argument. Two guards can clock in early for completely different reasons, one because they were asked to take a briefing and one because they were early for their bus and wanted to sit somewhere warm. The rule has to tell them apart."
+      ]
+    },
+    {
+      "h2": "Pick one of three rules",
+      "bullets": [
+        "Paid from the rostered start. Early time is the guard's own, and the shift begins when it was rostered to begin. Simple, and it needs to be said out loud or it reads as a deduction.",
+        "Paid from the clock-in, up to a limit. The guard is paid for turning up early, which rewards the behaviour and gives the office a ceiling.",
+        "Paid when the early time was asked for. A briefing, an equipment issue, a client who wants the gate open early: if the company asked, the company pays."
+      ],
+      "p": "Whichever you choose, write it in the handbook and in the onboarding pack. The rule that causes trouble is the unwritten one, applied differently by two supervisors on two sites in the same week."
+    },
+    {
+      "h2": "When early is really work",
+      "p": [
+        "The third rule is the one that matters most in practice, because a guard who is on the post before the shift starts is usually on the post for a reason. A handover that takes fifteen minutes, a radio that has to be signed out, a key that has to be collected: that is work, and calling it early arrival is a way of not paying for it.",
+        "The fix is structural rather than generous. If the handover takes fifteen minutes every day, the shift starts fifteen minutes earlier and the roster says so. A briefing that happens every shift is part of the shift."
+      ]
+    },
+    {
+      "h2": "Tell guards the rule, and show them the record",
+      "p": [
+        "The guard's timesheet shows the difference from the roster, so a guard can see the early minutes on the same screen as the hours. That is the moment to explain the rule, not after the first payslip.",
+        "<a href=\"/resources/guard-onboarding/\">A guard's first week</a> is where the rule belongs, along with the site instructions and the licence check. <a href=\"/resources/geofenced-clock-in/\">The geofenced clock-in page</a> covers why the app records the position and the minutes, which is what makes an early clock-in visible in the first place.",
+        "Put it in the same place as the rest of the site instructions, and put the date on it. A rule that lives in one supervisor's head is not a rule, it is a habit, and habits differ by supervisor."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "An early clock-in is flagged on the timesheet and shown in the dashboard, so the minutes are visible rather than hidden. The app does not decide whether they are paid: that is your rule, applied by the person who reviews the hours. <a href=\"/resources/overtime-and-pay-maths/\">The pay maths page</a> is where the figure is applied, and the <a href=\"/attendance/\">attendance screen</a> is where the flag appears."
+    }
+  ],
+  "claims": [
+    {
+      "text": "An early clock-in is shown as early on the timesheet and flagged on the dashboard.",
+      "screen": "App: guard view, My timesheet; Dashboard"
+    },
+    {
+      "text": "The app does not pay or not pay early minutes; it records them.",
+      "screen": "App: Attendance; /attendance/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/geofenced-clock-in/",
+    "https://patrovex-site.netlify.app/resources/guard-onboarding/",
+    "https://patrovex.netlify.app/attendance/"
+  ],
+  "excluded": [
+    {
+      "item": "Whether early time must be paid",
+      "why": "That is local employment law and the contract, and it is not the same answer everywhere."
+    },
+    {
+      "item": "A recommended number of minutes",
+      "why": "It depends on the handover routine at each site."
+    },
+    {
+      "item": "Automatic payment of early minutes",
+      "why": "Not built. The rule is applied by a person reviewing the hours."
+    }
+  ]
+}

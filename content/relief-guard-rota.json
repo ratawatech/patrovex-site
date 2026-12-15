@@ -1,0 +1,74 @@
+{
+  "path": "/resources/relief-guard-rota/",
+  "group": "scheduling",
+  "title": "Build a relief rota people stay on | Patrovex",
+  "description": "How to keep relief guards usable: the sites they know, how far they will travel, the notice they get, and why one relief person is never enough.",
+  "h1": "Build a relief rota that people stay on",
+  "lede": "Relief work is the hardest rota to hold because there is no fixed week to hold on to. The guards who do it well are the ones who know where they are going before anyone asks.",
+  "blocks": [
+    {
+      "h2": "Decide what relief is for",
+      "p": [
+        "Relief covers holidays, sickness and the odd week where the pattern does not quite fit. It is not a way to run a contract that is one person short, and a company that uses it that way burns through relief guards until nobody answers the phone.",
+        "Write the purpose down before you recruit anyone: how many shifts a week relief is expected to absorb, on which posts, and who decides when relief is used instead of a permanent change to the pattern. A relief rota that exists to absorb the unpredictable is a good one. One that exists to plug a structural gap is a second problem wearing a uniform."
+      ]
+    },
+    {
+      "h2": "What a relief guard has to know",
+      "bullets": [
+        "Which sites. Two or three, not six. A guard who has to find a new gate at 05:40 every week will be late at one of them.",
+        "Which posts within those sites, and which ones they are not cleared for. A licence covers a person, not a post, and a site with a controlled area needs more than a warm body.",
+        "Who to call when they arrive and something is wrong, which is usually the site supervisor or the control room.",
+        "Where to park, which gate to use and what to do if the gate is locked. These are the details that make a first shift twenty minutes late."
+      ]
+    },
+    {
+      "h2": "Notice and travel",
+      "p": [
+        "Set a minimum notice for relief calls and keep to it. A guard who is asked at 17:00 for a 19:00 start will sometimes say yes, and the company learns nothing from that yes except that the guard can be pushed. A guard asked at 17:00 for a shift tomorrow gives an answer you can plan on.",
+        "Travel is part of the shift, not a detail around it. A relief guard who is an hour from a site needs to know that before accepting, and the office needs to know whether that hour is paid, because where you operate and what the contract says will decide it. Put the answer in the relief agreement rather than discovering it at a tribunal."
+      ]
+    },
+    {
+      "h2": "Keep more than one",
+      "p": [
+        "A single relief guard is a single point of failure with a phone. The week they are ill is the week the rota collapses, and the collapse lands on a supervisor who was not part of the plan. Two or three relief guards, each knowing the same sites, gives the office a second call to make.",
+        "Share the unpopular shifts between them deliberately. Relief work already collects the odd hours; the same person collecting every Sunday is how relief guards leave. <a href=\"/resources/guard-break-relief/\">Relieving a post for a break</a> is the shorter version of this problem inside one shift, and <a href=\"/resources/guard-onboarding/\">a guard's first week</a> is where a relief guard should be introduced to the sites they will cover."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "There is no relief pool, no availability record and no roster of who is free. The <a href=\"/scheduling/\">week grid</a> shows the shifts, the guard record holds the licence and the phone, and a relief guard is placed like any other shift by hand. <a href=\"/resources/last-minute-cover-availability/\">The short-notice cover list</a> is the version of this that works at four hours notice rather than four weeks."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The guard record holds name, phone, role, licence number and expiry, and active status.",
+      "screen": "App: Guards, guard record"
+    },
+    {
+      "text": "There is no relief pool or availability list in the app.",
+      "screen": "App: Schedule and Guards"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/last-minute-cover-availability/",
+    "https://patrovex-site.netlify.app/resources/guard-onboarding/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "Guaranteed hours or a relief pay structure",
+      "why": "That is a contract and local law question, and the answer differs by company."
+    },
+    {
+      "item": "A number of relief guards a company should keep",
+      "why": "It depends on the number of posts and how much absence the contracts actually produce."
+    },
+    {
+      "item": "Relief guards taking posts they are not cleared for",
+      "why": "A licence covers the person, and the site's own requirements still apply."
+    }
+  ]
+}

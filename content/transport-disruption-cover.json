@@ -1,0 +1,82 @@
+{
+  "path": "/resources/transport-disruption-cover/",
+  "group": "scheduling",
+  "title": "Cover when the roads close | Patrovex",
+  "description": "Snow, flooding, a closed road or a cancelled train: the triggers agreed in advance, who decides, and what a company can honestly promise a client.",
+  "h1": "Cover when the roads close",
+  "lede": "Bad weather is not an excuse and not a surprise. The companies that hold cover through it decided what they would do in July, not at four in the morning.",
+  "blocks": [
+    {
+      "h2": "Name the triggers in advance",
+      "p": [
+        "A plan that starts when somebody feels the roads are bad starts too late and differently for every supervisor. Write down what conditions start it: a road closure on a named route, a transit strike announced for the next day, a weather warning at the level that closes schools, or a client calling to say their own staff are not coming in.",
+        "The list does not need to be long. It needs to be specific enough that two supervisors reading it at the same time would make the same call, and short enough that they would remember it without opening a document."
+      ]
+    },
+    {
+      "h2": "Decide who decides, and who decides after them",
+      "p": [
+        "One person owns the decision to change the plan, usually the operations manager, with a named fallback for the hours they are asleep. The supervisor on shift can act on the triggers without waiting, and the manager can escalate to the client. What nobody should be doing is calling three people in sequence while a guard stands in a snowdrift.",
+        "Write the fallback into the plan as well. A plan that depends on one person being reachable is a plan with a single point of failure, and the weather that closes roads also takes out phones and power."
+      ]
+    },
+    {
+      "h2": "The options worth having ready",
+      "bullets": [
+        "Start earlier. The cheapest answer on most sites, and the one that needs a decision the day before rather than on the night.",
+        "Put the guard up near the site for the night, where the contract and the guard agree to it. It costs money and it holds the post.",
+        "Move a guard from a post that is already closed, which needs the client's agreement and a record of what was left uncovered.",
+        "Reduce the post to its essential duties, with the client's agreement, and record it the same way as any other short post.",
+        "Accept that a post will be late and tell the client before it happens, which is a different thing from telling them afterwards."
+      ]
+    },
+    {
+      "h2": "What can honestly be promised",
+      "p": [
+        "A security company cannot promise a guard will reach a site through a closed road. It can promise that somebody will call the client, that the post will be covered as soon as it is physically possible, and that the record will say what happened and when. Put that in the contract conversation rather than in an apology after the first storm.",
+        "The client's own emergency plan matters here too. Some sites have a duty manager who can lock a gate and some do not, and knowing which is which before the night is the difference between a controlled closure and a phone call at three in the morning."
+      ]
+    },
+    {
+      "h2": "Record it and count the cost",
+      "p": [
+        "Every disrupted shift gets a line: what the trigger was, which posts were affected, what was done and what it cost in hours. That is what turns next year's plan from an opinion into something you can price, and it is the evidence you need if the client asks why the invoice shows extra hours in February.",
+        "<a href=\"/resources/weekly-operating-cost-review/\">The weekly cost review</a> is where those hours show up while they can still be explained, and <a href=\"/resources/shift-record-gaps/\">documenting a gap</a> is how the night reads afterwards. <a href=\"/resources/multi-site-management/\">Running several sites</a> matters most in exactly this situation, because the decision is usually which site to protect first."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "There is no weather trigger and no disruption plan in Patrovex. The <a href=\"/scheduling/\">week grid</a> is where a shift gets moved and the <a href=\"/alerts/\">alerts board</a> is where a shift with nobody clocked in appears, which is how a disruption becomes visible after the fact. The plan, the calls and the record of what was agreed are yours."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A shift can be moved on the week grid and the change saves on the drop.",
+      "screen": "App: Schedule, week grid"
+    },
+    {
+      "text": "There is no weather or disruption trigger in the app.",
+      "screen": "App: Schedule and Alerts"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/shift-record-gaps/",
+    "https://patrovex-site.netlify.app/resources/weekly-operating-cost-review/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "A promise of cover in all conditions",
+      "why": "Nobody can promise that a road will be open, and a contract that says so is a liability."
+    },
+    {
+      "item": "Who pays for a disrupted shift",
+      "why": "Set by the contract and by local employment rules, not by the plan."
+    },
+    {
+      "item": "Advice on travel safety",
+      "why": "That belongs with the local authority guidance and the employer's own risk assessment."
+    }
+  ]
+}

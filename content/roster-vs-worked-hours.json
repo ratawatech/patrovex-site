@@ -1,0 +1,81 @@
+{
+  "path": "/resources/roster-vs-worked-hours/",
+  "group": "scheduling",
+  "title": "Compare the roster with the hours worked | Patrovex",
+  "description": "A weekly comparison of what the roster promised and what the clock recorded, the four differences that matter, and which ones to chase first.",
+  "h1": "Compare the roster with the hours that were worked",
+  "lede": "The roster is a plan and the clock is a fact. The distance between them, read once a week, is the cheapest early warning a guard company has.",
+  "blocks": [
+    {
+      "h2": "Two columns, one window",
+      "p": [
+        "Take the same dates for both. A roster for this week against attendance for this month produces a number that means nothing, and it is the commonest way this exercise gets abandoned as useless.",
+        "Put the rostered hours and the worked hours side by side, for each post and for each guard. You are not looking for a total, you are looking for the rows where the two disagree, and there are only four kinds of disagreement."
+      ]
+    },
+    {
+      "h2": "The four differences",
+      "bullets": [
+        "Hours short: a shift on the roster with no attendance behind it. Either nobody worked it or somebody worked it and did not clock in, and the two need different answers.",
+        "Hours long: attendance beyond the roster, from a late relief, an extension or a guard who stayed. This is the one that costs money quietly.",
+        "A different site: the guard clocked in somewhere else, which is either a roster error or a guard sent across at short notice.",
+        "A different guard: somebody worked the shift who is not on the roster row. Normal in a company that covers its shifts, and a problem only when the record does not say so."
+      ]
+    },
+    {
+      "h2": "Which to chase first",
+      "p": [
+        "Hours long, because they are already spent. Then hours short on a post that matters, because an uncovered post is a client problem waiting to be discovered. The other two can usually wait for the same conversation, since both of them are about who was where.",
+        "Chase the row, not the total. A week that is four hours over in total might be two posts that are each badly wrong in opposite directions, and the total hides both of them."
+      ]
+    },
+    {
+      "h2": "Fix the cause, not the number",
+      "p": [
+        "Every difference has a cause and the cause is almost always one of three things: the roster was wrong, the clock-in was missed, or somebody made a decision on the night that nobody wrote down. Only the first is fixed by changing the roster, and only the second is fixed by telling guards to clock in properly.",
+        "The third is the interesting one. A supervisor who moved a guard to cover a gap made a reasonable decision and did not record it, and the difference it produces will look like an error for as long as nobody knows. <a href=\"/resources/attendance-exception-queue/\">The exception queue</a> is where those rows should be explained rather than corrected silently."
+      ]
+    },
+    {
+      "h2": "Do it weekly, not monthly",
+      "p": [
+        "By the end of the month the supervisor who remembers the night has forgotten it, and the difference becomes an unexplained number in a payrun. A week is short enough that somebody still knows what happened and long enough to see a pattern.",
+        "It also feeds the cost review directly. <a href=\"/resources/weekly-operating-cost-review/\">The weekly cost review</a> is where the hours-long rows become a margin conversation, and <a href=\"/resources/guard-company-kpis/\">the numbers a guard company can pull</a> puts this comparison in the context of the other five checks worth doing in the same sitting."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "The <a href=\"/scheduling/\">week grid</a> holds the roster and the attendance rows hold the hours, and the payrun is built from the attendance rather than the roster, which is exactly why the comparison has to be made by a person. The app shows both; it does not put them side by side and explain the difference. <a href=\"/resources/guard-payroll-from-attendance/\">Payroll from attendance</a> is what happens after the differences are settled."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun is built from attendance rows, and a payrun can be opened to see where each guard's hours came from.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "There is no roster against attendance variance report in the app.",
+      "screen": "App: Schedule, Attendance and Dashboard"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/weekly-operating-cost-review/",
+    "https://patrovex-site.netlify.app/resources/attendance-exception-queue/",
+    "https://patrovex.netlify.app/payroll/"
+  ],
+  "excluded": [
+    {
+      "item": "An acceptable variance",
+      "why": "It depends on the site and the contract. The useful measure is the trend on one post, not a target."
+    },
+    {
+      "item": "A variance report in the app",
+      "why": "Not built."
+    },
+    {
+      "item": "What to do about the pay difference",
+      "why": "That is the payroll process, covered on the payroll pages."
+    }
+  ]
+}

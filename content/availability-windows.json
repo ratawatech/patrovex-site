@@ -1,0 +1,77 @@
+{
+  "path": "/resources/availability-windows/",
+  "group": "scheduling",
+  "title": "Availability windows a scheduler can use | Patrovex",
+  "description": "How to record what a guard can actually work: days, hours, travel limit and notice, how long an answer stays good, and why it is not the same as approved leave.",
+  "h1": "Record availability windows you can schedule against",
+  "lede": "A guard who says they are flexible is telling you they will consider the shift, not that they can work it. A window is the smaller, more useful statement: these days, these hours, this far from home, with this much notice.",
+  "blocks": [
+    {
+      "h2": "What a window holds",
+      "p": [
+        "Keep the record to four fields and a date. Days and hours the guard can work, how far they will travel or which sites they will go to, how much notice they need, and when they last confirmed it.",
+        "The notice field is the one most offices leave out, and it is the one that decides whether a call at 16:00 for an 18:00 shift is reasonable. A guard who needs a day's notice is not being difficult; they are telling you what makes the shift workable."
+      ]
+    },
+    {
+      "h2": "Collect it the same way every time",
+      "bullets": [
+        "Ask in the same words for every guard, so the answers can be compared. A conversation produces a story; a form produces a window.",
+        "Record the answer, not your interpretation of it. Flexible about weekends is not the same as available every weekend.",
+        "Date every answer. An availability record with no date is a rumour with a filing system.",
+        "Confirm it again before a cycle starts, not after a shift is missed."
+      ],
+      "p": "Record the answer, not your interpretation of it. Flexible about weekends is not the same as available every weekend, and the difference only shows up on a Saturday. Keep the record short enough that a guard will fill it in again next month, and keep one copy. Two lists, one in the office and one in a phone, is how a guard ends up being told two different things about the same Thursday."
+    },
+    {
+      "h2": "Keep it apart from approved leave",
+      "p": [
+        "Availability is a preference about work. Leave is a decision that has already been made, and it belongs in the employer's leave record with its approval and its dates. Mixing the two produces the worst outcome in a roster: a guard who is marked unavailable on a day the office thinks is still negotiable, or a booked holiday that a scheduler reads as a preference and overrides.",
+        "Keep the reason out of the scheduling record too. The roster needs to know that Thursday is not possible; it does not need to know why, and the guard should not have to explain a hospital appointment to get a shift moved.",
+        "A window also expires quietly. A guard who could work nights in March may be on a day-only arrangement by June, and nothing in the record will say so unless somebody asks. Put a review date on the record and treat an unconfirmed window as unknown rather than available. That is a harder position to schedule from and a much easier one to defend when a shift goes wrong."
+      ]
+    },
+    {
+      "h2": "Use it at the point of assignment",
+      "p": [
+        "A window is only worth keeping if it is read when a shift is placed. On the week grid that means opening the guard before dropping a shift on them, not after. A window that gets checked at the end of the week is a record of what you did, not a tool for deciding.",
+        "When the answer is no, write down what was offered and what came back. Three refusals in a cycle from the same guard is information, and it is also the evidence you need if the conversation ever gets difficult.",
+        "The other place a window gets used is the short-notice call. The list of people who can cover tonight is not the same as the list of people who are available in general, and asking the second list is how a scheduler spends forty minutes on the phone at five in the afternoon. <a href=\"/resources/last-minute-cover-availability/\">The short-notice cover list</a> is the smaller, more current version of the same idea."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "Patrovex does not hold availability or leave. The roster is built by hand on the week grid and the guard record carries the licence, the role and the phone, nothing about when someone can work. Until that changes, the window lives in the office's own record and the person placing the shift has to read it. <a href=\"/resources/scheduler-planned-absence-reserve/\">Planning reserve cover for absences</a> covers what to do when a window and a holiday collide, and <a href=\"/resources/shift-swap-approval/\">approving a shift swap</a> covers the change a guard makes on their own."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The guard record holds name, phone, role, licence number and expiry, and active status.",
+      "screen": "App: Guards, guard record"
+    },
+    {
+      "text": "Patrovex does not record availability or leave requests.",
+      "screen": "App: Schedule and Guards; /scheduling/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/scheduler-planned-absence-reserve/",
+    "https://patrovex-site.netlify.app/resources/last-minute-cover-availability/",
+    "https://patrovex.netlify.app/guards/"
+  ],
+  "excluded": [
+    {
+      "item": "A self-service availability screen for guards",
+      "why": "Not built. There is no guard login for preferences, only the shift and timesheet view."
+    },
+    {
+      "item": "Storing the reason for an unavailable day",
+      "why": "The roster needs the constraint, not the medical or family detail behind it."
+    },
+    {
+      "item": "Rules about requesting leave",
+      "why": "Set by the employer's policy and local law, not by a scheduling guide."
+    }
+  ]
+}

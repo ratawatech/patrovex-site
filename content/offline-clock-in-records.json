@@ -1,0 +1,82 @@
+{
+  "path": "/resources/offline-clock-in-records/",
+  "group": "scheduling",
+  "title": "When there is no signal to clock in with | Patrovex",
+  "description": "Basements, remote sites and dead batteries: the paper fallback when a guard cannot clock in, who confirms it, and how the row reaches the record.",
+  "h1": "When there is no signal to clock in with",
+  "lede": "Basements, remote sites and flat batteries all produce the same problem: a guard who was on the post and a record that says nothing. What matters is what the supervisor does about it that night.",
+  "blocks": [
+    {
+      "h2": "Know where it happens",
+      "p": [
+        "Most companies can name the sites with no signal off the top of their head, and those names are the beginning of the fix. Write them down, post the list with the site's instructions, and tell new guards before their first shift rather than after their first failed clock-in.",
+        "The check itself is the geofence and the shift, which <a href=\"/resources/geofenced-clock-in/\">the geofenced clock-in page</a> covers. This page starts where that one stops: the phone cannot reach the network, so the check cannot run at all."
+      ]
+    },
+    {
+      "h2": "The fallback that holds up",
+      "bullets": [
+        "The time written on the handover sheet by the guard coming off, with a signature. Paper written at the time is evidence.",
+        "A photograph of the post clock, the site radio log or the client's own signing in book, taken at the start of the shift.",
+        "A call to the supervisor from outside the dead zone, made as soon as the guard can get a signal, with the times they started and finished.",
+        "The relief guard's arrival, which shows when the first guard was free to leave."
+      ]
+    },
+    {
+      "h2": "Get it into the record",
+      "p": [
+        "Somebody in the office enters the times, with a note saying why the row was entered by hand and what it is based on. That note is the whole value of the exercise: without it, a hand-entered row is indistinguishable from a row somebody invented.",
+        "Enter it at the end of the shift or the next morning, not at the end of the month. A row entered three weeks later is a row nobody can check against anything, and the guard has stopped caring by then."
+      ]
+    },
+    {
+      "h2": "Rules that keep it honest",
+      "p": [
+        "Limit the fallback to the sites on the dead zone list. A blanket permission to clock in by paper is permission for the record to become a guess everywhere. If a site is added to the list, say who decided and when.",
+        "Require a second source wherever the hours matter: a handover sheet on its own is better than nothing, and a handover sheet with the relief guard's arrival time beside it is a record. Where the two disagree, the earlier and later of the two are usually both true and the difference is the handover.",
+        "Tell the guard what happened to their hours. A guard who clocks in by paper and sees nothing on their timesheet for a week assumes the worst, and they are usually right to."
+      ]
+    },
+    {
+      "h2": "Fix the cause when you can",
+      "p": [
+        "A site with no signal is sometimes a site with no signal and sometimes a site with a phone that has never been set up for the network it is on. Check the second before accepting the first. Where the dead zone is real, an arrangement with the client for a landline or a signing in book at the gate is worth more than a paper process in the office.",
+        "<a href=\"/resources/attendance-exception-queue/\">The attendance exception queue</a> is where the hand-entered rows should land for review, and <a href=\"/resources/guard-shift-handover/\">the shift handover</a> is where the paper trail starts."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "Patrovex has no offline mode. The phone needs a signal to clock in, and there is no queue on the device that sends the clock-in later. That is a real limit, and the honest way to work with it is the paper fallback above plus a record of who entered what. The <a href=\"/attendance/\">attendance screen</a> is where the rows live once they are in."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Clock-in needs a network connection; there is no offline queue on the phone.",
+      "screen": "App: guard view, My shift; /attendance/"
+    },
+    {
+      "text": "A clock-in outside the site geofence is refused and the distance is shown.",
+      "screen": "App: guard view, My shift"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/geofenced-clock-in/",
+    "https://patrovex-site.netlify.app/resources/attendance-exception-queue/",
+    "https://patrovex.netlify.app/attendance/"
+  ],
+  "excluded": [
+    {
+      "item": "An offline clock-in feature",
+      "why": "Not built. The phone needs a signal, and nothing is queued on the device."
+    },
+    {
+      "item": "A general rule that paper times are acceptable",
+      "why": "They are a fallback for known dead zones, and their value depends on the note explaining them."
+    },
+    {
+      "item": "Advice on what to pay for a hand-entered shift",
+      "why": "The employer's policy decides that, and the record should show the decision."
+    }
+  ]
+}

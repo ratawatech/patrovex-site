@@ -1,0 +1,82 @@
+{
+  "path": "/resources/pending-clock-out-shifts/",
+  "group": "scheduling",
+  "title": "Shifts with no clock-out before the period closes | Patrovex",
+  "description": "What to do about a shift with a clock-in and no clock-out: who to ask, what counts as evidence, and the two things never to do with the missing hour.",
+  "h1": "Shifts with no clock-out before the period closes",
+  "lede": "A missing clock-out is not a missing hour. It is an hour nobody has confirmed, and the difference matters the moment it reaches a payrun.",
+  "blocks": [
+    {
+      "h2": "Find them before the period closes",
+      "p": [
+        "List every shift with a clock-in and no clock-out in the period, and count them. In a company of any size the number is never zero, and the only question is whether you find them on the day the period closes or three weeks later when a guard asks why their last night was paid short.",
+        "Give the list to one person. A list that everybody owns is a list nobody works, and the supervisor who was on that night is usually the person with the answer."
+      ]
+    },
+    {
+      "h2": "Ask the person who was there",
+      "p": [
+        "The supervisor on shift is the first call, then the guard who took over the post, then the client's duty manager if the site has one. Each of them can usually say what time the shift actually ended, and each of them is a different kind of evidence.",
+        "Ask a specific question: what time did the guard leave the post, and how do you know. An answer of around seven is not evidence, and it will become a different answer when the guard is asked the same question."
+      ]
+    },
+    {
+      "h2": "What counts as evidence",
+      "bullets": [
+        "The handover note, if it was written at the time and carries a time.",
+        "The relief guard's own clock-in, which shows when the first guard was able to leave.",
+        "A patrol scan after the rostered end, which shows somebody was still walking the site.",
+        "The client's gate log or call record, which is independent of your own staff.",
+        "The guard's own written account, which is the weakest on its own and useful beside any of the others."
+      ]
+    },
+    {
+      "h2": "Two things never to do",
+      "p": [
+        "Never fill the missing clock-out with the rostered end time and say nothing. It is the commonest shortcut in the job, it is right most of the time, and the one time it is wrong it pays a guard for hours they did not work or refuses hours they did. If you use the rostered end as a provisional figure, say that is what it is and who decided it.",
+        "Never delete the row. A shift that disappears takes the clock-in with it, and then there is nothing to correct, nothing to show the guard and nothing to explain if the client's records show somebody on the gate."
+      ]
+    },
+    {
+      "h2": "Leave it open, with a name on it",
+      "p": [
+        "An hour nobody can confirm stays unresolved. Give it an owner, a date to check again, and a note of what has been tried. That is a legitimate state, and it is the one that <a href=\"/resources/attendance-exception-queue/\">an attendance exception queue</a> exists for.",
+        "Before the payrun is finalised, the unresolved rows are the only ones that need a decision. Paying a provisional figure and marking it is a decision somebody made. Paying it silently is a decision nobody can defend. <a href=\"/resources/timesheet-dispute-pack/\">The pack that answers an hours dispute</a> is what you reach for when the guard disagrees with the figure, and the <a href=\"/attendance/\">attendance screen</a> is where the rows came from."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "A clock-out closes the attendance row, and the guard's seven day timesheet shows the site, the times and the difference from the roster. The app does not close a missing row for you, does not raise an alert for a shift with no clock-out, and does not keep a note of who decided a provisional figure. That last part is the office record, and it is worth keeping."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A clock-out closes the attendance row and the hours appear on the guard's timesheet.",
+      "screen": "App: guard view, My timesheet"
+    },
+    {
+      "text": "Alerts cover shifts with no clock-in, late clock-ins and licences, not a shift missing a clock-out.",
+      "screen": "App: Alerts"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/attendance-exception-queue/",
+    "https://patrovex-site.netlify.app/resources/timesheet-dispute-pack/",
+    "https://patrovex.netlify.app/attendance/"
+  ],
+  "excluded": [
+    {
+      "item": "A rule for what to pay when the finish is unknown",
+      "why": "That is the employer's policy and local employment law. The record should show the decision, not invent the rule."
+    },
+    {
+      "item": "Automatic closure of open shifts",
+      "why": "Not built, and an automatic guess is the thing this page argues against."
+    },
+    {
+      "item": "How long a shift can stay unresolved",
+      "why": "Set by the pay period and the employer's own policy."
+    }
+  ]
+}

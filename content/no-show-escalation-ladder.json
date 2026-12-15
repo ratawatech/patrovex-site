@@ -1,0 +1,81 @@
+{
+  "path": "/resources/no-show-escalation-ladder/",
+  "group": "scheduling",
+  "title": "An escalation ladder for a guard who has not arrived | Patrovex",
+  "description": "What to do in the first hour when a guard does not turn up: who calls whom, at what minute, and when the client hears about it.",
+  "h1": "An escalation ladder for a guard who does not arrive",
+  "lede": "A no-show is a sequence, not an event. Deciding the steps in advance is the difference between a post covered at ten past and a post empty at midnight.",
+  "blocks": [
+    {
+      "h2": "Before the shift starts",
+      "p": [
+        "The ladder starts with the roster, not with the phone call. A guard who is rostered for a post they have never worked, after a shift that finished eight hours earlier, on a site forty minutes away, is a no-show waiting for a date.",
+        "At shift start the board is the first check: a shift that began with nobody clocked in, and a shift starting within the next half hour. Those two alerts are the only warning a supervisor gets, and they only work if somebody is looking at the screen. <a href=\"/resources/reducing-no-shows/\">The roster assumptions behind most no-shows</a> is the prevention side; this page is what happens after the assumption has already failed."
+      ]
+    },
+    {
+      "h2": "The first fifteen minutes",
+      "bullets": [
+        "Minute zero: the shift has started and there is no clock-in. Call the guard. One call, then a message, then move on.",
+        "Minute five: call the standby guard, in the order on the standby rota, and tell them the post and the hours.",
+        "Minute ten: tell the site supervisor. They need to know before the client's own staff notice.",
+        "Minute fifteen: if nobody is on the way, the supervisor decides between covering the post themselves, moving a guard from a lower priority post, or reducing the post's scope."
+      ]
+    },
+    {
+      "h2": "When the client hears about it",
+      "p": [
+        "Tell the client once you know the post is not covered, not once you know why. A client who hears at 07:00 that their gate was empty from 06:00 will ask what time you knew, and the honest answer needs to be a short interval.",
+        "Keep the message to the post and the hours, what you did about it, and what happens at the next shift. Leave the guard's name and the guard's reason out of it. The reason is an employment matter and the client has no standing in it, which is also the fastest way to turn a staffing problem into somebody's personal business."
+      ]
+    },
+    {
+      "h2": "Who decides to leave the post empty",
+      "p": [
+        "Somebody has to be allowed to say the post will stay uncovered. Make it a named role, usually the supervisor on duty or the operations manager, and give them the conditions in advance: no standby available, no guard to move, client informed. Then record the decision with its time.",
+        "What you do not want is the decision being made by default at 03:00 because nobody was authorised to make it. A post that is empty by decision is a managed risk. A post that is empty because everyone was waiting for someone else is the thing that loses the contract."
+      ]
+    },
+    {
+      "h2": "Close the ladder the next morning",
+      "p": [
+        "The next morning, write the line: what happened, what was done, what the client was told, and whether the post was covered in the end. Then answer the only question that matters, which is whether the roster made this likely. If it did, change the roster. If it did not, the conversation with the guard is a separate matter and should be held as one.",
+        "A ladder that is never reviewed becomes a ritual. <a href=\"/resources/last-minute-cover-availability/\">The short-notice cover list</a> is what makes the first fifteen minutes work, and <a href=\"/resources/shift-record-gaps/\">documenting the gap</a> is what stops the next one being invisible."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "The <a href=\"/alerts/\">alerts board</a> carries the two warnings this ladder depends on, and it reads itself again every thirty seconds while it is open. There is no push notification to a phone, so somebody has to have the board open. There is no escalation workflow, no call logging and no automatic standby call: the ladder is your process, and the board is the trigger."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Alerts cover a shift that started with nobody clocked in and a shift starting within thirty minutes.",
+      "screen": "App: Alerts, shift alerts"
+    },
+    {
+      "text": "The alerts board refreshes itself every thirty seconds while it is open, and there is no push notification.",
+      "screen": "App: Alerts; /alerts/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/reducing-no-shows/",
+    "https://patrovex-site.netlify.app/resources/last-minute-cover-availability/",
+    "https://patrovex.netlify.app/alerts/"
+  ],
+  "excluded": [
+    {
+      "item": "Fixed minute marks for every company",
+      "why": "A single post and a twenty post contract need different timings. The order matters more than the numbers."
+    },
+    {
+      "item": "Automatic calls or messages to guards",
+      "why": "Not built. Nothing is sent to a guard's phone from Patrovex."
+    },
+    {
+      "item": "Disciplinary steps after a no-show",
+      "why": "That is an employment process under local law and the contract, not a scheduling one."
+    }
+  ]
+}

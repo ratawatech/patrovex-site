@@ -1,0 +1,77 @@
+{
+  "path": "/resources/coverage-gap-register/",
+  "group": "scheduling",
+  "title": "A register of shifts that were not covered | Patrovex",
+  "description": "One line for every shift that went uncovered: the post, the hours, the reason, who was told and how it closed, so the same gap stops repeating.",
+  "h1": "Keep a register of the shifts that were not covered",
+  "lede": "A gap handled on the phone and forgotten by Friday teaches nobody anything. The register is the short list that turns a bad night into a change to the roster.",
+  "blocks": [
+    {
+      "h2": "One line, seven fields",
+      "p": [
+        "Keep it to a line. The date and the post, the hours that were not covered, a reason from a short list, who went looking for cover, when the client was told, and how the line closed. That is enough to see a pattern and short enough that a supervisor will actually fill it in at the end of a bad night.",
+        "The field most registers leave out is the last one. A line that never closes turns the register into a complaint log, and a log nobody closes stops being read within a month.",
+        "Fill it in the same shift, not at the end of the month. The details that matter, which post, which hours, who was called and in what order, are gone by the following week, and a register reconstructed from memory is a list of the gaps somebody still remembers."
+      ]
+    },
+    {
+      "h2": "Use a short reason list",
+      "bullets": [
+        "No cover available, which means the list was called and nobody could take it.",
+        "A guard did not turn up, which is a different problem and belongs with the supervisor's escalation.",
+        "A guard left the post before the shift ended.",
+        "The client changed or cancelled at short notice, which is not a failure at all and still costs money.",
+        "Transport or weather made the shift impossible.",
+        "A roster error, which means the gap was created by the office and can be prevented outright."
+      ]
+    },
+    {
+      "h2": "Read it once a month, by post",
+      "p": [
+        "Sort the lines by post rather than by date. Three gaps on the same post in a month is not bad luck, it is a post that is hard to cover: too far, too isolated, wrong shift length, or a guard who keeps being assigned to it. The fix is in the roster or the contract, not in the supervisor's phone list.",
+        "Sort by weekday next. A post that fails on Sundays and never on Wednesdays is telling you something about the people you have, and it is the kind of thing a weekly review misses because each single week looks survivable. <a href=\"/resources/roster-mistakes/\">The roster mistakes that cost money</a> covers the errors that create gaps in the first place."
+      ]
+    },
+    {
+      "h2": "What the client is told",
+      "p": [
+        "A gap that reached the client is a different line from one that was covered before anyone noticed, and the two should not be mixed. For the ones that reached the client, record what they were told and when, because the next conversation about service will start there.",
+        "The daily report is the natural place for it. <a href=\"/resources/client-daily-report/\">What belongs in a client daily report</a> keeps the note factual: post, hours, what was done, what happens next. <a href=\"/resources/shift-record-gaps/\">Documenting a gap in the shift record</a> is the wording, and <a href=\"/resources/monthly-client-service-review/\">the monthly service review</a> is where a repeating gap gets discussed rather than apologised for again."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "There is no gap register and no coverage report. The <a href=\"/alerts/\">alerts board</a> tells you a shift started with nobody clocked in, and the attendance rows show the shift with no hours against it, which is how you find the gaps to write down. The register itself is a page you keep. <a href=\"/resources/last-minute-cover-availability/\">The short-notice cover list</a> is the other half: who might have taken it."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Alerts include a shift that started with nobody clocked in, and a shift starting within thirty minutes.",
+      "screen": "App: Alerts, shift alerts"
+    },
+    {
+      "text": "There is no coverage gap register or coverage report in the app.",
+      "screen": "App: Schedule and Dashboard"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/shift-record-gaps/",
+    "https://patrovex-site.netlify.app/resources/client-daily-report/",
+    "https://patrovex.netlify.app/alerts/"
+  ],
+  "excluded": [
+    {
+      "item": "A target number of gaps a month",
+      "why": "It depends on the contracts and the labour market around the sites."
+    },
+    {
+      "item": "Publishing the register to the client",
+      "why": "It carries internal reasons and names. The client gets the notice about their own post."
+    },
+    {
+      "item": "Automatic gap detection",
+      "why": "Not built. The alerts board and the attendance rows are what you read."
+    }
+  ]
+}

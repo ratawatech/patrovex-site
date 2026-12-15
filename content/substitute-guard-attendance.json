@@ -1,0 +1,81 @@
+{
+  "path": "/resources/substitute-guard-attendance/",
+  "group": "scheduling",
+  "title": "When the guard on the post is not on the roster | Patrovex",
+  "description": "A different guard works the shift: how the substitution gets recorded, what the timesheet should show, and why the client report has to agree with it.",
+  "h1": "When the guard on the post is not the one on the roster",
+  "lede": "The roster says one name and the gate has another. That is normal in a company that covers its shifts, and it becomes a problem only when the record disagrees with itself.",
+  "blocks": [
+    {
+      "h2": "Name the substitution once",
+      "p": [
+        "Either the roster row is changed to the guard who worked, or the row stays and a note explains who covered and why. Both are workable. What is not workable is the third option, which is the roster saying one thing, the timesheet saying another and the client report saying a third.",
+        "Choose which one your company does and do it the same way every time, because the value of the record is that somebody else can read it without asking you."
+      ]
+    },
+    {
+      "h2": "What the timesheet shows",
+      "p": [
+        "The guard who clocked in is the guard who is paid. That sounds obvious, and it is the point where substitutions go wrong: a guard covers a shift for somebody else, clocks in on their own account, and the hours land on a person the roster never mentioned.",
+        "That is correct behaviour from the app and it is what makes the pay side honest. The office then has one job, which is to make the roster agree, so the hours and the roster tell the same story by the time anybody reviews them."
+      ]
+    },
+    {
+      "h2": "Check the licence and brief the post",
+      "bullets": [
+        "The substitute has to hold the licence the post requires, and the grid marks a missing or expired licence where the shift is assigned.",
+        "A guard who has never worked the site needs the post orders and a handover, not just an address. The first hour of a substitute's shift is the weakest hour on the site.",
+        "The site supervisor needs to know who is coming, by name, before they arrive.",
+        "If the post needs a skill the substitute does not have, the substitution is the wrong answer regardless of who is free."
+      ]
+    },
+    {
+      "h2": "Make the client report agree",
+      "p": [
+        "If the daily report names the guard on each post, the substitute has to appear there too. A client who reads one name in the report and saw another at the gate has found a small inconsistency, and small inconsistencies are how clients start checking everything.",
+        "<a href=\"/resources/client-daily-report/\">What belongs in a client daily report</a> keeps the report to the facts, and <a href=\"/resources/report-recipient-check/\">checking who receives it</a> is worth doing before a substitution becomes a conversation about who knew what."
+      ]
+    },
+    {
+      "h2": "Close the loop with the roster",
+      "p": [
+        "At the end of the week, the substitutions are the rows where roster and attendance disagreed for a good reason. Read them together: a post with a substitute every week is a post with a staffing problem, and a guard who substitutes every week is either a willing cover or somebody being taken advantage of.",
+        "<a href=\"/resources/shift-swap-approval/\">Approving a shift swap</a> is the arranged version of this, and <a href=\"/resources/guard-shift-handover/\">the handover</a> is what makes a substitute's first hour safer. <a href=\"/resources/timesheet-approval-and-signoff/\">Timesheet approval and signoff</a> is where the hours are confirmed once the record agrees with itself."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "The guard clocks in on the shift they are rostered for, and the hours belong to the guard who clocked in. The <a href=\"/scheduling/\">week grid</a> marks a missing or expired licence where a shift is assigned, which is the check that stops the wrong substitute being placed in the first place. Nothing in the app links a substitution to a client report: that agreement is yours to keep."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A guard clocks in against the shift they are rostered for, and the hours are recorded against that guard.",
+      "screen": "App: guard view, My shift"
+    },
+    {
+      "text": "A guard with a missing or expired licence is marked on the week grid.",
+      "screen": "App: Schedule, week grid"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/shift-swap-approval/",
+    "https://patrovex-site.netlify.app/resources/client-daily-report/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "Whether a substitute must be paid a different rate",
+      "why": "Set by the contract and by local law, and it is not a scheduling decision."
+    },
+    {
+      "item": "Automatic substitution recording",
+      "why": "Not built. The office aligns the roster and the report by hand."
+    },
+    {
+      "item": "A rule for how often substitution is acceptable",
+      "why": "It depends on the post and the contract. The pattern is worth reading, not scoring."
+    }
+  ]
+}

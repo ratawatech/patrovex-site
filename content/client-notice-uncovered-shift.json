@@ -1,0 +1,79 @@
+{
+  "path": "/resources/client-notice-uncovered-shift/",
+  "group": "scheduling",
+  "title": "Telling a client a shift was not covered | Patrovex",
+  "description": "How and when to tell a client a post went uncovered: the timing, the three facts to include, what to leave out, and where the notice is recorded.",
+  "h1": "Telling a client a shift was not covered",
+  "lede": "The client finds out either from you or from their own staff arriving at an empty desk. The first is a phone call. The second is a contract review with your name on it.",
+  "blocks": [
+    {
+      "h2": "When to tell them",
+      "p": [
+        "If you know before the shift that it cannot be covered, tell the client before the shift starts. That is a notice, and it gives them the chance to move someone or close a gate. If you find out at shift start, tell them within the hour, and tell them the truth about when you knew.",
+        "The version that damages a contract is not the gap. It is the gap discovered by the client's own manager at 08:00, followed by an explanation that arrives at lunchtime. The interval between the two is what gets remembered."
+      ]
+    },
+    {
+      "h2": "Three facts and one promise",
+      "p": [
+        "Give the post and the hours that were not covered, what you did about it, and what is happening at the next shift. That is the whole message. Everything else in it is either an apology or a defence, and both get longer the more they are written.",
+        "The one thing worth adding is a specific next step: a named guard for the next shift, or a supervisor visit, or a call at a stated time. A client who has a next step stops asking what happens now."
+      ]
+    },
+    {
+      "h2": "What to leave out",
+      "p": [
+        "Leave out the guard's name, the guard's reason and anything that sounds like a decision about the guard. The client has no standing in an employment matter, and a message that names a person invites them to have an opinion about that person. It also travels: a named guard in a client email is a named guard in the client's internal thread.",
+        "Leave out the speculation too. If the reason is not known at the time of the notice, say the post was not covered and that the cause is being checked. A message that guesses and later turns out wrong is worse than one that says less."
+      ]
+    },
+    {
+      "h2": "Record the notice, not just the gap",
+      "p": [
+        "Write down what the client was told and when, and who took the call. That line is what turns the next conversation from a dispute into a review: you can show that they knew on the night, and what they were told.",
+        "The daily report for that site should carry the same wording, so the record the client reads matches the call they took. <a href=\"/resources/client-daily-report/\">What belongs in a client daily report</a> keeps it to the facts, and <a href=\"/resources/report-recipient-check/\">checking who receives the report</a> matters here, because a notice sent to the wrong person is a notice that did not happen."
+      ]
+    },
+    {
+      "h2": "Then talk about the pattern",
+      "p": [
+        "One uncovered shift is an incident. Three on the same post is a service problem, and it belongs in the monthly review rather than in a fourth apology. Bring the numbers, the cause and the change you have made, and let the conversation be about the contract rather than about the night.",
+        "<a href=\"/resources/monthly-client-service-review/\">Running a monthly service review</a> is where that lands, and <a href=\"/resources/shift-record-gaps/\">documenting the gap in the shift record</a> is the wording that keeps the record honest in the meantime."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "Nothing is emailed to a client from Patrovex. The <a href=\"/client-reports/\">client report</a> is a link you send yourself, and the <a href=\"/alerts/\">alerts board</a> is what tells you a post was not covered. The notice is a call and a message you write, and the record of it is the one you keep."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The client report is a link the office sends; nothing is emailed to a client from inside the app.",
+      "screen": "App: Clients and client report; /client-reports/"
+    },
+    {
+      "text": "Alerts include a shift that started with nobody clocked in.",
+      "screen": "App: Alerts, shift alerts"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/client-daily-report/",
+    "https://patrovex-site.netlify.app/resources/monthly-client-service-review/",
+    "https://patrovex.netlify.app/client-reports/"
+  ],
+  "excluded": [
+    {
+      "item": "Notice periods for an uncovered shift",
+      "why": "Set by the contract and by the service level agreed with the client."
+    },
+    {
+      "item": "A template apology",
+      "why": "A written apology reads as a position. The facts and the next step do the work."
+    },
+    {
+      "item": "Credits or refunds for a missed shift",
+      "why": "A commercial decision under the contract, not a scheduling one."
+    }
+  ]
+}

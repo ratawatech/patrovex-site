@@ -1,0 +1,72 @@
+{
+  "path": "/resources/guard-leaves-post-mid-shift/",
+  "group": "scheduling",
+  "title": "When a guard leaves a post before the shift ends | Patrovex",
+  "description": "A guard walks off at two in the morning: what the supervisor does first, how the post gets covered, what the record says and what waits until morning.",
+  "h1": "When a guard leaves a post before the shift ends",
+  "lede": "A guard leaving mid-shift is a coverage problem, a welfare question and a conduct question at once. Doing them in the wrong order makes all three worse.",
+  "blocks": [
+    {
+      "h2": "Cover the post first",
+      "p": [
+        "Whatever the reason, the post is now empty. That is the only thing that has to be solved in the next twenty minutes. Call the standby guard, then the next name on the cover list, then the supervisor. If nobody can reach the site, the supervisor goes, and if the supervisor cannot go, the post is reduced in scope and the client is told.",
+        "None of those decisions need to know why the guard left. Deciding the cover first also protects the guard, because a supervisor who is on the phone arguing about a reason is not on the phone finding a relief."
+      ]
+    },
+    {
+      "h2": "Then check on the person",
+      "p": [
+        "A guard who leaves a post at two in the morning is sometimes unwell, sometimes frightened, and sometimes at the end of a week that was too much. Call them. Ask whether they are safe and whether they need anything, and write down what they say in their own words.",
+        "This is not the moment for a disciplinary conversation, and holding one now is how a company turns a staffing problem into an employment claim. <a href=\"/resources/supervisor-welfare-check/\">Welfare checks on isolated posts</a> covers the same instinct in a calmer setting, and it is worth reading before the situation arrives."
+      ]
+    },
+    {
+      "h2": "Write the record that night",
+      "p": [
+        "Times, facts, what was said, who was called and in what order. Not conclusions. A record written at 03:00 with the words 'left without permission' in it has decided the outcome before anybody has heard the other side, and the guard's version will be read by someone who was not there.",
+        "The shift record needs the gap marked, because a shift with hours missing and no explanation looks like a clock error. <a href=\"/resources/shift-record-gaps/\">Documenting a gap in the shift record</a> is the wording, and the <a href=\"/resources/guard-shift-handover/\">handover</a> should carry the open items: which gate was left, which duty did not happen, what the next guard needs to know."
+      ]
+    },
+    {
+      "h2": "The next morning",
+      "p": [
+        "In daylight, with the cover settled, three things happen. The guard is asked for their account in writing. The supervisor writes theirs. Somebody decides whether this is a conduct matter, a welfare matter or a misunderstanding, and that decision is recorded with a name against it.",
+        "It is also worth asking the question nobody wants to ask at 03:00, which is whether the roster made it likely: a sixth night in a row, a post with no relief, a guard sent to a site they did not know. If the answer is yes, the fix is the roster."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "The clock-out closes the row, so the hours stop where the guard stopped, and the <a href=\"/alerts/\">alerts board</a> shows a shift that started with nobody clocked in rather than one that emptied halfway through. There is no abandonment flag and no notification when a guard clocks out early. The gap is something the supervisor notices and records, and <a href=\"/resources/last-minute-cover-availability/\">the short-notice cover list</a> is what makes the first twenty minutes possible."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Clock out closes the attendance row and the hours worked appear on the timesheet.",
+      "screen": "App: guard view, My timesheet"
+    },
+    {
+      "text": "Alerts do not include a guard clocking out early or abandoning a post.",
+      "screen": "App: Alerts"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/shift-record-gaps/",
+    "https://patrovex-site.netlify.app/resources/supervisor-welfare-check/",
+    "https://patrovex.netlify.app/alerts/"
+  ],
+  "excluded": [
+    {
+      "item": "Whether leaving a post is misconduct",
+      "why": "That depends on the contract, the site instructions and local employment law."
+    },
+    {
+      "item": "A script for the call to the guard",
+      "why": "The useful part is asking whether they are safe, and a script gets in the way of that."
+    },
+    {
+      "item": "Automatic detection of an abandoned post",
+      "why": "Not built. There is no early clock-out alert."
+    }
+  ]
+}

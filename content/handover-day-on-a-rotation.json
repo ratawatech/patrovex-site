@@ -1,0 +1,73 @@
+{
+  "path": "/resources/handover-day-on-a-rotation/",
+  "group": "scheduling",
+  "title": "Plan the changeover day on a rotation | Patrovex",
+  "description": "The day a cycle flips is where a rotation breaks: the gap between the last night and the first day, who briefs whom, and what the handover records.",
+  "h1": "Plan the changeover day on a rotation",
+  "lede": "Every cycle has one day that does not fit. The pattern that works for three weeks falls over on the fourth, because it turns over in the middle of a night.",
+  "blocks": [
+    {
+      "h2": "Find the day",
+      "p": [
+        "Take the pattern and lay it on a calendar for two full cycles. Mark the point where the group of guards changes, which is rarely at midnight and rarely on the same weekday for every post. That is the changeover.",
+        "Now count the hours between the last shift one guard works and the first shift they work in the new cycle. If that number is smaller than a night's sleep, the pattern is asking somebody to do something unreasonable once a cycle, and it will be the same person every time unless the pattern rotates."
+      ]
+    },
+    {
+      "h2": "The gap nobody priced",
+      "p": [
+        "A cycle that ends at 06:00 on a Monday and restarts at 18:00 on the same Monday leaves twelve hours. That is enough to sleep and not enough to have a day. A cycle that ends at 06:00 and restarts at 06:00 the next morning leaves twenty four, which is the version most guards will accept.",
+        "Where the gap is short, someone covers the overlap or the post sits with one guard longer than the roster says. Either way the hours exist and they are not in the pattern. Write them into the changeover line so the week is priced before it is worked, and so a supervisor is not solving it at 05:30.",
+        "A short gap also changes who is on the post when the client's own staff arrive. The guard finishing the cycle is tired, the one starting is not briefed, and the first hour of the new cycle is the weakest hour of the month."
+      ]
+    },
+    {
+      "h2": "Brief the incoming guard",
+      "p": [
+        "Changeover is also the only time the whole post changes hands at once. The outgoing guard has the week's context: which gate was left open, which client visitor is expected, which piece of equipment is failing. None of that survives a text message.",
+        "Run the normal <a href=\"/resources/guard-shift-handover/\">shift handover</a> on the changeover and treat it as the important one. <a href=\"/resources/closeout-open-items/\">Open items that carry across shifts</a> is the list that stops the same fault being rediscovered every cycle, and <a href=\"/resources/overnight-shift-dates/\">recording a night that crosses two dates</a> matters most on exactly this day."
+      ]
+    },
+    {
+      "h2": "Write it into the pattern",
+      "p": [
+        "A changeover that only exists in the roster is rediscovered every cycle. Put the changeover day in the one page that describes the pattern, with the gap, the overlap hours and who briefs whom. When the contract changes, that page is what gets reviewed.",
+        "<a href=\"/resources/recurring-roster-review/\">Reviewing a recurring roster</a> before it is copied is where this catches: the exception list should always start with the changeover, because it is the one day in the cycle where a straight copy will be wrong."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "The <a href=\"/scheduling/\">week grid</a> shows the shifts as they are placed, and a shift that would double book a guard is refused with the clash named, which is the check that catches a changeover mistake after the fact. It does not know what a cycle is, so the changeover line has to come from your pattern document."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A shift that would double book a guard is refused and the clashing shift is named.",
+      "screen": "App: Schedule, week grid"
+    },
+    {
+      "text": "The app has no concept of a rotation cycle or a changeover day.",
+      "screen": "App: Schedule"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/guard-shift-handover/",
+    "https://patrovex-site.netlify.app/resources/overnight-shift-dates/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "Minimum rest between shifts",
+      "why": "Set by local law and sometimes by the contract. Check the rule where you operate."
+    },
+    {
+      "item": "A pattern that avoids a changeover entirely",
+      "why": "Any rotation with more than one person has a changeover. It can be moved, not removed."
+    },
+    {
+      "item": "Automatic changeover planning",
+      "why": "Not built. Shifts are placed by hand."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "path": "/resources/rotation-fairness-ledger/",
+  "group": "scheduling",
+  "title": "Keeping weekends and nights fair across a rotation | Patrovex",
+  "description": "A simple count of unpopular shifts per guard per cycle, what to do when the count drifts, and how to rebalance a rotation without breaking rest.",
+  "h1": "Keeping weekends and nights fair across a rotation",
+  "lede": "Nobody resigns over one Saturday. They resign after the fourth Saturday in a row, when the pattern in their head says the office is not counting. A ledger is the cheapest way to show that somebody is.",
+  "blocks": [
+    {
+      "h2": "Count the shifts people notice",
+      "p": [
+        "Fairness arguments are almost never about total hours. They are about which hours. A guard on 42 hours of nights and weekends is doing harder work than a guard on 45 hours of weekday days, and both of them know it.",
+        "Keep one line for each guard per cycle with the counts that get mentioned in the yard: nights, weekend days, public holidays, and split shifts where the guard goes home in between. Nothing else belongs in it. The moment the ledger carries pay rates it becomes a document nobody is allowed to see."
+      ],
+      "bullets": [
+        "Count the cycle, not the calendar month. A four-week count is what a rotation actually promises.",
+        "Count the bad pairing as well as the bad shift: a Friday night into a Saturday morning is two of them.",
+        "Keep it per post. A guard who is fair across three posts can still be carrying every weekend at one of them."
+      ]
+    },
+    {
+      "h2": "Read the drift before it becomes a resignation",
+      "p": [
+        "At the end of a cycle, put the highest and lowest count side by side. A difference of one night or one weekend is normal and not worth a conversation. A difference of three means the rotation has drifted, usually because one person has been quietly covering the gaps.",
+        "Two causes account for most of it. The first is relief: the guard who says yes at short notice collects the unpopular shifts, and the roster rewards them with more. The second is a swap that never got swapped back, so one person keeps a night that belonged to somebody else."
+      ]
+    },
+    {
+      "h2": "Rebalance without breaking rest",
+      "p": [
+        "The fix is not to move shifts until the numbers match. Moving a guard from a finished night onto a day shift gives them a short turnaround and a worse week than the one you were trying to fix.",
+        "Change the next cycle instead. Pick the two shifts that would even the count and move them in the week after the current cycle ends, then tell both guards which cycle it starts in. A rebalance that lands in the future is a plan; one that lands tonight is an argument.",
+        "Where a guard has been carrying the load deliberately, say so out loud and give the next cycle back to them. A ledger that only appears when something is wrong gets read as an accusation.",
+        "Two guards on the same count can still be having different weeks, and the conversation that settles it is the one where you show the counts and ask which shift they would rather not have. The ledger is there to make that conversation short, not to end it."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "There is no fairness report in Patrovex and no per-guard count of nights or weekends. The week grid is the record: guards down the side, days across the top, one shift per cell, which is enough to count by eye for one cycle and tiring to count for a year. If the count matters to how your guards stay, keep the ledger beside the roster and reconcile it when the cycle ends. <a href=\"/resources/guard-retention-review/\">Reading handovers for why guards leave</a> covers the other half of the same question. The same weekly review that catches a roster error catches a rotation that has drifted, and <a href=\"/resources/shift-scheduling/\">building a week of shifts</a> is where the cycle gets rebuilt. A cycle that pushes the same people into the same nights is a fatigue question as much as a fairness one, and <a href=\"/resources/guard-fatigue-and-night-work/\">planning for night work</a> is where that shows up in the roster."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The week grid shows guards down the side and days across the top, one shift per cell.",
+      "screen": "App: Schedule, week grid"
+    },
+    {
+      "text": "There is no per-guard count of nights, weekends or holidays in the app.",
+      "screen": "App: Schedule and Dashboard"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/shift-scheduling/",
+    "https://patrovex-site.netlify.app/resources/guard-retention-review/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "A fairness score or a ranking of guards",
+      "why": "A number that ranks people turns a scheduling question into a performance review."
+    },
+    {
+      "item": "Advice on premium pay for nights and weekends",
+      "why": "That is set by local law and by the contract, not by a roster practice."
+    },
+    {
+      "item": "Publishing the ledger to the whole team",
+      "why": "It names individuals. Share the counts with the person they are about."
+    }
+  ]
+}

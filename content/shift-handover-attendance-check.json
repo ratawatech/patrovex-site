@@ -1,0 +1,80 @@
+{
+  "path": "/resources/shift-handover-attendance-check/",
+  "group": "scheduling",
+  "title": "Check attendance at the shift handover | Patrovex",
+  "description": "The five checks a supervisor makes at changeover: who is on post, who has not arrived, who is doubled, who is late, and what the handover records.",
+  "h1": "Check attendance at the handover",
+  "lede": "Changeover is the one moment when the whole roster is visible at once. Five minutes of checking then saves the call at eleven at night when nobody knows who is supposed to be at the gate.",
+  "blocks": [
+    {
+      "h2": "Who is on the post",
+      "p": [
+        "Walk the posts at changeover, or read the clock-ins against the grid if the posts are too far apart to walk. You are matching people to rows: this post has a guard, that post has a guard, and this one does not.",
+        "Do it at the changeover rather than an hour later, because an hour later the person who could have explained is already on their way home. A supervisor who checks at changeover is asking a question; one who checks at midnight is conducting an inquiry."
+      ]
+    },
+    {
+      "h2": "Who has not arrived",
+      "p": [
+        "A shift with no clock-in is not proof of a no-show. The guard may be on the post with a flat battery, or standing at the wrong gate, or inside the fence where the phone cannot reach the network. Call before you conclude anything.",
+        "The distinction matters because the two situations need different responses and produce different records. One is a coverage problem that starts the escalation; the other is a clock-in that needs correcting with a note."
+      ]
+    },
+    {
+      "h2": "Who is doubled",
+      "bullets": [
+        "A guard appearing on two posts at the same changeover, which is usually a roster error and occasionally a guard covering for somebody without telling anyone.",
+        "A guard rostered for a shift that starts before the previous one ends, which the grid should refuse but a manual change after the fact can still produce.",
+        "A relief who has been booked twice by two supervisors who were each solving a different problem."
+      ]
+    },
+    {
+      "h2": "Who is late, and why",
+      "p": [
+        "Late minutes are on the timesheet and the dashboard, and the handover is where the reason gets attached to them. A guard who was twenty minutes late because the relief before them was late is not the same as a guard who was twenty minutes late because they overslept, and only one of those is worth a conversation.",
+        "Write the reason in the handover note in a sentence. Not for the file, for the next supervisor, who will be asked about it and will otherwise have to guess."
+      ]
+    },
+    {
+      "h2": "Write it into the handover",
+      "p": [
+        "The handover note is the record that the next shift reads first, so the attendance line belongs at the top of it: posts covered, posts short, who is late and why, who is doubled. Everything else in the handover is about the site; this line is about the people.",
+        "<a href=\"/resources/guard-shift-handover/\">The shift handover checklist</a> is the full routine, and <a href=\"/resources/security-supervisor-daily-checklist/\">the supervisor's daily checklist</a> is where this check sits in the day. <a href=\"/resources/timesheet-approval-and-signoff/\">Timesheet approval and signoff</a> is what happens to the exceptions afterwards, once the hours are agreed rather than guessed."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "The <a href=\"/alerts/\">alerts board</a> gives the supervisor the two lines that start this check: a shift that began with nobody clocked in, and a shift starting within the next half hour. It refreshes while it is open and there is no push notification, so the check depends on somebody looking. The <a href=\"/scheduling/\">week grid</a> is the other half, showing who was supposed to be where."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Alerts include a shift that started with nobody clocked in and a shift starting within thirty minutes.",
+      "screen": "App: Alerts, shift alerts"
+    },
+    {
+      "text": "Late clock-ins appear with the number of minutes on the alerts board and the dashboard.",
+      "screen": "App: Alerts; Dashboard, Late"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/guard-shift-handover/",
+    "https://patrovex-site.netlify.app/resources/security-supervisor-daily-checklist/",
+    "https://patrovex.netlify.app/alerts/"
+  ],
+  "excluded": [
+    {
+      "item": "A handover checklist that covers every site",
+      "why": "The site-specific parts belong in the post orders, and a generic list long enough to cover them stops being read."
+    },
+    {
+      "item": "A disciplinary process for lateness",
+      "why": "That is an employment matter under local law and the employer's policy."
+    },
+    {
+      "item": "Automatic attendance checking at handover",
+      "why": "Not built. The supervisor does the check against the board and the grid."
+    }
+  ]
+}

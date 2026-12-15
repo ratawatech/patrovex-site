@@ -1,0 +1,75 @@
+{
+  "path": "/resources/roster-cutoff-and-changes/",
+  "group": "scheduling",
+  "title": "Set a cut-off for roster changes | Patrovex",
+  "description": "A change cut-off before the pay period closes, what counts as a late change, who can approve one and how it is recorded so the payrun and the client agree.",
+  "h1": "Set a cut-off for roster changes",
+  "lede": "The roster is never really finished. What it needs is a point after which a change stops being a scheduler's decision and becomes something with a name on it.",
+  "blocks": [
+    {
+      "h2": "Pick the cut-off from the work that follows it",
+      "p": [
+        "The cut-off is not a matter of taste. It sits a fixed number of days before the pay period closes, far enough back that the timesheet exceptions can be checked and the client can be told about anything that changes what they are paying for.",
+        "For most companies that lands two to three working days before the period ends. Publish the date on the roster itself, so the guard sees the same line the office does, and keep it the same every period. A cut-off that moves is a cut-off nobody plans around."
+      ]
+    },
+    {
+      "h2": "What counts as a late change",
+      "bullets": [
+        "A swap agreed between two guards after the cut-off, even when both of them are happy.",
+        "A shift extended on the night, which is the most common one and the one that quietly creates overtime.",
+        "A shift cancelled after the guard has already been told, which is a pay question and a client question at the same time.",
+        "A post added or removed because the client changed their hours."
+      ]
+    },
+    {
+      "h2": "Give every late change the same three fields",
+      "p": [
+        "Who asked, what changed, and who agreed. Add the time it was agreed, because the difference between a change at 14:00 and one at 21:50 is the difference between a plan and an emergency.",
+        "The approver should be the person who owns the cost of the change, not the person who took the call. In a small company that is often the same person, and that is fine as long as it is written down. What does not work is a change that exists only in a phone call, because the guard will remember a different version of it by payday."
+      ]
+    },
+    {
+      "h2": "Make the record reach the money",
+      "p": [
+        "A late change has to arrive in three places: the roster, the attendance row for that shift, and the note the client sees if the hours changed what they are billed. Miss the third and the invoice goes out on the old figure, which is the version the client has already approved.",
+        "In Patrovex the payrun is built from attendance, not from the roster. That is the honest arrangement, and it has one consequence worth knowing: moving a shift after the period has closed does not correct the hours. The attendance row is where the change has to land, and <a href=\"/resources/attendance-exception-queue/\">the attendance exceptions that have to be cleared</a> is the next page.",
+        "There is a second reason to keep the cut-off honest: the guard. A roster that changes after it was published, without the guard being told, produces a person standing at a gate at the wrong hour and a supervisor who did not know either. The cut-off is the point where a change becomes a call rather than an edit, and the call is the part that makes it real."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "There is no cut-off setting and no change log. The week grid saves a shift where you drop it, the payrun reads the attendance rows, and the client report reads the same day. The cut-off and the three fields are a practice you keep beside the roster until the app grows one. <a href=\"/resources/shift-swap-approval/\">Approving a shift swap</a> and <a href=\"/resources/overtime-and-pay-maths/\">the pay maths behind a payrun</a> are the two pages this one leans on, and <a href=\"/resources/shift-scheduling/\">the weekly roster guide</a> is where the week starts."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun is built from attendance rows, not from the roster.",
+      "screen": "App: Payroll; /payroll-and-invoices/"
+    },
+    {
+      "text": "There is no roster cut-off setting and no change log in the app.",
+      "screen": "App: Schedule"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/overtime-and-pay-maths/",
+    "https://patrovex-site.netlify.app/resources/shift-swap-approval/",
+    "https://patrovex.netlify.app/payroll/"
+  ],
+  "excluded": [
+    {
+      "item": "A number of days for every company",
+      "why": "It depends on the pay period, the payroll bureau's deadline and the client's notice terms."
+    },
+    {
+      "item": "Automatic locking of the roster",
+      "why": "Not built. The cut-off is enforced by the process, not by the software."
+    },
+    {
+      "item": "Rules on notice for changing a shift",
+      "why": "Set by the contract and by local employment law."
+    }
+  ]
+}

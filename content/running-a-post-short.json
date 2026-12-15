@@ -1,0 +1,79 @@
+{
+  "path": "/resources/running-a-post-short/",
+  "group": "scheduling",
+  "title": "Running a post short, on purpose | Patrovex",
+  "description": "How to reduce a post deliberately when there is nobody to fill it: which duties drop, who agrees, how the guard is told, and how it gets reversed.",
+  "h1": "Running a post short, on purpose",
+  "lede": "A post with one guard instead of two is a decision, not an accident. Agreed in advance with the client it is a plan. Invented at ten at night by a guard on their own it is a risk nobody signed for.",
+  "blocks": [
+    {
+      "h2": "Decide what the post is actually for",
+      "p": [
+        "Before anything can be dropped, somebody has to say which duties cannot. On most posts that list is short: keeping the means of escape clear, controlling who comes in, and the rounds that the insurance or the client's own policy requires. Everything else is a candidate.",
+        "Write the list down once, calmly, with the site supervisor. Then when a shift is short, the decision is already made and the guard is not improvising at the gate. The <a href=\"/resources/post-orders/\">post order</a> is where this belongs, because it is the document the guard is actually working from."
+      ]
+    },
+    {
+      "h2": "Get the agreement from someone who can give it",
+      "p": [
+        "A reduced post changes what the client is paying for, so the agreement has to come from a person at the client who can make it, at the time it is needed. Find out in advance who that is, and whether they can be reached out of hours. A contract with no out of hours contact is a contract where every reduction is agreed retrospectively.",
+        "Record what was agreed in the client's own words if you can: which duties stop, for which shift, and until when. A verbal agreement is normal at 22:00, and a note of it written at 22:05 is what makes it survive."
+      ]
+    },
+    {
+      "h2": "Tell the guard what to stop doing",
+      "p": [
+        "The guard on the post needs the instruction as clearly as the client does. Which duty is suspended, which one still has to happen, and who to call if something occurs that the suspended duty would have caught. A guard who is told the post is short but not told what to leave out will try to do all of it and do none of it well.",
+        "This is also where a <a href=\"/resources/duty-checklist-review/\">duty checklist</a> earns its keep: if the checklist has times against each duty, the guard can see what is left after the reduction without being told twice."
+      ]
+    },
+    {
+      "h2": "Put it in the record",
+      "p": [
+        "The shift record and the client report both need the same line: post ran with one guard, agreed with a named contact, these duties suspended. That line protects the guard, who did what was asked, and the company, which can show the client agreed.",
+        "<a href=\"/resources/client-daily-report/\">What belongs in a client daily report</a> keeps the note factual. A reduction that never appears in the report is indistinguishable from a guard who did not do the rounds."
+      ]
+    },
+    {
+      "h2": "Put it back",
+      "p": [
+        "Every reduction needs an end date, even a provisional one. The failure mode is not the short shift, it is the short shift that becomes the standard because nobody revisited it. A post that has run with one guard for a month is a post the client is now used to, and the second guard is hard to argue back into the contract.",
+        "Review it at the next service conversation, and treat the return to full cover as a change the client has to agree to as well. <a href=\"/resources/monthly-client-service-review/\">The monthly service review</a> is the natural place, and <a href=\"/resources/guard-break-relief/\">relieving a post for a break</a> is the smaller version of the same decision inside one shift."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "There is no reduced post state in Patrovex. The <a href=\"/scheduling/\">week grid</a> shows one shift or none, and the <a href=\"/alerts/\">alerts board</a> flags a shift that started with nobody clocked in, not one running with fewer people than the contract. The agreement and the record of it are yours, which is why the note in the daily report matters."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A shift is a single row on the week grid; there is no separate state for a post running with fewer guards.",
+      "screen": "App: Schedule"
+    },
+    {
+      "text": "The client daily report is a link the office sends, and it shows the day's record for that site.",
+      "screen": "App: Clients, client report"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/post-orders/",
+    "https://patrovex-site.netlify.app/resources/client-daily-report/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "A reduction in the invoice for a short post",
+      "why": "A commercial decision under the contract. The operations record supports it, it does not set it."
+    },
+    {
+      "item": "Advice on what a site's insurance requires",
+      "why": "The insurer and the client's policy decide that, not a scheduling guide."
+    },
+    {
+      "item": "A standing arrangement for a permanently short post",
+      "why": "That is a contract change, and it should be priced rather than absorbed."
+    }
+  ]
+}

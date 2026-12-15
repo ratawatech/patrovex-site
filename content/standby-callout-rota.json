@@ -1,0 +1,79 @@
+{
+  "path": "/resources/standby-callout-rota/",
+  "group": "scheduling",
+  "title": "Run standby as a rota, not a phone list | Patrovex",
+  "description": "Who is next in line when a shift needs covering: the order, the response window, the refusal, and how to stop standby landing on the same person.",
+  "h1": "Run standby as a rota, not a phone list",
+  "lede": "Standby works when everyone knows whose turn it is. It stops working the week it becomes the same two people saying yes.",
+  "blocks": [
+    {
+      "h2": "Write down what standby obliges",
+      "p": [
+        "Standby is a commitment, and a commitment nobody has described is a favour. Before anyone is put on the rota, write what it asks of them: answer the phone within a stated time, be able to reach a named set of sites within a stated time, stay fit to work, and tell the office when they cannot.",
+        "Whether standby itself is paid, and whether a callout carries a minimum, is a question for the contract and for the rule where you operate. Put the answer in the standby agreement rather than leaving it to be worked out in an argument at the end of the month. A guard who is on standby for a week and never called has still given up the ability to make other plans."
+      ]
+    },
+    {
+      "h2": "Publish the order",
+      "p": [
+        "One primary and one backup for each week, published with the roster. The primary is called first, the backup is called if the primary cannot take it, and the supervisor is called if neither can. That order is the whole system, and it only fails when it is improvised.",
+        "Publish it a week ahead so people can arrange their lives around it. A standby rota that appears on the day is a list of people who happen to be free, which is not the same as a list of people who agreed to be available."
+      ]
+    },
+    {
+      "h2": "Give the response window a number",
+      "p": [
+        "A call that rings out for ten minutes is ten minutes of a post going uncovered. Set a response window, tell everyone what it is, and move to the next person when it passes. Nobody should be penalised for missing a call at 03:00 once, and the shift still needs covering.",
+        "A refusal is allowed and should be quick. A guard who says no in two minutes is more useful than one who says maybe for twenty, because the next call can be made. Record refusals without comment, and look at them in a month rather than in the moment."
+      ]
+    },
+    {
+      "h2": "Keep it fair and keep it rested",
+      "p": [
+        "The same person should not be primary two weeks running unless they ask. Standby after a night shift is not standby, it is a shorter night, and a guard who is called out at the end of one is working hours nobody planned.",
+        "<a href=\"/resources/guard-fatigue-and-night-work/\">Planning for night work</a> applies to standby as much as to the roster: the callout lands on top of whatever the pattern already took. Rotate the duty, keep a record of who has carried it, and check it whenever the rota is rebuilt."
+      ]
+    },
+    {
+      "h2": "Review the calls, not just the rota",
+      "p": [
+        "Once a month, count the callouts and where they came from. If most of them come from one post, the problem is the post. If they come from one weekday, it is the roster. If they come from one guard being unavailable every time they are primary, that is a conversation, and it is a different one from a rota problem.",
+        "<a href=\"/resources/last-minute-cover-availability/\">The short-notice cover list</a> is the pool the rota draws from, and <a href=\"/resources/guard-break-relief/\">relieving a post for a break</a> is the same callout problem inside a single shift, where it is easier to see."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "There is no standby rota in Patrovex and no way to mark who is on call. The <a href=\"/scheduling/\">week grid</a> holds the shifts that are booked, not the people who might take one, and nothing is sent to a guard's phone. Keep the standby order with the roster, and treat the <a href=\"/alerts/\">alerts board</a> as the trigger that starts the first call."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The week grid holds booked shifts; there is no standby or on-call field.",
+      "screen": "App: Schedule"
+    },
+    {
+      "text": "Nothing is pushed to a guard phone from the app.",
+      "screen": "App: Alerts; /scheduling/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/last-minute-cover-availability/",
+    "https://patrovex-site.netlify.app/resources/guard-fatigue-and-night-work/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "Standby pay or a callout minimum",
+      "why": "Set by the contract and by local rules, and it differs by country and by employer."
+    },
+    {
+      "item": "A response window in minutes",
+      "why": "It depends on how far the sites are and how the company works. The number matters less than everyone knowing it."
+    },
+    {
+      "item": "Automatic callout or messaging",
+      "why": "Not built. The calls are made by a person."
+    }
+  ]
+}

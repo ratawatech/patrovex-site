@@ -1,0 +1,75 @@
+{
+  "path": "/resources/published-roster-record/",
+  "group": "scheduling",
+  "title": "Keep a record of the roster you published | Patrovex",
+  "description": "What to keep when a roster goes out: the version, the date it was sent, who received it, and how a guard proves what they were told weeks later.",
+  "h1": "Keep a record of the roster you published",
+  "lede": "The week grid always shows the current week. What it cannot show is what the guard was told on Thursday, which is the version everybody argues about a fortnight later.",
+  "blocks": [
+    {
+      "h2": "The version problem",
+      "p": [
+        "A roster changes. A shift moves from one guard to another, a start time shifts by an hour, a post disappears because the client closed a gate. Each of those edits is reasonable on its own, and together they leave the grid showing a week that nobody was ever given as a whole.",
+        "Then a guard says they were rostered for a shift they did not work, or that they were never told about a change. The office opens the grid and sees the current truth. The guard remembers the version from their phone on Thursday. Both people are describing something real, and only one of them has a copy."
+      ]
+    },
+    {
+      "h2": "Four fields for each publication",
+      "bullets": [
+        "The version and the date it went out, to the hour. A roster sent at 18:40 on Thursday is a different document from the one sent at 09:15 on Friday.",
+        "Who received it. The whole team, one guard, or the noticeboard at the site. A roster on a wall reaches the people who walk past it.",
+        "What changed since the last version. One line is enough, and it is the line that answers the argument later.",
+        "Who published it. A name, not an office."
+      ],
+      "p": "Keep the version number simple and let the date do the work. What matters is that two people can point at the same document and agree it is the one that was in force on the night in question. A roster that was never exported is not a version at all, it is whatever the grid happens to say today, and the grid has no memory of Thursday."
+    },
+    {
+      "h2": "Where to keep it",
+      "p": [
+        "Keep the published copy where the roster lives, exported and dated, and give it a name that sorts by date. A folder of files called roster-final and roster-final-2 is not a record, it is a puzzle. The <a href=\"/resources/record-naming-standards/\">naming standard for sites and guards</a> applies to rosters too: one name, one date, no ambiguity.",
+        "A single shared document that everyone edits is the opposite of a record. It has no versions, no dates and no author, and when it is questioned there is nothing to look at except its current state."
+      ]
+    },
+    {
+      "h2": "When a shift is disputed",
+      "p": [
+        "Open the published version from before the shift and compare it with the attendance row. That comparison answers most disputes in one minute: either the guard was rostered and did not clock in, or the roster changed and the guard was never told, or the guard was rostered and worked and the clock row is wrong.",
+        "Answer with the two records rather than a recollection. <a href=\"/resources/timesheet-dispute-pack/\">The four records that settle an hours dispute</a> sets out the rest, and <a href=\"/resources/shift-swap-approval/\">approving a swap</a> is where most of these arguments start."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "There is no publish step and no notification. A shift saves where you drop it on the <a href=\"/scheduling/\">week grid</a>, the grid shows the current week, and nothing is pushed to a guard's phone. That makes the published copy an office record rather than a system one: you export it, date it and keep it, because the grid will have moved on by the time anyone asks."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A shift saves where it is dropped on the week grid, and the grid shows the current week with Previous, This week and Next.",
+      "screen": "App: Schedule, week grid"
+    },
+    {
+      "text": "There is no publish step and no notification pushed to a guard phone.",
+      "screen": "App: Schedule; /scheduling/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/timesheet-dispute-pack/",
+    "https://patrovex-site.netlify.app/resources/record-naming-standards/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "A roster version history in the app",
+      "why": "Not built. The grid holds current state only."
+    },
+    {
+      "item": "How long to keep published rosters",
+      "why": "That depends on the contract, the insurer and the local record keeping rule."
+    },
+    {
+      "item": "Sending the roster by email from inside the app",
+      "why": "Not built. Nothing is emailed to a guard from Patrovex."
+    }
+  ]
+}

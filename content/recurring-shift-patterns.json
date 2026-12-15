@@ -1,0 +1,74 @@
+{
+  "path": "/resources/recurring-shift-patterns/",
+  "group": "scheduling",
+  "title": "Recurring shift patterns for a fixed guard post | Patrovex",
+  "description": "How to choose a repeat shift pattern for a fixed guard post: the hours a post really needs, the cycles most companies compare, rest between shifts and the changeover day.",
+  "h1": "Choosing a repeat pattern for a fixed post",
+  "lede": "A post that runs every night needs a pattern, not a fresh roster every Monday. The pattern decides how many people the contract needs, how tired the fourth night feels, and which day of the cycle quietly breaks.",
+  "blocks": [
+    {
+      "h2": "Start from the hours the post needs",
+      "p": [
+        "Write down the post before the people: which hours are covered, on which days, and how many guards have to be standing there at once. One gate post covered around the clock is 168 hours a week. At forty hours a person that is a little over four full-time jobs, so five people before anyone takes a holiday.",
+        "Do that sum for every post in the contract and the pattern usually picks itself. A post that needs 56 hours a week is one person plus a relief, and no rotation will make it fit two. Getting this wrong is the most expensive roster mistake there is, because the pattern then needs a sixth person who was never priced into the contract."
+      ]
+    },
+    {
+      "h2": "The cycles most companies compare",
+      "bullets": [
+        "Four twelves on, four off. Forty-eight hours in an eight-day cycle, so forty-two a week on average. Simple to explain, and the same four people cover the post all year if you keep the cycle running.",
+        "Two days, two nights, four off. Also forty-two hours a week on average. The night-to-day flip is the hard part, and the second night is where attention goes first.",
+        "Five eights. Forty hours and the easiest to fit around local rest rules, but a 24/7 post needs more people because eight-hour shifts cover less of the week each.",
+        "A fixed weekly rotation, where someone works the same days every week and the unpopular days are spread by a separate agreement. Predictable for the guard, harder to keep fair."
+      ],
+      "p": "The arithmetic assumes rostered hours are paid hours. Unpaid breaks change the weekly total, and they change it differently on a twelve-hour shift than on an eight."
+    },
+    {
+      "h2": "What a pattern has to answer before you publish it",
+      "bullets": [
+        "The gap between the last night and the first day. A cycle that ends at 06:00 and restarts at 06:00 the next morning gives nobody a full day off, and the guard who is asked to do it will agree once.",
+        "The changeover day. Cycles do not flip neatly at midnight, so one week in every cycle has a longer or shorter gap. Name that day in the pattern instead of discovering it in the roster.",
+        "Who is the extra person. A pattern built for exactly the hours leaves no one to cover sickness, and the cover then comes from someone working a sixth shift.",
+        "How a swap is handled without breaking the cycle. If every swap restarts the rotation, the pattern lasts about three weeks."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "Patrovex has no repeat patterns. Every shift is placed on the week grid by hand, which means the pattern lives in your head and in last week's roster until someone copies it across. The grid does hold the rules that matter while you copy: a shift that would double-book a guard is refused and the clash is named, anything over sixteen hours is caught before it saves, and a guard with an expired licence is marked where you assign the shift. Previous, This week and Next move the board a week at a time. Read <a href=\"/resources/recurring-roster-review/\">reviewing a recurring roster</a> for the exception check that goes with the copy, and <a href=\"/resources/shift-scheduling/\">building a week of shifts</a> for the order to work in. A pattern that pushes the same people into the same nights is a fatigue question as much as a fairness one, which <a href=\"/resources/guard-fatigue-and-night-work/\">planning for night work</a> covers, and the week it produces is still built on the <a href=\"/scheduling/\">week grid</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A shift that would double-book a guard is refused, with the clashing shift named.",
+      "screen": "App: Schedule, week grid"
+    },
+    {
+      "text": "A shift longer than sixteen hours is caught before it is saved.",
+      "screen": "App: Schedule, new shift"
+    },
+    {
+      "text": "Patrovex has no repeat or template patterns; shifts are placed one at a time.",
+      "screen": "App: Schedule; /scheduling/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/shift-scheduling/",
+    "https://patrovex-site.netlify.app/resources/recurring-roster-review/",
+    "https://patrovex.netlify.app/schedule/"
+  ],
+  "excluded": [
+    {
+      "item": "A recommended pattern for every post",
+      "why": "It depends on the contract hours, the local rest rules and who is available. A single answer would be wrong somewhere."
+    },
+    {
+      "item": "Maximum weekly hours or minimum rest by law",
+      "why": "These differ by country, province and sometimes by contract. Check the rule where you operate."
+    },
+    {
+      "item": "Automatic rotation generation",
+      "why": "Not built. The pattern is copied and adjusted by hand on the grid."
+    }
+  ]
+}

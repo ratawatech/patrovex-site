@@ -1,0 +1,76 @@
+{
+  "path": "/resources/clock-in-refused-at-the-fence/",
+  "group": "scheduling",
+  "title": "When the fence refuses a clock-in that is real | Patrovex",
+  "description": "A guard standing on site and the app says they are too far away: the causes worth checking first, what the guard does next, and how the circle gets fixed.",
+  "h1": "When the fence refuses a clock-in that is real",
+  "lede": "The geofence is a circle drawn on a map, and the map is not the site. When the two disagree at six in the morning, somebody has to decide quickly and write down why.",
+  "blocks": [
+    {
+      "h2": "The guard's next step",
+      "p": [
+        "The first instruction is the one that is hardest to follow at six in the morning: do not walk away from the post to find a better position. A guard who leaves the gate to make the app happy has left the gate, and the record is worth less than the post.",
+        "The second is to call the supervisor and say the clock-in was refused, with the time and the message on the screen. That call is the start of the record. A guard who tries six times and says nothing at handover has produced a gap with no explanation attached to it."
+      ]
+    },
+    {
+      "h2": "Causes worth checking first",
+      "bullets": [
+        "The circle is tighter than the property, which is common on sites with a separate rear entrance or a yard across a road.",
+        "The guard is indoors or below ground, where a phone position drifts or fails. Basements and plant rooms do this reliably.",
+        "The site record is the wrong one. A guard at site B clocking against site A will be refused every time.",
+        "Two entrances are two sites in the map but one site in the guard's head.",
+        "Location services are off on the phone, or the phone has never been given permission to use them for the browser."
+      ]
+    },
+    {
+      "h2": "The supervisor's decision",
+      "p": [
+        "Start the shift on the call. The guard is on the post, the supervisor has spoken to them, and the post needs covering now. Record the time of the call and the reason the clock-in failed, and correct the row later with that note.",
+        "What the supervisor should not do is tell the guard to keep trying, or to stand in the car park for ten minutes at the start of every shift. A guard who is regularly late because the fence is wrong will stop believing the fence means anything, which costs more than the clock-in."
+      ]
+    },
+    {
+      "h2": "Then fix the circle",
+      "p": [
+        "Widening the fence is the usual answer and it should be done carefully: wide enough to hold the property and no wider, because a circle that reaches the road includes the coffee shop across it. On a site with two entrances, either widen to hold both or make each entrance its own site record, which is usually the better answer because it also gives the report two places to talk about.",
+        "Walk the boundary with a phone and a real shift before relying on it. <a href=\"/resources/geofenced-clock-in/\">The geofenced clock-in page</a> covers how the check works and how to set the circle; this page is what happens when it says no to somebody who is standing on the site.",
+        "<a href=\"/resources/attendance-exception-queue/\">The attendance exception queue</a> is where a refused clock-in that was worked should land, with the supervisor's note attached, so the row is corrected once and the reason survives."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "A clock-in outside the fence is refused and the phone shows the distance from the site, which is the detail that tells a supervisor whether the guard is twenty metres out or two kilometres away. The app will not decide for you that the clock-in was valid: the supervisor starts the shift, the office records the correction, and the <a href=\"/attendance/\">attendance screen</a> is where the row ends up."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A clock-in outside the site geofence is refused and the distance from the site is shown.",
+      "screen": "App: guard view, My shift"
+    },
+    {
+      "text": "A refused clock-in shows the distance from the site; starting the shift is the supervisor's decision.",
+      "screen": "App: guard view, My shift"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/geofenced-clock-in/",
+    "https://patrovex-site.netlify.app/resources/attendance-exception-queue/",
+    "https://patrovex.netlify.app/attendance/"
+  ],
+  "excluded": [
+    {
+      "item": "How far a fence should be set",
+      "why": "It depends on the property. The useful rule is the property line, walked once with a phone."
+    },
+    {
+      "item": "A self-service correction by the guard",
+      "why": "Not built. The guard cannot edit their own attendance row."
+    },
+    {
+      "item": "Advice on phone location accuracy",
+      "why": "It varies by device and by building, and the practical answer is to test on the site."
+    }
+  ]
+}

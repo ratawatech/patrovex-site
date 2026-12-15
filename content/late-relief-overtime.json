@@ -1,0 +1,80 @@
+{
+  "path": "/resources/late-relief-overtime/",
+  "group": "scheduling",
+  "title": "Late relief and the minutes it adds | Patrovex",
+  "description": "The relief guard is twenty minutes late and the guard on post stays: who approves the overlap, how it is recorded, and how to stop it repeating.",
+  "h1": "Late relief and the minutes it adds",
+  "lede": "The relief is twenty minutes late. The guard on post stays. Nothing about that is unusual, and it is exactly how hours nobody planned end up in a payrun.",
+  "blocks": [
+    {
+      "h2": "The overlap is real work",
+      "p": [
+        "When the relief arrives late, two things are true at once: the guard on post has worked past their rostered end, and the relief has clocked in on time for their own shift. The record now has two people on one post for twenty minutes, which is either a handover or an overlap depending on who is asked.",
+        "It is also work. The guard who stayed did not stop being responsible for the post because their shift ended, and treating the extra minutes as a courtesy is how a company ends up with a guard who stops staying.",
+        "The trigger is almost always visible before the shift ends: the relief has not clocked in, or has clocked in somewhere else, or has called to say they are running late. Twenty minutes of warning is enough to decide who covers what."
+      ]
+    },
+    {
+      "h2": "Who approves the extra time",
+      "p": [
+        "The supervisor on shift approves it, with a time against the decision. It should not be the guard's own decision to stay, and it should not be the relief's decision either, because neither of them is holding the cost.",
+        "Where no supervisor is on site, the approval comes from whoever is on call, and it comes before the extra hour rather than after it. An approval given at the end of the month, when the timesheet is already in front of somebody, is not an approval at all."
+      ]
+    },
+    {
+      "h2": "Record it as it happened",
+      "p": [
+        "The clock-out goes in at the time the guard actually left, with a note saying why. Not at the rostered end, and not at the relief's clock-in time, which are the two convenient fictions available. The difference between those three numbers is the whole argument later.",
+        "If the guard stayed for a handover rather than because relief was late, say that too. A handover that runs long is a different problem from a relief who was late, and they are fixed in different places: one in the handover routine, one in the relief rota."
+      ]
+    },
+    {
+      "h2": "Where the pay rule comes from",
+      "p": [
+        "Whether those minutes are ordinary hours, overtime, or nothing at all is decided by the company's own rules and by the law where you operate, and Patrovex applies the threshold and multiplier that are set for the company rather than deciding them for you. <a href=\"/resources/overtime-and-pay-maths/\">The pay maths behind a payrun</a> covers how the figure is applied once the hours are agreed.",
+        "What matters on this page is upstream of that: the minutes have to be in the record as they happened, with a decision attached, before any rule can be applied to them. <a href=\"/resources/guard-payroll-from-attendance/\">Payroll from attendance</a> is where the record becomes pay."
+      ]
+    },
+    {
+      "h2": "Reduce the cause",
+      "p": [
+        "A relief who is late once is a person having a bad morning. A relief who is late every Sunday is a rota problem, and the fix is the relief rota rather than a conversation about punctuality. Look at which shift the lateness lands on and whether that shift is one nobody wants.",
+        "The other cause is the handover itself. A relief who arrives on time and cannot start until the outgoing guard has finished a fifteen minute briefing has not been late, and the record should not say they were. <a href=\"/resources/guard-break-relief/\">Relieving a post for a break</a> is the same overlap in miniature, and <a href=\"/resources/attendance-exception-queue/\">the exception queue</a> is where a run of these should end up."
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "Where the app stands",
+      "p": "Late is recorded in minutes against the rostered start, and the clock-out closes the row, so an overlap appears as hours on the timesheet rather than as a note. The minutes appear as hours on the timesheet; the approval and the reason for them live in the office record, and the <a href=\"/attendance/\">attendance screen</a> holds the times."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Late is recorded in minutes against the rostered start, and an early clock-in is flagged.",
+      "screen": "App: guard view, My timesheet; Dashboard, Late"
+    },
+    {
+      "text": "An overlap appears as hours on the timesheet; the note approving it is kept by the office.",
+      "screen": "App: Attendance, timesheet"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/overtime-and-pay-maths/",
+    "https://patrovex-site.netlify.app/resources/guard-payroll-from-attendance/",
+    "https://patrovex.netlify.app/attendance/"
+  ],
+  "excluded": [
+    {
+      "item": "The overtime threshold or multiplier to use",
+      "why": "Set for the company in the app and by the law where you operate. This page does not state either."
+    },
+    {
+      "item": "A minimum callout payment",
+      "why": "A contract and local law question."
+    },
+    {
+      "item": "Automatic approval of an overlap",
+      "why": "Not built. The decision is a person's."
+    }
+  ]
+}

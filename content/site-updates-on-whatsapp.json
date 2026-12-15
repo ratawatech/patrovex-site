@@ -1,0 +1,70 @@
+{
+  "path": "/resources/site-updates-on-whatsapp/",
+  "group": "reporting-ops",
+  "title": "Sending site updates on WhatsApp safely | Patrovex",
+  "description": "Clients want updates on WhatsApp and managers want a record: how to use the phone as a notification while the incident record stays the real one.",
+  "h1": "Sending site updates on WhatsApp without losing the record",
+  "lede": "The client's manager is on WhatsApp all day. Your guard has a phone. The update will happen there whether or not anyone planned it. The only question is whether the record keeps up.",
+  "blocks": [
+    {
+      "h2": "A message is a notification, not a record",
+      "p": "WhatsApp is good at telling someone something quickly and bad at being the place you look for what happened. Messages get deleted, phones get replaced, groups get renamed and nobody can search them three months later. Let it carry the alert, and keep the record in the system that is built for it.",
+      "bullets": [
+        "The incident goes in the incident log with its type, severity, action and photos",
+        "The message tells the client that something happened and that the detail is in the report",
+        "The patrol scan or the duty tick stays in the app, not in a chat",
+        "If a message contains a fact that matters, it is copied into the record the same day"
+      ]
+    },
+    {
+      "h2": "Decide what belongs in a message",
+      "p": "A useful update is short and factual: what happened, where, when, what is being done, who is attending. Anything beyond that belongs in the record, and some things should not be typed into a phone at all.",
+      "bullets": [
+        "What was seen, where, and at what time",
+        "What the guard did next",
+        "Who has been called",
+        "When the client will hear again",
+        "Never a person's medical details, an identity document, a door code or a key number"
+      ]
+    },
+    {
+      "h2": "Keep the group small and named",
+      "p": "The group chat that starts as a convenience becomes a liability when it has nineteen members and no one knows who added them. Name it for the site, keep it to the people who need the updates, and review the membership when a client contact changes. The <a href='/resources/report-recipient-check/' style='color:var(--brand);font-weight:600'>contact change routine</a> includes removing people, and it applies to groups as much as to email."
+    },
+    {
+      "h2": "Photographs need a rule",
+      "p": "A photo taken on a phone at night is the most useful thing a guard can send and the easiest way to create a problem. Face, plate and injury all need thought before the send button. The <a href='/resources/incident-photo-standards/' style='color:var(--brand);font-weight:600'>photo standards guide</a> sets out what an incident photo should show and what to leave out, and the same rule applies to a phone message."
+    },
+    {
+      "h2": "When the client only wants WhatsApp",
+      "p": "Some clients will say they do not read reports and want a message instead. Take the preference seriously and still keep the record. The compromise that works is a short daily message with the three numbers and a link to the report for the detail. The client gets the thing they will actually read, and you keep a document that can be produced later. The <a href='/resources/report-link-register/' style='color:var(--brand);font-weight:600'>guide to link-based access</a> covers how the link travels once it is sent."
+    },
+    {
+      "h2": "Out of hours, the message needs a name",
+      "p": "A message from an unnamed number at 2am gets ignored. Whoever sends it should sign with their role and, if the client's own process requires it, their name. The client should already know which number will contact them out of hours, which is a job for the escalation list rather than the group chat.",
+      "bullets": [
+        "One number for out-of-hours contact, agreed with the client",
+        "The sender identified by role at the end of the message",
+        "A call instead of a message for anything urgent, because a message can sit unread",
+        "A note in the incident record saying who was told, how, and when"
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "What the app does, and does not",
+      "p": "Incidents are logged in Patrovex with a type, a severity, what was done and photos, and the daily report carries them to the client. The app does not send messages or email, and there is no in-app chat, so WhatsApp stays a phone activity outside the record. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> says the same, and the <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>incident report guide</a> shows what to write once you are in the record.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Incidents carry a type, a severity, the action taken and photos.", "screen": "App: Incidents; Site: /features/"},
+    {"text": "Nothing is emailed or messaged from inside the app, and there is no in-app chat.", "screen": "Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Advice on WhatsApp's own terms or data handling", "why": "It changes and is not something this site should state as settled."},
+    {"item": "A template message", "why": "The wording depends on the site and the incident, and a template encourages sending without looking."}
+  ]
+}

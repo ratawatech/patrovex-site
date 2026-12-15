@@ -1,0 +1,77 @@
+{
+  "path": "/resources/key-and-access-card-register/",
+  "group": "reporting-ops",
+  "title": "A key and access card register for a guard site | Patrovex",
+  "description": "What to record about every key, fob and card at a guarded site, how to sign them in and out, and what to do the day one goes missing.",
+  "h1": "A key and access card register",
+  "lede": "Keys are the smallest thing you hand over and the largest thing you lose. A register that says which key, which door, who signed it out and when turns a lost fob from a crisis into a ten minute job.",
+  "blocks": [
+    {
+      "h2": "The register is one list, not three",
+      "p": "Most sites have keys recorded somewhere: a tag on a hook, a note in the post folder, an email from the client at handover. The register works when those become one list with one owner. Every key, fob, card and code that the guard holds should appear once, with the site it belongs to.",
+      "bullets": [
+        "An identifier for the key that is not the door's address, such as a stamped number",
+        "Which door, gate or cabinet it opens, written in the site's own words",
+        "Who it was issued to, and the date",
+        "Whether it is the client's key or yours, because that decides who replaces it",
+        "Whether a spare exists, and where it is held"
+      ]
+    },
+    {
+      "h2": "Keep the identifier away from the address",
+      "p": "A key tag that says the building name and the flat number is a gift to anyone who finds it. Use a number or a code on the tag, and keep the mapping between the number and the door in the register. The same applies to the register itself: it does not need the client's full address to be useful.",
+      "bullets": [
+        "Number or code on the tag, never the address",
+        "No door codes or alarm codes in the register",
+        "The register kept where the office can reach it, not pinned at the post",
+        "A separate, restricted list for anything that opens a safe or a cash office"
+      ]
+    },
+    {
+      "h2": "Sign in, sign out, every shift",
+      "p": "The point of a register is the signature. A key handed over at the start of a shift and not signed back is a key you cannot account for at the end of it. Keep the sign-out to a line: what, who, out, in. It takes seconds and it is the only evidence you will have.",
+      "bullets": [
+        "One line per movement, with the time to the minute",
+        "The relief guard signs for what they receive, not what the outgoing guard says they had",
+        "The supervisor checks the register against the keys at the post on a site visit",
+        "A discrepancy is recorded and reported the same shift, not corrected quietly"
+      ]
+    },
+    {
+      "h2": "When a key or card goes missing",
+      "p": "Tell the client the same day, and tell them what you are doing about it. The decision about changing a lock or cancelling a card belongs to whoever owns the door, and they can only make it if they know. Write down the time you told them and who you spoke to.",
+      "bullets": [
+        "Which key or card, and when it was last accounted for",
+        "Where it was last used or seen",
+        "Whether the site has a camera that covers the area",
+        "What you have done: search, suspend the card, ask the client about a lock change",
+        "The client's decision and the date"
+      ]
+    },
+    {
+      "h2": "The last shift is the one that leaks",
+      "p": "Most missing keys leave with a guard who has stopped working for you. Collect on the last shift, not after it, and check the register before the final payment is processed. If a guard leaves without returning a key, that is a fact for the office the same week, while there is still a reason for them to answer the phone. The <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>handover guide</a> is where the returning guard's list belongs, and the <a href='/resources/record-retention-schedule/' style='color:var(--brand);font-weight:600'>site closure guide</a> covers the end of a contract."
+    },
+    {
+      "h2": "Keep it in the site file",
+      "p": "The register is a site document, and it belongs with the others: post orders, the escalation list, the patrol route. When a site changes hands or a new supervisor takes over, the register is one of the first things they should read. The <a href='/resources/site-document-file/' style='color:var(--brand);font-weight:600'>site document list</a> shows where it sits, and the <a href='/resources/client-record-request/' style='color:var(--brand);font-weight:600'>records request guide</a> covers what to hand over when a client or auditor asks."
+    },
+    {
+      "kind": "band",
+      "h2": "What the app holds",
+      "p": "Patrovex holds the site, its client, the roster and the equipment a guard is issued, which is useful context when a key question comes up. There is no key register in the product, so the register itself is a sheet or a document you keep in the site file. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Equipment issued to a guard is recorded as part of the app's guard equipment screen.", "screen": "App: Equipment"},
+    {"text": "There is no key or access card register in the product.", "screen": "App: main navigation"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Locksmith or lock specification advice", "why": "Belongs with the client and their locksmith, not a content page."},
+    {"item": "A rule on who pays for a lost key", "why": "That is a contract term."}
+  ]
+}

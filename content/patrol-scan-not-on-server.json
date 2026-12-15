@@ -1,0 +1,63 @@
+{
+  "path": "/resources/patrol-scan-not-on-server/",
+  "group": "reporting-ops",
+  "title": "When a patrol scan does not reach the server | Patrovex",
+  "description": "A scan taken with no signal, a flat battery or a crashed phone: how to prove the round happened, what to record at the post, and what to tell the client.",
+  "h1": "When a patrol scan does not reach the server",
+  "lede": "The guard walked the round. The phone had no signal behind the plant room. The tour history shows a gap, and the gap is now the thing you have to explain, not the walk.",
+  "blocks": [
+    {
+      "h2": "The record is what reached the system",
+      "p": "A tour history is a record of scans the app received. It is not a record of where a person walked. Those two things are usually the same and sometimes are not, and the difference matters when a client asks whether the round happened on the night the alarm went off. Say which one you are looking at before you say anything else.",
+      "bullets": [
+        "A scan that reached the app: it has a time and it counts",
+        "A scan the phone took but could not send: not in the history until it is sent",
+        "A checkpoint whose tag could not be read: no scan at all",
+        "A phone that was flat or left at the post: no scan at all"
+      ]
+    },
+    {
+      "h2": "Fix the signal problem at the post, not in the report",
+      "p": "If a checkpoint is in a dead spot, the record will keep showing gaps every night, and each one will look like a missed patrol. Move the checkpoint to the nearest point with a signal, or accept that the stop needs a different proof. The <a href='/resources/duty-checklist-review/' style='color:var(--brand);font-weight:600'>checkpoint setup guide</a> covers placement, and the <a href='/resources/supervisor-night-shift-checks/' style='color:var(--brand);font-weight:600'>route design guide</a> covers what to do when the stop cannot move."
+    },
+    {
+      "h2": "What the guard does at the time",
+      "p": "Give the post a way to record a scan that did not go through, so the guard is not choosing between walking on and stopping to fight the phone. The routine that works is short enough to do in the dark.",
+      "bullets": [
+        "Note the checkpoint and the time on the post log or the handover sheet",
+        "Try the scan again at the next point with a signal, and note that it was a retry",
+        "Tell the supervisor at the end of the shift, or immediately if the checkpoint is a safety one",
+        "Keep the phone charged, and keep a charged spare at the post where the site allows it"
+      ]
+    },
+    {
+      "h2": "Do not backdate a scan",
+      "p": "The temptation is to scan the missing checkpoint at the end of the shift so the tour looks complete. Do not. A tour with a scan at the end that does not match the walk is worse than a gap, because it makes every other tour questionable. If the product allows a scan to be recorded at the time it was taken rather than the time it was sent, use that; if it does not, record the truth in the post log and leave the history as it is."
+    },
+    {
+      "h2": "Reconcile before the report goes out",
+      "p": "The daily report is built from what the system holds, so a missing scan appears as a missing scan. Before the report is sent, compare the post log against the tour history and decide what the client is told. A line in the covering message is better than a client discovering the gap and asking. The <a href='/resources/report-checks-before-sending/' style='color:var(--brand);font-weight:600'>pre-send check</a> puts this in the routine, and the <a href='/resources/shift-record-gaps/' style='color:var(--brand);font-weight:600'>guide to documenting a gap</a> covers the wording."
+    },
+    {
+      "h2": "When the proof matters more than usual",
+      "p": "After an incident, or during a dispute, a missing scan becomes evidence. At that point the post log, the supervisor's call record, the guard's statement and any camera time are what carry the round, and they need to be collected the same week while people still remember. The <a href='/resources/client-record-request/' style='color:var(--brand);font-weight:600'>records request guide</a> covers assembling that pack, and the <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>checkpoint record guide</a> explains what a scan history can and cannot establish on its own."
+    },
+    {
+      "kind": "band",
+      "h2": "What the app records",
+      "p": "Patrovex records a tour as the scans it receives, each with a time, and compares them against the expected checkpoints. It does not give you a separate record of a scan that never reached it, and the app has no offline indicator on the tour screen, so the post log is what covers the gap. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "A tour records each scan with a time and compares it against expected checkpoints.", "screen": "App: Patrols; Site: /features/"},
+    {"text": "There is no separate record for a scan that did not reach the server.", "screen": "App: Patrols, tour history"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Offline capture with a later sync", "why": "Not stated as working on the live site, so the page does not claim it."},
+    {"item": "A rule for how long a scan gap stays acceptable", "why": "Depends on the site and the contract."}
+  ]
+}

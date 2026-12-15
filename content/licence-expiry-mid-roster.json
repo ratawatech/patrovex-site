@@ -1,0 +1,64 @@
+{
+  "path": "/resources/licence-expiry-mid-roster/",
+  "group": "reporting-ops",
+  "title": "When a guard's licence expires mid-roster | Patrovex",
+  "description": "A licence expires before the shifts it covers: how the expiry shows up, what to do about the post, what to tell the client, and what the record should hold afterwards.",
+  "h1": "When a guard's licence expires mid-roster",
+  "lede": "The roster was built in good faith and the licence runs out on the eleventh. From that morning, every shift the guard works is a shift you cannot defend, and the client may not find out until an auditor asks.",
+  "blocks": [
+    {
+      "h2": "How it surfaces",
+      "p": "It should surface before the shift, not after. The guard record holds the licence number and its expiry date, and the days remaining show against it. Expired and missing licences are marked on the week grid, and an expiring licence appears on the alerts board inside thirty days. The work is deciding what to do in that window, not discovering the date.",
+      "bullets": [
+        "Check the expiry date on the record, not on the card in a drawer",
+        "Watch the alert at thirty days and again in the final week",
+        "Check the week grid before publishing, since an expired licence is marked there",
+        "Treat a missing licence as expired until the record is corrected"
+      ]
+    },
+    {
+      "h2": "First, find out whether it is really expired",
+      "p": "Some of these are record problems. A renewal was done and never entered, a guard moved to a new card, a number was typed wrong at onboarding. Confirm with the document before you move anyone off a post, and correct the record the same day. The <a href='/resources/guard-document-register/' style='color:var(--brand);font-weight:600'>document register guide</a> covers what belongs on file and how to keep the dates current."
+    },
+    {
+      "h2": "Then decide about the post",
+      "p": "If the licence is genuinely expired, the guard cannot cover a post that requires it, and the decision is about the site rather than the person. Ask three questions in order.",
+      "bullets": [
+        "Does this post require a licensed guard, by contract or by the site's own rules",
+        "Can the shift be covered by someone whose record is clean",
+        "If not, does the client need to be told before the shift rather than after",
+        "Is there a non-licensed duty the guard can do while the renewal is sorted"
+      ]
+    },
+    {
+      "h2": "Tell the client before they find out",
+      "p": "A client who discovers an unlicensed guard on their site through an audit has a different conversation with you than one who was told in advance and given a plan. Keep it short and factual: the licence lapsed, the post was covered by a named guard from this date, and the renewal is in hand. The <a href='/resources/report-recipient-check/' style='color:var(--brand);font-weight:600'>contact routine</a> is where the right person to tell is already recorded."
+    },
+    {
+      "h2": "Chase the renewal, not the guard",
+      "p": "The renewal is usually a queue at an office, a training slot or a fee, and the guard is not always the person who can move it fastest. Decide in the office who is chasing it, by when, and what happens if it slips again. A guard who is told to sort it out and report back will often not, not from carelessness but because the process is outside their control. The <a href='/resources/licence-renewal-follow-up/' style='color:var(--brand);font-weight:600'>renewal follow-up guide</a> covers the routine."
+    },
+    {
+      "h2": "Write down what happened",
+      "p": "Record the lapse, the date it was found, the cover arranged and the date the renewal came through. If the same guard lapses twice, that is a pattern for the office rather than a surprise. If the record was wrong rather than the licence, record that too, because a corrected record that leaves no trace invites the same mistake again. The <a href='/resources/incident-correction-note/' style='color:var(--brand);font-weight:600'>correction note guide</a> covers the wording for a corrected fact."
+    },
+    {
+      "kind": "band",
+      "h2": "Where the dates live",
+      "p": "Patrovex keeps the licence number and expiry on the guard record, shows the days remaining, marks expired and missing licences on the week grid, and raises an alert when a licence is within thirty days of expiry. It does not check a licence with any authority and it does not stop a roster being published, so the decision stays with the office. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "The guard record holds the licence number and expiry, with days remaining shown.", "screen": "App: Guards; Site: /features/"},
+    {"text": "Expired and missing licences are marked on the week grid.", "screen": "App: Schedule; Site: /features/"},
+    {"text": "An alert appears when a licence is missing, expired or expiring within thirty days.", "screen": "App: Alerts; Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Licensing rules for a particular region", "why": "They differ by jurisdiction and belong with the local authority or the contract."},
+    {"item": "A rule that the guard must be removed from the roster automatically", "why": "The product does not enforce it, and the decision depends on the post."}
+  ]
+}

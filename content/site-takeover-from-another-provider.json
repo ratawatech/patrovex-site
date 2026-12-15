@@ -1,0 +1,72 @@
+{
+  "path": "/resources/site-takeover-from-another-provider/",
+  "group": "reporting-ops",
+  "title": "Taking over a site from another provider | Patrovex",
+  "description": "The records to ask the outgoing provider for, what the client actually owns, and the first week of a takeover without inheriting someone else's gaps.",
+  "h1": "Taking over a site from another provider",
+  "lede": "A takeover starts with a handshake and a folder of paper, and the folder is usually thinner than the client thinks. The first week decides whether you inherit a working site or a set of problems with your name on them.",
+  "blocks": [
+    {
+      "h2": "Ask for the site's operating documents first",
+      "p": "The outgoing provider's system does not matter to you. What matters is the site's own instructions, and those belong to the site rather than to the company that wrote them down. Ask for them in writing, with a date, before you quote the first roster.",
+      "bullets": [
+        "Current post orders for every post, with the version date",
+        "The patrol route and the checkpoint list, including where each tag is",
+        "The escalation contacts, with the hours each one covers",
+        "The site's own rules: access, permits, contractors, keys, out of hours",
+        "Incident history for the recent period, which the client may need to authorise"
+      ]
+    },
+    {
+      "h2": "Separate what you need from what you may have",
+      "p": "The client owns their site's information. The outgoing provider owns its own records, and may not hand over incident reports, guard statements or attendance data without the client asking for them. If the history matters, ask the client to request it, and say why you need it. The <a href='/resources/client-record-request/' style='color:var(--brand);font-weight:600'>records request guide</a> sets out how to scope a request like that."
+    },
+    {
+      "h2": "Do not adopt a document you have not read",
+      "p": "The riskiest thing in a takeover is the document everyone assumes is fine. A patrol route that no longer matches the building, an escalation list with a departed manager on it, a post order written for a gate that is now permanently locked. Read every document against the site in the first week, in daylight, and mark what is out of date before a guard relies on it.",
+      "bullets": [
+        "Walk the route with the checkpoint list in hand",
+        "Ring the first contact on the escalation list and confirm the number",
+        "Check that every post in the order still exists",
+        "Ask the client which instructions changed in the last year"
+      ]
+    },
+    {
+      "h2": "Brief the guards on the site, not on the old provider",
+      "p": "Guards who transfer with a contract arrive with habits from the previous system, and those habits are sometimes right. Listen to them before you change anything, then issue one set of instructions and make clear which version is current. The <a href='/resources/new-client-site-handoff/' style='color:var(--brand);font-weight:600'>new site handoff guide</a> covers the first-week roster and briefing, and the <a href='/resources/post-orders-version-control/' style='color:var(--brand);font-weight:600'>version control guide</a> covers keeping one current copy."
+    },
+    {
+      "h2": "Start the record on day one",
+      "p": "Set the site up in your own system before the first shift: address, geofence, client, posts, route and checkpoints. A site that runs for a fortnight on paper and then moves into the system has a fortnight with no attendance record, and that gap is exactly the period a client will ask about if anything goes wrong.",
+      "bullets": [
+        "The site record with its address and geofence checked on site",
+        "The client record with the right contacts, before the first report is due",
+        "The roster published in the system, not in a message",
+        "The route with its checkpoints, and the tags tested",
+        "The first daily report sent on the day the contract starts"
+      ]
+    },
+    {
+      "h2": "Say what you found",
+      "p": "If the takeover uncovers a real problem, such as a fire exit that has been propped for months or a checkpoint that has never been scanned, tell the client in the first week. It is the cheapest moment to raise it, because nobody can say you inherited it and did nothing. Put it in writing, with what you recommend, and keep a copy. The <a href='/resources/site-document-file/' style='color:var(--brand);font-weight:600'>site document list</a> is where the record of that conversation belongs."
+    },
+    {
+      "kind": "band",
+      "h2": "Setting the site up properly",
+      "p": "Patrovex keeps a site as its own record with a client, an address, a geofence and a checkpoint route, so a takeover has a clear place to start. The product does not import another provider's data, and there is no bulk upload, so the site is built once by hand. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists the rest.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "A site record carries the client, address, geofence radius and coordinates.", "screen": "App: Sites; Site: /features/"},
+    {"text": "A patrol route is an ordered list of checkpoints with one tag code each.", "screen": "App: Patrols; Site: /features/"},
+    {"text": "There is no bulk import of another system's data.", "screen": "App: main navigation"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Advice on employment transfer rules when staff move with a contract", "why": "Depends on the jurisdiction and the contract; a guide should not settle it."},
+    {"item": "A timeline for a takeover", "why": "Depends on the site and the notice period, and any number would read as a standard."}
+  ]
+}

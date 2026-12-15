@@ -1,0 +1,76 @@
+{
+  "path": "/resources/contractor-attendance-record/",
+  "group": "reporting-ops",
+  "title": "Recording contractors at a guard post | Patrovex",
+  "description": "Who is on site, who they work for and when they left: what a guard post should record about contractors, and the limits a guard should not cross.",
+  "h1": "Recording contractors at a guard post",
+  "lede": "A guard at the gate is often the only person who knows a contractor arrived, and the only one who can say when they left. That record matters on the day something goes missing, and it is worthless if it is a scribble on a pad nobody keeps.",
+  "blocks": [
+    {
+      "h2": "The guard is not the contractor's supervisor",
+      "p": "A guard records presence and follows the site's rules on access. A guard does not decide whether the electrical work is safe, does not sign a permit on the client's behalf and does not supervise the job. Write that limit into the post instructions, because contractors will test it, usually politely, at the gate.",
+      "bullets": [
+        "Check the contractor is expected and on the site's list",
+        "Record who arrived, for which company, and the time",
+        "Check the site's own permit or induction evidence before allowing work",
+        "Escalate anything outside the instructions rather than deciding it"
+      ]
+    },
+    {
+      "h2": "What the record needs on it",
+      "p": "Five fields cover almost every question a client asks later: who, which company, what for, in, out. Add the vehicle where the site has a compound, and the person who authorised the visit where the site requires it. Everything else is optional.",
+      "bullets": [
+        "Name, as it appears on their identification",
+        "The company they work for, not just the trade",
+        "The area or the job they are attending",
+        "Time in, and time out, to the minute",
+        "The permit or induction reference, where the site uses one"
+      ]
+    },
+    {
+      "h2": "One book, kept at the post",
+      "p": "The record is only useful if it survives the shift. A book that stays at the post and is filled in as people arrive is worth more than a system nobody can reach at the gate. At the end of the shift, the page goes with the handover, and the supervisor checks it on the next visit. The <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>handover guide</a> covers how the page moves on."
+    },
+    {
+      "h2": "The contractor who stays after hours",
+      "p": "The hardest part is not the arrival, it is the departure. A contractor who is still on site when the shift ends, or who leaves without signing out, creates a question the guard cannot answer later. Make the guard check the book against the site before the handover, and note anyone still inside with the time the check was done.",
+      "bullets": [
+        "A sweep at the end of the shift, recorded with the time",
+        "Anyone still on site named in the handover",
+        "A call to the client's contact if a contractor will not leave",
+        "The next shift told, rather than discovering it on the walk"
+      ]
+    },
+    {
+      "h2": "When something goes missing",
+      "p": "The book is the first thing the client will ask for, and the first thing an insurer will want. Keep it, and keep it legible. If the guard's handwriting is unreadable to anyone but them, the record is worth very little three months later. Print the names of the companies expected that day where the client can supply them, so a guard is spelling a name they can copy.",
+      "bullets": [
+        "The pages for the day, kept together",
+        "The name of the guard who kept the book",
+        "Any incident logged against a contractor, cross-referenced",
+        "The client contact who was told"
+      ]
+    },
+    {
+      "h2": "Contractors and the site's own rules",
+      "p": "Every site has its own version of this: hot work permits, confined spaces, roof access, isolation of power. The guard's job is to check that the site's rule has been followed, not to interpret it. Where the rule is unclear, the answer is the client's contact, not the guard's judgement, and that should be written into the post instructions with the number to call. The <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>post order guide</a> covers turning those rules into duties, and the <a href='/resources/site-document-file/' style='color:var(--brand);font-weight:600'>site document list</a> shows what to keep on file."
+    },
+    {
+      "kind": "band",
+      "h2": "What the product covers",
+      "p": "Patrovex has no visitor or contractor register, which the <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> states plainly. The book stays at the post and the incident record is where anything that goes wrong is written up, with photos. Duties with due times can carry the end-of-shift sweep, so the check appears on the guard's phone rather than in memory.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "There is no visitor management, including a contractor register.", "screen": "Site: /features/"},
+    {"text": "A duty is a site, a guard and a due time, ticked off on the phone.", "screen": "App: Duties; Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Permit-to-work rules", "why": "Set by the site's own safety management, not by a content page."},
+    {"item": "A contractor induction checklist", "why": "The client owns the induction; the guard only checks it happened."}
+  ]
+}

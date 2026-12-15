@@ -1,0 +1,77 @@
+{
+  "path": "/resources/client-contact-changes/",
+  "group": "reporting-ops",
+  "title": "When the client's contact changes | Patrovex",
+  "description": "A contact leaves or moves building: how to stop the old address, revoke what it holds, confirm the new recipient and keep the report history straight.",
+  "h1": "When the client's contact changes",
+  "lede": "A client's site manager moves on, and for a few weeks your reports go to an address nobody reads. Nothing breaks loudly. The new manager simply starts the job without a month of history, and the first thing they see from you is a query about an invoice.",
+  "blocks": [
+    {
+      "h2": "The quiet failure",
+      "p": "A change of contact is not an incident, so it never reaches the top of anyone's list. The old address keeps accepting mail, the report keeps going out, and the person who needs it never sees one. By the time someone notices, the new contact has formed an opinion about whether you communicate well.",
+      "bullets": [
+        "Reports continue to an address that has been handed over to someone else",
+        "The new manager has no access to last month's record and asks for it in the first week",
+        "An incident escalation list still names a person who left",
+        "A link sent to the old address is still open months later"
+      ]
+    },
+    {
+      "h2": "Ask for the change in writing",
+      "p": "Whoever tells you about the change, get it confirmed by the client's own authorised person, usually the contract owner or the finance contact rather than the outgoing manager. One email that names the new person, their role and the address is enough. Keep it in the site file so the next person who sends a report does not have to ask again.",
+      "bullets": [
+        "New name, role and address, confirmed by the client",
+        "The date the change takes effect, so there is no gap and no double send",
+        "Whether the old address should still receive anything, and for how long",
+        "Who now approves the monthly summary and who signs off a dispute"
+      ]
+    },
+    {
+      "h2": "Close the old access, not just the email",
+      "p": "Email is the easy part. The other things the outgoing contact held need the same treatment, and they are the ones people forget. Walk the list once rather than trusting memory.",
+      "bullets": [
+        "Revoke any report link issued to that address and note the date",
+        "Remove them from any group or distribution list used for daily updates",
+        "Replace them on the escalation contact list for the site, including out of hours",
+        "Ask the client whether any key, card or fob held by that person came back",
+        "Check that the finance contact for invoice queries is still current"
+      ]
+    },
+    {
+      "h2": "Give the new contact a starting point",
+      "p": "The new manager's first question is usually about the recent past: what happened last month, what is open, what has been promised. Have that ready before they ask. A short handover pack does more for the relationship than a year of clean reports.",
+      "bullets": [
+        "The current post orders and patrol route for their site",
+        "The last two monthly summaries, with the incident summary attached",
+        "The open items list, with the owner and the next action on each",
+        "The names and numbers of your office and supervisor contacts",
+        "A one-line description of what the daily report contains and when it arrives"
+      ]
+    },
+    {
+      "h2": "Update the records that feed the reports",
+      "p": "The client record in your system carries the contact and the sites, and it is the source the daily report uses. Change it in one place and check the next report reflects the new name, rather than editing the report each time. The <a href='/resources/report-recipient-check/' style='color:var(--brand);font-weight:600'>recipient check</a> covers the shared-inbox version of this problem, and the <a href='/resources/report-link-register/' style='color:var(--brand);font-weight:600'>link register</a> is where the revocation should be written down."
+    },
+    {
+      "h2": "Two changes that catch people out",
+      "p": "The first is a contact who moves to another site with the same client. The address stays the same, so nothing looks wrong, and now the wrong building's report is being read by someone with no responsibility for it. Update the site-to-contact mapping, not only the person. The second is a client whose own client changes, as happens with managing agents and facilities companies. The report may need to go to two organisations at once, and the contract should say who is entitled to what before that day arrives. The <a href='/resources/client-record-request/' style='color:var(--brand);font-weight:600'>records request guide</a> is useful when a new organisation asks for history it did not pay for."
+    },
+    {
+      "kind": "band",
+      "h2": "A small routine, done every time",
+      "p": "One written confirmation, one revocation, one handover pack and one record update. Ten minutes of work that prevents the most common complaint a security company receives about its reporting, which is that nobody told the new person anything. The <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>daily report guide</a> and the <a href='/resources/multi-site-management/' style='color:var(--brand);font-weight:600'>guide to reporting across a client's sites</a> both assume the contact list is right.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "The client record carries the contact and the sites, and the daily report is built from that record.", "screen": "App: Clients; App: Reports, Daily activity report"},
+    {"text": "Report links can be revoked.", "screen": "App: Reports, Create client link"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A stated retention period for a departed contact's links", "why": "Depends on the contract and the client's policy."},
+    {"item": "Automatic notice when a client contact changes", "why": "Nothing in the product detects this."}
+  ]
+}

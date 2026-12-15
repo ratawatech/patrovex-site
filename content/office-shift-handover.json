@@ -1,0 +1,63 @@
+{
+  "path": "/resources/office-shift-handover/",
+  "group": "reporting-ops",
+  "title": "The office handover between shifts | Patrovex",
+  "description": "The desk that covers nights and weekends needs a handover of its own: what the morning needs to know, what is still open, and who is waiting on a call back.",
+  "h1": "The office handover between shifts",
+  "lede": "The night desk sees everything the day desk does not: the client who rang at eleven, the guard who did not turn up, the site that lost power. By nine the next morning, most of it is gone unless somebody wrote it down.",
+  "blocks": [
+    {
+      "h2": "This is the office handover, not the post one",
+      "p": "What a guard passes to the next guard at a site is a different document with a different purpose. This page is about the desk in your office that covers out of hours, and what it owes the person taking over in the morning. The <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>guard handover guide</a> covers the post side."
+    },
+    {
+      "h2": "Write it while the night is still open",
+      "p": "An office handover written at the end of the shift is a summary. One kept as a running list during the shift is a record, because the times are real and nothing gets reconstructed. Add a line when something happens, not when the shift ends.",
+      "bullets": [
+        "What came in, at what time, from whom",
+        "What you did about it",
+        "What is still waiting, and on whom",
+        "Anything that will look different in the morning, such as a site left on a temporary arrangement"
+      ]
+    },
+    {
+      "h2": "The morning needs four things",
+      "p": "The day desk is about to start making calls, and it should not have to work out where things stand by reading a whole night of notes. Give it four short sections and keep each one to what is still live.",
+      "bullets": [
+        "Sites that need attention today, with the reason and the first action",
+        "Calls expected back, with the name and the time the call was promised",
+        "Client conversations that changed something, such as a new contact or a change to a post",
+        "Anything that has to be said to the client before the client asks"
+      ]
+    },
+    {
+      "h2": "Agree who owns an item at the changeover",
+      "p": "The most common failure in an office handover is an item that both shifts know about and neither owns. Say out loud which items move to the day desk and which stay with the night desk for its next shift. Write the owner against each line, and if an item changes hands, say so rather than assuming the other person heard it."
+    },
+    {
+      "h2": "Keep the client out of it",
+      "p": "The handover is internal. It holds half-finished thoughts, guesses about what a client meant and things a guard said in confidence. None of that belongs in a message to a client, and a handover that gets forwarded has failed. Keep it in the office channel and put anything client-facing into the proper record."
+    },
+    {
+      "h2": "The quiet weekend is the test",
+      "p": "A handover written on a busy night is easy because there is something to say. The weekend shift that had nothing happen is where the practice dies, and that is exactly when a small thing gets missed: a client who asked for a change on Saturday morning, a guard who reported a fault nobody logged. Write the handover even when it says nothing happened, with the checks that were done. The <a href='/resources/closeout-open-items/' style='color:var(--brand);font-weight:600'>open items guide</a> covers carrying an item across several shifts, and the <a href='/resources/acting-supervisor-handoff/' style='color:var(--brand);font-weight:600'>acting supervisor handoff</a> covers the same problem when the person in charge changes."
+    },
+    {
+      "kind": "band",
+      "h2": "What the app gives the desk",
+      "p": "The alerts board in Patrovex shows a shift that started with nobody clocked in, a late clock-in with its minutes, licences due, and duties that have gone missed, which is most of what an overnight desk is watching. There is no handover notes screen and no in-app chat, so the handover itself stays a written note in your own system. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "The alerts board shows uncovered shifts, late clock-ins, licences due and missed duties, and refreshes itself.", "screen": "App: Alerts; Site: /features/"},
+    {"text": "There are no handover notes in the app and no in-app chat.", "screen": "Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Attendance and timesheet rules at the changeover", "why": "Covered by the attendance material, and repeating it here would blur two different records."},
+    {"item": "A handover template", "why": "Four headings is the shape; the fields depend on the desk and the client."}
+  ]
+}

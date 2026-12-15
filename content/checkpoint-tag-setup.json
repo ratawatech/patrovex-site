@@ -1,0 +1,64 @@
+{
+  "path": "/resources/checkpoint-tag-setup/",
+  "group": "reporting-ops",
+  "title": "Setting up checkpoint tags that keep working | Patrovex",
+  "description": "Where to fix a patrol checkpoint tag, how to protect it from weather and cleaning, how to name it, and what to do when one is damaged or moved.",
+  "h1": "Checkpoint tags that keep working",
+  "lede": "The tour record is only as good as the tag on the wall. A tag that peels off in the rain, gets painted over, or sits at knee height in a corridor turns every night into an incomplete tour, and the guard gets blamed for it.",
+  "blocks": [
+    {
+      "h2": "Pick the place by what the guard needs to see",
+      "p": "A checkpoint is a place where the guard stops and looks at something. Fix the tag next to the thing worth checking, not on the nearest flat surface. If the tag is on a pillar twenty metres from the gate it is meant to prove was shut, the scan proves a walk past a pillar.",
+      "bullets": [
+        "Beside the door, gate or valve the stop is about",
+        "At a height an adult reaches without bending or climbing, around shoulder height",
+        "Where a phone can be held between the tag and a light source",
+        "Facing away from where a jet wash or a mop will hit it"
+      ]
+    },
+    {
+      "h2": "Protect it from the site, not from the weather forecast",
+      "p": "Most dead tags are killed by the site: cleaning chemicals, a repaint, a delivery truck, a pressure washer, or a well meaning member of staff who tidies it away. Fix it inside a holder where the site allows, and tell the site's own staff what it is and why it must stay.",
+      "bullets": [
+        "A holder or a laminate for anything outdoors or in a wash-down area",
+        "Away from the line a vehicle door or a trolley will hit",
+        "Not on a surface that is due to be painted",
+        "A note in the site file saying what each tag is for, so a cleaner does not remove it"
+      ]
+    },
+    {
+      "h2": "Name the checkpoint the way the site does",
+      "p": "The checkpoint name in the app is what appears in the tour history and in the conversation with the client. Use the site's own words: west loading door, plant room, north fire exit. Not checkpoint four. A number means nothing to a client reading a report and nothing to a new guard on their first night. The <a href='/resources/record-naming-standards/' style='color:var(--brand);font-weight:600'>naming standards guide</a> applies the same rule to sites and guards."
+    },
+    {
+      "h2": "Keep one spare per route",
+      "p": "A tag will fail. Keep a spare, know where it is, and know who can replace it. A spare tag that lives in the office and arrives two days later has cost you two tours. If the site will not allow a spare to be stored on site, agree with the client who replaces it and how fast, before the first failure rather than after."
+    },
+    {
+      "h2": "Replacing a tag without losing the history",
+      "p": "When a tag is replaced, the checkpoint keeps its name and its place in the route, and only the code changes. Do it in one visit, note the date, and check the next tour shows the scan. A replacement that leaves the old code on the route produces a checkpoint that can never be scanned, and a tour that is incomplete every night until someone notices. The <a href='/resources/duty-checklist-review/' style='color:var(--brand);font-weight:600'>incomplete tour review</a> is how that gets found."
+    },
+    {
+      "h2": "Check the tags once a quarter",
+      "p": "Walk the route in daylight with the list and scan every tag yourself. It takes a short visit and it catches the three failures that spoil a record: a tag that has gone, a tag that will not read, and a tag that is still on the wall but no longer at the place the route describes. Add the walk to the supervisor's routine so it happens without being remembered. The <a href='/resources/security-supervisor-daily-checklist/' style='color:var(--brand);font-weight:600'>supervisor checklist</a> is where it fits."
+    },
+    {
+      "kind": "band",
+      "h2": "What the app does with a tag",
+      "p": "Each checkpoint in Patrovex has one tag code, scanned on the phone, and the tour history records the scan with a time against the expected checkpoint. The app does not tell you a tag is missing or unreadable; the gap in the history is the signal. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists the patrol features, and the <a href='/patrols/' style='color:var(--brand);font-weight:600'>patrols page</a> shows the screens.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "One tag code per checkpoint, scanned on the phone.", "screen": "App: Patrols; Site: /features/"},
+    {"text": "Tour history records each scan with a time against expected checkpoints.", "screen": "App: Patrols, tour history"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex.netlify.app/patrols/"
+  ],
+  "excluded": [
+    {"item": "Advice on a specific tag material or supplier", "why": "Depends on the site and the product, and would date quickly."},
+    {"item": "A replacement interval for tags", "why": "Nothing measured; the quarterly check is a habit, not a standard."}
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "path": "/resources/client-escalation-contacts/",
+  "group": "reporting-ops",
+  "title": "Who the guard calls at two in the morning | Patrovex",
+  "description": "A site escalation list that works when someone is standing at a gate at night: the order to call in, what each contact is for, how to test it, and when to update it.",
+  "h1": "Who the guard calls at two in the morning",
+  "lede": "The list exists so that a guard facing something unexpected does not have to decide who to ring. It has to be right on the night, which means it has to be tested and updated like any other piece of safety equipment.",
+  "blocks": [
+    {
+      "h2": "The list answers one question",
+      "p": "Not who is important, but who to call for this. A guard at a loading gate with a broken door does not need the client's head office. They need the person who can send someone, and the number that actually rings at night. Build the list around the event, not around the org chart.",
+      "bullets": [
+        "Someone on site or nearby who can attend",
+        "The client's duty contact for the building, out of hours",
+        "Your own supervisor or control room",
+        "The emergency service number for the area, written out in full",
+        "A second name for each of the first three, because the first one may not answer"
+      ]
+    },
+    {
+      "h2": "Order matters more than the names",
+      "p": "Write the order down and keep it short. Two calls before an escalation, not six. A guard who has to work through a list of eight people will ring the supervisor and stop, which is fine, as long as the supervisor is near the top and knows what they own.",
+      "bullets": [
+        "Life safety first, always, and the site's own emergency plan decides the order there",
+        "Then the person who can attend the site",
+        "Then the client contact who needs to know",
+        "Then the office, for anything that affects the next shift"
+      ]
+    },
+    {
+      "h2": "What the list must not contain",
+      "p": "An escalation list gets pinned to a wall, photographed and forwarded, so treat it as a public document within the site. Keep it to what a guard needs to make a call.",
+      "bullets": [
+        "No door codes, alarm codes or gate combinations",
+        "No home addresses",
+        "No client financial contacts, which have no place in an incident",
+        "No names of people who have left, which is the most common failure in a printed list"
+      ]
+    },
+    {
+      "h2": "Test it before you need it",
+      "p": "A number that has never been called is a guess. Once a quarter, ring each contact in daylight, confirm the number, confirm the hours they cover, and confirm what they expect to be told. It takes ten minutes and it is the difference between a plan and a piece of paper.",
+      "bullets": [
+        "Confirm the number answers and the person still holds the role",
+        "Confirm the hours, including weekends and public holidays",
+        "Ask what they want in the first sentence of a call",
+        "Record the date of the test against the contact"
+      ]
+    },
+    {
+      "h2": "The handover is where it goes stale",
+      "p": "Most broken escalation lists are broken by a change nobody wrote down: a client contact moves building, a supervisor leaves, a site gets a new duty manager. The change is known in the office and never reaches the post. Make the list part of the shift handover check and part of the client contact change routine, so it is updated when the fact changes rather than when it fails. The <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>shift handover guide</a> covers what the incoming guard should confirm, and the <a href='/resources/report-recipient-check/' style='color:var(--brand);font-weight:600'>contact change routine</a> covers the client side."
+    },
+    {
+      "h2": "Keep it where the guard already looks",
+      "p": "If the post has a folder, the list goes in the folder. If the guard carries a phone with the site's instructions, the list goes there too. Two copies that disagree are worse than one, so date each version and remove the old one when it is replaced. A printed list with no date on it cannot be checked by anyone.",
+      "bullets": [
+        "A version date and a review date on the sheet",
+        "The same list in the site document file and at the post",
+        "A named person in the office who owns the list",
+        "The old copy removed on the day the new one is issued"
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "The product's part",
+      "p": "Patrovex holds the site, its client and its shifts, and the alerts board shows a shift that started with nobody clocked in, so the office sees the problem at the same time as the post. The escalation list itself is a site document rather than a screen in the app, and there is no in-app calling or messaging, so the printed or phone-stored list remains the record. The <a href='/resources/site-document-file/' style='color:var(--brand);font-weight:600'>site document list</a> shows where it belongs, and the <a href='/resources/control-room-shift-readiness/' style='color:var(--brand);font-weight:600'>control room readiness checklist</a> covers the same idea from the desk side.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "The alerts board shows a shift that started with nobody clocked in, and refreshes itself.", "screen": "App: Alerts; Site: /features/"},
+    {"text": "There is no in-app chat or calling between office and guards.", "screen": "Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Emergency service numbers", "why": "They differ by area and belong on the site's own sheet, not in a general guide."},
+    {"item": "A stated response time for escalation", "why": "Depends on the contract and the site's plan."}
+  ]
+}

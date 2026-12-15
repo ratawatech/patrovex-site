@@ -1,0 +1,70 @@
+{
+  "path": "/resources/incident-follow-up-owner/",
+  "group": "reporting-ops",
+  "title": "Giving every incident one owner and a date | Patrovex",
+  "description": "An incident log is not closed when the report is written: how to name one owner, set a due date, decide what done means, and tell the client the outcome.",
+  "h1": "Giving every incident one owner and a date",
+  "lede": "Most incidents are recorded properly and finished badly. The report is written the same night, the photos are attached, and then the follow-up sits in a list of things somebody meant to do.",
+  "blocks": [
+    {
+      "h2": "Writing it down is the start",
+      "p": "An incident record does three jobs: it captures what happened, it tells the client, and it starts a piece of work. The first two usually happen. The third needs a person and a date, and it is the one that gets missed when the week gets busy. The <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>incident report guide</a> covers the writing; this page is about what happens afterwards."
+    },
+    {
+      "h2": "One owner, named",
+      "p": "Not the office, not the supervisor team, not a shift. One person who knows they own it, with a date they agreed to. If two people share an action, neither of them will do it, and the incident will be reopened in a month by a client who is still waiting.",
+      "bullets": [
+        "The action written as a thing that can be finished, not as a theme",
+        "A named person, not a role with three holders",
+        "A due date that is a day, not a week",
+        "What the person needs to be able to do it, such as access to the site or the client's answer"
+      ]
+    },
+    {
+      "h2": "Decide what done means before you start",
+      "p": "The most common failure is an action that is technically complete and changes nothing. The lock was replaced but nobody checked it locks. The guard was briefed but nobody watched them do it. Write the check into the action at the start, so the person finishing knows what they are proving.",
+      "bullets": [
+        "The evidence that will show the change happened",
+        "Who will look at that evidence, and when",
+        "What would count as not working, and what happens then",
+        "Where the result is recorded"
+      ]
+    },
+    {
+      "h2": "Tell the client the outcome, not just the incident",
+      "p": "The client heard about the incident within hours. They should hear about the fix too, in one line, when it is done. It closes the loop in their mind and it is the difference between a provider who reports problems and one who deals with them. If the fix did not work, say that as well, with the next step. The <a href='/resources/corrective-action-verification/' style='color:var(--brand);font-weight:600'>corrective action guide</a> covers the verification step properly."
+    },
+    {
+      "h2": "Keep the list short enough to read",
+      "p": "An open items list with forty entries is a list nobody reads. Keep the current week in front of you and move the rest into a monthly review, where the pattern is more useful than the individual item. The <a href='/resources/incident-log-monthly-review/' style='color:var(--brand);font-weight:600'>monthly review routine</a> is where repeated types, thin entries and ageing actions get looked at together, and the <a href='/resources/closeout-open-items/' style='color:var(--brand);font-weight:600'>open items guide</a> covers carrying the list across shifts."
+    },
+    {
+      "h2": "When an incident will not close",
+      "p": "Some incidents stay open because the decision is not yours: a client who will not approve a repair, a police process that takes months, an insurer who wants a report first. Say so, name the person who is waiting, and set a date to chase. An item that is blocked is fine. An item that is blocked and unmentioned is the one that turns into a complaint.",
+      "bullets": [
+        "The dependency, written down",
+        "Who outside your company needs to act",
+        "The next chase date",
+        "What you will tell the client in the meantime"
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "What the app keeps",
+      "p": "Patrovex records an incident with its type, severity, the action taken and photos, and shows open incidents on the alerts board. It does not manage follow-up actions, so the owner, the date and the verification live in your own list. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "An incident carries a type, severity, what was done and photos.", "screen": "App: Incidents; Site: /features/"},
+    {"text": "The alerts board shows open incidents.", "screen": "App: Alerts; Site: /features/"},
+    {"text": "The product does not manage follow-up actions.", "screen": "App: Incidents"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A required closing time for an incident", "why": "Depends on the incident and the contract."},
+    {"item": "Advice on reporting incidents to an authority", "why": "Depends on the jurisdiction and the incident type."}
+  ]
+}

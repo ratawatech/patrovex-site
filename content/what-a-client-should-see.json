@@ -1,0 +1,83 @@
+{
+  "path": "/resources/what-a-client-should-see/",
+  "group": "reporting-ops",
+  "title": "What a client should see in a security report | Patrovex",
+  "description": "What belongs in front of a client and what stays in the office: the numbers they check first, the details to leave out, and how to send an exception by hand.",
+  "h1": "What a client should see, and what stays internal",
+  "lede": "A client is not buying your dashboard. They are checking whether their building was looked after while they were somewhere else. That takes three answers on one screen, and a clear line between what you track and what you send.",
+  "blocks": [
+    {
+      "h2": "The three questions behind every report",
+      "p": "Every client reads a security report looking for the same three things, in this order. Was the site covered for the whole period. Who was actually there. Did anything happen, and what was done about it. If your report answers those before anything else, the reader stops scrolling and starts trusting the document.",
+      "bullets": [
+        "Coverage: the shifts that were booked and whether each one was filled",
+        "Presence: the guards who clocked in, against the names the client expects",
+        "Events: what was logged, in plain language, with the action taken"
+      ]
+    },
+    {
+      "h2": "The numbers that belong at the top",
+      "p": "Put the countable facts in a strip at the top, before any paragraph. A reader who wants detail will go looking for it. A reader who wants reassurance will never get past the first block.",
+      "bullets": [
+        "Shifts booked for the period at that site",
+        "Guards who clocked in, which is not always the same number",
+        "On time, counted from the clock-in against the rostered start",
+        "Late, with the minutes where you have them",
+        "No clock-in at all, which is the number that gets a phone call",
+        "Incidents logged, grouped by type rather than listed one by one"
+      ]
+    },
+    {
+      "h2": "What stays in the office",
+      "p": "A report is a selected view, not a dump of the system. Several things that belong in your records have no place in a client document, and leaving them out is not concealment as long as the client still gets the facts they are entitled to.",
+      "bullets": [
+        "Pay rates, charge rates and the margin on the shift. The client buys cover, not your payroll",
+        "A guard's personal phone number, home address or identity document details",
+        "Disciplinary steps. Say the post is covered and by whom, not what was said to the guard",
+        "Anything about another client's site, even in passing",
+        "Speculation about an incident. Write what was seen and what was done, and leave the cause to whoever establishes it"
+      ]
+    },
+    {
+      "h2": "A record and a report are different documents",
+      "p": "Your records are complete because you may need them later for a dispute, an insurer or an auditor. A client report is short because the client is reading it on a phone between meetings. Both come from the same attendance and incident data, and they should never contradict each other. When they do, the reader notices, and the argument moves from the site to the spreadsheet. The <a href='/resources/dashboard-vs-report-numbers/' style='color:var(--brand);font-weight:600'>guide to dashboard and report differences</a> covers the usual causes."
+    },
+    {
+      "h2": "Send the exceptions by hand",
+      "p": "The daily or weekly report is the routine. The exception is the message you write yourself, and it is worth more than the report it sits beside.",
+      "bullets": [
+        "A shift that started with nobody clocked in: say what happened, what you did, and who is covering now",
+        "An incident still open: say what is confirmed, what is not, and when you will next update",
+        "A change to the post, the gate routine or the patrol route: say what changed and from when",
+        "A late arrival caused by something outside your control: one line of context saves a week of suspicion"
+      ]
+    },
+    {
+      "h2": "One screen, with the site and the day on it",
+      "p": "Print the site name and the date range at the top of every report. A report that gets forwarded twice should still say which building and which day it covers without the covering email. Keep one site to one report, because a client with three buildings has three managers who each want their own. The <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>daily report guide</a> takes the same idea one site at a time, and the <a href='/resources/client-reporting-cadence/' style='color:var(--brand);font-weight:600'>reporting calendar guide</a> sets out what belongs daily, weekly and monthly."
+    },
+    {
+      "h2": "Ask the client which number they check first",
+      "p": "Most clients name one number when you ask: late clock-ins, or guards on site, or open incidents. Make sure that number is right before anything else goes out. It is also the fastest way to find out that you and the client have been counting something differently, which is better discovered in a conversation than in a monthly review."
+    },
+    {
+      "kind": "band",
+      "h2": "What the app does today",
+      "p": "Patrovex builds a daily report for one site and one day: the shifts, who clocked in, and the incidents logged. You share it as a link the client opens without a login, and the link expires and can be revoked. Nothing is emailed to the client from inside the app, and there is no client login, so the report is a document you send yourself. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists the rest of what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "A daily report covers one site and one day: shifts, who clocked in, incidents.", "screen": "App: Reports, Daily activity report"},
+    {"text": "The report link opens without a client login and can expire or be revoked.", "screen": "Site: /features/; App: Reports, Create client link"},
+    {"text": "Nothing is emailed to a client from inside the app, and there is no client login.", "screen": "Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex.netlify.app/reports/daily/"
+  ],
+  "excluded": [
+    {"item": "A client portal with accounts", "why": "Not built. The product sends a link, not a login."},
+    {"item": "Benchmarks for how often clients read a report", "why": "Nothing measured."}
+  ]
+}

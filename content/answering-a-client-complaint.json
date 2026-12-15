@@ -1,0 +1,68 @@
+{
+  "path": "/resources/answering-a-client-complaint/",
+  "group": "reporting-ops",
+  "title": "Answering a client complaint about a shift | Patrovex",
+  "description": "A complaint about a guard, a missed patrol or a late start: how to separate what is confirmed from what is claimed, reply once, and prove the fix held.",
+  "h1": "Answering a client complaint about a shift",
+  "lede": "Complaints arrive with a conclusion already attached: the guard was asleep, the patrol was never done, nobody was on the gate. Your job is not to argue with the conclusion. It is to establish what the record shows, say it once, and then prove the fix.",
+  "blocks": [
+    {
+      "h2": "Take the complaint as written",
+      "p": "Write down what the client said, in their words, with the time they said it and who said it. Do not paraphrase it into something easier to answer. A complaint that gets softened on the way into your system cannot be answered properly, and the client will notice that their words changed.",
+      "bullets": [
+        "The site, the date and the shift or time window",
+        "What the client says happened, and who told them",
+        "What they want: an explanation, a change, a credit or a person removed",
+        "Whether anyone was hurt, or anything was lost, which changes the urgency"
+      ]
+    },
+    {
+      "h2": "Build the timeline before the reply",
+      "p": "Pull the records for the window and put them in order: roster, clock-in and clock-out, patrol scans, duties ticked, incidents, and any message your office sent at the time. The timeline usually shows one of three things: the complaint is accurate, it is accurate in part, or it is about something the records cannot see.",
+      "bullets": [
+        "Accurate: say so in the first line and move straight to the fix",
+        "Partly accurate: separate the part you can confirm from the part you cannot",
+        "Outside the record: say what the records do show, and ask for what the client saw",
+        "Contradicted: present the record, and leave room for the possibility that the record is the thing that is wrong"
+      ]
+    },
+    {
+      "h2": "Do not defend the guard before you have the facts",
+      "p": "The instinct is to protect your people, and it is the wrong first move. A complaint answered with a defence reads as a company that will always side with itself. Establish the facts, tell the client what you found, and then decide what happens to the guard in private. If the guard was right and the client was mistaken, the record will say so, and it is more convincing when you present it without heat."
+    },
+    {
+      "h2": "Reply once, with three parts",
+      "p": "A single reply that covers the whole complaint is better than a thread that trickles out. The client wants to stop thinking about it.",
+      "bullets": [
+        "What happened, as far as the record shows, with times",
+        "What you are changing, and from when",
+        "How they will know it worked, which is usually the next report showing the shift or the scan"
+      ]
+    },
+    {
+      "h2": "Close the loop on the fix",
+      "p": "The change is the easy part. Proving it held is what turns a complaint into a reference. Pick a date to check, look at the same evidence you used to establish the problem, and tell the client the result even when nobody asks. If the fix did not hold, say that too, and say what you are doing next. The <a href='/resources/corrective-action-verification/' style='color:var(--brand);font-weight:600'>corrective action guide</a> sets out the check properly."
+    },
+    {
+      "h2": "What a complaint usually turns out to be",
+      "p": "In practice most complaints about a shift are about one of four things: a start time the client did not expect, a patrol whose record was never shown to them, a guard they did not recognise, or a report that arrived late or not at all. Three of those are reporting problems rather than guard problems, and they are cheaper to fix. The <a href='/resources/supervisor-post-review/' style='color:var(--brand);font-weight:600'>post review guide</a> is the routine that catches them before the client does, and the <a href='/resources/incident-log-monthly-review/' style='color:var(--brand);font-weight:600'>monthly incident review</a> shows the pattern if the same complaint keeps returning."
+    },
+    {
+      "kind": "band",
+      "h2": "Keep the complaint with the evidence",
+      "p": "Record the complaint, your reply and the records you relied on in one place. Patrovex holds the attendance, patrol and incident records for each site and each day, which is what a reply should be built from. There is no complaints log in the product today, so the record of the complaint itself is yours to keep. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Attendance, patrol scans and incidents are kept per site and per day.", "screen": "App: Attendance, Patrols, Incidents"},
+    {"text": "There is no complaints log in the product.", "screen": "App: main navigation"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A service credit or refund policy", "why": "Commercial terms belong in the contract and the commercial decision is not made in a guide."},
+    {"item": "Advice on employment action against a guard", "why": "Depends on local employment rules and the contract; not something a content page should settle."}
+  ]
+}

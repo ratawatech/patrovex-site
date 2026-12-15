@@ -1,0 +1,71 @@
+{
+  "path": "/resources/one-client-several-sites/",
+  "group": "reporting-ops",
+  "title": "Reporting across a client's several sites | Patrovex",
+  "description": "A client with three buildings wants three reports, not one: how to keep the pack consistent, name the sites, and roll the month up without losing the detail.",
+  "h1": "Reporting across a client's several sites",
+  "lede": "A client with three buildings does not have one view of their security. They have three managers, three sets of expectations and one finance contact who sees everything at month end. Your reporting has to work at both levels at once.",
+  "blocks": [
+    {
+      "h2": "One site, one report, every time",
+      "p": "The daily report is built for a site and a day. Keep it that way. A combined document for three sites reads well in a meeting and badly at seven in the morning, when the person opening it only cares about their own building. Send three, and send them to the three people who asked.",
+      "bullets": [
+        "The same format for every site, so a manager moving between buildings recognises the page",
+        "The site name and the date at the top of each one, because these get forwarded",
+        "The same send time, so the routine is predictable even on a quiet day",
+        "A note in the covering email naming which site it covers, not just the client's name"
+      ]
+    },
+    {
+      "h2": "Name the sites so they cannot be confused",
+      "p": "Two buildings on the same estate, both called the client's name, is the classic way a report ends up with the wrong manager. Use the name the client uses, plus the street or the block, and use it identically in the roster, the site record and the report. The <a href='/resources/record-naming-standards/' style='color:var(--brand);font-weight:600'>naming standards guide</a> covers the wider version of this problem."
+    },
+    {
+      "h2": "Keep one summary for the finance contact",
+      "p": "The person paying the invoice does not want three daily reports. They want a monthly line for each site: coverage, exceptions, incidents, and anything still open. That summary is where you show that the three buildings were run to the same standard, and it is also where a discrepancy between sites gets explained before it becomes a question about the bill.",
+      "bullets": [
+        "One page, one row for each building, the same numbers in the same order",
+        "Exceptions grouped by type across the sites rather than repeated for each building",
+        "Open items with the owner and the date they will close",
+        "A short paragraph naming anything that changed at a site during the month"
+      ]
+    },
+    {
+      "h2": "Watch the site that has nothing to report",
+      "p": "In a three-site account, one building always goes quiet. That is usually good news, and it is also where a slow drift goes unnoticed: a patrol route that stopped being walked, a post that gets covered late every Friday. Compare the quiet site against its own last month, not only against its neighbours. The <a href='/resources/quiet-month-client-report/' style='color:var(--brand);font-weight:600'>guide to reporting a quiet month</a> is written for exactly this."
+    },
+    {
+      "h2": "When the client wants it all in one place",
+      "p": "Some clients will ask for a single document covering every building. Give it to them, and keep the per-site reports running underneath it. A combined pack is a summary, and a summary hides the thing the site manager needs: which shift, which guard, which door.",
+      "bullets": [
+        "Build the combined pack from the site reports, not instead of them",
+        "Put the site name in every heading inside the pack",
+        "Keep the combined version to the monthly cycle, and leave the daily routine to each site",
+        "Ask the finance contact whether they want the incidents listed or only counted"
+      ]
+    },
+    {
+      "h2": "The office work this creates",
+      "p": "Three sites means three sets of exceptions to review each morning, and the review is where the value sits. Someone has to look at what came in overnight, decide which items need a line to the client, and write that line before the report goes out. That is a fifteen minute routine, and it is the difference between reporting and forwarding. The <a href='/resources/multi-site-management/' style='color:var(--brand);font-weight:600'>multi-site management guide</a> covers the wider operating routine, and the <a href='/resources/client-reporting-cadence/' style='color:var(--brand);font-weight:600'>reporting calendar</a> sets the daily, weekly and monthly rhythm."
+    },
+    {
+      "kind": "band",
+      "h2": "What the app does with several sites",
+      "p": "Patrovex holds each site as its own record, with its own client, address and geofence, and the daily report is created for one site and one day. There is no combined multi-site report in the product today, so the roll-up is a document you build yourself from the site reports. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Each site is its own record with a client, address, geofence and coordinates.", "screen": "App: Sites"},
+    {"text": "The daily report is created for one site and one day.", "screen": "App: Reports, Daily activity report"},
+    {"text": "There is no combined multi-site report in the product.", "screen": "App: Reports"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex.netlify.app/reports/daily/"
+  ],
+  "excluded": [
+    {"item": "A multi-site dashboard report", "why": "Not built. The roll-up is manual."},
+    {"item": "Any figure for how many sites a client typically has", "why": "Nothing measured, and it would read as a customer claim."}
+  ]
+}

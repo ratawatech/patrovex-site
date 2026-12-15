@@ -1,0 +1,71 @@
+{
+  "path": "/resources/records-for-an-insurer/",
+  "group": "reporting-ops",
+  "title": "Sending security records to an insurer | Patrovex",
+  "description": "When a claim or a renewal asks for evidence of cover: what an insurer usually wants, how to assemble it quickly, what to redact, and who signs it off.",
+  "h1": "Sending security records to an insurer",
+  "lede": "The request arrives weeks after the event, with a deadline attached: prove the site was covered and the round was walked. Either the records exist and can be assembled in a morning, or the answer is a letter of explanation.",
+  "blocks": [
+    {
+      "h2": "What is usually being asked",
+      "p": "An insurer or a broker is testing one thing: whether the service you say you provided is evidenced by a record made at the time. They are not reading for quality of prose. They want dated records that line up with each other.",
+      "bullets": [
+        "The roster for the period, showing which post was covered by whom",
+        "The attendance record, showing who was on site and when",
+        "The patrol record, showing the rounds and the checkpoints scanned",
+        "The incident record, with the report, the photos and the action taken",
+        "The site instructions that were in force at the time"
+      ]
+    },
+    {
+      "h2": "The date is the thing they check",
+      "p": "A record created after the event is worth much less than one created at the time, and an insurer will look at when each item was written. If a report was amended later, say so and say why, rather than presenting the current version as the original. The <a href='/resources/incident-correction-note/' style='color:var(--brand);font-weight:600'>correction note guide</a> covers how to record a change without hiding it."
+    },
+    {
+      "h2": "Assemble it as one pack",
+      "p": "Send one pack, in date order, with a covering sheet that lists what is inside and what is missing. A bundle of twelve attachments with no index invites a follow-up question, and every follow-up costs you a week.",
+      "bullets": [
+        "A covering sheet naming the site, the period and the claim or policy reference",
+        "Each document named so the reader can find it, such as attendance, week of the fifth",
+        "A short note on anything that is missing and why",
+        "The name and contact of the person who assembled it"
+      ]
+    },
+    {
+      "h2": "Redact what does not belong there",
+      "p": "An insurer does not need a guard's home address, bank details or identity documents to understand a claim. Take those out, and keep an unredacted copy in your own file so you can answer a follow-up. Redact consistently: a document with one line blacked out and a name left in two paragraphs later looks careless.",
+      "bullets": [
+        "Personal contact details, unless the claim is about that person",
+        "Pay and rate information, which belongs to a different question",
+        "Anything about another client or another site",
+        "Medical information, which should go only where it is genuinely relevant and handled carefully"
+      ]
+    },
+    {
+      "h2": "Who signs it off",
+      "p": "Someone senior should look at the pack before it goes, because a pack that contradicts itself is worse than a pack that is thin. That person is checking that the roster, the attendance and the report tell the same story, and that the covering sheet does not claim more than the documents show. The <a href='/resources/client-record-request/' style='color:var(--brand);font-weight:600'>records request guide</a> covers the same discipline for a client or auditor asking, and the <a href='/resources/report-checks-before-sending/' style='color:var(--brand);font-weight:600'>pre-send check</a> catches the small contradictions."
+    },
+    {
+      "h2": "Then fix what the request exposed",
+      "p": "A records request is a free audit. If the patrol history has a hole every Tuesday, or the attendance for one post was kept on paper, that is the finding to act on before the next request. Write down what was missing and what changed, and check it a month later. The <a href='/resources/incident-log-monthly-review/' style='color:var(--brand);font-weight:600'>monthly review</a> is where a pattern like that gets looked at, and the <a href='/resources/record-retention-schedule/' style='color:var(--brand);font-weight:600'>retention inventory</a> is where the record of what you hold belongs."
+    },
+    {
+      "kind": "band",
+      "h2": "What the app can produce",
+      "p": "Patrovex holds the roster, the clock-in record with its geofence check, the patrol tour history and the incidents for a site, and the daily report can be printed for any day. There is no evidence pack or export bundle in the product, so the pack is assembled by hand from printed and exported records. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "The app holds the roster, clock-ins with the geofence check, patrol tour history and incidents per site.", "screen": "App: Schedule, Attendance, Patrols, Incidents"},
+    {"text": "A daily report can be printed for any site and day.", "screen": "App: Reports, Daily activity report"},
+    {"text": "There is no evidence pack or bulk export in the product.", "screen": "App: Reports"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "Insurance requirements or policy wording", "why": "Set by the insurer and the policy, not by a content page."},
+    {"item": "A retention period for claim records", "why": "Depends on the policy and the local rules."}
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "path": "/resources/answering-a-question-about-a-report/",
+  "group": "reporting-ops",
+  "title": "Answering a client's question about a report | Patrovex",
+  "description": "A client asks why a shift shows late or an incident looks different from what they heard: how to trace the record before replying, and what to do when it is wrong.",
+  "h1": "Answering a client's question about a report",
+  "lede": "The question usually arrives as one line: why does Thursday show a late start. The answer is either in your records or it is not, and finding out before you type is the whole job. A quick reply that turns out to be wrong costs more than a slow one that is right.",
+  "blocks": [
+    {
+      "h2": "Read the question as a records request",
+      "p": "Underneath the wording, the client is asking you to prove something about a shift. Treat it that way. Open the site, open the day, and put the four things side by side before you answer: the roster, the clock-in, the incident log and the report you sent.",
+      "bullets": [
+        "The rostered start and end for that post, and the guard assigned",
+        "The clock-in and clock-out times, with the position check against the site geofence",
+        "Any incident or note logged during that shift",
+        "The exact report the client is holding, including the date it was created"
+      ]
+    },
+    {
+      "h2": "Find out which number moved",
+      "p": "Most questions come from a difference between two numbers that were never meant to match. The roster says one start time, the clock-in records another, and the report shows a third because it counts minutes from the rostered start. Once you know which two figures the client is comparing, the answer is usually one sentence. The <a href='/resources/dashboard-vs-report-numbers/' style='color:var(--brand);font-weight:600'>dashboard and report guide</a> sets out the common mismatches, including the difference between a whole company view and one site for one day."
+    },
+    {
+      "h2": "Say what the record shows, and what it does not",
+      "p": "There is a difference between a record that contradicts the client and a record that is silent. Both need saying plainly, and the second is harder because it invites the client to fill the gap themselves.",
+      "bullets": [
+        "The record shows a clock-in at 06:14 against a 06:00 start, so the report counts fourteen minutes late",
+        "The record shows no clock-in, and the guard's phone had no signal, so the arrival time rests on the supervisor's call",
+        "The record does not show who opened the loading gate, because nothing at that post records it",
+        "The record shows the guard on site, and the client's own visitor book shows a different name, which is a question for the site, not for the app"
+      ]
+    },
+    {
+      "h2": "When the report was wrong",
+      "p": "Sometimes it was. A guard clocked in at the wrong site, a shift was edited after the report was built, a name was picked from the wrong list. Correct it in the record first, then tell the client what changed and why. Do not edit the report and resend it silently: the client may have forwarded the first version, and a document that changes without explanation is worse than the original error. The <a href='/resources/incident-correction-note/' style='color:var(--brand);font-weight:600'>correction note guide</a> covers how to write the change down."
+    },
+    {
+      "h2": "Answer in the same shape as the question",
+      "p": "A short question gets a short answer, with the evidence attached or linked. Three lines are usually enough: what the record shows, why the report says what it says, and what you have done about it. If the answer needs more than that, it is a conversation, and a call will settle it faster than a thread.",
+      "bullets": [
+        "Start with the fact, not with an apology or an explanation of your process",
+        "Give the times as they appear in the record, not rounded",
+        "Say what you have changed, if anything, and from when",
+        "Offer the underlying record if the client wants to check it, rather than describing it"
+      ]
+    },
+    {
+      "h2": "Keep the question and the answer",
+      "p": "A question about a report is a small piece of evidence about how the contract is going. Keep the question, your answer and the record you relied on together, in the site file. Three months later, when the same point comes up in a service review or a dispute, you will not be rebuilding the answer from memory. The <a href='/resources/timesheet-dispute-pack/' style='color:var(--brand);font-weight:600'>dispute pack guide</a> covers the case where the question turns into a formal disagreement, and the <a href='/resources/client-security-report-review/' style='color:var(--brand);font-weight:600'>client review guide</a> is worth sending when a client wants to know how to check a report properly."
+    },
+    {
+      "kind": "band",
+      "h2": "Where the evidence sits",
+      "p": "Patrovex keeps the roster, the clock-in with its geofence check, the incidents and the daily report as separate records on the same site, which is what lets you answer a question like this without guessing. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists each one, and the <a href='/resources/report-checks-before-sending/' style='color:var(--brand);font-weight:600'>pre-send check</a> is the cheaper way to catch most of these before the client does.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Clock-in is checked against the site geofence, and lateness is counted in minutes against the rostered start.", "screen": "App: Attendance; Site: /features/"},
+    {"text": "The daily report is built per site and per day from shifts, clock-ins and incidents.", "screen": "App: Reports, Daily activity report"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex.netlify.app/reports/daily/"
+  ],
+  "excluded": [
+    {"item": "A rule for how quickly a client question must be answered", "why": "That belongs in the contract, not in a general guide."},
+    {"item": "Automatic alerts when a report is queried", "why": "Nothing in the product tracks client questions."}
+  ]
+}

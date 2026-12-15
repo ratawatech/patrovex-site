@@ -1,0 +1,59 @@
+{
+  "path": "/resources/closing-a-site/",
+  "group": "reporting-ops",
+  "title": "Closing a site when the contract ends | Patrovex",
+  "description": "The last month of a security contract: the final report, returning keys and cards, revoking client links, and what to keep when the guards have gone.",
+  "h1": "Closing a site when the contract ends",
+  "lede": "The last week of a contract is where a good account is remembered badly. Keys unreturned, a final report nobody sent, a client link still open to a building you no longer guard. It takes an afternoon to close a site properly.",
+  "blocks": [
+    {
+      "h2": "Work back from the last shift",
+      "p": "Put the last date in the calendar as soon as notice is given, and list what has to happen before it. Most of the items have a dependency: you cannot return the client's keys until the guard's last shift, and you cannot send the final report until the last attendance is approved.",
+      "bullets": [
+        "The last shift for each post, confirmed with the client",
+        "The final daily report, and a monthly summary that covers the whole period",
+        "Every key, fob, card and radio returned and signed for",
+        "The client's report links revoked or left to expire, and the register updated",
+        "The open items list closed or handed to whoever takes over"
+      ]
+    },
+    {
+      "h2": "The final report is the one they will remember",
+      "p": "Send a closing summary, even if the contract ended badly. Coverage for the period, the exceptions, the incidents and how each one closed. It is the document the client's own manager will use to explain the change to their leadership, and it is the last thing that carries your name. The <a href='/resources/monthly-client-service-review/' style='color:var(--brand);font-weight:600'>service review guide</a> sets out the same shape for a month, and the <a href='/resources/client-reporting-cadence/' style='color:var(--brand);font-weight:600'>reporting calendar</a> shows where the closing summary sits against the routine reports."
+    },
+    {
+      "h2": "Return everything, and record it",
+      "p": "Keys and access cards are the item most often forgotten and most often disputed. Use the register, walk it line by line, and get a signature for what came back. Anything missing goes in writing to the client the same week, with what you are doing about it. The <a href='/resources/guard-equipment-readiness/' style='color:var(--brand);font-weight:600'>key register guide</a> covers the record, and it is worth reading before the last week rather than during it."
+    },
+    {
+      "h2": "Close the access you gave away",
+      "p": "Every report link you sent to that client is still open until it expires or is revoked. Go through the register, revoke what should be closed, and note the date. If the client needs the last period's reports for their own records, send a copy as a document rather than leaving a live link to a site you no longer guard. The <a href='/resources/report-link-register/' style='color:var(--brand);font-weight:600'>link register guide</a> is the list you work from."
+    },
+    {
+      "h2": "Hand over the site's own documents",
+      "p": "The post orders, the route, the escalation list and the site file belong to the site, and the next provider will need them. Give the client a copy and let them pass it on, rather than sending it directly to a competitor. Your own records, including attendance and incident reports, stay with you and are produced if the client asks, which is a separate request. The <a href='/resources/client-record-request/' style='color:var(--brand);font-weight:600'>records request guide</a> covers that distinction."
+    },
+    {
+      "h2": "What to keep, and for how long",
+      "p": "Keep the attendance records, the incident records and the correspondence, because a dispute or an insurance claim can arrive months later. How long is a question for your contract, your insurer and the local rules, not for a general habit. What matters now is that the records stay findable after the site disappears from your day to day list. The <a href='/resources/record-retention-schedule/' style='color:var(--brand);font-weight:600'>retention inventory guide</a> covers how to record where they are."
+    },
+    {
+      "kind": "band",
+      "h2": "The product side of a closure",
+      "p": "The site, its roster, attendance and incidents stay in Patrovex as records, and the daily report for the final day can be built and printed like any other. There is no archive or close-site action in the product, so the closure itself is an office routine and a written summary. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "A daily report can be built and printed for any day at a site.", "screen": "App: Reports, Daily activity report"},
+    {"text": "Report links expire and can be revoked.", "screen": "App: Reports, Create client link"},
+    {"text": "There is no archive or close-site action in the product.", "screen": "App: Sites"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A retention period for closed-site records", "why": "Set by the contract, the insurer and local rules, so no number is stated."},
+    {"item": "Final invoice and credit handling", "why": "A commercial and payroll matter, covered by the invoicing material rather than this page."}
+  ]
+}

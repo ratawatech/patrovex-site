@@ -1,0 +1,69 @@
+{
+  "path": "/resources/client-access-without-a-login/",
+  "group": "reporting-ops",
+  "title": "Giving a client access without a login | Patrovex",
+  "description": "How link-based client access works in practice: who holds the link, how far it travels, when to revoke it, and what to tell a client who asks for an account.",
+  "h1": "Giving a client access without a login",
+  "lede": "Most security clients will never log into anything. They want a link they can open on a phone, read in a minute, and forward to their own manager. That is a simpler promise than an account, and it comes with its own rules.",
+  "blocks": [
+    {
+      "h2": "Why a link beats an account for most clients",
+      "p": "An account needs a sign-up, a password, a reset when the password is forgotten and a decision about who owns it when the contact leaves. A link needs none of that. The cost is that a link is a bearer token: whoever holds it can open it. Treat every report link as a document you are handing to a named person, not as a page you are publishing.",
+      "bullets": [
+        "One site and one day for each link, so a forwarded copy shows one building and one date",
+        "A link that expires, so last month's report is not sitting open on a shared drive",
+        "A link that can be revoked when it reaches the wrong inbox",
+        "No password to reset, which is the main reason clients actually use it"
+      ]
+    },
+    {
+      "h2": "Decide who holds it before you send it",
+      "p": "Agree the recipient with the client at contract stage, not at 11pm after an incident. Ask who reads the report, who they forward it to, and whether the building's own facilities manager should be on the list. Put the answer in the site file so the office is not guessing each week.",
+      "bullets": [
+        "A named person and a role, with the address written down",
+        "One address for the routine report, and a separate instruction for out-of-hours",
+        "A note of who is authorised to ask for a copy",
+        "A line in the contract saying the link is for the client's own use"
+      ]
+    },
+    {
+      "h2": "Send it the way the client already works",
+      "p": "If the client's site manager reads email on a phone at seven in the morning, send it before seven. If their office works from a shared inbox, send it there and copy the person who asked. The channel matters less than the habit: the same site, the same time, the same sender. The <a href='/resources/report-recipient-check/' style='color:var(--brand);font-weight:600'>recipient check</a> covers the shared-account problem, and the <a href='/resources/report-link-register/' style='color:var(--brand);font-weight:600'>link register</a> keeps a record of what went where."
+    },
+    {
+      "h2": "What a link cannot do",
+      "p": "A link does not prove the client read the report. It does not stop a screenshot. It does not let you correct a mistake in a copy someone saved. Plan around those limits rather than pretending they are not there.",
+      "bullets": [
+        "Do not put anything in a report you would not want screenshotted into a group chat",
+        "If a report was wrong, send the correction as a new message rather than quietly replacing the link",
+        "For anything sensitive, send the facts in your own words and keep the link for the routine numbers",
+        "Keep a copy of what you sent, because a revoked link cannot be reopened to check"
+      ]
+    },
+    {
+      "h2": "When the link reaches the wrong person",
+      "p": "It happens: an old address on a forward, a shared inbox that has grown, a client who sends it to a contractor. Revoke the link, tell the client plainly that you have done it, and issue a fresh one to the right people. Do not wait for the client to notice. The <a href='/resources/client-security-report-review/' style='color:var(--brand);font-weight:600'>client-side review guide</a> explains the same limit from the reader's side, and it is worth sending to a client who asks how the link works."
+    },
+    {
+      "h2": "What to say when a client asks for a login",
+      "p": "Some clients, usually the larger ones, will ask for a portal with an account because their procurement expects it. Answer with what you can do now and what you cannot. Today Patrovex sends a report link, not an account, so a client who needs a login has to be told that plainly and offered the closest thing: a link for one site and one day, a monthly summary document, and a named contact in your office."
+    },
+    {
+      "kind": "band",
+      "h2": "The honest version",
+      "p": "There is no client login in the product today. The daily report link opens without one, covers one site and one day, expires, and can be revoked. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> states that limit in the same words, and the <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>daily report guide</a> shows what goes inside the link.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "The client report link opens without a login, is limited to one site and one day, expires and can be revoked.", "screen": "Site: /features/; App: Reports, Create client link"},
+    {"text": "There is no client portal with accounts.", "screen": "Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A client portal with user accounts and roles", "why": "Not built. Promising it would be a product claim the site cannot support."},
+    {"item": "Retention rules for report links", "why": "Depends on the contract and the client's own policy, so no period is stated."}
+  ]
+}

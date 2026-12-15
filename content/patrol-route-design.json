@@ -1,0 +1,70 @@
+{
+  "path": "/resources/patrol-route-design/",
+  "group": "reporting-ops",
+  "title": "Designing a patrol route that gets walked | Patrovex",
+  "description": "How many checkpoints a guard tour needs, where to put them, how to order them for a night round, and why a route with too many stops stops being walked.",
+  "h1": "Designing a patrol route that gets walked",
+  "lede": "A patrol route is a promise about where a guard will be at a given hour. Design it around the things that actually go wrong on that site, and it will be walked. Design it as a list of every door, and the guard will find a shortcut by the third night.",
+  "blocks": [
+    {
+      "h2": "Start from what goes wrong, not from the floor plan",
+      "p": "Ask what has happened at this site in the last year, or at a site like it: a forced door, a fire exit propped open, a vehicle left in the yard, a water leak nobody saw until morning. Each of those is a reason to stand somewhere. A checkpoint that exists because the building has a corner is not a reason.",
+      "bullets": [
+        "The perimeter points where entry is easiest",
+        "The areas with something worth taking, or something dangerous if disturbed",
+        "The places a person could be present without being seen, which is a safety point as much as a security one",
+        "The doors that must be confirmed shut, and the ones that are the client's own concern"
+      ]
+    },
+    {
+      "h2": "Six to ten stops is usually enough",
+      "p": "A route that takes longer than the gap between other duties will not be completed, and a route with twenty stops produces a record that nobody reads. Fewer checkpoints, each in a place that matters, gives a guard time to actually look. If a site genuinely needs more coverage than one route can give, it needs a second route at a different hour rather than a longer one.",
+      "bullets": [
+        "Count the time the round takes at a walking pace, with a torch, in the dark",
+        "Leave room for the thing the guard finds and has to deal with",
+        "Keep the round inside the window the client expects it in",
+        "If the route cannot be finished in that window, cut stops rather than speed"
+      ]
+    },
+    {
+      "h2": "Order it so the route has a shape",
+      "p": "A guard walking a loop in a consistent order notices what changed since the last round. A route that jumps around the site does not build that picture. Start at the post, work outward, and come back by a different line where the site allows it, so the return leg covers something the outward leg did not.",
+      "bullets": [
+        "Start and end at the guard's post, so the round begins and finishes where the guard is needed",
+        "Cover the perimeter first when the site is quiet, and the interior later",
+        "Use a different return line on alternate rounds where the site layout allows",
+        "Put the checkpoint that needs the most attention where the guard is freshest"
+      ]
+    },
+    {
+      "h2": "Night changes the route",
+      "p": "At night the same site is a different place: locked doors, no staff to ask, poor light at the back of the building. Checkpoints that need a light to read a tag should be lit or moved. A stop behind a noisy plant room is a place where a guard will not hear a radio call, so keep the dwell time short there and note it in the post instructions. The <a href='/resources/guard-fatigue-and-night-work/' style='color:var(--brand);font-weight:600'>night work guide</a> covers the wider point about tiredness on a long round."
+    },
+    {
+      "h2": "Write the route down so it can be checked",
+      "p": "The route is a document as well as a walk: the ordered list of checkpoints, the expected time at each, the reason each one exists, and the window in which the round should be done. That list is what a supervisor uses to judge a tour, and what a new guard reads on their first night. The <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>guide to checkpoint records</a> explains what the scan history will and will not show once the route is running."
+    },
+    {
+      "h2": "Review the route after a month",
+      "p": "Routes drift. A checkpoint gets moved because a wall was repainted, a stop gets skipped because a gate is now locked, a new compound is added and nobody adds a stop. Once a month, look at the completed tours against the expected checkpoints and ask whether the route still matches the site. The <a href='/resources/security-supervisor-daily-checklist/' style='color:var(--brand);font-weight:600'>guide to reviewing an incomplete tour</a> is the routine for the individual night, and this is the same question asked across a month."
+    },
+    {
+      "kind": "band",
+      "h2": "What the app supports",
+      "p": "Patrovex holds a route as an ordered list of checkpoints, each with its own tag code scanned on the phone, and the tour history shows checkpoints scanned against expected and marks a tour incomplete. The route itself is designed by you, on paper, with the client. The <a href='/patrols/' style='color:var(--brand);font-weight:600'>patrols page</a> shows the screens, and the <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "A route is an ordered list of checkpoints, one tag code each, scanned on the phone.", "screen": "App: Patrols; Site: /features/"},
+    {"text": "Tour history shows checkpoints scanned against expected and marks a tour incomplete.", "screen": "App: Patrols, tour history; Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex.netlify.app/patrols/"
+  ],
+  "excluded": [
+    {"item": "A recommended number of checkpoints as a rule", "why": "It depends on the site, and a number would be repeated as if it were a standard."},
+    {"item": "Guard patrol standards from a certification body", "why": "Not verified for this site, so no external standard is cited."}
+  ]
+}

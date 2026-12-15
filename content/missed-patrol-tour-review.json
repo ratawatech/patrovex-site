@@ -1,0 +1,69 @@
+{
+  "path": "/resources/missed-patrol-tour-review/",
+  "group": "reporting-ops",
+  "title": "Reviewing a tour that was not completed | Patrovex",
+  "description": "A tour shows incomplete or a checkpoint was skipped: the four causes to check in order, what to tell the client, and how to record the exception honestly.",
+  "h1": "Reviewing a tour that was not completed",
+  "lede": "The tour history shows eight checkpoints expected and six scanned. That is not yet a finding. It is a question with four possible answers, and only one of them is a guard who did not walk the round.",
+  "blocks": [
+    {
+      "h2": "Check the four causes in order",
+      "p": "Work from the least serious explanation to the most, and stop when the record settles it. Most incomplete tours are not missed patrols, and treating them as if they were costs you the trust of the guard who did the work.",
+      "bullets": [
+        "The checkpoint moved, was damaged, or its tag cannot be read",
+        "The phone had no signal, so the scan never reached the tour",
+        "The round was interrupted, by an incident, a delivery or a request from site staff",
+        "The guard did not walk that part of the round"
+      ]
+    },
+    {
+      "h2": "Read the times before the totals",
+      "p": "A gap between two scans that is much longer than the walk between those points usually means something happened in between. A tour that stops at the same checkpoint every night means a tag problem. A tour with scans in the right order but compressed into a few minutes means the guard was moving faster than a person can look.",
+      "bullets": [
+        "The gap between consecutive scans, compared with the walk",
+        "Whether the missing checkpoint is the same one each time",
+        "Whether the rest of the tour was completed",
+        "Whether an incident or duty was logged in the gap"
+      ]
+    },
+    {
+      "h2": "Ask the guard, and ask the post",
+      "p": "One question, not an accusation: what happened between these two checkpoints. The guard's answer, the supervisor's knowledge of the site and the incident log usually settle it. If the guard says the tag would not scan, that is a site problem to fix, and the next tour will show the same gap until it is fixed."
+    },
+    {
+      "h2": "Record the exception, not a verdict",
+      "p": "Write what the record shows and what you found, without turning it into a conclusion you cannot support. A note that says the checkpoint was not scanned, the tag was replaced on the fourteenth, and the tour was complete from the fifteenth is more useful than a note that says the guard failed to patrol.",
+      "bullets": [
+        "The tour, the date and the checkpoints expected against scanned",
+        "What the guard reported, in their words",
+        "What was checked and what was found",
+        "The action taken, with a date, and who owns it"
+      ]
+    },
+    {
+      "h2": "Tell the client the same day",
+      "p": "An incomplete tour is exactly the thing a client finds later and reads as concealment. Say it while it is still a small operational fact: the round was not fully scanned, here is what we know, here is what we are doing. If the tour was in fact walked and the record is wrong, say that too, and say how you know. The <a href='/resources/shift-record-gaps/' style='color:var(--brand);font-weight:600'>guide to documenting a gap in the shift record</a> covers the wording."
+    },
+    {
+      "h2": "Look for the pattern",
+      "p": "One incomplete tour is a night. Five in a month is a site problem: too many stops, a route that cannot be walked in the time available, a post that is understaffed, or a supervisor who is not checking. Pull the tours for the month and look at which checkpoint and which shift the gaps fall on. The <a href='/resources/incident-log-monthly-review/' style='color:var(--brand);font-weight:600'>monthly review routine</a> is the place to do it, and the <a href='/patrols/' style='color:var(--brand);font-weight:600'>route design guide</a> covers the fix when the route is the cause."
+    },
+    {
+      "kind": "band",
+      "h2": "What the record gives you",
+      "p": "The tour history in Patrovex shows each scan with a time and compares checkpoints scanned against expected, marking a tour incomplete. It records the first scan of a checkpoint, so walking past twice does not double it. What it cannot tell you is why a scan is missing, which is why the review above still starts with a question. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists the rest.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "Tour history compares checkpoints scanned against expected and marks a tour incomplete.", "screen": "App: Patrols, tour history; Site: /features/"},
+    {"text": "The first scan of a checkpoint counts; a second pass does not double it.", "screen": "Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A rule that an incomplete tour is a disciplinary matter", "why": "Depends on the cause, the site and the employer's own process."},
+    {"item": "Automatic alerts for an incomplete tour", "why": "The product does not raise one; the history has to be read."}
+  ]
+}

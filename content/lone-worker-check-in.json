@@ -1,0 +1,75 @@
+{
+  "path": "/resources/lone-worker-check-in/",
+  "group": "reporting-ops",
+  "title": "A lone worker check-in routine that gets used | Patrovex",
+  "description": "How to set check-in times for a guard working alone, what happens when one is missed, who calls whom, and why the routine fails when it is too frequent.",
+  "h1": "A lone worker check-in routine that gets used",
+  "lede": "A guard alone at a remote site has nobody to notice if something happens to them. A check-in routine is the cheapest thing that changes that, and it only works if the times are short enough to answer and long enough to mean something.",
+  "blocks": [
+    {
+      "h2": "Decide what the check-in is for",
+      "p": "There are two different jobs here, and mixing them makes both worse. One is knowing that the guard is safe and able to respond. The other is knowing that the site is being watched. A check-in answers the first. The patrol record answers the second. Keep them separate, or the guard ends up sending a message every hour that says nothing.",
+      "bullets": [
+        "Safety: a person confirms they are well and able to continue",
+        "Coverage: the round or the duty was done, which the patrol scan and duty list already record",
+        "Escalation: someone knows to act when the safety check does not arrive"
+      ]
+    },
+    {
+      "h2": "Set the interval from the risk, not from a habit",
+      "p": "The right interval is short enough that a person who cannot respond is found while it still matters, and long enough that the check does not become a nuisance the guard resents. A post with a long walk between buildings, poor signal and a known history of intruders needs a tighter routine than a gatehouse with a phone and a camera.",
+      "bullets": [
+        "How long the guard is out of contact on a normal round",
+        "How long it would take someone to reach the site",
+        "Whether the guard is in a place where a fall or an assault could go unseen",
+        "What the site's own risk assessment or the client's safety rules already require"
+      ]
+    },
+    {
+      "h2": "Agree the missed check-in rule before the first night",
+      "p": "The routine is not the check-in. It is what happens when one does not arrive. Write it down with times and names, because at 3am nobody wants to be inventing a procedure.",
+      "bullets": [
+        "Wait a set number of minutes, then call the guard on the post phone",
+        "If there is no answer, call the supervisor, who decides whether to attend",
+        "If the supervisor cannot raise the guard, attend the site or ask the client's staff to check",
+        "Record each step with its time, whoever carries it out",
+        "Agree in advance when the emergency services are called, and do not leave that to the moment"
+      ]
+    },
+    {
+      "h2": "Keep the check-in small",
+      "p": "One tap, one short message or one call, depending on what the post can support. If the check-in needs a form, it will be done late, then skipped, then forgotten. A routine that survives a busy night is better than a thorough one that does not. The <a href='/resources/supervisor-welfare-check/' style='color:var(--brand);font-weight:600'>welfare check guide</a> covers the conversation itself and how to keep it respectful, and the <a href='/resources/guard-fatigue-and-night-work/' style='color:var(--brand);font-weight:600'>night work guide</a> covers what to do when the answers start to sound tired."
+    },
+    {
+      "h2": "The times must be written where the guard works",
+      "p": "A check-in schedule that lives in the office is a schedule nobody follows. Put the times on the post sheet, with the phone number to use, and include the routine in the site instructions. A new guard on their first solo night should be able to see exactly when they are expected to check in and what to do if they cannot.",
+      "bullets": [
+        "The check-in times for that post, by shift",
+        "The number to call, written out, not stored only in a phone",
+        "What to say, which is usually that you are well and where you are",
+        "What to do if the phone does not work, which happens at remote sites"
+      ]
+    },
+    {
+      "h2": "Review it when the post changes",
+      "p": "A routine set for a site with two buildings becomes wrong when a third is added, and a routine set for a summer round becomes wrong in winter when the same walk takes longer in the dark. Review the times whenever the route, the staffing or the site layout changes, and note the date on the sheet. The <a href='/resources/supervisor-night-shift-checks/' style='color:var(--brand);font-weight:600'>route design guide</a> covers the timing question from the patrol side, and the <a href='/resources/policy-change-briefing/' style='color:var(--brand);font-weight:600'>change briefing guide</a> covers telling the guards."
+    },
+    {
+      "kind": "band",
+      "h2": "What the product does not do",
+      "p": "Patrovex has no lone worker monitoring: no check-in timers and no automatic escalation, which the <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> states plainly. The routine above runs on a phone call and a written post sheet, with the check recorded by the supervisor. The app still gives you the roster and the attendance record, so the office knows who is on the post and when the shift started.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "There is no lone worker monitoring, no check-in timers and no automatic escalation.", "screen": "Site: /features/"},
+    {"text": "The roster and attendance show who is on the post and when the shift started.", "screen": "App: Schedule; App: Attendance"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A legal requirement for check-in intervals", "why": "Depends on the jurisdiction and the site's own risk assessment, so no interval is presented as a rule."},
+    {"item": "A device recommendation", "why": "The product has no lone worker hardware and a recommendation would read as a product claim."}
+  ]
+}

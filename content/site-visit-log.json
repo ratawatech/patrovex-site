@@ -1,0 +1,63 @@
+{
+  "path": "/resources/site-visit-log/",
+  "group": "reporting-ops",
+  "title": "Logging site visits and what was said on them | Patrovex",
+  "description": "A client manager walks the site and gives instructions in the corridor: how to capture a visit the same day and turn what was said into a written instruction.",
+  "h1": "Logging site visits and what was said on them",
+  "lede": "The most expensive instruction you will ever receive is the one given verbally at a gate on a Friday afternoon. Nobody wrote it down, the guard who heard it is off on Monday, and the client is certain they told you.",
+  "blocks": [
+    {
+      "h2": "A visit produces three things",
+      "p": "A site visit is not just a walk around. It produces observations from the client, decisions taken in the moment, and sometimes a change to what the guards do. Each of those needs a home, and the visit log is that home.",
+      "bullets": [
+        "Who visited, in what role, and when they arrived and left",
+        "What they looked at, and anything they pointed out",
+        "What was agreed or instructed, in their words where possible",
+        "What you have to do next, with a date"
+      ]
+    },
+    {
+      "h2": "Write it the same day",
+      "p": "A log written on Monday about a Friday visit is a reconstruction, and reconstructions lose the detail that matters: which door, which guard, which instruction. The person who was there writes a short entry before they go home, and the office gets it while the visit is still current."
+    },
+    {
+      "h2": "Separate an observation from an instruction",
+      "p": "Clients say things that sound like instructions and are not. The lift lobby is always dirty is an observation. Stop letting the guard use the lift is an instruction. Only the second changes what the guard does, and it needs to be written down, confirmed and briefed. If you treat the first as the second, you will change a post for a complaint that was never about the post.",
+      "bullets": [
+        "Observation: something the client noticed and wants fixed, or wants you to know",
+        "Instruction: a change to what the guard does, where, when or for whom",
+        "Decision: something the client has settled, such as a new contact or a change of hours",
+        "Question: something the client asked that you have not answered yet"
+      ]
+    },
+    {
+      "h2": "Turn an instruction into a written change",
+      "p": "An instruction given on site becomes a real change when it is written into the post orders, briefed to the guards on that post, and confirmed back to the client. Until then it is a sentence in a corridor. Send a short confirmation the same day: what you understood, which post it affects, and when it starts. That message is what protects both of you in three months. The <a href='/resources/policy-change-briefing/' style='color:var(--brand);font-weight:600'>change briefing guide</a> covers how to tell the guards so the change sticks, and the <a href='/resources/post-orders-version-control/' style='color:var(--brand);font-weight:600'>version control guide</a> covers keeping one current copy."
+    },
+    {
+      "h2": "The visitor who is not the client",
+      "p": "Contractors, auditors, the client's insurer and the client's own client all turn up at a gate. The guard needs to know who may walk the site unaccompanied and who must be escorted, and the visit log is where the answer is recorded for the next shift. Do not leave that to the guard's judgement at the gate. The <a href='/resources/site-manager-security-briefing/' style='color:var(--brand);font-weight:600'>site manager briefing guide</a> covers the conversation that sets those rules up."
+    },
+    {
+      "h2": "Use the visits to review the site",
+      "p": "Six months of visit logs is a record of what the client cares about, in their own words. Read them before a service review. If the same three things come up every visit, the answer is not another apology, it is a change to the post or the route. The <a href='/resources/monthly-client-service-review/' style='color:var(--brand);font-weight:600'>monthly service review guide</a> is where that reading belongs, and the <a href='/resources/supervisor-post-review/' style='color:var(--brand);font-weight:600'>post review guide</a> covers checking the post itself against the instructions."
+    },
+    {
+      "kind": "band",
+      "h2": "Where this sits in the product",
+      "p": "Patrovex has no visitor management and no visit log: there is no sign-in, badge or front desk record, which the <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> states plainly. The log is a sheet in the site file or a document in the office. What the app gives you is the post orders as timed duties and the site's incident and patrol records, which is what a visit is usually asking about.",
+      "cta": true
+    }
+  ],
+  "claims": [
+    {"text": "There is no visitor management: no visitor sign-in, badges or front desk log.", "screen": "Site: /features/"},
+    {"text": "A duty is a site, a guard and a due time, ticked off on the phone.", "screen": "App: Duties; Site: /features/"}
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {"item": "A visitor book template", "why": "The site's own process and the client's rules decide the fields."},
+    {"item": "A rule on escorting contractors", "why": "Set by the site's safety rules, not by a general guide."}
+  ]
+}

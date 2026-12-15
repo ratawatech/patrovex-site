@@ -67,6 +67,21 @@
           "title": "The no-show, caught before the client calls",
           "body": "The three roster errors behind most missed shifts, what the app tells you and when, and what it still cannot do.",
           "href": "/resources/reducing-no-shows/"
+        },
+        {
+          "title": "Pilot new guard software at one site",
+          "body": "A one-site rollout plan for security teams: choose a test post, compare records for a week and decide what must work before adding sites.",
+          "href": "/resources/pilot-one-site/"
+        },
+        {
+          "title": "Use handovers to spot why guards leave",
+          "body": "A practical retention review for guard companies: separate preventable post problems from isolated complaints and check whether the fix helped.",
+          "href": "/resources/guard-retention-review/"
+        },
+        {
+          "title": "Run a supervisor post review",
+          "body": "Compare what a post was asked to do with the available records, document exceptions and give each follow-up an owner.",
+          "href": "/resources/supervisor-post-review/"
         }
       ]
     },

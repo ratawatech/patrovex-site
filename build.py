@@ -63,20 +63,92 @@ import utility_pages
 FOOTER_TRUST = utility_pages.TRUST_LINKS
 
 
+def load_content():
+    items = []
+    cdir = os.path.join(ROOT, "content")
+    if not os.path.isdir(cdir):
+        return items
+    for name in sorted(os.listdir(cdir)):
+        if not name.endswith(".json"):
+            continue
+        with open(os.path.join(cdir, name)) as f:
+            items.append(json.load(f))
+    return items
+
+
+CONTENT = load_content()
+def _label(slug):
+    return slug.replace("-", " ").capitalize()
+
+
+def _menus():
+    """Industry and guide menus, built from the same content the pages come from."""
+    inds = list(FOOTER_INDUSTRY)
+    guides = [("/resources/forms/", "Printable forms")]
+    for item in CONTENT:
+        path = item.get("path", "")
+        slug = path.strip("/").split("/")[-1]
+        if path.startswith("/industries/"):
+            inds.append((path, _label(slug)))
+        elif path.startswith("/resources/") and slug:
+            guides.append((path, _label(slug)))
+    def dedupe(rows):
+        seen, out = set(), []
+        for href, label in rows:
+            if href in seen:
+                continue
+            seen.add(href)
+            out.append((href, label))
+        return out
+    return dedupe(inds), dedupe(guides)
+
+
 def header(active):
-    # On a phone the bar cannot hold six links plus the button, so the inline links
-    # step aside below 720px and a Menu disclosure takes over. It is a <details>
-    # element, so it opens with a keyboard and reads correctly to a screen reader
-    # without any JavaScript. The demo button is always visible.
-    links = "".join(
-        '<a href="%s" class="hide-sm%s">%s</a>' % (href, ' on' if href == active else "", label)
-        for href, label in NAV
-    )
-    panel = "".join('<a href="%s">%s</a>' % (href, label) for href, label in NAV)
+    # A real nav: the main pages inline, Industries and Guides as click-to-open
+    # menus, and the demo button. The menus are <details>, so they open with a
+    # keyboard and a screen reader without any JavaScript. Below 720px the inline
+    # links step aside for a Menu disclosure that carries everything.
+    industries, guides = _menus()
+
+    def on_for(href):
+        return " on" if active == href else ""
+
+    def nav_item(href, label):
+        current = ' class="on" aria-current="page"' if active == href else ''
+        return '<a href="%s"%s>%s</a>' % (href, current, html.escape(label))
+
+    def drop(href, label, items):
+        on = " on" if active.startswith(href) else ""
+        links = "".join(nav_item(h, l) for h, l in items)
+        return ('<details class="drop hide-sm"><summary class="navlink%s">%s</summary>'
+                '<div class="drop-panel"><a class="panel-hub" href="%s">All %s</a>%s</div></details>'
+                % (on, label, href, label.lower(), links))
+
+    top = "".join([
+        '<a href="/features/" class="hide-sm%s">Features</a>' % on_for("/features/"),
+        drop("/industries/", "Industries", industries),
+        drop("/resources/", "Guides", guides),
+        '<a href="/pricing/" class="hide-sm%s">Pricing</a>' % on_for("/pricing/"),
+        '<a href="/about/" class="hide-sm%s">About</a>' % on_for("/about/"),
+        '<a href="/contact/" class="hide-sm%s">Contact</a>' % on_for("/contact/"),
+    ])
+
+    def group(title, items):
+        return ('<span class="menu-head">%s</span>'
+                % title) + "".join(nav_item(h, l) for h, l in items)
+
+    panel = "".join([
+        group("Product", [("/features/", "Features"), ("/pricing/", "Pricing")]),
+        group("Industries", [("/industries/", "All industries")] + industries),
+        group("Guides", [("/resources/", "All guides")] + guides),
+        group("Company", [("/about/", "About"), ("/contact/", "Contact"),
+                          ("/book-a-demo/", "Book a demo"), ("/faq/", "FAQ")]),
+    ])
+
     return """<header class="site">
   <div class="wrap">
     <a class="brand" href="/">Patrovex</a>
-    <nav class="top">
+    <nav class="top" aria-label="Main">
       %s
       <a class="cta" href="%s">Open the demo</a>
     </nav>
@@ -85,7 +157,7 @@ def header(active):
       <div class="menu-panel">%s</div>
     </details>
   </div>
-</header>""" % (links, DEMO, panel)
+</header>""" % (top, DEMO, panel)
 
 
 def footer():
@@ -186,7 +258,7 @@ def page(path, title, description, h1, lede, blocks, active, extra_head=""):
 %s
 </body>
 </html>
-""" % (title, description, ROBOTS_META, SITE, path, extra_head, header(active), "\n".join(body), footer())
+""" % (title, description, ROBOTS_META, SITE, path, extra_head, header(path), "\n".join(body), footer())
 
     out = os.path.join(OUT, path.strip("/"), "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -475,20 +547,6 @@ product_page(
 )
 
 # ---------------------------------------------------------------- industries index
-def load_content():
-    items = []
-    cdir = os.path.join(ROOT, "content")
-    if not os.path.isdir(cdir):
-        return items
-    for name in sorted(os.listdir(cdir)):
-        if not name.endswith(".json"):
-            continue
-        with open(os.path.join(cdir, name)) as f:
-            items.append(json.load(f))
-    return items
-
-
-CONTENT = load_content()
 TITLE_TO_PATH = {}
 for _c in CONTENT:
     TITLE_TO_PATH[(_c.get("h1") or "").strip().lower()] = _c["path"]

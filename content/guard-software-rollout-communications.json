@@ -1,0 +1,65 @@
+{
+  "path": "/resources/guard-software-rollout-communications/",
+  "title": "Plan rollout communications for guard-management software | Patrovex",
+  "description": "Plan who needs to hear about a guard-software change, when to tell them, what will change, where to get help and how feedback is handled.",
+  "h1": "Plan rollout communications for guard-management software",
+  "lede": "A software change affects more people than the project team. A short communication plan tells each audience what is changing, when it matters and where to ask for help.",
+  "blocks": [
+    {
+      "h2": "List audiences and the information each needs",
+      "p": "<a href='https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf' style='color:var(--brand);font-weight:600'>British Columbia's digital readiness checklist</a> recommends identifying and involving stakeholders in planning. The <a href='https://www.gov.uk/government/publications/gate-review-4-readiness-for-service/gate-4-review-readiness-for-service' style='color:var(--brand);font-weight:600'>UK Government's Gate 4 readiness review</a> asks whether the organization is prepared for changes before, during and after a service launch. These are public-sector references, but the audience planning applies to a private rollout too."
+    },
+    {
+      "h2": "Use a simple message sequence",
+      "bullets": [
+        "Early notice: what is changing, why, who is affected and the expected timing.",
+        "Preparation: what each audience needs to do, where to find approved information and how to get support.",
+        "Launch notice: the confirmed start date, any limits, the support contact and what happens to the previous process.",
+        "Follow-up: where to report an issue, when the team will review feedback and how changes will be communicated."
+      ],
+      "p": "Use dates, names and actions rather than promises such as 'the change will be seamless'. If timing is not confirmed, say what is still pending and when the next update will arrive."
+    },
+    {
+      "h2": "Keep software rollout messages separate from site instructions",
+      "p": "Record each message, audience, sender, date and approved version. Keep the <a href='/resources/guard-software-buyer-readiness/' style='color:var(--brand);font-weight:600'>buyer readiness checklist</a> and <a href='/resources/guard-software-implementation-plan/' style='color:var(--brand);font-weight:600'>implementation milestones</a> nearby so updates match the actual launch status."
+    },
+    {
+      "h2": "Check whether people received the message",
+      "p": "Ask managers to confirm that contact routes are current and that affected teams know where to ask questions. Track common questions and unresolved access issues. If a message changes, label the new version and explain what changed. A rollout communication is complete when people know the next action and where to get help, not merely when the email was sent."
+    },
+    {
+      "h2": "Use a communication matrix",
+      "p": "For example, managers may need the confirmed start date and a checklist of buyer actions; affected users may need the access window and where to ask for help; client contacts may need to know whether any report workflow changes. Share only information appropriate to that audience. Keep the plan aligned with the approved implementation timeline and actual contract commitments.",
+      "note": "Do not use a software rollout notice to change site post orders. Revised site instructions need their own approved document, owner and receipt process."
+    },
+    {
+      "h2": "Make feedback part of the message plan",
+      "p": "After launch, send a short update when a common issue is fixed, a deadline changes or a support contact changes. Close the loop by telling affected people what changed and what they need to do next. Keep copies of approved messages and note which version went to each audience.",
+      "note": "Do not send personal or client-sensitive details to a broad audience just to explain a software issue."
+    }
+  ],
+  "claims": [
+    {
+      "text": "BC's digital readiness checklist calls for stakeholder identification and involvement; UK Gate 4 guidance reviews organizational readiness for changes around service launch.",
+      "screen": "BC Organizational Readiness Checklist and UK Gate 4 Review"
+    }
+  ],
+  "sources": [
+    "https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf",
+    "https://www.gov.uk/government/publications/gate-review-4-readiness-for-service/gate-4-review-readiness-for-service"
+  ],
+  "excluded": [
+    {
+      "item": "Site-specific post orders or emergency procedures",
+      "why": "These require the site's approved instruction owner."
+    },
+    {
+      "item": "A promise that every person has completed training",
+      "why": "The buyer must track the training plan and completion separately."
+    },
+    {
+      "item": "An unconfirmed launch date or product capability",
+      "why": "Communications should match signed commitments and readiness status."
+    }
+  ]
+}

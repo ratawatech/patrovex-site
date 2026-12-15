@@ -1,0 +1,89 @@
+{
+  "path": "/operations/museum-gallery-security/",
+  "title": "Museum guard cover: opening, invigilation and closing | Patrovex",
+  "description": "Guard cover in a museum or gallery: gallery posts, opening and closing routines, the collection rules the institution owns, and the records a visitor-facing site needs.",
+  "h1": "Guard cover in a museum or gallery",
+  "lede": "A museum post is visitor-facing and collection-facing at the same time. The institution's own security manager sets the collection rules; the guard company's job is a post that is covered, a close that is checked and a record that survives a busy day.",
+  "blocks": [
+    {
+      "h2": "Posts, not rounds",
+      "p": "Most museum cover is fixed gallery posts with a relief pattern, which makes the rota the main risk: a post left empty while the relief is late is a security failure in a room full of objects. Keep the week grid complete, watch for a shift that started with nobody clocked in, and record late clock-ins in minutes. Where the site also wants a closing round, set checkpoints and let the tour history show what was walked."
+    },
+    {
+      "h2": "The institution owns the collection rules",
+      "p": "Handling, photography, bag policy, closing a room and what to do about a visitor who touches an object are the institution's decisions, set out in its own security and collection care policy. A guard company should not write them. The American Alliance of Museums' <a href='https://www.aam-us.org/2008/06/01/suggested-practices-for-museum-security/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>suggested practices for museum security</a> show the shape of that policy, and reading it with the client is a better start than a generic site brief."
+    },
+    {
+      "h2": "Opening and closing routines",
+      "bullets": [
+        "Who unlocks which rooms, in what order, and who confirms it",
+        "Which galleries are checked before visitors are admitted",
+        "What the guard does when a room has to be closed during the day",
+        "Who is called if an object, case or fitting looks disturbed",
+        "How the close is confirmed, and who signs it off"
+      ]
+    },
+    {
+      "h2": "Recording a visitor incident without writing a story",
+      "p": "Most incidents are small: a visitor who reaches over a barrier, a child separated from a group, a camera used where it is not allowed. Record the time, the gallery in the institution's naming, what was seen and what was done, and who was informed. Leave out descriptions of the person beyond what the institution needs, and do not record an opinion about intent. If the institution wants a correction, add it as a separate note so the original entry stays readable."
+    },
+    {
+      "h2": "Reporting to the institution",
+      "p": "A daily report per site and date gives the security manager the shifts, the guards who clocked in, and the day's incidents with the action taken. Keep it free of gallery-by-gallery security detail and of anything about specific objects. Where the institution runs a monthly security meeting, the same records produce the attendance exceptions and incident count without anyone rebuilding them from memory."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No visitor counting, ticketing or timed-entry integration",
+        "No object, case or environmental monitoring",
+        "No CCTV or alarm integration and no alarm receiving",
+        "No document storage for collection care procedures"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "A busy day with one relief",
+      "p": "A single relief covering three gallery posts on a busy day is a rota that works only if everyone takes their break on time. When the relief runs late, a post is empty and the room is full of visitors. Record the actual takeover time on each post, not the rostered one, and review the pattern weekly: if the same post is left short every Saturday, the rota is wrong rather than the relief being slow.",
+      "bullets": [
+        "Break times fixed and written on the day sheet",
+        "The time each post was taken over, recorded",
+        "A weekly look at which post loses cover most often",
+        "An agreed fallback when a relief does not arrive: which post closes first"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the shift handover checklist</a>, <a href='/resources/duty-checklist-review/' style='color:var(--brand);font-weight:600'>reviewing a site duty checklist</a> and <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>writing an incident report</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records shifts, geofenced clock-in, checkpoint tours, incidents and a daily report per site.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no ticketing, visitor counting, CCTV or object monitoring integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.aam-us.org/2008/06/01/suggested-practices-for-museum-security/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/guard-shift-handover/"
+  ],
+  "excluded": [
+    {
+      "item": "Collection care or handling procedure",
+      "why": "The institution's security and conservation policy owns it."
+    },
+    {
+      "item": "Gallery layouts or alarm response detail",
+      "why": "Sensitive and site specific."
+    },
+    {
+      "item": "A claim that Patrovex protects objects or monitors cases",
+      "why": "The product records what a guard reports."
+    }
+  ]
+}

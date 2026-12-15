@@ -1,0 +1,69 @@
+{
+  "path": "/resources/incident-summary-for-client/",
+  "title": "A monthly incident summary a client can read | Patrovex",
+  "description": "How to write a one-page incident summary for a client: one line per incident, repeats grouped, and what to leave out of the version they receive.",
+  "h1": "A monthly incident summary a client can read",
+  "lede": "The incident log is written for the office. A summary is written for somebody with ten minutes and one question: what happened at my building this month.",
+  "blocks": [
+    {
+      "h2": "One line per incident, in order of severity",
+      "bullets": [
+        "Date and time, to the minute.",
+        "What happened, in one sentence, in the words a client uses.",
+        "What was done, and by whom in role terms rather than by name.",
+        "Whether it is closed, and if not, what it is waiting for."
+      ]
+    },
+    {
+      "h2": "Group the repeats",
+      "p": [
+        "Three propped fire doors are one line with a count, not three lines. Grouping turns a list of events into a pattern, and a pattern is what a client can act on.",
+        "Do not group across types. Two thefts and a vandalism are three lines, however similar they feel."
+      ]
+    },
+    {
+      "h2": "Leave out",
+      "bullets": [
+        "Internal notes, speculation and anything still under investigation beyond a plain statement that it is open.",
+        "Names of guards, unless the client needs them to identify a person they already know.",
+        "Other clients' sites, and any comparison with them.",
+        "Photographs, unless the client asks. The daily report link is where photos live."
+      ]
+    },
+    {
+      "h2": "Put the numbers above the list",
+      "p": [
+        "Coverage, late minutes, uncovered shifts and tours completed. The incidents are the story; the numbers are the context that stops a quiet month looking like a lapse and a busy month looking like a crisis.",
+        "The internal review that produces the material is a different document: <a href='/resources/incident-log-monthly-review/' style='color:var(--brand);font-weight:600'>reviewing the incident log once a month</a>. This page is the client-facing version, and it should not carry the review's open questions."
+      ]
+    },
+    {
+      "h2": "Keep it to a page",
+      "p": [
+        "A summary that runs to four pages is the log with a cover on it. One page forces the judgement about what mattered, which is the work the client is paying for.",
+        "Where the month needs more than a page, split it by site rather than lengthening it."
+      ]
+    },
+    {
+      "h2": "What it is not",
+      "p": [
+        "Not the daily report, which covers one site and one day. Not the log, which is the full record. Not a legal document.",
+        "Keep the underlying records for as long as the schedule says, because the summary will be questioned and the log is the answer."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Incidents carry a type, a severity, a description, the action taken and photos.",
+      "screen": "App: Incidents, incident record"
+    },
+    {
+      "text": "The daily report link carries the day's incidents and their photos.",
+      "screen": "App: Reports, Create client link"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/writing-incident-reports/"
+  ]
+}

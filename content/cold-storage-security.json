@@ -1,0 +1,89 @@
+{
+  "path": "/operations/cold-storage-security/",
+  "title": "Cold store guard shifts: dock doors and temperature alarms | Patrovex",
+  "description": "Guard cover at a cold store or food distribution dock: shift cover through a 24-hour chill operation, what a guard may and may not touch, and the records a food client will ask for.",
+  "h1": "Guard cover at a cold store and food distribution dock",
+  "lede": "A cold store is not a warehouse with the heating off. Product integrity, dock discipline and temperature alarms change what a guard is allowed to do, and they change what the client will ask you to prove afterwards.",
+  "blocks": [
+    {
+      "h2": "How this differs from an ordinary warehouse post",
+      "p": "On a dry warehouse contract the guard often opens gates, walks the yard and signs deliveries in. In a cold store the same guard may be told not to open a dock door, not to enter a chamber, and not to touch a temperature alarm panel, because a door held open or a panel reset puts product at risk. Start from that list of prohibitions, not from a patrol plan. The client's food safety and quality staff own it; your job is to make sure every guard on the rota knows it before the first shift."
+    },
+    {
+      "h2": "Cover through a chill operation that does not stop",
+      "p": "Loading often runs overnight to meet delivery windows, so the rota has to hold at 3am as well as at 10am. Put the full week on the grid, watch for a shift that starts with nobody clocked in, and check the timesheet in minutes rather than trusting a paper sign-in sheet. When a relief guard is booked, make sure the handover covers the door and alarm rules as well as the incidents, because a relief who was never briefed is the usual source of a held-open door."
+    },
+    {
+      "h2": "What a guard records when an alarm sounds",
+      "p": "The useful record is a timeline, not a diagnosis. Note the time the alarm was heard or reported, which door or area was named, who was informed, what the client's duty manager instructed, and when the situation was closed. Do not reset a panel, do not open a chamber to investigate, and do not record an opinion about whether the product was affected. If the client asks for photographs, take them only where the site allows a phone camera at all."
+    },
+    {
+      "h2": "Records a food client tends to ask for",
+      "bullets": [
+        "Who was on site for each shift, with clock-in and clock-out times",
+        "Which dock doors were opened outside normal hours, as reported by the guard on duty",
+        "Incidents with the action taken and the person informed",
+        "A daily report for the date the client asks about, sent as a link",
+        "Proof of the rounds that were walked, where the site has checkpoints"
+      ]
+    },
+    {
+      "h2": "Keep the food-safety line clear",
+      "p": "A guard company does not hold a food safety management system, does not monitor temperatures and does not decide whether product is released. Say that plainly in the contract. The FDA's rule on <a href='https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-sanitary-transportation-human-and-animal-food' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>sanitary transportation of human and animal food</a> is written for the shipper, loader and carrier, which is where temperature control and vehicle condition belong. Your contribution is the shift record and the escalation, not the cold chain itself."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No temperature monitoring and no alarm panel integration",
+        "No door-open sensor or dock scheduling records",
+        "No visitor or driver sign-in at the dock",
+        "No cold-chain compliance reporting, and nothing that substitutes for the client's own food safety records"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "A late load and the record that protects the guard",
+      "p": "A vehicle arriving after the cut-off is the argument a guard gets pulled into. The guard has no authority to accept or refuse a load, and should not be pushed into deciding. What protects everyone is a short record: the time the vehicle arrived, the time the client was called, who answered, and what they said to do. If the client cannot be reached, the guard follows the standing instruction and records that too. Months later, that note is the difference between a documented escalation and a guard who is blamed for a door that stayed shut.",
+      "bullets": [
+        "The standing instruction for an out-of-window arrival, agreed in advance",
+        "The contact list checked at the start of every night shift",
+        "A note even when the answer was no, with the time of the call",
+        "No opening of a door or chamber on the guard's own judgement"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the shift handover checklist</a>, <a href='/resources/policy-change-briefing/' style='color:var(--brand);font-weight:600'>briefing guards on a change to site instructions</a> and <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>what belongs in a client daily report</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records the roster, geofenced clock-in, checkpoint tours, incidents and a daily report per site and date.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no temperature, alarm panel or dock door integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-sanitary-transportation-human-and-animal-food",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/client-daily-report/"
+  ],
+  "excluded": [
+    {
+      "item": "Temperature limits, product handling or release decisions",
+      "why": "Food safety decisions belong to the client's quality staff, not a guard guide."
+    },
+    {
+      "item": "Specific dock opening or alarm response procedures",
+      "why": "Those come from the site's own plan and vary by client."
+    },
+    {
+      "item": "A claim that Patrovex monitors the cold chain",
+      "why": "There is no sensor or alarm integration."
+    }
+  ]
+}

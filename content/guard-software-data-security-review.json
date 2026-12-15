@@ -1,0 +1,67 @@
+{
+  "path": "/resources/guard-software-data-security-review/",
+  "title": "Review data security before buying guard software | Patrovex",
+  "description": "Ask a guard-software provider about data access, hosting, encryption, subcontractors, incident response and the evidence behind security statements.",
+  "h1": "Review data security before buying guard software",
+  "lede": "A guard platform may handle personal, location, client or incident information. Ask which data it processes, who can access it, and how the provider supports your own obligations.",
+  "blocks": [
+    {
+      "h2": "List the data before asking about controls",
+      "p": "<a href='https://www.cyber.gc.ca/en/guidance/recommended-cyber-security-contract-clauses-cloud-services-itsm50104' style='color:var(--brand);font-weight:600'>The Canadian Centre for Cyber Security's recommended contract clauses for cloud services</a> identify topics including data protection and residency, supply-chain integrity, identity and access, incident response, encryption, monitoring and secure development. The guidance applies to cloud contracting, so use it as a question set, not as a claim that a supplier meets the controls."
+    },
+    {
+      "h2": "Ask for evidence about product and service security",
+      "bullets": [
+        "How are user identities, roles, privileged access and authentication managed?",
+        "How is customer data protected in transit and at rest, and who controls key access?",
+        "How are customer records separated, and what test evidence can the supplier share?",
+        "Which subcontractors process data, and how does the provider oversee them?",
+        "How will the provider notify you of a security incident, and what information will it share?",
+        "How are vulnerabilities reported, fixed and communicated to customers?"
+      ],
+      "p": "<a href='https://www.cisa.gov/resources-tools/resources/secure-demand-guide' style='color:var(--brand);font-weight:600'>CISA's Secure by Demand Guide</a> notes that enterprise security and product security are different questions. A supplier's office controls do not by themselves establish how the product is built or protected. Ask what evidence covers the actual service and the version you would buy."
+    },
+    {
+      "h2": "Check scope and responsibilities",
+      "p": "Have your privacy or security lead review material evidence. Record the document name, scope, date, exclusions and follow-up in the <a href='/resources/guard-software-evaluation-evidence-log/' style='color:var(--brand);font-weight:600'>evaluation evidence log</a>. Put contract commitments in writing; do not treat a sales answer as a warranty."
+    },
+    {
+      "h2": "Ask for a data-flow answer, not a slogan",
+      "p": "Compare the provider's answer with your own data inventory. If the contract says one thing and the technical response says another, record the conflict and ask the provider to reconcile it in writing. Decide who in your organization can accept a remaining risk. A vendor's security program and the buyer's responsibilities are not interchangeable; the account owner still needs to configure users and use the product under its own policies.",
+      "note": "Keep retention, deletion and backup timelines in the separate vendor data-terms review so internal retention duties are not confused with provider handling."
+    },
+    {
+      "h2": "Keep three security questions separate",
+      "p": "For each answer, record the evidence type, date, service scope and reviewer. If the supplier offers an audit report, ask whether the report covers the exact service and relevant period. If the provider cannot share a document, ask what summary or alternate evidence can be reviewed under confidentiality terms. Keep unknowns visible for the decision-maker."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Canadian Cyber Centre's cloud-contract guidance covers data protection, residency, supply-chain integrity, identity and access, incident response, encryption and monitoring.",
+      "screen": "ITSM.50.104, October 2024"
+    },
+    {
+      "text": "CISA's Secure by Demand Guide distinguishes product security from supplier enterprise security.",
+      "screen": "CISA Secure by Demand Guide"
+    }
+  ],
+  "sources": [
+    "https://www.cyber.gc.ca/en/guidance/recommended-cyber-security-contract-clauses-cloud-services-itsm50104",
+    "https://www.cisa.gov/resources-tools/resources/secure-demand-guide",
+    "https://www.security.sa.gov.au/cyber-security/sacsf/sacsf-guideline-18.0-cloud-security"
+  ],
+  "excluded": [
+    {
+      "item": "A security certification for Patrovex or any named supplier",
+      "why": "No independent assessment was performed for this guide."
+    },
+    {
+      "item": "A guarantee that a contract transfers all risk to the provider",
+      "why": "The buyer retains responsibilities and should review the actual agreement."
+    },
+    {
+      "item": "Jurisdiction-specific privacy advice",
+      "why": "Applicable rules depend on the buyer, people and data involved."
+    }
+  ]
+}

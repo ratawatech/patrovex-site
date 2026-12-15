@@ -57,6 +57,7 @@ def run(root, baseline, expected):
         print('Routes added:', len(indexed.keys() - old))
     guides = {p for p in indexed if p.startswith('/resources/')}
     industries = {p for p in indexed if p.startswith('/industries/')}
+    operations = {p for p in indexed if p.startswith('/operations/') and p != '/operations/'}
     for f in root.rglob('*.html'):
         page = Page(f.read_text(encoding='utf-8'))
         for url in page.links:
@@ -78,6 +79,12 @@ def run(root, baseline, expected):
             errors.append(f'{f}: missing a guide or industry from the navigation')
         if route(root, f) == '/resources/' and not (guides - {'/resources/'}).issubset(page.body):
             errors.append(f'{f}: guide missing from hub content')
+        if operations and '/operations/' not in page.header:
+            errors.append(f'{f}: site operating guides hub missing from navigation')
+        if operations and route(root, f) == '/resources/' and '/operations/' not in page.body:
+            errors.append(f'{f}: site operating guides hub missing from guides hub')
+        if route(root, f) == '/operations/' and not operations.issubset(page.body):
+            errors.append(f'{f}: site operating guide missing from its hub')
     if errors:
         raise SystemExit('\n'.join(errors))
     print(f'{len(indexed)} pages: titles, descriptions, headings, internal links, navigation and sitemap passed.')

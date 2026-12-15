@@ -1,0 +1,66 @@
+{
+  "path": "/resources/report-checks-before-sending/",
+  "title": "Check a client report before you send it | Patrovex",
+  "description": "A short pre-send check on the content of a client daily report: the site and day, the guards accounted for, the incidents, the wording and the gaps you cannot explain yet.",
+  "h1": "Check a client report before you send it",
+  "lede": "A report with the wrong site at the top, or a guard's name spelled two ways, costs more trust than a late one. The check takes a minute when the day's records are already right, and it is worth doing on the screen before the report leaves your hands.",
+  "blocks": [
+    {
+      "h2": "The six checks",
+      "bullets": [
+        "The site and the day at the top are the ones you mean. A report built for the site next door looks identical until a client reads it.",
+        "Every rostered guard is accounted for: clocked in, late with the minutes, or not clocked in with a note that says what you know.",
+        "Every incident has an action taken, not only a description. An entry that stops at what happened leaves the client to finish the sentence themselves.",
+        "The client note is in plain language with no internal shorthand. Post codes, guard nicknames and office abbreviations mean nothing to the reader.",
+        "Names are spelled as they are on the guard record. Two spellings of one guard across a month reads as two people.",
+        "Nothing in the report is a promise. A note that says the gate will be fixed on Tuesday is a commitment somebody else has to keep."
+      ]
+    },
+    {
+      "h2": "The gap you cannot explain yet",
+      "p": [
+        "If a shift shows no clock-in, do not wait for the answer before sending the report. Say in the note that the shift shows no clock-in and that you are checking it, and send the correction when you have it.",
+        "Do not backfill a time you did not see, and do not delete the shift to make the page look tidy. A record with an honest gap survives a question. A record with an invented time does not. <a href='/resources/shift-record-gaps/' style='color:var(--brand);font-weight:600'>Documenting a gap in the shift record</a> sets out how to word it."
+      ]
+    },
+    {
+      "h2": "Read the note as the client would",
+      "p": [
+        "One line of context beats a paragraph. If a guard was twenty minutes late because the site gate was locked, write that, and write what changed.",
+        "Read it once as somebody who was not there. If a sentence needs the office's week to make sense, rewrite it."
+      ]
+    },
+    {
+      "h2": "Check the numbers against the day",
+      "p": [
+        "Add the guards on site and compare them with the shifts booked. If four shifts were booked and three guards clocked in, the report should not read as a fully covered day.",
+        "Where the report and the morning board disagree, the reason is usually scope: the board is the whole company today, the report is one site and one day. <a href='/resources/dashboard-vs-report-numbers/' style='color:var(--brand);font-weight:600'>Why the dashboard and the client report disagree</a> sets out the four usual causes."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no approval step before a report is shared, nothing checks the site or the day for you, and there is no scheduled send. The site and the day are chosen by hand, and the report is built from the records as they stand at that moment.",
+        "Who should receive the link, and how it is delivered, is a separate check: <a href='/resources/report-recipient-check/' style='color:var(--brand);font-weight:600'>check who should receive a client report</a>."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The daily report is built by choosing a site and a day, with an optional note.",
+      "screen": "App: Reports, Daily activity report"
+    },
+    {
+      "text": "The report shows shifts booked, guards on site, on time, late and no clock-in, with the day's incidents.",
+      "screen": "App: Reports, Daily activity report"
+    },
+    {
+      "text": "A client link is created from the report screen; nothing is emailed by the app.",
+      "screen": "App: Reports, Create client link"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/client-daily-report/",
+    "https://patrovex-site.netlify.app/features/"
+  ]
+}

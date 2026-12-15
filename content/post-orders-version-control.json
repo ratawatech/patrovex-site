@@ -1,0 +1,68 @@
+{
+  "path": "/resources/post-orders-version-control/",
+  "title": "Keep one current version of each site's instructions | Patrovex",
+  "description": "Version control for post orders without software: who approves a change, how a version is numbered, where the current copy lives and how an old one is retired.",
+  "h1": "Keep one current version of each site's instructions",
+  "lede": "Two versions of a post order in circulation is not a filing problem. It is a guard doing the old thing correctly and being blamed for it.",
+  "blocks": [
+    {
+      "h2": "Who approves a change",
+      "p": [
+        "Name the role that can approve a change to a site's instructions: usually the operations manager, with the client's agreement where the change affects what the client is paying for.",
+        "Write the approver on the document itself. A version with no approver is a draft that escaped."
+      ]
+    },
+    {
+      "h2": "Number and date every version",
+      "bullets": [
+        "A version number, a date and the approver, at the top of the page.",
+        "One line saying what changed since the last version, in plain words.",
+        "A date from which the version applies. A change that starts on Monday should not be in force on Friday night.",
+        "The site name exactly as it appears in the app, so the document and the site record can be matched."
+      ]
+    },
+    {
+      "h2": "One place the current copy lives",
+      "p": [
+        "Decide where the current version is: the site folder, a printed copy in the handover file, or both with one named as the master. Two copies with equal standing is how two versions circulate.",
+        "Say in the document where the current version is kept, so a supervisor can find it without asking."
+      ]
+    },
+    {
+      "h2": "Retire the old one on purpose",
+      "bullets": [
+        "Remove printed copies from the post when the new version takes effect.",
+        "Keep one copy of the superseded version in the site folder, marked superseded with the date it was replaced.",
+        "Note in the site file which version was in force on which dates. That note is what answers a question about a shift three months ago."
+      ]
+    },
+    {
+      "h2": "What the app does and does not do",
+      "p": [
+        "A change that turns into a timed job becomes a duty in the app: a site, a guard and a due time, which then shows on the board if it is missed. That is the operational half of the change, and it is covered in <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>turning a post order into a duty with a time</a>.",
+        "The instruction itself is a document. The app has no document store, no version history for instructions and no upload."
+      ]
+    },
+    {
+      "h2": "The failure to watch for",
+      "p": [
+        "The common failure is not a missing version. It is a correct new version that nobody told the guards about, and a supervisor still carrying the old sheet in a bag.",
+        "Checking the version in force at the start of a shift is a one-line item for <a href='/resources/security-supervisor-daily-checklist/' style='color:var(--brand);font-weight:600'>the supervisor's daily checklist</a>."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "A duty carries a site, a guard and a due time, and shows on the alerts board when missed.",
+      "screen": "App: Duties; Alerts"
+    },
+    {
+      "text": "There is no document upload or document store in the app.",
+      "screen": "App: Sites; stated on /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/post-orders/"
+  ]
+}

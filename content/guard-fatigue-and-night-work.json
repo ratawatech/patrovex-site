@@ -1,0 +1,58 @@
+{
+  "path": "/resources/guard-fatigue-and-night-work/",
+  "title": "Fatigue planning for night security shifts | Patrovex",
+  "description": "Practical ways for guard teams and supervisors to spot work-related fatigue risks, plan rest and workload, and escalate concerns without medical guesswork.",
+  "h1": "Plan night work around fatigue risk",
+  "lede": "Night work changes the conditions a guard works in. Fatigue is affected by scheduling, workload, rest and the task itself, so a reliable plan looks at the work system rather than asking one guard to simply try harder.",
+  "blocks": [
+    {
+      "h2": "Look at the work, not only the clock",
+      "p": "The UK HSE describes fatigue as a decline in mental or physical performance that can be related to working time, poorly designed shifts, workload and disrupted rest. NIOSH also describes fatigue as a workplace concern across different industries. For a security operation, review whether a post is long, monotonous, demanding or changing quickly, and whether the guard has a safe way to raise a concern.",
+      "bullets": [
+        "Check whether the schedule leaves the recovery time required by local rules and company policy",
+        "Consider the task mix, lighting, temperature, travel and access to a real break",
+        "Ask whether a guard has a reasonable way to request relief or report that a task is becoming unsafe",
+        "Look for repeated late finishes, unplanned extensions or quick returns in the roster, without publishing individual health details"
+      ]
+    },
+    {
+      "h2": "Plan the shift so attention can be maintained",
+      "p": "A supervisor can vary routine tasks where the site plan allows it, make break arrangements clear, and ensure the guard knows who to contact if fatigue affects safe work. Do not use a checklist as a diagnosis. If a guard reports that they cannot work safely, follow the employer's fitness-for-duty and escalation process rather than making a medical judgment."
+    },
+    {
+      "h2": "Review patterns with the people doing the work",
+      "p": "Ask guards which tasks are hardest to sustain at night and whether the planned relief actually arrives. Compare what the roster intended with what was worked, then change the process if overtime, travel or a repeated task creates avoidable pressure. The aim is to fix working conditions, not score individual alertness. <a href='/resources/overtime-and-pay-maths/' style='color:var(--brand);font-weight:600'>Keep overtime records accurate</a> and compare the planned week with the <a href='/resources/shift-scheduling/' style='color:var(--brand);font-weight:600'>roster build order</a>."
+    },
+    {
+      "kind": "band",
+      "h2": "No universal shift formula",
+      "p": "This is general safety guidance, not medical advice or a legal work-hour limit. Follow current local requirements, the contract and your employer's risk assessment. Patrovex does not measure alertness or assess whether a guard is fit for work. Read the <a href='https://www.hse.gov.uk/humanfactors/topics/fatigue.htm' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>HSE fatigue guidance</a> and NIOSH's <a href='https://www.cdc.gov/niosh/bulletin/2023/fatigue.html' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>review of working hours and fatigue</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex does not measure alertness or assess fitness for work.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.hse.gov.uk/humanfactors/topics/fatigue.htm",
+    "https://www.hse.gov.uk/humanfactors/topics/good-practice-guidelines.htm",
+    "https://www.cdc.gov/niosh/bulletin/2023/fatigue.html",
+    "https://patrovex-site.netlify.app/resources/overtime-and-pay-maths/"
+  ],
+  "excluded": [
+    {
+      "item": "Specific shift-length, rest-hour or consecutive-night thresholds",
+      "why": "Rules vary, and the guide is not a substitute for local law or risk assessment."
+    },
+    {
+      "item": "Medical assessment or advice to self-treat fatigue",
+      "why": "The page addresses work conditions and reporting routes, not diagnosis."
+    },
+    {
+      "item": "A score that claims to measure an individual guard's alertness",
+      "why": "The app does not measure alertness."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "path": "/resources/report-link-register/",
+  "title": "Keep a record of the client report links you send | Patrovex",
+  "description": "A simple register for client report links: which site, which day, who received it, when it expires, and how a revocation is recorded.",
+  "h1": "Keep a record of the client report links you send",
+  "lede": "A report link is a document you handed over. If nobody wrote down who received it, you cannot withdraw it when you need to.",
+  "blocks": [
+    {
+      "h2": "One row per link",
+      "bullets": [
+        "Site, exactly as it appears in the app.",
+        "The day the report covers, not the day you sent it.",
+        "Recipient name and address, and the organisation they are with.",
+        "Date sent, and who sent it.",
+        "Expiry date, thirty days from creation.",
+        "Revoked: yes or no, and the date."
+      ]
+    },
+    {
+      "h2": "Why the link needs a register",
+      "p": [
+        "The link opens without a login, so anyone who holds it can read the report. It expires after thirty days and can be revoked, though photo links already handed out can keep working until they expire.",
+        "That combination, open and revocable, is exactly why the register matters: the only way to revoke the right link is to know which one went where."
+      ]
+    },
+    {
+      "h2": "The revocation case",
+      "p": [
+        "Sent to the wrong address, or to a contact who has left. Revoke the link, then build and send a fresh one to the right person, and record both rows with the reason on the first.",
+        "Do not delete the row. The revoked row is the evidence that you noticed and acted."
+      ]
+    },
+    {
+      "h2": "Match it to the contract",
+      "p": [
+        "Where the contract names a recipient and a time, the register is the evidence that you met it. That is also why the row records the send date and not only the day covered.",
+        "Choosing the recipient in the first place is a separate check: <a href='/resources/report-recipient-check/' style='color:var(--brand);font-weight:600'>check who should receive a client report</a>."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no sent list, no delivery log and no read receipt. The app creates the link; it does not tell you who opened it or whether the email arrived.",
+        "A spreadsheet with these six columns is enough, and it takes a minute a day to keep."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The client report link opens without a login, expires after thirty days and can be revoked.",
+      "screen": "App: Reports, Create client link"
+    },
+    {
+      "text": "Revoking closes the report page; photo links already handed out can keep working until they expire.",
+      "screen": "/privacy/"
+    },
+    {
+      "text": "The app does not email the report or record who opened it.",
+      "screen": "/features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/privacy/",
+    "https://patrovex-site.netlify.app/features/"
+  ]
+}

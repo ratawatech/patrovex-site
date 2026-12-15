@@ -1,0 +1,89 @@
+{
+  "path": "/operations/builders-yard-security/",
+  "title": "Builders' merchant yard shifts: trade counter to gate | Patrovex",
+  "description": "Guard cover at a builders' merchant or materials yard: day and night shifts, what the guard records at the gate and in the yard, and how the record differs from a construction site post.",
+  "h1": "Guard cover at a builders' merchant yard",
+  "lede": "A builders' merchant is an open yard with stock that walks, a trade counter with early starts, and a gate that is busy from six in the morning. The guard's job is the gate and the yard, not the building site.",
+  "blocks": [
+    {
+      "h2": "How this differs from a construction site post",
+      "p": "On a construction site the guard covers a project that will end, usually for the main contractor, and the daily report goes to a site manager. A builders' merchant is a trading business that never closes for long: the same yard serves account customers, cash customers and deliveries, and the stock is the product. That changes the record. You are not reporting progress to a contractor; you are reporting gate activity, yard conditions and incidents to a branch manager who cares about stock and about the trade counter opening on time."
+    },
+    {
+      "h2": "The gate in the morning and the gate at night",
+      "p": "Early shifts are about traffic: vehicles in, vehicles out, and a guard who knows which deliveries are expected. Patrovex has no vehicle or delivery register, so the yard's own paperwork carries that. What the guard's record shows is that the gate post was manned, when the guard clocked in, and what was reported. At night the same gate is about being closed, locked and checked, and that check is worth a checkpoint scan if the branch wants proof."
+    },
+    {
+      "h2": "Yard rounds worth recording",
+      "bullets": [
+        "Perimeter fence, gates and the vehicle entrance",
+        "High-value racks the branch names, such as power tools, copper fittings and bagged cement",
+        "Yard lighting and anything left outside that should be under cover",
+        "Plant and forklifts, with keys confirmed against the branch's own routine",
+        "Anything found open, moved or damaged, recorded with a time"
+      ]
+    },
+    {
+      "h2": "Stock loss is the conversation at month end",
+      "p": "A branch manager who has had a bad stock count will ask what the guard saw. The honest answer comes from notes written at the time, not from a report reconstructed later. Make the note routine: one line per round with a time, and a full incident record only when something happened. Where the branch runs its own stock checks, keep the two records apart and say which one answers which question."
+    },
+    {
+      "h2": "Cover around opening and closing",
+      "p": "The risky windows are the half hour before opening and the half hour after closing, when the yard is full of staff and vehicles and the gate is open. Agree who is on site in those windows, and make sure the rota does not leave a single guard covering a gate and a yard round at the same time. A late clock-in at opening is a service failure the branch notices immediately."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No delivery, vehicle or trade-counter register",
+        "No stock, plant or key sign-out log",
+        "No CCTV or alarm integration",
+        "No customer or contractor sign-in at the gate"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "Opening the gate at six",
+      "p": "The first hour decides the day. Vehicles queue before the counter opens, staff arrive with their own cars, and the yard is full of movement before anyone has checked the previous night. A guard who is on post ten minutes early, with the yard walked and the gates checked, prevents most of what a branch manager complains about. A guard who arrives late starts the day explaining, and the branch remembers that longer than the incident itself.",
+      "bullets": [
+        "The opening walk done before the first vehicle, with a time against it",
+        "Any overnight damage or open gate reported to the branch before opening",
+        "Late clock-ins visible in minutes, not rounded to the nearest hour",
+        "A named person on the branch side who takes that call"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/duty-checklist-review/' style='color:var(--brand);font-weight:600'>reviewing a site duty checklist</a>, <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>showing a patrol happened</a> and <a href='/resources/weekly-operating-cost-review/' style='color:var(--brand);font-weight:600'>a weekly cost review for guard operations</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records shifts, geofenced clock-in, checkpoint tours, incidents and a daily report per site.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no delivery, stock or key sign-out register.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/duty-checklist-review/",
+    "https://patrovex-site.netlify.app/resources/proving-a-patrol-happened/"
+  ],
+  "excluded": [
+    {
+      "item": "Stock control or shrinkage investigation method",
+      "why": "A merchant's own inventory and audit process owns that."
+    },
+    {
+      "item": "Specific yard layout or high-value storage advice",
+      "why": "Branch specific and best agreed with the client."
+    },
+    {
+      "item": "A claim that Patrovex reconciles deliveries",
+      "why": "No delivery or stock records exist in the product."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "path": "/resources/guard-software-continuity-review/",
+  "title": "Check a guard-software vendor's continuity and recovery plan | Patrovex",
+  "description": "Ask how a guard-software service handles outages, backups, recovery targets, customer communication, recovery tests and operational workarounds.",
+  "h1": "Check a guard-software vendor's continuity and recovery plan",
+  "lede": "A support desk can acknowledge an outage, but that is different from restoring the service and the records your team needs. Ask about recovery before the first disruption.",
+  "blocks": [
+    {
+      "h2": "Describe the outage that matters to your team",
+      "p": "<a href='https://www.security.sa.gov.au/cyber-security/sacsf/sacsf-guideline-18.0-cloud-security' style='color:var(--brand);font-weight:600'>South Australia's cloud guideline</a> says agencies should assess cloud risks before implementation, including governance, privacy and security. The <a href='https://www.gov.uk/government/publications/gate-review-4-readiness-for-service/gate-4-review-readiness-for-service' style='color:var(--brand);font-weight:600'>UK Government's Gate 4 service-readiness review</a> asks whether the organization and service arrangements are ready to move into operations. These sources have public-sector scope, but they encourage a buyer to check operational readiness rather than rely on a product demo."
+    },
+    {
+      "h2": "Ask about recovery and test evidence",
+      "bullets": [
+        "Which records are backed up, and how often?",
+        "What recovery time and data-loss targets are stated for the service you will use?",
+        "How does the provider restore access after a hosting, security or network failure?",
+        "How often are recovery plans tested, and what scope did the latest test cover?",
+        "Who tells customers about an incident, and how are updates delivered if the normal channel is down?",
+        "What records remain available if an integration or mobile feature is unavailable?"
+      ],
+      "p": "Ask for the date and scope of test evidence, and for a clear explanation of exclusions. 'We have backups' does not establish that a restore has been tested or that a buyer's required records can be recovered within an acceptable period."
+    },
+    {
+      "h2": "Plan your own fallback and owner",
+      "p": "Put the provider's commitments in the agreement and keep customer-side actions in your own continuity plan. The <a href='/resources/guard-software-support-model/' style='color:var(--brand);font-weight:600'>support model guide</a> covers escalation; this page covers recovery capacity and service continuity."
+    },
+    {
+      "h2": "Define acceptable recovery before comparing plans",
+      "p": "Request the scope and date of the last restore or continuity test, which parts of the product were included, and what was excluded. Ask how a customer would be notified if a test or incident changes the expected service. A plan that only covers infrastructure may not cover a third-party integration or support process that the buyer depends on.",
+      "note": "Keep a customer-side fallback for essential work. Provider recovery and the buyer's operational continuity plan are related but separate responsibilities."
+    },
+    {
+      "h2": "Include the buyer's dependencies in the recovery discussion",
+      "p": "Write a recovery contact tree with primary and backup contacts, the buyer's decision-maker, affected client contacts and the record keeper. Store it somewhere available if the software is down. After an incident or test, review what worked, what records were missing and whether the fallback process needs to change."
+    }
+  ],
+  "claims": [
+    {
+      "text": "South Australia's cloud guideline calls for risk assessment before service implementation; UK Gate 4 guidance reviews readiness for service operations.",
+      "screen": "SACSF Guideline 18.0 and UK Gate 4 Readiness for Service"
+    }
+  ],
+  "sources": [
+    "https://www.security.sa.gov.au/cyber-security/sacsf/sacsf-guideline-18.0-cloud-security",
+    "https://www.gov.uk/government/publications/gate-review-4-readiness-for-service/gate-4-review-readiness-for-service"
+  ],
+  "excluded": [
+    {
+      "item": "A specific uptime guarantee or recovery target",
+      "why": "The correct target depends on the buyer's operational needs and agreement."
+    },
+    {
+      "item": "A claim that a vendor's backup is complete or tested",
+      "why": "The buyer needs current evidence and the scope of the test."
+    },
+    {
+      "item": "A replacement for site emergency procedures",
+      "why": "Software recovery does not replace the buyer's approved operational plan."
+    }
+  ]
+}

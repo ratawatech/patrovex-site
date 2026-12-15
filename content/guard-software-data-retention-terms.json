@@ -1,0 +1,73 @@
+{
+  "path": "/resources/guard-software-data-retention-terms/",
+  "title": "Set vendor data retention and deletion terms for guard software | Patrovex",
+  "description": "Define what a software vendor keeps, returns, archives or deletes at contract end, including backups, legal holds, proof of deletion and timing.",
+  "h1": "Set vendor data retention and deletion terms for guard software",
+  "lede": "This is a contract question about the supplier's copies of your data. It is separate from your company's internal schedule for keeping incident, attendance or client records.",
+  "blocks": [
+    {
+      "h2": "Identify the copies the supplier holds",
+      "p": "The <a href='https://www.cityofrochester.gov/sites/default/files/2026-10/COR_Standard_SaaS_Contract_Template.pdf' style='color:var(--brand);font-weight:600'>City of Rochester's standard SaaS contract template</a> includes sections on data ownership, preservation, separation assistance and termination. It is one city's contract example, not a set of terms for every buyer. <a href='https://csrc.nist.gov/pubs/sp/800/88/r2/final' style='color:var(--brand);font-weight:600'>NIST SP 800-88 Rev. 2</a> describes media sanitization as rendering access to data infeasible for a given level of effort; it is technical guidance, not a SaaS retention law."
+    },
+    {
+      "h2": "Agree the end-of-service steps",
+      "bullets": [
+        "What export is available, in what format, and how long is access retained?",
+        "Are records, attachments, history and identifiers included in the return?",
+        "How long does the provider keep primary copies and backups after termination?",
+        "What happens to data held by subprocessors, support tools or archived systems?",
+        "How are legal holds or other preservation duties handled?",
+        "Can the provider confirm deletion, and what does that confirmation cover?"
+      ],
+      "p": "Ask who performs each step, the timeline, any fees, and what happens if the customer cannot complete an export before the end date. If there are records that cannot be deleted immediately, define why, how long they remain, who can access them and when the restriction ends."
+    },
+    {
+      "h2": "Keep contract terms separate from internal retention",
+      "p": "Have privacy, legal and records staff review the proposed terms. For the supplier's broader agreement, see the <a href='/resources/guard-software-contract-review/' style='color:var(--brand);font-weight:600'>software contract review</a>. This page does not state a retention period for any record type."
+    },
+    {
+      "h2": "Make the provider's end-of-service sequence explicit",
+      "p": "Your own records schedule answers how long your organization keeps each record. The vendor clause answers what the provider does with the copies it holds for the service. Ask legal and records staff to review both schedules together, but do not use a vendor default as a substitute for your own retention decision.",
+      "bullets": [
+        "Data categories and copies covered by the clause",
+        "Return format, timing, access window and assistance fees",
+        "Backup and archive treatment, with any delayed deletion explained",
+        "Deletion method or process and who performs it",
+        "Evidence or confirmation, exceptions and final deadline"
+      ]
+    },
+    {
+      "h2": "Capture the decision in a contract schedule",
+      "p": "Do not leave deletion at 'when commercially reasonable' if your organization needs a clear completion date. If the provider cannot remove a backup immediately, ask for a specific lifecycle, restricted access, eventual purge and exception handling. Get legal and privacy review before accepting a clause that conflicts with client terms or statutory obligations."
+    }
+  ],
+  "claims": [
+    {
+      "text": "NIST SP 800-88 Rev. 2 defines media sanitization as rendering access to target data infeasible for a given level of effort and was published September 2025.",
+      "screen": "NIST SP 800-88 Rev. 2"
+    },
+    {
+      "text": "The Rochester SaaS template includes data ownership, preservation, separation assistance and termination sections.",
+      "screen": "City of Rochester Standard SaaS Contract Template, October 2026"
+    }
+  ],
+  "sources": [
+    "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+    "https://www.cityofrochester.gov/sites/default/files/2026-10/COR_Standard_SaaS_Contract_Template.pdf",
+    "https://assets.gov.ie/static/documents/OGP_Cloud_Services_Procurement_Guidance_Note_-_May_2025.pdf"
+  ],
+  "excluded": [
+    {
+      "item": "A standard retention period for guard records",
+      "why": "The buyer's duties vary by record, law and contract."
+    },
+    {
+      "item": "A claim that a vendor can erase every backup immediately",
+      "why": "The provider's architecture and legal obligations must be checked in the contract."
+    },
+    {
+      "item": "An internal records-retention schedule",
+      "why": "That belongs to the buyer and is outside this vendor-contract guide."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "path": "/resources/guard-software-contract-review/",
+  "title": "Review a guard-software agreement before signing | Patrovex",
+  "description": "Review the scope, plan, fees, term, change process, warranties, liability, ownership and exit sections of a guard-software agreement.",
+  "h1": "Review a guard-software agreement before signing",
+  "lede": "A quote, order form and standard terms can say different things. Read them together and confirm which product, plan and services the agreement actually covers.",
+  "blocks": [
+    {
+      "h2": "Confirm the parties and the service",
+      "p": "The <a href='https://www.cityofrochester.gov/sites/default/files/2026-10/COR_Standard_SaaS_Contract_Template.pdf' style='color:var(--brand);font-weight:600'>City of Rochester's standard SaaS contract template</a> is a public example, not a form to copy. Its sections include implementation services, fees, term, confidentiality, security and privacy, ownership, separation assistance and termination. Use the headings to see the range of topics a SaaS agreement may contain, then have local counsel review your actual contract."
+    },
+    {
+      "h2": "Check commercial and change terms",
+      "bullets": [
+        "What is included in the subscription, and what has a separate fee?",
+        "When does billing start, and what is the term, renewal and notice period?",
+        "Can the provider change plans, limits or online terms during the contract?",
+        "How are new sites, additional users, service changes and support upgrades priced?",
+        "What process handles disputes, service failure, non-renewal or early termination?"
+      ]
+    },
+    {
+      "h2": "Read the obligations, not just the product description",
+      "p": "Keep service support commitments in the <a href='/resources/guard-software-support-model/' style='color:var(--brand);font-weight:600'>support review</a> and data-handling/deletion commitments in the separate <a href='/resources/guard-software-data-retention-terms/' style='color:var(--brand);font-weight:600'>vendor data terms review</a>. This page is not legal advice and does not list every term a buyer may need."
+    },
+    {
+      "h2": "Keep a clean contract record",
+      "p": "Save the final agreement, order form, service schedule, approved changes and the date each document took effect. Name the internal contract owner and renewal reminder. If a later quote changes scope or price, compare it with the signed version before approving it. Ask counsel or procurement to confirm governing law, mandatory terms and negotiation limits for your location."
+    },
+    {
+      "h2": "Review documents as one agreement",
+      "p": "Use a review table with four columns: section, buyer question, internal reviewer and resolution. Mark each item agreed, changed, accepted as an exception or still open. Do not let an operational owner approve a legal exception beyond their authority. Ask procurement or counsel to review liability, governing law, privacy, data handling and any limitation that could affect the buyer's obligations.",
+      "note": "If a term is important enough to affect award or price, put it in the signed document rather than relying on a sales call."
+    },
+    {
+      "h2": "Turn the review into a controlled close",
+      "p": "If a term is ambiguous, ask the provider to clarify in writing rather than relying on an informal interpretation. Record which version of any online terms applies and how amendments are noticed. A signed contract can still leave operational details open, so the implementation plan should identify who will settle each remaining item before service starts."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The City of Rochester's 2026 SaaS template has sections for implementation, fees, term, confidentiality, security/privacy, ownership, separation assistance and termination.",
+      "screen": "City of Rochester Standard SaaS Contract Template, October 2026"
+    }
+  ],
+  "sources": [
+    "https://www.cityofrochester.gov/sites/default/files/2026-10/COR_Standard_SaaS_Contract_Template.pdf",
+    "https://assets.gov.ie/static/documents/OGP_Cloud_Services_Procurement_Guidance_Note_-_May_2025.pdf"
+  ],
+  "excluded": [
+    {
+      "item": "Legal clauses to paste into an agreement",
+      "why": "Contract language depends on jurisdiction, bargaining position and service scope."
+    },
+    {
+      "item": "A guarantee that the vendor template protects the buyer",
+      "why": "A public template is only an example and may not fit another organization's needs."
+    },
+    {
+      "item": "Data retention or deletion durations",
+      "why": "These are covered separately and should be set under the buyer's applicable requirements."
+    }
+  ]
+}

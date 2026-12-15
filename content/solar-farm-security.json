@@ -1,0 +1,89 @@
+{
+  "path": "/operations/solar-farm-security/",
+  "title": "Solar farm guard cover: remote rounds and site visits | Patrovex",
+  "description": "Guard cover on a solar farm or substation site: visits that leave a record, contractor attendance, incident reporting to the operator, and the limits of the tool.",
+  "h1": "Guard cover on a solar farm",
+  "lede": "A solar farm is a large, quiet site with a small number of access points and long stretches of fence. Cover is usually a mix of visits, patrols and contractor attendance, and the record matters more than the presence because most events are found after they happened.",
+  "blocks": [
+    {
+      "h2": "The shape of the job",
+      "p": "Agree with the operator what the contract actually buys: a night visit, a set number of rounds, cover during construction, or attendance while a contractor is on site. Each of those produces a different record. A visit needs a clock-in at the site and a note; a round needs checkpoints; contractor attendance needs the guard to know who was expected and to record who arrived. Write it down, because a client who expected rounds and received visits will not accept the difference later."
+    },
+    {
+      "h2": "Visits and rounds that leave a trace",
+      "p": "Give each site its own address and geofence so a clock-in proves the guard was at that site rather than near it. Where the operator wants rounds, set a route with checkpoints and let the tour history show the checkpoints scanned against the checkpoints expected. Patrovex records the scan at the checkpoint and the time; it does not plot the path between checkpoints, so do not promise a breadcrumb trail. The Energy Institute's <a href='https://www.energyinst.org/technical/publications/sectors/solar-photovoltaic-pv/guidance-on-solar-site-security-assessment' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>guidance on solar site security assessment</a> is a useful risk-based starting point for the conversation with the operator about what cover the site needs."
+    },
+    {
+      "h2": "Contractor attendance is the usual dispute",
+      "p": "On an operating site, most arrivals are contractors: cleaning, vegetation, inverter maintenance. The guard is often asked to confirm attendance for the operator's permit system. Keep that confirmation separate from your own records, and be clear that Patrovex has no permit-to-work or visitor register. What you can show is that a guard was on site during the window and what they reported."
+    },
+    {
+      "h2": "Reporting an incident on a remote site",
+      "bullets": [
+        "Record the time found, the location in the operator's naming, and what was seen",
+        "Photograph only where the operator allows it, and never a control cabinet interior",
+        "Report to the named contact, and note who took the report and what they instructed",
+        "Do not repair, reset or isolate equipment; that is the operator's decision",
+        "Keep the record available for an insurance or police reference, without editing it later"
+      ]
+    },
+    {
+      "h2": "What to settle in the contract",
+      "p": "Access arrangements, the response time to an alarm notification, who may authorise a contractor entry outside hours, and which records go to the operator each month. A remote site is also a safety question for the guard, so agree the working-alone rule in writing and check it at each review, since the product does not monitor a lone guard."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No CCTV, fence or intruder alarm integration, and no alarm receiving",
+        "No GPS breadcrumbs along a route, and no live guard tracking",
+        "No permit-to-work, contractor induction or visitor register",
+        "No lone worker timers or automatic escalation"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "Contractor windows and the attendance record",
+      "p": "Most activity on an operating solar site is planned work: vegetation, panel cleaning, inverter maintenance. The guard's value is being there when the window was agreed and being able to say who arrived. Agree the windows in advance, and record attendance against the window rather than the whole shift, so a client asking why a contractor was alone for forty minutes gets an answer from a record instead of a memory.",
+      "bullets": [
+        "The agreed window, written down before the day",
+        "Arrival and departure times for the contractor, not just the guard's shift",
+        "Any change to the window confirmed by the operator, with a time",
+        "A note when a contractor arrived outside the window, and who was called"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>showing a patrol happened</a>, <a href='/resources/last-minute-cover-availability/' style='color:var(--brand);font-weight:600'>keeping a usable cover list</a> and <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>what belongs in a client daily report</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records a clock-in against each site's geofence, checkpoint scans per tour, incidents and a daily report.",
+      "screen": "Site: /features/, App: Patrols"
+    },
+    {
+      "text": "There is no CCTV or alarm integration, no GPS route trail and no permit-to-work system.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.energyinst.org/technical/publications/sectors/solar-photovoltaic-pv/guidance-on-solar-site-security-assessment",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/proving-a-patrol-happened/"
+  ],
+  "excluded": [
+    {
+      "item": "Perimeter design, fence specification or equipment layout",
+      "why": "Site specific and outside a guard company's remit."
+    },
+    {
+      "item": "Electrical safety procedure around inverters and substations",
+      "why": "Belongs to the operator's authorised-person rules."
+    },
+    {
+      "item": "A claim that Patrovex detects intrusions",
+      "why": "The product records what a guard reports, not sensor events."
+    }
+  ]
+}

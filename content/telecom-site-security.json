@@ -1,0 +1,89 @@
+{
+  "path": "/operations/telecom-site-security/",
+  "title": "Telecom site visits: records for towers and remote assets | Patrovex",
+  "description": "How a guard or mobile patrol records visits to telecom towers and remote equipment sites: attendance at the site, what to note, who to tell, and what the tool cannot do.",
+  "h1": "Guard visits to telecom towers and remote sites",
+  "lede": "A telecom estate is many small sites spread far apart. Nobody stands at most of them. The contract is usually visits, attendance during a contractor's work, and a record that the operator's regional team can check.",
+  "blocks": [
+    {
+      "h2": "One site record per location",
+      "p": "Start by making every tower, rooftop and equipment cabin its own site with its own address and geofence. A guard who clocks in at the right compound is the first thing an operator checks when a visit is disputed. Where several sites sit close together, give each its own geofence rather than one circle covering the area, or the record stops distinguishing them."
+    },
+    {
+      "h2": "Visits, attendance and the difference",
+      "p": "A visit is a clock-in, a look round and a note. Attendance is a guard present while a contractor works, with the arrival and departure recorded. Agree which one each site gets, because the price and the record differ. A visit that is recorded as a five-minute clock-in with no note is worth very little when the operator asks what was seen, so make the note part of the job: door state, fence state, obvious damage, water or vegetation where it matters, and anything left open."
+    },
+    {
+      "h2": "Theft of equipment is the reason these sites exist",
+      "p": "Copper, batteries and fuel are taken from remote communications sites, and MITRE's FiGHT knowledge base documents <a href='https://fight.mitre.org/techniques/FGT5018.004/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>theft of network infrastructure assets</a> as a recognised pattern at shared and remote locations. That does not make a guard a detective. The useful contribution is a record: what was found, when, what was missing, who was told, and whether the site was left secure. Never touch wiring, cabinets or batteries, and never attempt a repair."
+    },
+    {
+      "h2": "Keep the note short and factual",
+      "bullets": [
+        "Time on site, and the guard's name against the visit",
+        "What was found, in plain words, with the area named as the operator names it",
+        "Photographs only where the operator allows them, and never of cabinet interiors or keypads",
+        "Who was informed, and what they asked for next",
+        "Whether the site was left locked and the gate closed"
+      ]
+    },
+    {
+      "h2": "Scheduling a wide, thin estate",
+      "p": "With dozens of sites and a handful of guards, the week grid is where the plan becomes real. Check each morning that the visits planned for the night before actually produced a clock-in, and treat a missing one as a service failure rather than a data problem. A monthly summary of visits, missed visits and incidents is usually enough for the operator's regional review."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No GPS breadcrumbs between sites; a mobile patrol's record is the clock-in at each one",
+        "No integration with the operator's alarm, access or network monitoring systems",
+        "No asset register, so missing equipment is described in the note, not tracked in the app",
+        "No lone worker timers or automatic escalation"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "A night route that actually fits",
+      "p": "A visit list written for daylight rarely survives a night shift. Build the route from the sites you can reach safely in the dark, the order that avoids doubling back, and the time each visit needs, then check the plan against a real night rather than an estimate. If the list does not fit, cut sites from the route and agree the change with the operator; a plan that quietly drops the last two sites every night is worse than a shorter plan that is always completed.",
+      "bullets": [
+        "A route ordered by travel, not by site name",
+        "Realistic time per visit, including the walk from the vehicle",
+        "A check the next morning on which visits produced a clock-in",
+        "Any site dropped from the plan agreed with the operator in writing"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/geofenced-clock-in/' style='color:var(--brand);font-weight:600'>geofenced clock-in</a>, <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>showing a patrol happened</a> and <a href='/resources/multi-site-management/' style='color:var(--brand);font-weight:600'>running several sites without losing the week</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Every site carries its own address and geofence, and a clock-in is checked against that circle.",
+      "screen": "Site: /features/, App: Sites"
+    },
+    {
+      "text": "There is no asset register, no alarm integration and no GPS route trail.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://fight.mitre.org/techniques/FGT5018.004/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/multi-site-management/"
+  ],
+  "excluded": [
+    {
+      "item": "Site layouts, cabinet access or alarm response procedure",
+      "why": "Operator-owned and sensitive."
+    },
+    {
+      "item": "Advice on intervening with a suspected thief",
+      "why": "A guard company's rule should come from the site plan and local law, not a vendor page."
+    },
+    {
+      "item": "A claim that Patrovex tracks a patrol vehicle",
+      "why": "No live tracking exists."
+    }
+  ]
+}

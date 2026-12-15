@@ -1,0 +1,66 @@
+{
+  "path": "/resources/guard-software-vendor-due-diligence/",
+  "title": "Check a guard-software vendor before signing | Patrovex",
+  "description": "Review a guard-software supplier's identity, product ownership, subcontractors, security practices, support and service continuity before signing.",
+  "h1": "Check a guard-software vendor before signing",
+  "lede": "A software purchase creates a relationship with a supplier, not just a login. Check who is responsible for the product and what evidence supports the supplier's statements.",
+  "blocks": [
+    {
+      "h2": "Confirm who is making the commitments",
+      "p": "<a href='https://www.cisa.gov/resources-tools/resources/secure-demand-guide' style='color:var(--brand);font-weight:600'>CISA's Secure by Demand Guide</a> asks software customers to look beyond the supplier's own enterprise security and understand how product security is built into the software lifecycle. Its <a href='https://www.cisa.gov/resources-tools/resources/software-acquisition-guide-government-enterprise-consumers-software-assurance-cyber-supply-chain' style='color:var(--brand);font-weight:600'>Software Acquisition Guide</a> offers public-sector procurement teams a structured way to discuss supplier practices. These are due-diligence prompts, not certificates or proof about a specific vendor."
+    },
+    {
+      "h2": "Ask for evidence you can review",
+      "bullets": [
+        "How are vulnerabilities reported, triaged and communicated to customers?",
+        "What process governs software changes, releases and security fixes?",
+        "Which independent assessments or reports exist, what do they cover, and when were they issued?",
+        "Which third parties can access customer data or operate the service?",
+        "What support channels and escalation contacts apply to your plan?",
+        "What happens if the supplier is acquired, changes its hosting provider or stops the product?"
+      ],
+      "p": "Ask for the document name, date, scope and responsible reviewer. A badge or policy title is not enough to establish what was tested. If the answer is 'we are compliant', ask which control or service is in scope and whether the report can be shared under an appropriate agreement."
+    },
+    {
+      "h2": "Check whether the evidence matches your use",
+      "p": "Record claims, source documents and follow-ups in the <a href='/resources/guard-software-evaluation-evidence-log/' style='color:var(--brand);font-weight:600'>evaluation evidence log</a>. Rate the criteria separately in the <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>scorecard</a>."
+    },
+    {
+      "h2": "Keep a record of exceptions",
+      "p": "List every unanswered question, excluded service, subcontractor, contract exception and promised future change. Assign an owner and a date. Do not treat 'on the roadmap' as a current control or an agreed deliverable. If the issue affects data protection, service continuity or a legal duty, resolve it with the relevant adviser before signing."
+    },
+    {
+      "h2": "Separate an assertion from a check",
+      "p": "Check the provider's process for material product changes and vulnerability reporting, who owns security responses, and how customers receive notices. Confirm which support commitments are in the contract and which are service descriptions. If the supplier relies on a partner for hosting, authentication or customer support, identify that dependency and whether it is covered by the same commitments.",
+      "note": "A due-diligence review can make uncertainty visible. It cannot guarantee future vendor performance or replace a security assessment."
+    },
+    {
+      "h2": "Check for change and dependency risk",
+      "p": "Review the supplier's latest customer-facing documentation rather than relying on an old deck. Compare it with the quoted plan, contract schedule and demo environment. If the product is still being built or a capability depends on a roadmap item, treat that as a future dependency and decide whether the purchase can work without it."
+    }
+  ],
+  "claims": [
+    {
+      "text": "CISA's 2024 guidance distinguishes product security and supplier enterprise security and supports procurement discussions across the software lifecycle.",
+      "screen": "CISA Secure by Demand and Software Acquisition Guide"
+    }
+  ],
+  "sources": [
+    "https://www.cisa.gov/resources-tools/resources/secure-demand-guide",
+    "https://www.cisa.gov/resources-tools/resources/software-acquisition-guide-government-enterprise-consumers-software-assurance-cyber-supply-chain"
+  ],
+  "excluded": [
+    {
+      "item": "A security certification or vendor safety verdict",
+      "why": "This guide provides questions, not an independent audit."
+    },
+    {
+      "item": "A guarantee that a supplier will remain in business",
+      "why": "Due diligence can identify evidence and risks but cannot guarantee future viability."
+    },
+    {
+      "item": "A legal review of the final contract",
+      "why": "Local counsel should assess the actual agreement."
+    }
+  ]
+}

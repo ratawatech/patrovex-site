@@ -1,0 +1,61 @@
+{
+  "path": "/resources/guard-software-evaluation-evidence-log/",
+  "title": "Keep an evidence log for guard-software evaluations | Patrovex",
+  "description": "Record each vendor claim, its source, date, verification status, owner and follow-up so a software evaluation does not rely on meeting notes or memory.",
+  "h1": "Keep an evidence log for a guard-software evaluation",
+  "lede": "A score says how a proposal rated. An evidence log shows what the supplier actually said or demonstrated, where that evidence came from, and what is still unknown.",
+  "blocks": [
+    {
+      "h2": "Give every claim a traceable record",
+      "p": "<a href='https://www.cisa.gov/software-acquisition-guide/tool' style='color:var(--brand);font-weight:600'>CISA's Software Acquisition Guide supplier response tool</a> is organized around governance, software supply chain, development, deployment and vulnerability management. The tool states that responses are not saved on its website, so a buyer must preserve its own response copy. This is one example of a structured questionnaire, not an endorsement of a supplier's answers."
+    },
+    {
+      "h2": "Use status labels that do not imply more than you know",
+      "bullets": [
+        "Not asked: the requirement has not been put to the supplier.",
+        "Supplier stated: the answer is a claim in a proposal, email or meeting.",
+        "Document reviewed: a named document was read, with version and date saved.",
+        "Demonstrated: a person observed the stated scenario in a demo or test.",
+        "Unresolved: evidence is missing, inconsistent or not specific enough."
+      ],
+      "p": "Do not mark a claim 'verified' because a vendor has a policy page, a logo, or a certification name. Record what the document covers, its scope and its date. Ask a qualified reviewer to assess security evidence when the decision depends on it."
+    },
+    {
+      "h2": "Keep the log factual and controlled",
+      "p": "Keep this log separate from the <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>scorecard</a>, which rates agreed criteria, and the <a href='/resources/guard-software-procurement-decision-note/' style='color:var(--brand);font-weight:600'>decision note</a>, which records the team's recommendation. This makes it possible to revisit the decision without rewriting the evidence."
+    },
+    {
+      "h2": "A short evidence-log row",
+      "p": "Use one status vocabulary across the evaluation team. Keep factual observations separate from interpretations, and preserve a contradictory statement rather than deleting it. If the supplier replaces an answer, record the new version and why the old one is no longer current. Store documents in an access-controlled project folder and avoid putting real site procedures or incident records in a vendor portal unless approved.",
+      "note": "At close, list every unresolved item and where it was escalated. Do not promote an unanswered question to a pass just to finish the comparison."
+    },
+    {
+      "h2": "Close the log with a gap list",
+      "p": "A reviewer should be able to open the log and see the chain from requirement to supplier response to source document to current status. It should not require a second person to reconstruct the meeting from memory. Keep the log in the same controlled workspace as the approved requirements and proposal versions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "CISA's supplier response web tool covers governance, supply chain, development, deployment and vulnerability-management questions and says responses are not saved on the website.",
+      "screen": "CISA Software Acquisition Guide Supplier Response Web Tool"
+    }
+  ],
+  "sources": [
+    "https://www.cisa.gov/software-acquisition-guide/tool",
+    "https://www.cisa.gov/resources-tools/resources/software-acquisition-guide-government-enterprise-consumers-software-assurance-cyber-supply-chain"
+  ],
+  "excluded": [
+    {
+      "item": "A supplier's response treated as independently proven",
+      "why": "Evidence should be reviewed for scope, date and relevance."
+    },
+    {
+      "item": "A security score or certification claim",
+      "why": "The guide records evidence and status but does not perform a security assessment."
+    },
+    {
+      "item": "A vendor comparison recommendation",
+      "why": "Ranking belongs in the scorecard and decision note, not this evidence log."
+    }
+  ]
+}

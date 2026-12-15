@@ -1,0 +1,89 @@
+{
+  "path": "/operations/court-building-security/",
+  "title": "Court and civic building guard cover: public access and records | Patrovex",
+  "description": "Guard cover at a court or civic building: public counters and queues, the court's own screening rules, shift cover through a sitting day, and the records that matter afterwards.",
+  "h1": "Guard cover at a court or civic building",
+  "lede": "A court building is a public building with a controlled core. The court's own security policy and the presiding officials decide screening, access and conduct; the guard company provides posts, cover and a record that holds up when a decision is questioned.",
+  "blocks": [
+    {
+      "h2": "How this differs from an office building post",
+      "p": "An office contract is about tenants, visitors and a reception desk. A court building is about a public queue, a screening point, several courtrooms with their own rules, and people who may be in the building under conditions. The guard is at the public edge of that, not inside the judicial process. Agree which posts are guard posts and which belong to court staff, and write it down, because a guard who drifts into a courtroom role creates a problem for everyone."
+    },
+    {
+      "h2": "Screening belongs to the court's policy",
+      "p": "Search and screening procedures, prohibited items, and what happens when someone refuses are set by the court and by local law, and they are usually delivered by trained court security staff. A contract guard may staff a public entrance, manage a queue or hold a door, but should not improvise a search. The National Center for State Courts publishes <a href='https://www.ncsc.org/resources-courts/best-practices-court-building-security' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>best practices for court building security</a> that set out how those roles are usually separated."
+    },
+    {
+      "h2": "Cover through a sitting day",
+      "p": "Court days have hard start times, a lunch break when the public queue reforms, and a close that has to be orderly. Build the rota around the list, not around a standard eight-hour post, and keep the grid complete for the days the court sits. Record late clock-ins in minutes: a public entrance that opens late is the complaint the court manager hears first."
+    },
+    {
+      "h2": "What a guard records",
+      "bullets": [
+        "Time on post and the entrance covered",
+        "Incidents with a time, a location in the court's naming, and what was done",
+        "Who was informed, and which official gave the instruction",
+        "Anything found, such as a door unsecured or a barrier damaged",
+        "Handover items for the next shift, including any change to the day's list"
+      ]
+    },
+    {
+      "h2": "Records and privacy",
+      "p": "People in a court building may be there for reasons they do not want recorded. Keep incident notes to what happened at the post and who was told. Do not record case names, charges, or anything overheard in a hearing, and do not photograph people. Where a report goes to the court administration, send it as a link to a named recipient, and revoke the link when that person moves on."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No screening or search records, and no prohibited-items log",
+        "No case, hearing or list management",
+        "No access control, CCTV or alarm integration",
+        "No visitor register for the public queue"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "The list that changes at nine",
+      "p": "Court lists move. A hearing is added, a room changes, a queue forms earlier than expected, and the guard at the public entrance is the first to feel it. Agree who tells the guard about a change and how quickly, and keep the guard's role limited to the entrance: opening earlier, holding a queue, or directing people is a court decision, not a guard's initiative. A short note of the change and the instruction received keeps the day explainable.",
+      "bullets": [
+        "A named court contact for changes during the day",
+        "The instruction recorded, with the time it was given",
+        "No change to screening or admission made by the guard alone",
+        "The end-of-day handover listing changes that affect tomorrow"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/report-recipient-check/' style='color:var(--brand);font-weight:600'>checking who should receive a client report</a>, <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the shift handover checklist</a> and <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>writing an incident report</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records shifts, geofenced clock-in, incidents and a daily report per site.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no screening, case management, access control or CCTV integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.org/resources-courts/best-practices-court-building-security",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/report-recipient-check/"
+  ],
+  "excluded": [
+    {
+      "item": "Search and screening procedure",
+      "why": "Set by the court and local law, and delivered by trained court staff."
+    },
+    {
+      "item": "Courtroom conduct or use-of-force guidance",
+      "why": "Outside a guard company guide, and safety critical."
+    },
+    {
+      "item": "Any detail about individuals appearing in court",
+      "why": "Privacy and legal risk."
+    }
+  ]
+}

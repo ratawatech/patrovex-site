@@ -1,0 +1,62 @@
+{
+  "path": "/resources/guard-radio-communication/",
+  "title": "Clear radio communication for security guards | Patrovex",
+  "description": "A practical radio communication routine for security guards: identify the recipient, share the essential fact, confirm understanding and record important updates.",
+  "h1": "A radio message a teammate can act on",
+  "lede": "A radio call should help another person make the next safe decision. Use the site's approved words and channels, keep the message short, and confirm that the right person understood it.",
+  "blocks": [
+    {
+      "h2": "Use a repeatable message shape",
+      "p": "Before transmitting, know who needs the information and what action or acknowledgement you need. A simple order is: identify who you are calling, identify yourself, state the location, give the observed fact, then say what you need next. Keep an estimate or an unknown clearly marked instead of presenting it as a confirmed fact.",
+      "bullets": [
+        "Address one role or person using the call signs approved for the site",
+        "Give a recognizable location and a plain description of what you observed",
+        "Separate what you saw from what you think it may mean",
+        "Ask for a specific confirmation or response when one is needed",
+        "Keep sensitive personal details out of a shared channel unless the procedure requires them"
+      ]
+    },
+    {
+      "h2": "Confirm, do not assume",
+      "p": "Safety communication guidance from the UK Health and Safety Executive treats radio as one possible medium and says the people involved need to know what information must pass, by which method and at what time. For an important instruction, the receiver can repeat the key location and action back. The sender corrects a misunderstanding before both people move on. A call that was transmitted is not automatically a call that was received."
+    },
+    {
+      "h2": "Keep the channel useful",
+      "p": "Use the site's approved priority words and do not invent a code that another guard may not know. If the channel is busy, follow the procedure for urgent traffic rather than repeating the same call over unrelated messages. Move long explanations to the approved private channel, then put a concise status update back on the shared channel when others need to know the outcome."
+    },
+    {
+      "h2": "Record important instructions",
+      "p": "When a message changes who owns a task or what happens next, note the time, sender, receiver and agreed action in the site's approved record. If a shift changes before the action is complete, hand it over and ask the next guard to confirm. <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>Use the guard handover checklist</a> for open items, and <a href='/resources/control-room-incident-triage/' style='color:var(--brand);font-weight:600'>the control room first-report routine</a> for information that needs escalation."
+    },
+    {
+      "kind": "band",
+      "h2": "Follow the site's radio plan",
+      "p": "Do not publish private frequencies, call signs, alarm codes or details about coverage gaps in a general guide. The site owner should keep those instructions in its approved plan and train people on the local procedure. Patrovex does not carry radio traffic or dispatch guards. For further reading, see the <a href='https://www.hse.gov.uk/humanfactors/topics/communications.htm' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>HSE overview of safety-critical communications</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The site is responsible for its own approved radio plan; Patrovex does not carry radio traffic or dispatch guards.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.hse.gov.uk/humanfactors/topics/communications.htm",
+    "https://www.osha.gov/etools/evacuation-plans-procedures/eap/reporting-emergencies",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Operational call signs, frequencies, codes or site coverage details",
+      "why": "Those belong in an approved site plan, not public marketing content."
+    },
+    {
+      "item": "A claim that a radio message proves an instruction was received",
+      "why": "The sender should get a confirmation where the procedure requires one."
+    },
+    {
+      "item": "Patrovex radio, push-to-talk or dispatch capabilities",
+      "why": "Those functions are not in the current product."
+    }
+  ]
+}

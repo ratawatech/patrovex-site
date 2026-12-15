@@ -1,0 +1,65 @@
+{
+  "path": "/resources/guard-software-reference-check/",
+  "title": "Questions to ask a guard-software vendor's references | Patrovex",
+  "description": "Ask consistent, practical questions of a guard-software vendor's references about fit, implementation, support, contract terms and what they would change.",
+  "h1": "Questions to ask a guard-software vendor's references",
+  "lede": "A reference call is one source of evidence, not a guarantee. Ask each contact the same core questions and focus on what changed after the contract was signed.",
+  "blocks": [
+    {
+      "h2": "Choose references that resemble your operation",
+      "p": "<a href='https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf' style='color:var(--brand);font-weight:600'>British Columbia's organizational readiness checklist for purchasing technology</a> includes supplier research and reference checks as parts of market research. It is a public-sector checklist, but the underlying question is useful: does the supplier's evidence apply to the buyer's own requirements?"
+    },
+    {
+      "h2": "Ask about the experience after the sales call",
+      "bullets": [
+        "What took longer or cost more than you expected during setup?",
+        "Which workflows did you test before signing, and which surprised you later?",
+        "How does the vendor handle a support issue when a shift is about to start?",
+        "Were there limits, add-ons or contract terms you only noticed after rollout?",
+        "What would you ask the supplier to put in writing if you were buying again?",
+        "What has changed since you first started using the system?"
+      ],
+      "p": "Ask for specific examples and dates, not a general satisfaction score. If the contact is willing, ask whether they would speak again after a renewal or a major operational change."
+    },
+    {
+      "h2": "Keep the call fair and respectful",
+      "p": "Separate opinions from facts in your notes. 'They said support answered quickly' is a reported view. 'The contract guarantees a response in one hour' needs confirmation in the signed contract. Keep follow-up questions in the <a href='/resources/guard-software-evaluation-evidence-log/' style='color:var(--brand);font-weight:600'>evidence log</a> and compare the answer with the vendor's written response."
+    },
+    {
+      "h2": "Use the reference to find what remains unverified",
+      "p": "A positive reference does not prove that a product meets your security, integration, accessibility or legal requirements. Use the call to find the next question: a contract clause to review, a demo scenario to repeat, or a support process to confirm. The <a href='/resources/guard-software-demo-agenda/' style='color:var(--brand);font-weight:600'>demo agenda</a> and <a href='/resources/guard-software-vendor-due-diligence/' style='color:var(--brand);font-weight:600'>vendor due-diligence guide</a> cover those separate steps."
+    },
+    {
+      "h2": "A short script for each call",
+      "p": "Record the answer as that person's experience, not an industry fact. If the reference describes a problem, ask what happened next and whether the remedy was in the contract or handled informally. If the vendor proposes a customer that cannot discuss the exact question, ask for another reference or another evidence type. Do not press for records that belong to the reference's employer.",
+      "note": "The call is most useful when it changes the next due-diligence question, not when it produces a generic endorsement."
+    },
+    {
+      "h2": "Close with a decision-useful summary",
+      "p": "References are most useful when several sources point to the same risk or strength. Compare the call with the RFP response, contract schedule and demo notes. If they disagree, ask the supplier to resolve the difference in writing and keep the unresolved status in the evaluation record."
+    }
+  ],
+  "claims": [
+    {
+      "text": "BC's digital-readiness checklist includes supplier research, review of references and case studies, support and SLAs.",
+      "screen": "BC Organizational Readiness Checklist, updated 2025-08-08"
+    }
+  ],
+  "sources": [
+    "https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf"
+  ],
+  "excluded": [
+    {
+      "item": "Customer testimonials or outcomes for Patrovex",
+      "why": "No customer reference has been provided or independently verified for this guide."
+    },
+    {
+      "item": "A reference's statements treated as proof of contract terms",
+      "why": "Confirm terms in the written agreement and current plan."
+    },
+    {
+      "item": "Confidential site or incident data",
+      "why": "The reference check should not request another organization's sensitive records."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "path": "/operations/marina-security/",
+  "title": "Marina and boatyard guard cover: berths, gates and nights | Patrovex",
+  "description": "Guard cover at a marina or boatyard: night shifts on a waterfront site, berth-holder access rules, what the guard records, and where the marina operator's own code decides.",
+  "h1": "Guard cover at a marina and boatyard",
+  "lede": "A marina is a public waterfront with a private core: pontoons, a yard, workshops and boats that are often unattended for weeks. Cover is usually a night post plus a round, and the record is what a berth holder asks for after a loss.",
+  "blocks": [
+    {
+      "h2": "The operator's rules decide access",
+      "p": "Berth-holder access, gate codes, fob management and visitor rules belong to the marina operator, and in regulated ports the facility security plan sits on top of that. A guard company does not issue or change access. What it does is staff the post, follow the operator's routine, and record what happened. Abu Dhabi Maritime's <a href='https://www.admaritime.ae/wp-content/uploads/2025/12/Code%20of%20Practice%20for%20Marina%20Operations_ENG.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>code of practice for marina operations</a> shows the kind of operational framework a marina works to, including security provisions that a contract guard would be briefed on."
+    },
+    {
+      "h2": "Water, weather and the night round",
+      "p": "A waterfront site has hazards a normal guard round does not: wet pontoons, ladders, mooring lines and unlit edges. Agree with the operator which areas a guard may walk at night and which are for daylight only, and put that in the assignment instructions. A round that is unsafe will be skipped, and a skipped round with no record is worse than a shorter route that is actually walked."
+    },
+    {
+      "h2": "What to record on a marina round",
+      "bullets": [
+        "Time on post, and the gate or entrance covered",
+        "Checkpoint scans where the operator wants proof of the round",
+        "Anything found: a boat riding low, a line loose, a gate left open, damage to a pontoon",
+        "Incidents with a time, a berth or area in the operator's naming, and who was told",
+        "Handover items, including any berth holder who reported a problem"
+      ]
+    },
+    {
+      "h2": "Boatyard and winter storage",
+      "p": "In a yard, boats and engines sit in the open for months, which makes the yard the part of the site most often asked about after a theft. Keep yard rounds on the same checkpoint record as the pontoons, and record anything moved, opened or removed. Do not attempt to board a vessel or enter a locked cabin: report it and let the operator decide."
+    },
+    {
+      "h2": "Reporting and the berth holder",
+      "p": "Reports go to the marina office, not to individual berth holders. A daily report per site and date covers shifts, attendance and incidents, and a monthly summary of incidents and patrol exceptions suits a management review. Where a berth holder asks for detail about their own boat, that request goes through the operator, who owns the relationship and the record."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No berth, vessel or mooring register",
+        "No gate, fob or access control integration",
+        "No CCTV, alarm or water-sensor integration",
+        "No lone worker timers for a guard on a night round"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "Storm nights",
+      "p": "When weather turns, a marina night changes shape: boats move, lines part, and the round a guard normally walks becomes unsafe. Agree in advance what the guard does when conditions are bad, which parts of the site are closed to walking, and who decides. Record the decision and the time, and do not let a guard improvise a route along a wet pontoon to keep a patrol count intact. A cancelled round with a reason is a defensible record; an injury on a route nobody authorised is not.",
+      "bullets": [
+        "The conditions that cancel or shorten a round, agreed with the operator",
+        "Who authorises the change, and how the guard reaches them at night",
+        "The cancellation recorded with the time and the reason",
+        "A check the next morning on anything the weather moved"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>showing a patrol happened</a>, <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the shift handover checklist</a> and <a href='/resources/site-manager-security-briefing/' style='color:var(--brand);font-weight:600'>a site briefing guards can act on</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records shifts, geofenced clock-in, checkpoint tours, incidents and a daily report per site.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no berth register, gate control or CCTV integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.admaritime.ae/wp-content/uploads/2025/12/Code%20of%20Practice%20for%20Marina%20Operations_ENG.pdf",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/proving-a-patrol-happened/"
+  ],
+  "excluded": [
+    {
+      "item": "Berth allocation, mooring or vessel handling procedure",
+      "why": "The marina operator's operational code owns it."
+    },
+    {
+      "item": "Pontoon or waterfront safety instructions",
+      "why": "Site specific and a matter for the operator's safety rules."
+    },
+    {
+      "item": "A claim that Patrovex monitors vessels or gates",
+      "why": "No such integration exists."
+    }
+  ]
+}

@@ -85,6 +85,8 @@ def _menus():
     """Industry and guide menus, built from the same content the pages come from."""
     inds = list(FOOTER_INDUSTRY)
     guides = [("/resources/forms/", "Printable forms")]
+    if any(item["path"].startswith("/operations/") for item in CONTENT):
+        guides.append(("/operations/", "Site operating guides"))
     for item in CONTENT:
         path = item.get("path", "")
         slug = path.strip("/").split("/")[-1]
@@ -118,7 +120,8 @@ def header(active):
         return '<a href="%s"%s>%s</a>' % (href, current, html.escape(label))
 
     def drop(href, label, items):
-        on = " on" if active.startswith(href) else ""
+        in_section = active.startswith(href) or (href == "/resources/" and active.startswith("/operations/"))
+        on = " on" if in_section else ""
         links = "".join(nav_item(h, l) for h, l in items)
         return ('<details class="drop hide-sm"><summary class="navlink%s">%s</summary>'
                 '<div class="drop-panel"><a class="panel-hub" href="%s">All %s</a>%s</div></details>'
@@ -576,11 +579,43 @@ page(
     "/industries/",
 )
 
+# ---------------------------------------------------------------- site operating guides hub
+_ops = sorted([_c for _c in CONTENT if _c["path"].startswith("/operations/") and _c["path"] != "/operations/"], key=lambda c: c["h1"])
+if _ops:
+    _ops_cards = [(_c["h1"], _c["description"] + " <a href='%s' style='color:var(--brand);font-weight:600'>Read more</a>" % _c["path"]) for _c in _ops]
+    page(
+        "/operations/",
+        "Site operating guides: security work by site type | Patrovex",
+        "Operating guides for security teams on data centre, port, cold store, pharmaceutical, water, solar, telecom, forecourt, dealership, yard, rail, film, museum, court, marina and self-storage sites.",
+        "Site operating guides",
+        "Each guide covers one kind of site: what the shift actually involves, which records hold up when someone asks, and what a supervisor checks that a general checklist would miss.",
+        [
+            {"h2": "What these guides are", "p": [
+                "They are written for the security company running the contract, not for the site owner. Each one starts from the routine a guard and a supervisor actually work at that kind of site, then shows which records make the routine visible: shifts, patrol checkpoints, incidents, handovers and the report the client reads.",
+                "They stay general on purpose. Nothing here describes a specific site's layout, access systems, patrol timing or procedures, and nothing replaces the post orders, the site induction or local requirements. Where a site has its own instructions, those win.",
+            ]},
+            {"cards": _ops_cards},
+            {"kind": "band", "h2": "The same records, whichever site you run", "p": "The product does not change by site type: a shift is a shift, a patrol is a checkpoint route, an incident is a record with a time and a name. Open the demo and compare the seeded week with one of your own sites.", "cta": True},
+        ],
+        "/operations/",
+    )
+
+# The guides hub carries one card for the operating guides, added at render time so
+# the content file stays exactly what was written.
+if _ops:
+    for _c in CONTENT:
+        if _c.get("path") == "/resources/" and _c.get("blocks"):
+            _cards = _c["blocks"][0].setdefault("cards", [])
+            if not any((c.get("href") if isinstance(c, dict) else "") == "/operations/" for c in _cards):
+                _cards.append({"title": "Site operating guides", "body": "Seventeen kinds of site, from data centres to marinas, and the routine a guard and a supervisor work at each one.", "href": "/operations/"})
+
 for _c in CONTENT:
+    if _c["path"] == "/operations/":
+        continue
     page(
         _c["path"], _c["title"], _c["description"], _c["h1"], _c["lede"],
         [b for b in _c["blocks"]],
-        "/industries/" if _c["path"].startswith("/industries/") else "/resources/",
+        "/operations/" if _c["path"].startswith("/operations/") else ("/industries/" if _c["path"].startswith("/industries/") else "/resources/"),
     )
 
 page(

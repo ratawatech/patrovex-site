@@ -1,0 +1,70 @@
+{
+  "path": "/resources/guard-software-demo-agenda/",
+  "title": "A demo agenda for evaluating guard-management software | Patrovex",
+  "description": "Run a focused guard-software demo using real operating scenarios, the right attendees, evidence capture and time for unanswered questions.",
+  "h1": "A demo agenda for evaluating guard-management software",
+  "lede": "A useful demo is a working session, not a tour of every menu. Give suppliers the same scenarios and ask them to show the steps your team needs to see.",
+  "blocks": [
+    {
+      "h2": "Prepare before the meeting",
+      "p": "The <a href='https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf' style='color:var(--brand);font-weight:600'>BC technology readiness checklist</a> asks buyers to involve affected stakeholders and check whether the product fits existing processes and systems. A demo should therefore include an operations person and someone who understands the technical or data requirements, not only the person arranging the purchase."
+    },
+    {
+      "h2": "A 45-minute agenda",
+      "bullets": [
+        "5 minutes: restate the use case, users and product package being demonstrated.",
+        "20 minutes: supplier runs the agreed scenarios without switching to slides.",
+        "8 minutes: ask how the same workflow handles exceptions and corrections.",
+        "7 minutes: review data, access, integration, support and implementation evidence.",
+        "5 minutes: record unanswered questions, owners and response dates."
+      ],
+      "p": "Adjust the timing to your operation, but leave a written record of what was shown and what was only described."
+    },
+    {
+      "h2": "Ask the presenter to show, not promise",
+      "p": "CISA's software acquisition guidance says buyers can use lifecycle questions to discuss supplier practices with relevant risk owners. Use the demo for product behavior and follow up separately for security documentation or contract commitments; a polished screen is not evidence of either."
+    },
+    {
+      "h2": "Close with a short evidence review",
+      "p": "Ask each attendee to identify one requirement that was demonstrated, one that remains unclear, and one risk to check before choosing. Put the answers in the <a href='/resources/guard-software-evaluation-evidence-log/' style='color:var(--brand);font-weight:600'>evaluation evidence log</a>. Do not use the demo itself as a field pilot or acceptance test; those are separate steps in the buyer's process.",
+      "note": "Use the same agenda and scenarios with each supplier so the comparison is fair."
+    },
+    {
+      "h2": "Choose scenarios that reveal the edges",
+      "p": "Agree what evidence the attendees should record: the steps shown, plan or configuration, required manual actions, time to finish, and unresolved questions. Do not use real staff, client or incident information. If the supplier cannot show a requested workflow live, record the explanation and ask for a dated follow-up document or another demonstration. Mark the answer as unverified until that evidence is reviewed.",
+      "note": "Keep this meeting distinct from a field pilot: a demo shows a supplier-presented workflow; a pilot tests an agreed plan in the buyer's operation."
+    },
+    {
+      "h2": "Capture what the screen did not answer",
+      "p": "Give attendees a short time after the meeting to add corrections before notes are shared. Preserve the distinction between what was shown, what was claimed and what the buyer inferred. This reduces the risk that a sales recap becomes the team's only record of the product evaluation."
+    }
+  ],
+  "claims": [
+    {
+      "text": "BC's readiness checklist recommends stakeholder engagement and reviewing process and system compatibility before a technology purchase.",
+      "screen": "BC Organizational Readiness Checklist"
+    },
+    {
+      "text": "CISA's Software Acquisition Guide supports risk-informed supplier discussions across the software lifecycle.",
+      "screen": "CISA Software Acquisition Guide, 2024"
+    }
+  ],
+  "sources": [
+    "https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf",
+    "https://www.cisa.gov/resources-tools/resources/software-acquisition-guide-government-enterprise-consumers-software-assurance-cyber-supply-chain"
+  ],
+  "excluded": [
+    {
+      "item": "A claim that every feature shown is included in the quoted plan",
+      "why": "Plan entitlements must be checked against the written quote."
+    },
+    {
+      "item": "An acceptance test or production pilot",
+      "why": "This agenda covers a vendor demonstration, not a live site test."
+    },
+    {
+      "item": "An independent security assessment",
+      "why": "A demo is not security evidence or certification."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "path": "/resources/site-document-file/",
+  "title": "The documents to keep for each site | Patrovex",
+  "description": "A per-site document list a security company can maintain outside the app: contract, instructions, contacts, access notes and the current version of each.",
+  "h1": "The documents to keep for each site",
+  "lede": "Patrovex holds the operational record: shifts, clock-ins, tours, incidents, reports. It does not hold the paperwork that explains what the site is. That still needs a folder, and a rule for what goes in it.",
+  "blocks": [
+    {
+      "h2": "The list",
+      "bullets": [
+        "The contract or service scope for that site, with the clause that sets reporting.",
+        "The current post orders, with a version and a date.",
+        "Contacts: the client's site manager, the out-of-hours number, the key holder, the emergency number.",
+        "Access notes: which gate, which keys, which areas are excluded, what to do when the alarm panel shows a fault.",
+        "The patrol route list for the site, so a new supervisor can see what the tour is meant to cover.",
+        "Certificates the contract requires, and the last three monthly reports you sent."
+      ]
+    },
+    {
+      "h2": "What the app holds instead",
+      "p": [
+        "The site record holds the client, the address, the geofence radius and the coordinates. The guard record holds the licence number and expiry. Shifts, clock-ins, patrol tours, incidents and daily reports all point at the site.",
+        "There is no document upload and no scanned document store. Nothing in the app replaces the folder."
+      ]
+    },
+    {
+      "h2": "One folder per site, one owner",
+      "p": [
+        "Name the folder exactly as the site is named in the app, so the two can be matched without a spreadsheet.",
+        "Give one person the job of keeping it current. A shared folder with no owner is current for about six weeks."
+      ]
+    },
+    {
+      "h2": "Version the instructions inside it",
+      "p": [
+        "Every version of the post orders carries a number, a date and who approved it. Keep one superseded copy and remove the rest. The mechanics are in <a href='/resources/post-orders-version-control/' style='color:var(--brand);font-weight:600'>keeping one current version of each site's instructions</a>."
+      ]
+    },
+    {
+      "h2": "When a client asks for the file",
+      "p": [
+        "Send what the contract covers, not the whole folder. The folder holds internal notes that were never meant for the client, and a client who receives them will read all of them.",
+        "The general shape of a records request is in <a href='/resources/client-record-request/' style='color:var(--brand);font-weight:600'>when a client or auditor asks for the records</a>, and how long to keep each item is in <a href='/resources/record-retention-schedule/' style='color:var(--brand);font-weight:600'>taking an inventory of the records you keep</a>."
+      ]
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/post-orders/"
+  ]
+}

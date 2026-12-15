@@ -1,0 +1,65 @@
+{
+  "path": "/resources/guard-software-vendor-risk-tier/",
+  "title": "Set a risk tier for a guard-software supplier | Patrovex",
+  "description": "Use data sensitivity, service impact, access and integration scope to decide how much vendor evidence a guard-software purchase needs.",
+  "h1": "Set a risk tier for a guard-software supplier",
+  "lede": "Not every software purchase needs the same review. A simple risk tier helps a buyer spend more diligence time where failure or data exposure would matter most.",
+  "blocks": [
+    {
+      "h2": "Start with the impact, not the vendor label",
+      "p": "<a href='https://csrc.nist.gov/pubs/sp/1305/final' style='color:var(--brand);font-weight:600'>NIST's Cybersecurity Framework 2.0 quick-start guide for supply-chain risk management</a> describes using supplier requirements in a risk-based way. It is a framework guide, not a prescribed three-tier classification for private guard companies."
+    },
+    {
+      "h2": "Use a local tiering rubric",
+      "p": "A buyer can define its own low, medium and high tiers. For example, a higher tier might be triggered by sensitive records, privileged access to other systems, many client sites, or reliance on the service for a time-critical operational workflow. Write down the triggers and who can approve an exception. Do not assume that a vendor's company size or sales tier predicts the risk to your operation.",
+      "bullets": [
+        "Data: what personal, location, incident or commercial information is processed?",
+        "Access: can the product or provider act on other systems or accounts?",
+        "Impact: what operational decision or record fails if the service is unavailable?",
+        "Reach: how many sites, users and client relationships depend on it?",
+        "Subcontracting: which outside providers host, support or process the service?"
+      ]
+    },
+    {
+      "h2": "Match review effort to the tier",
+      "p": "The <a href='/resources/guard-software-vendor-due-diligence/' style='color:var(--brand);font-weight:600'>vendor due-diligence guide</a> lists evidence to ask for; the <a href='/resources/guard-software-data-security-review/' style='color:var(--brand);font-weight:600'>data security review</a> focuses on records and access. CISA and NIST guidance help structure questions, but do not replace your own risk owner."
+    },
+    {
+      "h2": "Revisit the tier when the service changes",
+      "p": "A product can move to a higher tier when it gains a new integration, receives more sensitive records or becomes important to another site. Record the reason for the original tier and name a review point, such as before renewal or after a material service change. If a risk is accepted, record who accepted it and the control or deadline that goes with that decision."
+    },
+    {
+      "h2": "A simple example of tier triggers",
+      "p": "Write the reason beside the tier, not only the label. Record the data categories, operational dependency, integration privileges and any exception. If the product's scope expands, ask whether the original tier still fits. If the data or business impact is uncertain, use the higher review level until the responsible owner resolves it.",
+      "note": "A risk tier controls the depth of review. It does not certify a product or mark a supplier as safe."
+    },
+    {
+      "h2": "Record who can accept the remaining risk",
+      "p": "Use the tier to guide the questions in the <a href='/resources/guard-software-data-security-review/' style='color:var(--brand);font-weight:600'>data security review</a>, <a href='/resources/guard-software-continuity-review/' style='color:var(--brand);font-weight:600'>continuity review</a> and <a href='/resources/guard-software-vendor-due-diligence/' style='color:var(--brand);font-weight:600'>vendor due diligence</a>. Do not use it to label a vendor good or bad without evidence."
+    }
+  ],
+  "claims": [
+    {
+      "text": "NIST SP 1305 explains using CSF 2.0 to operate supply-chain risk management and communicate supplier requirements.",
+      "screen": "NIST SP 1305, final 2024-10-21"
+    }
+  ],
+  "sources": [
+    "https://csrc.nist.gov/pubs/sp/1305/final",
+    "https://www.cisa.gov/resources-tools/resources/software-acquisition-guide-government-enterprise-consumers-software-assurance-cyber-supply-chain"
+  ],
+  "excluded": [
+    {
+      "item": "A mandated low/medium/high risk model",
+      "why": "No universal tiering rule applies to every guard company or jurisdiction."
+    },
+    {
+      "item": "A vendor risk rating for a named supplier",
+      "why": "No supplier was assessed for this guide."
+    },
+    {
+      "item": "A substitute for legal or security review",
+      "why": "The buyer's own experts should set thresholds and review evidence."
+    }
+  ]
+}

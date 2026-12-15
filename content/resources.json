@@ -217,6 +217,217 @@
           "title": "A site briefing guards can act on",
           "body": "Brief guards on site changes, contractor activity, contacts, restrictions and when an update expires.",
           "href": "/resources/site-manager-security-briefing/"
+        },
+        {
+          "title": "A radio message a teammate can act on",
+          "body": "Use the approved words, share the key fact, confirm understanding and record important instructions.",
+          "href": "/resources/guard-radio-communication/"
+        },
+        {
+          "title": "Report a near miss before it is forgotten",
+          "body": "Record a close call, make the hazard visible and give follow-up an owner without turning the report into blame.",
+          "href": "/resources/guard-near-miss-reporting/"
+        },
+        {
+          "title": "Plan night work around fatigue risk",
+          "body": "Review workload, recovery and reporting routes without using a universal shift formula or medical guesswork.",
+          "href": "/resources/guard-fatigue-and-night-work/"
+        },
+        {
+          "title": "Relieve a fixed post without losing cover",
+          "body": "Confirm the relief guard has accepted the post, pass on the current status and escalate a missed relief.",
+          "href": "/resources/guard-break-relief/"
+        },
+        {
+          "title": "Check assigned equipment before the shift",
+          "body": "Confirm items are present, serviceable, familiar and reported through the right channel.",
+          "href": "/resources/guard-equipment-readiness/"
+        },
+        {
+          "title": "Keep a tense interaction from getting worse",
+          "body": "Use calm, non-physical communication, follow training and call for help early.",
+          "href": "/resources/guard-conflict-deescalation/"
+        },
+        {
+          "title": "Write a requirements brief before buying guard software",
+          "body": "Turn guard-company workflows into clear software requirements, priorities, constraints and decision measures before speaking to vendors.",
+          "href": "/resources/guard-software-requirements-brief/"
+        },
+        {
+          "title": "What to include in a guard-management software RFP",
+          "body": "Outline a fair software request for proposals with service scope, requirements, supplier evidence, implementation, support, pricing and evaluation rules.",
+          "href": "/resources/guard-software-rfp-outline/"
+        },
+        {
+          "title": "Score security guard software against the work",
+          "body": "Build a vendor scorecard with mandatory gates, weighted criteria, consistent rating definitions and a clear separation from price and evidence notes.",
+          "href": "/resources/guard-software-evaluation-scorecard/"
+        },
+        {
+          "title": "Keep an evidence log for a guard-software evaluation",
+          "body": "Record each vendor claim, its source, date, verification status, owner and follow-up so a software evaluation does not rely on meeting notes or memory.",
+          "href": "/resources/guard-software-evaluation-evidence-log/"
+        },
+        {
+          "title": "Write a procurement decision note for guard software",
+          "body": "Document a guard-software procurement recommendation with options, evidence, trade-offs, costs, unresolved risks, conditions and the required approval.",
+          "href": "/resources/guard-software-procurement-decision-note/"
+        },
+        {
+          "title": "A demo agenda for evaluating guard-management software",
+          "body": "Run a focused guard-software demo using real operating scenarios, the right attendees, evidence capture and time for unanswered questions.",
+          "href": "/resources/guard-software-demo-agenda/"
+        },
+        {
+          "title": "Questions to ask a guard-software vendor's references",
+          "body": "Ask consistent, practical questions of a guard-software vendor's references about fit, implementation, support, contract terms and what they would change.",
+          "href": "/resources/guard-software-reference-check/"
+        },
+        {
+          "title": "Check a guard-software vendor before signing",
+          "body": "Review a guard-software supplier's identity, product ownership, subcontractors, security practices, support and service continuity before signing.",
+          "href": "/resources/guard-software-vendor-due-diligence/"
+        },
+        {
+          "title": "Set a risk tier for a guard-software supplier",
+          "body": "Use data sensitivity, service impact, access and integration scope to decide how much vendor evidence a guard-software purchase needs.",
+          "href": "/resources/guard-software-vendor-risk-tier/"
+        },
+        {
+          "title": "Review data security before buying guard software",
+          "body": "Ask a guard-software provider about data access, hosting, encryption, subcontractors, incident response and the evidence behind security statements.",
+          "href": "/resources/guard-software-data-security-review/"
+        },
+        {
+          "title": "Check integration fit before buying guard software",
+          "body": "Define the systems, data owners, direction, failure handling and reconciliation needed before relying on a guard-software integration.",
+          "href": "/resources/guard-software-integration-checklist/"
+        },
+        {
+          "title": "Review a guard-software agreement before signing",
+          "body": "Review the scope, plan, fees, term, change process, warranties, liability, ownership and exit sections of a guard-software agreement.",
+          "href": "/resources/guard-software-contract-review/"
+        },
+        {
+          "title": "Compare support and escalation terms for guard software",
+          "body": "Compare who answers support requests, when help is available, response targets, escalation paths, maintenance notices and service remedies.",
+          "href": "/resources/guard-software-support-model/"
+        },
+        {
+          "title": "Check a guard-software vendor's continuity and recovery plan",
+          "body": "Ask how a guard-software service handles outages, backups, recovery targets, customer communication, recovery tests and operational workarounds.",
+          "href": "/resources/guard-software-continuity-review/"
+        },
+        {
+          "title": "Set vendor data retention and deletion terms for guard software",
+          "body": "Define what a software vendor keeps, returns, archives or deletes at contract end, including backups, legal holds, proof of deletion and timing.",
+          "href": "/resources/guard-software-data-retention-terms/"
+        },
+        {
+          "title": "Plan guard-management software implementation milestones",
+          "body": "Plan a buyer-side guard-software implementation with milestones, owners, dependencies, decision gates, acceptance evidence and service handoff.",
+          "href": "/resources/guard-software-implementation-plan/"
+        },
+        {
+          "title": "Check buyer readiness before a guard-software rollout",
+          "body": "Check buyer-side ownership, funding, support, systems and software-training plans before rolling out a guard-management platform.",
+          "href": "/resources/guard-software-buyer-readiness/"
+        },
+        {
+          "title": "Plan rollout communications for guard-management software",
+          "body": "Plan who needs to hear about a guard-software change, when to tell them, what will change, where to get help and how feedback is handled.",
+          "href": "/resources/guard-software-rollout-communications/"
+        }
+      ]
+    },
+    {
+      "h2": "Reporting, records and client administration",
+      "p": "The guides below are about the paperwork side of the job: what a client is told and when, how a record is kept straight, and what happens when somebody asks for it. They sit alongside the operating guides above rather than repeat them.",
+      "cards": [
+        {
+          "title": "What a client should get daily, weekly and monthly",
+          "body": "A reporting calendar for a contract: the daily report, the weekly exceptions and the monthly review.",
+          "href": "/resources/client-reporting-cadence/"
+        },
+        {
+          "title": "Check a client report before you send it",
+          "body": "Six checks on the content and the day's records, and how to word a gap you cannot explain yet.",
+          "href": "/resources/report-checks-before-sending/"
+        },
+        {
+          "title": "Why the dashboard and the client report disagree",
+          "body": "The board reads the company today; the report reads one site and one day. Four reasons the numbers differ.",
+          "href": "/resources/dashboard-vs-report-numbers/"
+        },
+        {
+          "title": "Agree incident severity levels before you need them",
+          "body": "Three levels, each with examples, a call list and a reporting speed, so two supervisors log the same event the same way.",
+          "href": "/resources/incident-severity-levels/"
+        },
+        {
+          "title": "What an incident photo has to show",
+          "body": "The three shots worth taking, what not to photograph, and how to describe a photo so it survives a client report.",
+          "href": "/resources/incident-photo-standards/"
+        },
+        {
+          "title": "Review the incident log once a month",
+          "body": "An internal read of one site's month: repeated types, open items, thin entries and the one instruction worth changing.",
+          "href": "/resources/incident-log-monthly-review/"
+        },
+        {
+          "title": "Reporting a month with nothing in it",
+          "body": "Coverage and tour records are the evidence of a quiet month. What to send instead of a blank page.",
+          "href": "/resources/quiet-month-client-report/"
+        },
+        {
+          "title": "One name per site, one name per guard",
+          "body": "Naming rules that keep records joinable, and what to do about the duplicates already in the system.",
+          "href": "/resources/record-naming-standards/"
+        },
+        {
+          "title": "The documents to keep for each site",
+          "body": "A per-site folder list: contract, current instructions, contacts, access notes and certificates.",
+          "href": "/resources/site-document-file/"
+        },
+        {
+          "title": "Keep one current version of each site's instructions",
+          "body": "Who approves a change, how a version is numbered, where the current copy lives and how an old one is retired.",
+          "href": "/resources/post-orders-version-control/"
+        },
+        {
+          "title": "Taking an inventory of the records you keep",
+          "body": "List what you hold and who owns it, source each retention period, and get the schedule approved.",
+          "href": "/resources/record-retention-schedule/"
+        },
+        {
+          "title": "What to send when a guard disputes their hours",
+          "body": "The four records a dispute needs, and how to answer with the arithmetic instead of a promise.",
+          "href": "/resources/timesheet-dispute-pack/"
+        },
+        {
+          "title": "When a client or auditor asks for the records",
+          "body": "Scope the request in three questions, say what each file is, redact what is not theirs.",
+          "href": "/resources/client-record-request/"
+        },
+        {
+          "title": "A monthly incident summary a client can read",
+          "body": "One line per incident, repeats grouped, and what stays out of the version the client receives.",
+          "href": "/resources/incident-summary-for-client/"
+        },
+        {
+          "title": "Keep a record of the client report links you send",
+          "body": "A six-column register for report links, so a link can be withdrawn when it has to be.",
+          "href": "/resources/report-link-register/"
+        },
+        {
+          "title": "A register for guard documents",
+          "body": "What to keep on file for each guard, how to track expiry, and how it stays in step with the app.",
+          "href": "/resources/guard-document-register/"
+        },
+        {
+          "title": "Documenting a gap in the shift record",
+          "body": "What a record can and cannot show, how to word a missing clock-in in the report, and what not to backfill.",
+          "href": "/resources/shift-record-gaps/"
         }
       ]
     },

@@ -1,0 +1,36 @@
+{
+  "path": "/resources/pilot-one-site/",
+  "title": "Pilot new guard software at one site | Patrovex",
+  "description": "A one-site rollout plan for security teams: choose a test post, compare records for a week and decide what must work before adding sites.",
+  "h1": "Pilot new guard software at one site",
+  "lede": "Before moving every site, try one ordinary week at one post. The point is to find where the new workflow breaks while the roster, payroll and client reporting are still easy to check.",
+  "blocks": [
+    {
+      "h2": "Pick a site you know well",
+      "p": [
+        "Choose a site with a supervisor who can answer questions and a normal mix of shifts. A new contract with no established routine is a poor control: you will not know whether a problem came from the software or the handover.",
+        "Agree which record stays authoritative during the pilot. If payroll closes on Friday, keep the existing approval path until both sets of hours have been checked. Tell guards which steps are practice and which still count."
+      ]
+    },
+    {
+      "h2": "Give the test an owner and a finish line",
+      "p": [
+        "Have one person compare scheduled and recorded attendance at the same time each day. Keep a short issue log with the shift, the observed result, the expected result and the next owner. Separate a missing record from a record that exists but is hard to find.",
+        "Use an isolated test environment with made-up names if you are trying edits or experimenting with permissions. The shared Patrovex demo is for looking, not for putting real guard or client data into a pilot."
+      ]
+    },
+    {
+      "h2": "Example: the clocks disagree",
+      "p": [
+        "Suppose the old record shows a 07:00 start and the test record shows 07:08. Ask the supervisor what happened before treating the difference as a defect. A phone without signal, a record created later, and a real late arrival are different cases. Keep the discrepancy open until someone can explain it.",
+        "Review a client report the same way. Compare the dates, the site and the incident references against the agreed record. Decide which omissions would stop rollout and which are simply formatting preferences."
+      ]
+    },
+    {
+      "h2": "Decide whether to add another site",
+      "p": [
+        "Move forward when the supervisor can explain exceptions, the pay reviewer can reconcile sample hours, and the client-facing report says what the contract calls for. If a routine exception still needs a spreadsheet rescue, fix that first. See the <a href=\"/resources/buying-guard-software/\">buyer checklist</a> and the <a href=\"/resources/multi-site-management/\">multi-site guide</a> before choosing the next post."
+      ]
+    }
+  ]
+}

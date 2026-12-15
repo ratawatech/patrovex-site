@@ -1,0 +1,89 @@
+{
+  "path": "/operations/self-storage-security/",
+  "title": "Self-storage guard cover: gates, lock checks and visits | Patrovex",
+  "description": "Guard cover at a self-storage facility: after-hours visits, lock and unit checks, what the guard records, and the access decisions that belong to the operator.",
+  "h1": "Guard cover at a self-storage facility",
+  "lede": "Self-storage runs on gate codes and unit locks, mostly without staff on site overnight. A guard visit or a night post exists to notice what the operator cannot see, and to leave a record with a time on it.",
+  "blocks": [
+    {
+      "h2": "Access belongs to the operator's system",
+      "p": "Gate codes, fobs, unit locks and the tenant agreement decide who can be on site. A guard company does not manage any of that, and Patrovex has no tenant or access record. What the guard adds is a presence after hours and a record: which doors were open, which units had a lock that looked wrong, and what happened while they were there. The trade press treats access control and site design as the core of a storage security programme, and the guard visit as one part of it."
+    },
+    {
+      "h2": "A visit record that means something",
+      "bullets": [
+        "Clock-in at the site, so the visit is tied to the right address",
+        "Checkpoint scans along the route the operator agreed, if the site wants proof",
+        "A short note: gates, lighting, unit doors, anything left open, anything damaged",
+        "Incidents with a time and a unit or block number in the operator's naming",
+        "Who was informed, and what the operator asked for next"
+      ]
+    },
+    {
+      "h2": "The overnight gap is the point",
+      "p": "Most storage sites are unstaffed between the office closing and opening, which is exactly when a visit matters. Agree the nights and the time window in the contract, then make sure the rota actually delivers it. A missed visit that nobody notices until a tenant complains is the failure mode; a missing clock-in on the board the same night is not."
+    },
+    {
+      "h2": "When something is wrong with a unit",
+      "p": "A guard who finds a unit door open, a cut lock or a broken latch should not enter, touch or re-secure the unit beyond what the operator's instructions allow. Record what was seen, photograph only if the operator permits it, call the named contact, and leave the decision to them. The tenant agreement and the operator's insurance usually decide what happens next, and a guard's note written at the time is the document that supports it."
+    },
+    {
+      "h2": "Reporting to the operator",
+      "p": "A daily report per site and date, or a weekly summary of visits and exceptions, depending on the contract. Keep it free of tenant names and unit contents. Where the operator wants the visit notes in their own system, agree the format in the contract rather than inventing one at month end."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No tenant, unit or gate-code records",
+        "No access control or gate system integration",
+        "No CCTV monitoring or alarm receiving",
+        "No lone worker timers for a single guard visiting at night"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "The visit that finds a problem",
+      "p": "The visit that matters is the one where something is wrong: a unit door open, a cut lock, a gate that did not close. The guard should not fix it, and should not leave without a record. Note the time, the unit or block in the operator's naming, what was seen, who was called and what they asked for. If nobody answers, the note says so, and the next visit checks the same unit. That sequence is what an operator needs when a tenant reports a loss a fortnight later.",
+      "bullets": [
+        "A contact list checked before the first visit of the night",
+        "The unit or block named as the operator names it",
+        "The call, the answer and the instruction recorded",
+        "The same unit checked on the next visit, with the result noted"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/geofenced-clock-in/' style='color:var(--brand);font-weight:600'>geofenced clock-in</a>, <a href='/resources/reducing-no-shows/' style='color:var(--brand);font-weight:600'>the no-show, caught before the client calls</a> and <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>showing a patrol happened</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records visits with a geofenced clock-in, checkpoint scans, incidents and a daily report per site.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no tenant, unit or gate-code records and no access control integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.insideselfstorage.com/site-maintenance-safety/crime-free-self-storage-creating-safety-through-physical-security-prevention-practices-partnerships-and-more",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/geofenced-clock-in/"
+  ],
+  "excluded": [
+    {
+      "item": "Tenant agreement or lien procedure",
+      "why": "Legal territory for the operator, and it differs by jurisdiction."
+    },
+    {
+      "item": "Gate and unit hardware recommendations",
+      "why": "The operator's security programme owns the specification."
+    },
+    {
+      "item": "A claim that Patrovex monitors gates or cameras",
+      "why": "No integration exists."
+    }
+  ]
+}

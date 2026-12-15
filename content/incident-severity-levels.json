@@ -1,0 +1,60 @@
+{
+  "path": "/resources/incident-severity-levels/",
+  "title": "Agree incident severity levels before you need them | Patrovex",
+  "description": "How to define the three severity levels on an incident record with examples, who is called, how fast and whether the client hears the same day.",
+  "h1": "Agree incident severity levels before you need them",
+  "lede": "The incident form has three severity levels. What those three mean is a decision for the company, and it is much easier to make on a quiet Tuesday than at two in the morning with a client on the phone.",
+  "blocks": [
+    {
+      "h2": "Write a definition with examples",
+      "p": [
+        "For each of the three levels, write four things: what it is in one sentence, two real examples from your own sites, who is called, and how fast. A level defined only by a word will be applied differently by two supervisors on the same night.",
+        "Keep the examples dull and specific. A propped fire door and a fire are not the same line in a report, and the difference should be visible before anyone has to argue about it."
+      ]
+    },
+    {
+      "h2": "The four things a level decides",
+      "bullets": [
+        "Who is called, in what order, and out of hours.",
+        "How fast it reaches the client: same day, next daily report, or monthly summary.",
+        "Whether a photo is required before the record is closed.",
+        "Whether the incident stays open until somebody confirms the fix."
+      ]
+    },
+    {
+      "h2": "Test the definitions on last month",
+      "p": [
+        "Take ten incidents that were already logged and label them again against the new definitions, separately, by two people. Where they disagree, the definition is unclear. Rewrite the definition rather than correcting the person.",
+        "If every incident lands in the middle level, the middle level is doing no work and the scale needs rewriting."
+      ]
+    },
+    {
+      "h2": "Where the level sits in the record",
+      "p": [
+        "Severity is a field on the incident, alongside the type, the description and the action taken. It is a label the office applies, not a trigger: the app does not escalate, page anybody or email a client when a level is chosen.",
+        "The call is still yours, and it is the part that matters. The label exists so the same event is recorded the same way by everybody, and so the monthly review can count it."
+      ]
+    },
+    {
+      "h2": "Review it once a year",
+      "p": [
+        "Severity definitions drift as sites change. Once a year, check the definitions against the incidents actually logged, and change what no longer fits. The monthly read of the log in <a href='/resources/incident-log-monthly-review/' style='color:var(--brand);font-weight:600'>reviewing the incident log once a month</a> is where the drift shows up first.",
+        "The wording of the record itself is covered in <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>writing an incident report a client can use</a>."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "An incident record carries a type, a severity, a description, the action taken and photos.",
+      "screen": "App: Incidents, incident form"
+    },
+    {
+      "text": "The app does not escalate or notify anybody when an incident is logged.",
+      "screen": "App: Incidents; stated on /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/writing-incident-reports/"
+  ]
+}

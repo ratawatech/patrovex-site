@@ -1,0 +1,71 @@
+{
+  "path": "/resources/dashboard-vs-report-numbers/",
+  "title": "Why the dashboard and the client report disagree | Patrovex",
+  "description": "The dashboard reads the whole company today; the client report reads one site and one day. Where each number comes from, and the four reasons the two differ.",
+  "h1": "Why the dashboard and the client report disagree",
+  "lede": "A manager sees four late guards on the board and the client's report shows one. Usually both are right, because they are answering different questions with different scopes.",
+  "blocks": [
+    {
+      "h2": "What each screen counts",
+      "bullets": [
+        "The dashboard is the whole company, today. Every site, every shift, every guard.",
+        "The client report is one site and one day. It excludes every other site, including the one next door that shares a supervisor.",
+        "Late is minutes after the rostered start, not a count of people who arrived after the hour.",
+        "Guards on site counts clock-ins, which is not always the number of shifts booked.",
+        "A shift with no clock-in is a separate figure, and it is the one a client reads twice."
+      ]
+    },
+    {
+      "h2": "The four usual reasons",
+      "bullets": [
+        "Scope. The board says four late across the company; the report says one at this site. Both are true.",
+        "Time. The board is today and it keeps moving. The report is a day that has ended, and an overnight shift that crosses midnight belongs to two dates. <a href='/resources/overnight-shift-dates/' style='color:var(--brand);font-weight:600'>Recording overnight shifts without a date mix-up</a> covers that trap.",
+        "A record changed after the report was built. If a shift or a clock-in was edited afterwards, build the report again before you send it rather than sending a link you cannot vouch for.",
+        "A clock-in at another site, or a clock-in refused outside the geofence. Neither appears as attendance at this site, and the reason is not visible on the report."
+      ]
+    },
+    {
+      "h2": "Say which number you are quoting",
+      "p": [
+        "Most of these arguments end when the number carries its scope. Write today at this site, or this week across all sites, in the note or in the sentence where the number appears.",
+        "A number without a scope invites the client to compare it with a different one, and then you are defending arithmetic instead of service."
+      ]
+    },
+    {
+      "h2": "When the number really is wrong",
+      "p": [
+        "Fix the record, not the report. The order is: the shift, then the clock-in, then the attendance, then the report. A report rebuilt on a wrong record will be wrong again tomorrow.",
+        "The morning numbers worth checking are set out in <a href='/resources/guard-company-kpis/' style='color:var(--brand);font-weight:600'>six numbers worth checking every morning</a>. The review that catches these before payroll is <a href='/resources/attendance-exception-queue/' style='color:var(--brand);font-weight:600'>sorting attendance exceptions before payroll</a>."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "The dashboard is today only. There is no month view, no per-branch view and no comparison screen. The monthly figures come from the reports and the payrun, assembled by hand.",
+        "The dashboard refreshes itself while it is open, so two people looking at it a minute apart can see different numbers, and neither is wrong."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The dashboard shows shifts today, who has clocked in, late clock-ins, uncovered shifts and licences due.",
+      "screen": "App: Dashboard"
+    },
+    {
+      "text": "The dashboard refreshes itself while it is open.",
+      "screen": "App: Dashboard"
+    },
+    {
+      "text": "The dashboard is today only.",
+      "screen": "App: Dashboard; stated on /features/"
+    },
+    {
+      "text": "A clock-in outside the geofence is refused and the distance is shown.",
+      "screen": "App: guard view, My shift"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/guard-company-kpis/"
+  ]
+}

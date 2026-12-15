@@ -1,0 +1,63 @@
+{
+  "path": "/resources/guard-conflict-deescalation/",
+  "title": "Non-physical de-escalation for security guards | Patrovex",
+  "description": "Safety-first, non-physical guidance for guards facing a tense interaction: use calm words, follow training, create space and call for help early.",
+  "h1": "Keep a tense interaction from getting worse",
+  "lede": "A guard's first goal in a tense conversation is to protect people and get the right support, not to win an argument. This guide covers communication and escalation only. It does not teach physical intervention or replace employer training.",
+  "blocks": [
+    {
+      "h2": "Start with safety and space",
+      "p": "Use the employer's approved procedure and your training. Keep a clear route to safety, avoid crowding or blocking someone, and use a calm, plain voice. Give the person time to answer. If the situation is beyond your training, you are alone with an immediate threat or someone may be hurt, move to safety and use the site's emergency response route.",
+      "bullets": [
+        "Speak in short, neutral sentences and listen without interrupting",
+        "State the immediate issue and the safe next step without threatening or insulting anyone",
+        "Offer a reasonable choice only when the site plan and your authority allow it",
+        "Avoid sudden movements or unnecessary contact",
+        "Call a supervisor or trained responder early when the risk is rising"
+      ]
+    },
+    {
+      "h2": "Do not diagnose or make promises",
+      "p": "Record what you observed and said, not a label about the person's state or motive. Do not promise that an issue will be fixed, a visitor will be admitted or a report will be withheld unless you have authority to make that commitment. If a supervisor takes over, explain the facts and let them confirm the next step."
+    },
+    {
+      "h2": "After the interaction",
+      "p": "Once it is safe, follow the site's reporting process. Record the time, location, words that matter, actions taken and who was notified. Include the other person's account where appropriate and separate it from your own observations. The <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>incident report guide</a> covers objective wording, and the <a href='/resources/guard-near-miss-reporting/' style='color:var(--brand);font-weight:600'>near-miss guide</a> covers close calls that did not result in injury."
+    },
+    {
+      "h2": "Stay within your assigned authority",
+      "p": "Do not promise an outcome, give private information or pursue someone into an unsafe area unless your training and the site plan authorize that action. If a person asks for a decision outside your role, say who can decide and contact that person. If the conversation becomes more serious, do not keep talking to prove a point. Move to a safer place and call for help using the site's approved route. If another guard takes over, give them a short factual handoff and mention any change in risk."
+    },
+    {
+      "kind": "band",
+      "h2": "Use trained, site-approved procedures",
+      "p": "OSHA's workplace-violence prevention material for late-night retail discusses early recognition, reporting and training. Its scope is specific, so it is not a universal security-guard procedure. Do not copy physical tactics from an article. Follow your employer's current training, local law and site plan. Patrovex does not provide de-escalation training or live emergency support. Read OSHA's <a href='https://www.osha.gov/sites/default/files/publications/OSHA3153.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>workplace-violence prevention recommendations</a> for that limited context."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex does not provide de-escalation training or live emergency support.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/sites/default/files/publications/OSHA3153.pdf",
+    "https://www.osha.gov/workplace-violence",
+    "https://patrovex-site.netlify.app/resources/writing-incident-reports/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Physical restraint, search or force techniques",
+      "why": "Those require authorized, role-specific training and legal review."
+    },
+    {
+      "item": "A guarantee that verbal techniques will prevent violence",
+      "why": "No communication method can guarantee a safe outcome."
+    },
+    {
+      "item": "Medical labels or conclusions about a person's state",
+      "why": "The guide records observable facts, not diagnosis."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "path": "/operations/film-unit-base-security/",
+  "title": "Film unit base guard cover: crew, kit and night shoots | Patrovex",
+  "description": "Guard cover on a film or TV unit base: shift cover around a shooting day, kit and vehicle access, night shoots, and the record a production manager needs.",
+  "h1": "Guard cover on a film and TV unit base",
+  "lede": "A unit base changes every few weeks, works odd hours, and holds kit worth more than the site it sits on. The guard's record has to travel with the production, because the next location will have a different manager and a different crew.",
+  "blocks": [
+    {
+      "h2": "The day does not follow office hours",
+      "p": "Shooting days start before dawn and finish after midnight, and a night shoot can invert the whole rota. Build the week from the production's call sheet rather than from a standard shift pattern, and expect the pattern to change when the schedule moves. Keep the grid complete for the days you have been told about, and confirm changes with the production manager in writing rather than adjusting quietly."
+    },
+    {
+      "h2": "Access is about people and kit",
+      "p": "A unit base has crew arriving, technical vehicles parking, and deliveries of equipment that must go to the right department. The production's own unit list and pass system decide who is allowed in; a guard company should not invent an access rule. What the guard records is that the gate was manned, who was on post, and anything that happened: an unlisted vehicle, a missing item, a gate left open, a crew member locked out at 2am."
+    },
+    {
+      "h2": "Kit, vehicles and the end of the day",
+      "bullets": [
+        "Overnight parking positions and which vehicles must be inside the perimeter",
+        "Lock-ups and containers that need to be shut and checked at wrap",
+        "Anything left outside that the production should have secured",
+        "Incidents with a time, a location in the production's naming, and who was told",
+        "Confirmation that the base was left as the production manager instructed"
+      ]
+    },
+    {
+      "h2": "Cover when the base moves",
+      "p": "A production that moves location every fortnight is a new site every fortnight. Create the new site with its own address and geofence, close the old one, and brief the guard who is going. A record that mixes two locations in one site is worthless when a claim arrives three months later. Where the production uses checkpoints for a night round, print new tags rather than reusing the previous base's."
+    },
+    {
+      "h2": "The security guidelines productions already work to",
+      "p": "Large studios publish their own production security guidance, and Sony Pictures' <a href='https://productionsafety.sonypictures.com/pdfs/SPE%20Production%20Security%20Best%20Practice%20Guidelines.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>production security best practice guidelines</a> are a useful reference for how a risk assessment, contacts and site security are expected to fit together. Read the production's own version if it has one, and treat it as the instruction set your guards follow."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No crew list, pass or visitor register",
+        "No equipment or asset tracking",
+        "No CCTV or alarm integration",
+        "No push alerts to a phone; the alerts board is a browser page"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "Wrap and the base sign-off",
+      "p": "The end of a shooting day is a crowd of tired people, moving vehicles and kit that has to be packed in the dark. The guard's record at wrap is short but specific: the time the last vehicle left, which containers were locked, who signed the base off, and anything left outside that the production chose to leave. That note is the one the production manager reads when something is missing the next morning, and it is far more useful than a general assurance that the night was quiet.",
+      "bullets": [
+        "The time the base was clear, and who confirmed it",
+        "Lock-ups and containers named, and the check recorded",
+        "Anything left outside, recorded as the production's decision",
+        "The production manager's contact for the next morning, checked on the night"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/new-client-site-handoff/' style='color:var(--brand);font-weight:600'>handing over a new client site</a>, <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>turning a post order into duties</a> and <a href='/resources/overnight-shift-dates/' style='color:var(--brand);font-weight:600'>recording overnight shifts without a date mix-up</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records the roster, geofenced clock-in, checkpoint tours, incidents and a daily report per site.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no crew list, pass system or equipment tracking.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://productionsafety.sonypictures.com/pdfs/SPE%20Production%20Security%20Best%20Practice%20Guidelines.pdf",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/new-client-site-handoff/"
+  ],
+  "excluded": [
+    {
+      "item": "Unit base layouts or vehicle parking plans",
+      "why": "Production specific and changes with every location."
+    },
+    {
+      "item": "Crowd or confrontation procedure",
+      "why": "Belongs to the production's risk assessment and the guard's training."
+    },
+    {
+      "item": "A claim that Patrovex tracks equipment",
+      "why": "No asset tracking exists."
+    }
+  ]
+}

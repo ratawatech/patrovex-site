@@ -1,0 +1,69 @@
+{
+  "path": "/resources/guard-software-integration-checklist/",
+  "title": "Check payroll and accounting integration fit before buying | Patrovex",
+  "description": "Define the systems, data owners, direction, failure handling and reconciliation needed before relying on a guard-software integration.",
+  "h1": "Check integration fit before buying guard software",
+  "lede": "An integration is more than two logos on a slide. Agree which system owns each record, how data moves and what a person does when a transfer fails.",
+  "blocks": [
+    {
+      "h2": "Map the systems and records involved",
+      "p": "<a href='https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf' style='color:var(--brand);font-weight:600'>British Columbia's organizational readiness checklist for purchasing technology</a> asks buyers to check compatibility with existing systems and workflows and confirm whether a product will integrate with them. <a href='https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/multiple-award-schedule-it/cloud-and-cloud-related-services/cloud-sin-ordering-guidance' style='color:var(--brand);font-weight:600'>GSA cloud procurement guidance</a> also asks agencies to plan for integration and migration needs. These guides come from public procurement, but the questions are relevant before any software quote is accepted."
+    },
+    {
+      "h2": "Ask how the connection works",
+      "bullets": [
+        "Is the connection included in the quoted plan or a separate service?",
+        "Which fields transfer, in what direction and on what schedule?",
+        "Is data sent by an API, file export, manual entry or another method?",
+        "Who configures, monitors and supports the connection?",
+        "What error appears if a record is missing, late or duplicated?",
+        "How are permissions, credentials and changes to the interface handled?"
+      ]
+    },
+    {
+      "h2": "Agree the reconciliation check",
+      "p": "Write down which system remains authoritative if the connection is down. Define a manual workaround and how to reconcile the records once service returns. Do not let two systems independently edit the same value without an owner for conflicts."
+    },
+    {
+      "h2": "Put the required connection into the quote",
+      "p": "If the integration is necessary, include it in the requirements and request the implementation scope, schedule, support responsibilities and any extra cost in writing. If a supplier says an integration is planned but not available, record it as a future dependency, not a current capability. Link the result to your <a href='/resources/guard-software-requirements-brief/' style='color:var(--brand);font-weight:600'>requirements brief</a> and <a href='/resources/guard-software-evaluation-evidence-log/' style='color:var(--brand);font-weight:600'>evidence log</a>."
+    },
+    {
+      "h2": "Write down the integration decision",
+      "p": "Decide whether the integration is a launch requirement or a later enhancement. If it is essential, do not accept a promise of future availability as a current capability. If a manual process is acceptable for a time, write down who performs it, how it is reconciled and when the automated connection will be reviewed. This is a buyer's operational decision, not a claim about any named product.",
+      "note": "If an integration is a condition of award, make the required behavior and verification method part of the supplier response and implementation scope."
+    },
+    {
+      "h2": "Test failure handling before you promise automation",
+      "p": "If a vendor provides a test environment, use approved sample data to compare a normal transfer and an exception. Capture the source and destination versions, the expected result and the actual result. Have operations and finance confirm that the values mean the same thing before accepting the connection as fit for use."
+    }
+  ],
+  "claims": [
+    {
+      "text": "BC's readiness checklist includes system and workflow compatibility and checking whether the product integrates with current systems.",
+      "screen": "BC Organizational Readiness Checklist"
+    },
+    {
+      "text": "GSA cloud acquisition guidance asks buyers to plan for integration and migration support where needed.",
+      "screen": "GSA Cloud SIN Ordering Guidance"
+    }
+  ],
+  "sources": [
+    "https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf",
+    "https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/multiple-award-schedule-it/cloud-and-cloud-related-services/cloud-sin-ordering-guidance"
+  ],
+  "excluded": [
+    {
+      "item": "A claim that Patrovex supports a named third-party integration",
+      "why": "Integration support must be confirmed for the current plan and product version."
+    },
+    {
+      "item": "A promise that API or file transfer is included",
+      "why": "Commercial and technical terms vary by supplier."
+    },
+    {
+      "item": "A data migration plan",
+      "why": "This page focuses on ongoing system connections, not switching platforms."
+    }
+  ]
+}

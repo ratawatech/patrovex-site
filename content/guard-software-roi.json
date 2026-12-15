@@ -1,0 +1,77 @@
+{
+  "path": "/resources/guard-software-roi/",
+  "title": "Calculate ROI for security guard software without guesswork | Patrovex",
+  "description": "Calculate guard-management software ROI with measured hours and full costs. Include setup, training and migration, and separate cash from non-cash benefits.",
+  "h1": "How to calculate ROI for guard-management software",
+  "lede": "A useful ROI estimate starts with your operation, not a vendor's savings percentage. Measure the work the system would replace, count the costs of changing, and leave benefits you cannot price out of the cash calculation.",
+  "blocks": [
+    {
+      "h2": "Write down the decision you are testing",
+      "p": "Start with a clear question, such as whether a scheduling and attendance system can reduce the time your office spends reconciling a week of shifts. Then compare the current process with the proposed one over the same period. The <a href='https://fam.state.gov/fam/05fam/05fam0660.html' style='color:var(--brand);font-weight:600'>US Department of State benefit-cost analysis guidance</a> describes defining objectives and assumptions, comparing alternatives, and identifying benefits and costs. Its policy is for department projects, but that discipline helps keep a small software decision honest too."
+    },
+    {
+      "h2": "Measure the current work before estimating a saving",
+      "p": "For two to four representative weeks, record how long staff spend on the tasks you expect to change. Separate scheduling, absence follow-up, attendance review, incident preparation, client reporting and invoice reconciliation. Note the volume and who did the work. A ten-minute task done twice a day has a different annual value from a rare task that takes two hours, and a repeated estimate is more useful than a remembered one.",
+      "bullets": [
+        "Count the number of shifts, sites and reports in the sample period.",
+        "Record who performs each task and the time spent, including corrections and follow-up.",
+        "Use a loaded labor cost that your finance team accepts, not a generic online wage figure.",
+        "Check whether the time would actually be freed or simply moved to another person."
+      ]
+    },
+    {
+      "h2": "Separate measurable benefits from hoped-for benefits",
+      "p": "Keep non-cash benefits visible in a separate column: a clearer audit trail, faster access to records, more consistent handover, or a client report that is easier to review. These may matter to the decision, but do not add a guessed dollar amount to make the result look better."
+    },
+    {
+      "h2": "Count the full cost over the same period",
+      "p": "Use the same period for both benefits and costs, such as one year. Include the subscription, setup, data import, training time, devices or connectivity, integrations, internal administration and any overlap with the old contract. Add contract exit or migration fees if they apply. Separate one-time costs from recurring costs so the team can see both the first-year total and the later annual run rate.",
+      "bullets": [
+        "One-time: implementation, data cleanup, import, training and changeover.",
+        "Recurring: subscription, support tier, extra users or sites, integrations and devices.",
+        "Transition: overlap, old-system cancellation terms, export work and retained archives.",
+        "Internal effort: managers who configure, train, reconcile and review the system."
+      ]
+    },
+    {
+      "h2": "Use a simple formula, then test the assumptions",
+      "p": "Make three versions of the worksheet: conservative, expected and high. Change only inputs you can explain, such as measured admin time, the number of sites moving, setup hours or the quoted monthly fee. If the result only works under the high case, treat the decision as uncertain and run a limited pilot before committing."
+    },
+    {
+      "h2": "A worksheet your team can fill in",
+      "bullets": [
+        "Current monthly hours on tasks the software is meant to change: ____",
+        "Loaded cost per hour approved by finance: ____",
+        "Share of those hours a pilot actually removes: ____",
+        "Annual recurring software and support cost: ____",
+        "One-time setup, training, migration and overlap cost: ____",
+        "Measured annual financial benefit minus all first-year costs: ____",
+        "Benefits kept separate because they are not priced: ____"
+      ],
+      "p": "Do not put a vendor's projected saving in the measured-benefit field. Ask what evidence and assumptions sit behind it, then test the workflow with your own team. The <a href='/resources/guard-company-kpis/' style='color:var(--brand);font-weight:600'>daily operations metrics guide</a> can help you choose measures; the <a href='/pricing/' style='color:var(--brand);font-weight:600'>Patrovex pricing page</a> lists its current published terms for a separate quote check."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US Department of State benefit-cost guidance describes defining goals, assumptions, alternatives, benefits and costs, and tailoring analysis to the size of the investment.",
+      "screen": "5 FAM 660, Benefit Cost Analysis, current text marked 2024"
+    }
+  ],
+  "sources": [
+    "https://fam.state.gov/fam/05fam/05fam0660.html"
+  ],
+  "excluded": [
+    {
+      "item": "Typical savings or a guaranteed ROI percentage",
+      "why": "No customer baseline or measured Patrovex outcome supports a benchmark."
+    },
+    {
+      "item": "A claim that all admin time becomes cash savings",
+      "why": "Time may move to another task or remain part of the job unless the organization changes staffing or workload."
+    },
+    {
+      "item": "Risk reduction valued as a precise cash amount",
+      "why": "No defensible buyer-specific method or data was supplied."
+    }
+  ]
+}

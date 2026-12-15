@@ -1,0 +1,62 @@
+{
+  "path": "/resources/acting-supervisor-handoff/",
+  "title": "Handoff for an acting security supervisor | Patrovex",
+  "description": "A temporary supervisor handoff that records delegated authority, pending decisions, escalation contacts and when the assignment ends.",
+  "h1": "Hand over a temporary supervisor role clearly",
+  "lede": "When a supervisor is away, another person may cover the role for part of a shift or a short period. The handoff needs to say what authority was delegated, what remains with the manager and which decisions are waiting for approval.",
+  "blocks": [
+    {
+      "h2": "Name the delegation and its boundary",
+      "p": "Record who assigned the acting role, who accepted it, when it begins and when it ends. Be explicit about decisions the acting supervisor can make and decisions that still need the manager, client or contract owner. If the boundary is unclear, ask before making a commitment. A title alone does not grant authority to change a service or approve a cost."
+    },
+    {
+      "h2": "Pass on the decisions that are still open",
+      "p": "For each pending decision, state the question, who has the authority to decide, what information is available, the next review time and who will contact the person. Keep this separate from routine tasks that the acting supervisor can close independently.",
+      "bullets": [
+        "Which request or exception is waiting for approval?",
+        "Who can approve or decline it?",
+        "What is the safe interim plan under current instructions?",
+        "How will the acting supervisor learn the decision?",
+        "What must be handed back when the temporary role ends?"
+      ]
+    },
+    {
+      "h2": "A compact handoff card",
+      "p": "A useful acting-supervisor note can be four lines: role and end time; decisions delegated; decisions that remain with the manager; and the open question with its owner and next update. Example: an acting supervisor may apply already-approved roster changes but may not alter contract coverage or approve extra cost. A request outside that boundary stays with the named manager. This avoids both delay and an accidental commitment."
+    },
+    {
+      "h2": "Use a two-way handoff",
+      "p": "The outgoing and acting supervisors should review the delegation together when possible. Ask the incoming person to repeat the authority boundary and the first pending decision. If a verbal handoff is not possible, use the approved written record and confirm receipt. The <a href='/resources/closeout-open-items/' style='color:var(--brand);font-weight:600'>open-items handoff guide</a> covers task ownership; this page covers who may decide."
+    },
+    {
+      "kind": "band",
+      "h2": "Keep private information in approved records",
+      "p": "Do not put personnel issues, confidential client details or sensitive site instructions into a public or broad shift note. Use the organization's controlled record and share only with the people who need it. HSE's <a href='https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>shift handover guidance</a> supports preparation, two-way communication and incoming-person cross-checks; local delegation rules determine authority."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The handoff guide describes an organizational process, not a Patrovex delegation feature.",
+      "screen": "App: no acting-supervisor workflow"
+    }
+  ],
+  "sources": [
+    "https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm",
+    "https://www.cisa.gov/sites/default/files/publications/ISC-Facility-Security-Plan-Guide-2015-508.pdf",
+    "https://patrovex-site.netlify.app/resources/closeout-open-items/"
+  ],
+  "excluded": [
+    {
+      "item": "A universal authority list for acting supervisors",
+      "why": "The delegation must come from the employer and contract owner."
+    },
+    {
+      "item": "A promise that a software role grants authority to commit the company",
+      "why": "Authority is an organizational decision, not an app permission."
+    },
+    {
+      "item": "Sensitive client, personnel or site details in a general handoff",
+      "why": "Use controlled records and need-to-know distribution."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "path": "/operations/container-terminal-security/",
+  "title": "Container terminal gatehouse shifts: records and limits | Patrovex",
+  "description": "How a guard company runs a gatehouse post at a container terminal: shift cover, attendance records, incident notes, and where the terminal's own security plan decides everything else.",
+  "h1": "Guard work at a container terminal gatehouse",
+  "lede": "A container terminal is a regulated maritime facility with its own security officer, its own security plan and a terminal operating system that moves every box. A contract guard company fits around that, and its records should make the fit visible instead of competing with it.",
+  "blocks": [
+    {
+      "h2": "Where a contract guard actually sits",
+      "p": "On most terminals the gate lanes, the driver paperwork and the seal checks are run by terminal staff through their own system. A contract guard is usually placed at pedestrian and staff entrances, at a secondary access point, on a yard or perimeter round, or as additional cover at a busy lane. Agree in writing which of those it is, because the record you keep depends on the post. The ISPS Code sets the framework the terminal works to; the terminal's own security plan decides the detail, and a guard company does not write that plan."
+    },
+    {
+      "h2": "The shift record you can defend",
+      "p": "For each post, the useful record is short: who was rostered, whether they clocked in at the site, when, and who took over. A terminal runs around the clock, so relief is the weak point. The week grid shows the whole rota, the alerts board shows a shift that started with nobody clocked in, and the timesheet shows minutes late against the rostered start rather than a tick in a box."
+    },
+    {
+      "h2": "Incidents at a gate are mostly paperwork incidents",
+      "p": "The events a guard is asked about later are usually a driver who arrived without the right paperwork, a pedestrian who should not have walked in, a damaged barrier, or a queue that backed onto a public road. Record the time, the location in words the terminal will recognise, what was seen, who was told, and what the terminal decided. Do not record the contents of a customs document, a driver's personal details beyond what the terminal asks for, or a conclusion about what was in a container."
+    },
+    {
+      "h2": "Two record systems, kept separate",
+      "bullets": [
+        "The terminal's system holds gate transactions, driver details, seal numbers and container movements",
+        "Patrovex holds your roster, attendance, patrol scans, incident notes and the daily client report",
+        "No integration exists between the two, and none should be implied to a buyer",
+        "If the terminal asks for a guard log of a specific lane, agree the format in the contract rather than inventing one"
+      ]
+    },
+    {
+      "h2": "Reporting to a terminal contact",
+      "p": "A daily report per site and date is usually enough: shifts booked, guards who clocked in and out, and the day's incidents in plain language with the action taken. Send the link to the named contact, keep it free of access codes and of anything about cargo, and revoke it when the contact changes. Anything to do with a ship, a container or a customs matter goes through the terminal, not through your report."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No driver, vehicle or container register, and no terminal operating system integration",
+        "No visitor badges, no seal verification workflow, no weighbridge records",
+        "No live guard tracking, no radio or dispatch function, no push alerts",
+        "No document storage for port passes or training certificates"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "The gate at shift change",
+      "p": "A terminal gate does not pause for a handover, so the changeover is where a guard post is thinnest. Plan the relief to arrive before the outgoing guard's shift ends, not at the moment it ends, and record the time the incoming guard actually took the post. If the terminal runs a lane closure for the change, ask for it in writing and keep the note. Where the gate is busy and a guard is held at a lane past their finish time, the timesheet should show the minutes, because that is the only evidence that the relief plan needs changing.",
+      "bullets": [
+        "Relief booked to arrive before the handover, not on the hour",
+        "The actual takeover time recorded, not the rostered one",
+        "Any lane the guard covered outside their post, noted and agreed",
+        "Overtime minutes visible on the timesheet rather than absorbed quietly"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "The <a href='https://www.imo.org/en/ourwork/security/pages/solas-xi-2%20isps%20code.aspx' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>ISPS Code</a> explains why a port facility has its own security plan and security officer, which is the boundary a contract guard works inside. For the guard company side, see <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>turning a post order into duties</a> and <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>writing an incident report</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records shifts, geofenced clock-in, checkpoint scans, incidents and a daily report per site and date.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "There is no driver, vehicle or container register, and no terminal system integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.imo.org/en/ourwork/security/pages/solas-xi-2%20isps%20code.aspx",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/post-orders/"
+  ],
+  "excluded": [
+    {
+      "item": "Terminal security plan content, lane procedures or search routines",
+      "why": "The facility security officer owns those, and they are not for a public page."
+    },
+    {
+      "item": "Customs, cargo or seal-verification procedure",
+      "why": "Outside a guard company's scope and specific to the terminal's systems."
+    },
+    {
+      "item": "Any claim of port community system or gate system integration",
+      "why": "The product has no such integration."
+    }
+  ]
+}

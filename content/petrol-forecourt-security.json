@@ -1,0 +1,89 @@
+{
+  "path": "/operations/petrol-forecourt-security/",
+  "title": "Petrol forecourt guard shifts: night cover and the record | Patrovex",
+  "description": "Night guard cover at a petrol station or forecourt: shift cover, drive-off and cash notes, what the site's own rules decide, and the records a dealer will ask for.",
+  "h1": "Guard cover on a petrol forecourt",
+  "lede": "A forecourt at night is a small site with cash, fuel and a shop, and a guard is usually there to be visible and to keep the record straight. Most of what goes wrong is a drive-off, a till dispute or a pump left running, not a confrontation.",
+  "blocks": [
+    {
+      "h2": "What the night post is for",
+      "p": "Agree with the dealer what the guard is expected to do: presence on the forecourt, a shop watch, locking up at close, a periodic look at the air and water bay, or all four. A guard who is told to be visible and then asked to intervene is a liability. The station's own rules decide what a guard may do about a drive-off or a refusal to pay, and they belong in the assignment instructions, not in a guard's judgement at 2am."
+    },
+    {
+      "h2": "The record a dealer can use",
+      "p": "Note the time, the pump or area, and what was seen. A drive-off becomes a note with a time and a description of the vehicle only if the station's policy allows recording it. Cash handling is not a guard function in most contracts; if the guard escorts a cash movement, record the time and who was present, and nothing about amounts. The Metropolitan Police's crime prevention <a href='https://www.met.police.uk/cp/crime-prevention/keeping-business-safe-from-crime/petrol-stations/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>advice for garages and petrol stations</a> is a sensible basis for a conversation with the dealer about what the site itself should be doing."
+    },
+    {
+      "h2": "Shift cover where the post is one person deep",
+      "p": "A single night guard with no relief is the usual arrangement and the usual problem. Keep the week grid complete, watch for a shift that starts with nobody clocked in, and keep a short list of people who will take a night at short notice. The alerts board shows the uncovered shift before the dealer does, which is the whole point of recording attendance at the site rather than on a paper sheet in the office."
+    },
+    {
+      "h2": "Handover between night and day",
+      "bullets": [
+        "Anything left open: a pump isolated, a shutter not secured, a delivery expected",
+        "Incidents from the night with the action taken and who was told",
+        "Equipment faults the dealer needs to fix",
+        "Any instruction from the dealer that changed during the night",
+        "Confirmation that the site was handed back to the day staff or locked as agreed"
+      ]
+    },
+    {
+      "h2": "Reporting",
+      "p": "A daily report per site and date, sent as a link, covers shifts, who clocked in and the day's incidents. Keep the customer descriptions minimal: a vehicle colour and type where the dealer's policy allows it, no registration numbers unless the dealer asks for them in the contract, and nothing about a customer's payment method. The link expires and can be revoked, so a departing manager does not keep access."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No till, pump or point-of-sale integration",
+        "No CCTV monitoring or alarm receiving",
+        "No cash-in-transit workflow or cash reconciliation",
+        "No push alerts to a phone and no in-app chat"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "Cash at the end of the shift",
+      "p": "Where a guard is present at closing, the cash movement is the part of the night with the least margin for a vague record. Agree who counts, who carries and who witnesses, and whether the guard is a witness or a participant. Record the time, the people present and the fact that the movement happened, and nothing about amounts. If the dealer asks the guard to hold a bag or a key, that is a change to the assignment and should be agreed in writing, not accepted at the counter.",
+      "bullets": [
+        "The guard's role named in the contract: witness, escort or neither",
+        "Time and people recorded, amounts left to the dealer's own record",
+        "No keys, bags or tills held by a guard unless the contract says so",
+        "A note when the routine changed, and who authorised it"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/reducing-no-shows/' style='color:var(--brand);font-weight:600'>the no-show, caught before the client calls</a>, <a href='/resources/last-minute-cover-availability/' style='color:var(--brand);font-weight:600'>keeping a usable cover list</a> and <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the shift handover checklist</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records the roster, geofenced clock-in, incidents, duties and a shareable daily report.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "There is no till, pump, CCTV or alarm integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.met.police.uk/cp/crime-prevention/keeping-business-safe-from-crime/petrol-stations/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/reducing-no-shows/"
+  ],
+  "excluded": [
+    {
+      "item": "Instructions for confronting a drive-off or a customer",
+      "why": "That is a safety and legal question for the site and local law, not a vendor page."
+    },
+    {
+      "item": "Cash handling or banking procedure",
+      "why": "Belongs to the dealer's own finance process."
+    },
+    {
+      "item": "A claim that Patrovex monitors fuel or payment systems",
+      "why": "No such integration exists."
+    }
+  ]
+}

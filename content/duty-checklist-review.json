@@ -1,0 +1,27 @@
+{
+  "path": "/resources/duty-checklist-review/",
+  "title": "Review a site duty checklist before it becomes busywork | Patrovex",
+  "description": "Keep site duties useful by checking which entries need evidence, a time or a follow-up owner.",
+  "h1": "Review a site duty checklist before it becomes busywork",
+  "lede": "A checklist can get longer every month without helping the next guard. Review recurring duties with the supervisor and remove ambiguity before asking people to record more of the shift.",
+  "blocks": [
+    {
+      "h2": "Ask what a completed entry should tell you",
+      "p": [
+        "Choose one duty and say what another person should learn from the record. A simple 'done' may be enough for a routine step. A task with a downstream handover may need a short note on the result and who was told. Keep any special instruction in the approved post notes if it would not fit a short duty label."
+      ]
+    },
+    {
+      "h2": "Test it on a real shift pattern",
+      "p": [
+        "Suppose two duties are due when the post changes hands. If each guard thinks the other owns them, moving both checkboxes into a new form does not solve the issue. Decide whether the outgoing or incoming shift owns each task, and make the due time match that choice."
+      ]
+    },
+    {
+      "h2": "Retire the entries nobody can use",
+      "p": [
+        "Ask the supervisor which missed entries need follow-up and which items repeat the same recorded action. Compare the proposed checklist with the current post order before removing anything. See <a href=\"/resources/post-orders/\">turning post orders into duties</a> for deciding what belongs on the board. This is a manual review, not an automated checklist audit."
+      ]
+    }
+  ]
+}

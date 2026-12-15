@@ -1,0 +1,74 @@
+{
+  "path": "/resources/record-retention-schedule/",
+  "title": "Taking an inventory of the records you keep | Patrovex",
+  "description": "How to list the records a security company holds, who owns each one, where it lives, and how a retention schedule gets written and approved.",
+  "h1": "Taking an inventory of the records you keep",
+  "lede": "You cannot decide how long to keep something until you know what you have and who owns it. The inventory comes first, the schedule second, and the approval third. This page is about doing those three things properly, not about picking a number of years.",
+  "blocks": [
+    {
+      "h2": "Start with an inventory, not a policy",
+      "p": [
+        "Walk through the business and list every record type you create: attendance, timesheets, payruns, invoices, incident records and their photos, patrol history, client reports, guard documents, contracts, post orders, correspondence.",
+        "For each one, note where it lives, who creates it and who would have to produce it if somebody asked."
+      ]
+    },
+    {
+      "h2": "The columns that matter",
+      "bullets": [
+        "Record type, in plain words.",
+        "Where it lives: the app, a folder, an inbox, a paper file, somebody's phone.",
+        "Owner: the role responsible for it, not a person's name.",
+        "What it is used for, and who outside the company might ask for it.",
+        "Whether it contains personal data, and whose."
+      ]
+    },
+    {
+      "h2": "Then get the periods from the people who set them",
+      "p": [
+        "The retention period is not a number to invent. It comes from the client contract, your insurer, the employment and data protection rules where you operate, and any regulator for guarding in your area. Ask each one and keep the answer in writing.",
+        "Where two requirements differ, the longer one usually wins, and the schedule should say which requirement set each period. Do not write a period you cannot attribute to a source."
+      ]
+    },
+    {
+      "h2": "Get the schedule approved, and name who deletes",
+      "p": [
+        "A schedule nobody signed is a suggestion. Put it in front of the person who can approve it, record the date and the version, and name the role that carries out deletions.",
+        "One page is enough: record type, owner, period, source of the period, deletion route."
+      ]
+    },
+    {
+      "h2": "Where the app fits",
+      "bullets": [
+        "Records live per company, and one company's login cannot read another's rows.",
+        "There are no retention rules inside the app and nothing is deleted automatically.",
+        "The client report link expires after thirty days by design, and can be revoked. If you need the record of what you sent, keep the PDF.",
+        "There is no export button. Ask for an export when you need the rows outside the app, and allow time."
+      ]
+    },
+    {
+      "h2": "Review it when something changes",
+      "p": [
+        "A new client contract, a new insurer, a new site in another region: each is a reason to reopen the inventory. Once a year otherwise.",
+        "The related questions are in <a href='/resources/client-record-request/' style='color:var(--brand);font-weight:600'>answering a records request</a> and <a href='/resources/guard-document-register/' style='color:var(--brand);font-weight:600'>the register for guard documents</a>."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Records are scoped per company, and one company's login cannot read another company's rows.",
+      "screen": "/privacy/"
+    },
+    {
+      "text": "The client report link expires after thirty days and can be revoked.",
+      "screen": "App: Reports, Create client link"
+    },
+    {
+      "text": "There is no export button; exports are handled on request.",
+      "screen": "/faq/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/privacy/",
+    "https://patrovex-site.netlify.app/faq/"
+  ]
+}

@@ -1,137 +1,601 @@
 {
-  "path": "/resources/",
-  "title": "Guides for security company owners | Patrovex",
-  "description": "Plain guides on patrol proof, geofenced clock-in, payroll from attendance and client reports, written from the working app rather than a roadmap.",
-  "h1": "Guides for running a guard company",
-  "lede": "Short writing about the parts of the job that go wrong quietly: a tour nobody walked, a timesheet that cannot be defended, a payrun built on guesses, a first week that ends with a resignation. Every guide is written from the screens in the working app, and every claim on it can be checked in the demo.",
-  "blocks": [
+ "path": "/resources/",
+ "title": "Guides for security company owners | Patrovex",
+ "description": "Plain guides on patrol proof, geofenced clock-in, payroll from attendance, client reports and the numbers a guard company can pull.",
+ "h1": "Guides for running a guard company",
+ "lede": "Short writing about the parts of the job that go wrong quietly: a tour nobody walked, a timesheet that cannot be defended, a payrun built on guesses, a first week that ends with a resignation. The guides about the product are written from the screens in the working app and can be checked in the demo; the buying and site guides are written from the job itself.",
+ "blocks": [
+  {
+   "h2": "The guides",
+   "cards": [
     {
-      "h2": "The guides",
-      "cards": [
-        {
-          "title": "Showing a patrol happened",
-          "body": "What a checkpoint scan record shows, what it cannot show, and how to set a route up so the record holds when a client asks."
-        },
-        {
-          "title": "A timesheet needs a place, not just a time",
-          "body": "Why a clock-in is checked against the site geofence, what happens when a guard is outside it, and how minutes beat a tick box."
-        },
-        {
-          "title": "Payroll from attendance, invoices from the same hours",
-          "body": "How a payrun is built from approved attendance, where overtime starts, and how the client invoice and its margin come from the same rows."
-        },
-        {
-          "title": "What belongs in a client daily report",
-          "body": "The four numbers a client actually checks, what goes beside them, and why the report is a link instead of a login."
-        },
-        {
-          "title": "Roster mistakes that cost money",
-          "body": "Double bookings, sixteen hour shifts and expired licences: the errors that are cheap on the board and expensive on a payslip."
-        },
-        {
-          "title": "Building a week of shifts that holds",
-          "body": "The order to build a roster in, the rules that stop the usual mistakes, and what to do with the gaps you cannot fill."
-        },
-        {
-          "title": "Writing an incident report a client can use",
-          "body": "What to record at the scene, the words that cost money, and how the report reaches a client without a login."
-        },
-        {
-          "title": "Running several sites without losing the week",
-          "body": "One record per site and per client, the checks each morning, and where the per-site numbers come from at month end."
-        },
-        {
-          "title": "A guard's first week",
-          "body": "What to set up before the first shift, what to show them at the gate, and why the first payslip decides the rest."
-        },
-        {
-          "title": "Questions to ask before you buy guard software",
-          "body": "A short list of questions with the answer we would give, so two products can be compared on the same points."
-        }
-      ]
+     "title": "Showing a patrol happened",
+     "body": "What a checkpoint scan record shows, what it cannot show, and how to set a route up so the record holds when a client asks."
     },
     {
-      "h2": "How these are written",
-      "p": [
-        "Each guide describes something the app does today. Where the app does not do a thing, the guide says so in the same place it says what the app does, because a reader who finds the gap later stops trusting the rest.",
-        "There is no customer story on this site yet. When there is a company willing to be named, it will be a real one with a real site, and not before."
-      ]
+     "title": "A timesheet needs a place, not just a time",
+     "body": "Why a clock-in is checked against the site geofence, what happens when a guard is outside it, and how minutes beat a tick box."
     },
     {
-      "h2": "The app behind the guides",
-      "p": [
-        "The demo opens a seeded security company with guards, sites, a week of shifts, patrol routes and incidents. No password, nothing to install, nothing to sign."
-      ]
+     "title": "Payroll from attendance, invoices from the same hours",
+     "body": "How a payrun is built from approved attendance, where overtime starts, and how the client invoice and its margin come from the same rows."
+    },
+    {
+     "title": "What belongs in a client daily report",
+     "body": "The four numbers a client actually checks, what goes beside them, and why the report is a link instead of a login."
+    },
+    {
+     "title": "Roster mistakes that cost money",
+     "body": "Double bookings, sixteen hour shifts and expired licences: the errors that are cheap on the board and expensive on a payslip."
+    },
+    {
+     "title": "Building a week of shifts that holds",
+     "body": "The order to build a roster in, the rules that stop the usual mistakes, and what to do with the gaps you cannot fill."
+    },
+    {
+     "title": "Writing an incident report a client can use",
+     "body": "What to record at the scene, the words that cost money, and how the report reaches a client without a login."
+    },
+    {
+     "title": "Running several sites without losing the week",
+     "body": "One record per site and per client, the checks each morning, and where the per-site numbers come from at month end."
+    },
+    {
+     "title": "A guard's first week",
+     "body": "What to set up before the first shift, what to show them at the gate, and why the first payslip decides the rest."
+    },
+    {
+     "title": "Questions to ask before you buy guard software",
+     "body": "A short list of questions with the answer we would give, so two products can be compared on the same points."
+    },
+    {
+     "title": "Six numbers worth checking every morning",
+     "body": "Coverage, late minutes, licence days, tour completion, open incidents and margin: what each number is good for, and the ones it is honest to ignore.",
+     "href": "/resources/guard-company-kpis/"
+    },
+    {
+     "title": "The maths between a clock-out and a payslip",
+     "body": "Where overtime starts, how a payrun is built from approved attendance, and the three errors that make a payslip wrong.",
+     "href": "/resources/overtime-and-pay-maths/"
+    },
+    {
+     "title": "From post order to a duty that has a time",
+     "body": "Which lines on a post order become duties with a due time, and which ones stay as written instructions.",
+     "href": "/resources/post-orders/"
+    },
+    {
+     "title": "The no-show, caught before the client calls",
+     "body": "The three roster errors behind most missed shifts, what the app tells you and when, and what it still cannot do.",
+     "href": "/resources/reducing-no-shows/"
+    },
+    {
+     "title": "Pilot new guard software at one site",
+     "body": "A one-site rollout plan for security teams: choose a test post, compare records for a week and decide what must work before adding sites.",
+     "href": "/resources/pilot-one-site/"
+    },
+    {
+     "title": "Use handovers to spot why guards leave",
+     "body": "A practical retention review for guard companies: separate preventable post problems from isolated complaints and check whether the fix helped.",
+     "href": "/resources/guard-retention-review/"
+    },
+    {
+     "title": "Run a supervisor post review",
+     "body": "Compare what a post was asked to do with the available records, document exceptions and give each follow-up an owner.",
+     "href": "/resources/supervisor-post-review/"
+    },
+    {
+     "title": "A weekly cost review for guard operations",
+     "body": "Compare billed hours, paid hours and costs that sit outside payroll before drawing conclusions about a site.",
+     "href": "/resources/weekly-operating-cost-review/"
+    },
+    {
+     "title": "Hand over a new client site without losing the scope",
+     "body": "Turn the agreed service scope into a first-week roster, clear post instructions and a client reporting check.",
+     "href": "/resources/new-client-site-handoff/"
+    },
+    {
+     "title": "Give feedback a guard can use next shift",
+     "body": "Use an observed shift detail, a practical next step and a follow-up check instead of vague performance scores.",
+     "href": "/resources/supervisor-shift-feedback/"
+    },
+    {
+     "title": "Review a recurring guard roster before copying it",
+     "body": "Run a weekly exception check before copying an established roster to the next week.",
+     "href": "/resources/recurring-roster-review/"
+    },
+    {
+     "title": "Keep a usable list for short-notice cover",
+     "body": "Make a small availability list that helps the office find cover without treating an old yes as a commitment.",
+     "href": "/resources/last-minute-cover-availability/"
+    },
+    {
+     "title": "Approve a shift swap without losing track of it",
+     "body": "Use a simple review for guard shift swaps: check both people, both shifts and the final roster.",
+     "href": "/resources/shift-swap-approval/"
+    },
+    {
+     "title": "Sort attendance exceptions before payroll",
+     "body": "Keep missing clock-outs, corrections and uncertain attendance in a small review queue with an owner and a decision.",
+     "href": "/resources/attendance-exception-queue/"
+    },
+    {
+     "title": "Record overnight shifts without a date mix-up",
+     "body": "Keep midnight from splitting a single shift into conflicting schedule, handover and client records.",
+     "href": "/resources/overnight-shift-dates/"
+    },
+    {
+     "title": "Agree a time zone for each client's records",
+     "body": "Avoid mixing site time, office time and device time when records travel between locations.",
+     "href": "/resources/site-time-zone-records/"
+    },
+    {
+     "title": "Follow up on licences before renewals become urgent",
+     "body": "Turn licence dates into a short follow-up routine without making the roster a substitute for verification.",
+     "href": "/resources/licence-renewal-follow-up/"
+    },
+    {
+     "title": "Review a site duty checklist before it becomes busywork",
+     "body": "Keep site duties useful by checking which entries need evidence, a time or a follow-up owner.",
+     "href": "/resources/duty-checklist-review/"
+    },
+    {
+     "title": "Check who should receive a client report",
+     "body": "Keep shared reports on the right account, at the right site and with the right recipient.",
+     "href": "/resources/report-recipient-check/"
+    },
+    {
+     "title": "Add a correction without obscuring the incident record",
+     "body": "Distinguish a corrected fact from later information and give the reader a clear record of both.",
+     "href": "/resources/incident-correction-note/"
+    },
+    {
+     "title": "Run a monthly service review with a client",
+     "body": "Use a small set of comparable site records to review service, settle questions and agree next month's actions.",
+     "href": "/resources/monthly-client-service-review/"
+    },
+    {
+     "title": "Work through a client query about an invoice",
+     "body": "Trace a specific invoice question back to the period, site, attendance and agreed rate before making a correction.",
+     "href": "/resources/invoice-query-triage/"
+    },
+    {
+     "title": "Brief guards on a change to site instructions",
+     "body": "Make a revised instruction easy to find, easy to repeat back and hard to confuse with the old version.",
+     "href": "/resources/policy-change-briefing/"
+    },
+    {
+     "title": "Carry open items across shift handovers",
+     "body": "Keep a small list of unresolved site items with the next action and a named owner.",
+     "href": "/resources/closeout-open-items/"
+    },
+    {
+     "title": "Security guard software pricing: compare the whole bill",
+     "body": "Compare pricing units, plan limits, setup, training, support and exit costs on the same operating scenario.",
+     "href": "/resources/security-guard-software-pricing/"
+    },
+    {
+     "title": "In-house security vs a contract guard provider",
+     "body": "Compare the service, responsibilities and whole-year cost before choosing an in-house, contracted or hybrid model.",
+     "href": "/resources/in-house-vs-contract-security/"
+    },
+    {
+     "title": "Switching guard-management software without losing the record",
+     "body": "A staged checklist for exports, field mapping, a pilot, parallel checks and a controlled changeover.",
+     "href": "/resources/switching-guard-software/"
+    },
+    {
+     "title": "What to define in a security guard services contract",
+     "body": "Scope, coverage, relief, incident reporting, records, change approval, billing and exit terms to review with local counsel.",
+     "href": "/resources/security-guard-contract-checklist/"
+    },
+    {
+     "title": "How to calculate ROI for guard-management software",
+     "body": "Use measured hours and real costs to test the case without assumed savings or vendor promises.",
+     "href": "/resources/guard-software-roi/"
+    },
+    {
+     "title": "A shift handover the next guard can use",
+     "body": "A short, two-way handover for open incidents, site changes, unfinished checks and the next owner.",
+     "href": "/resources/guard-shift-handover/"
+    },
+    {
+     "title": "A security supervisor's daily checklist",
+     "body": "Check coverage, confirm attendance, follow up on incidents and hand open work to a named owner.",
+     "href": "/resources/security-supervisor-daily-checklist/"
+    },
+    {
+     "title": "A control room routine for the first report",
+     "body": "Capture the facts, follow the site plan, notify the right people and keep the event log current.",
+     "href": "/resources/control-room-incident-triage/"
+    },
+    {
+     "title": "A client's guide to reading a security report",
+     "body": "Check the scope, separate routine activity from open actions and ask for a clear follow-up.",
+     "href": "/resources/client-security-report-review/"
+    },
+    {
+     "title": "A site briefing guards can act on",
+     "body": "Brief guards on site changes, contractor activity, contacts, restrictions and when an update expires.",
+     "href": "/resources/site-manager-security-briefing/"
+    },
+    {
+     "title": "A radio message a teammate can act on",
+     "body": "Use the approved words, share the key fact, confirm understanding and record important instructions.",
+     "href": "/resources/guard-radio-communication/"
+    },
+    {
+     "title": "Report a near miss before it is forgotten",
+     "body": "Record a close call, make the hazard visible and give follow-up an owner without turning the report into blame.",
+     "href": "/resources/guard-near-miss-reporting/"
+    },
+    {
+     "title": "Plan night work around fatigue risk",
+     "body": "Review workload, recovery and reporting routes without using a universal shift formula or medical guesswork.",
+     "href": "/resources/guard-fatigue-and-night-work/"
+    },
+    {
+     "title": "Relieve a fixed post without losing cover",
+     "body": "Confirm the relief guard has accepted the post, pass on the current status and escalate a missed relief.",
+     "href": "/resources/guard-break-relief/"
+    },
+    {
+     "title": "Check assigned equipment before the shift",
+     "body": "Confirm items are present, serviceable, familiar and reported through the right channel.",
+     "href": "/resources/guard-equipment-readiness/"
+    },
+    {
+     "title": "Keep a tense interaction from getting worse",
+     "body": "Use calm, non-physical communication, follow training and call for help early.",
+     "href": "/resources/guard-conflict-deescalation/"
+    },
+    {
+     "title": "Write a requirements brief before buying guard software",
+     "body": "Turn guard-company workflows into clear software requirements, priorities, constraints and decision measures before speaking to vendors.",
+     "href": "/resources/guard-software-requirements-brief/"
+    },
+    {
+     "title": "What to include in a guard-management software RFP",
+     "body": "Outline a fair software request for proposals with service scope, requirements, supplier evidence, implementation, support, pricing and evaluation rules.",
+     "href": "/resources/guard-software-rfp-outline/"
+    },
+    {
+     "title": "Score security guard software against the work",
+     "body": "Build a vendor scorecard with mandatory gates, weighted criteria, consistent rating definitions and a clear separation from price and evidence notes.",
+     "href": "/resources/guard-software-evaluation-scorecard/"
+    },
+    {
+     "title": "Keep an evidence log for a guard-software evaluation",
+     "body": "Record each vendor claim, its source, date, verification status, owner and follow-up so a software evaluation does not rely on meeting notes or memory.",
+     "href": "/resources/guard-software-evaluation-evidence-log/"
+    },
+    {
+     "title": "Write a procurement decision note for guard software",
+     "body": "Document a guard-software procurement recommendation with options, evidence, trade-offs, costs, unresolved risks, conditions and the required approval.",
+     "href": "/resources/guard-software-procurement-decision-note/"
+    },
+    {
+     "title": "A demo agenda for evaluating guard-management software",
+     "body": "Run a focused guard-software demo using real operating scenarios, the right attendees, evidence capture and time for unanswered questions.",
+     "href": "/resources/guard-software-demo-agenda/"
+    },
+    {
+     "title": "Questions to ask a guard-software vendor's references",
+     "body": "Ask consistent, practical questions of a guard-software vendor's references about fit, implementation, support, contract terms and what they would change.",
+     "href": "/resources/guard-software-reference-check/"
+    },
+    {
+     "title": "Check a guard-software vendor before signing",
+     "body": "Review a guard-software supplier's identity, product ownership, subcontractors, security practices, support and service continuity before signing.",
+     "href": "/resources/guard-software-vendor-due-diligence/"
+    },
+    {
+     "title": "Set a risk tier for a guard-software supplier",
+     "body": "Use data sensitivity, service impact, access and integration scope to decide how much vendor evidence a guard-software purchase needs.",
+     "href": "/resources/guard-software-vendor-risk-tier/"
+    },
+    {
+     "title": "Review data security before buying guard software",
+     "body": "Ask a guard-software provider about data access, hosting, encryption, subcontractors, incident response and the evidence behind security statements.",
+     "href": "/resources/guard-software-data-security-review/"
+    },
+    {
+     "title": "Check integration fit before buying guard software",
+     "body": "Define the systems, data owners, direction, failure handling and reconciliation needed before relying on a guard-software integration.",
+     "href": "/resources/guard-software-integration-checklist/"
+    },
+    {
+     "title": "Review a guard-software agreement before signing",
+     "body": "Review the scope, plan, fees, term, change process, warranties, liability, ownership and exit sections of a guard-software agreement.",
+     "href": "/resources/guard-software-contract-review/"
+    },
+    {
+     "title": "Compare support and escalation terms for guard software",
+     "body": "Compare who answers support requests, when help is available, response targets, escalation paths, maintenance notices and service remedies.",
+     "href": "/resources/guard-software-support-model/"
+    },
+    {
+     "title": "Check a guard-software vendor's continuity and recovery plan",
+     "body": "Ask how a guard-software service handles outages, backups, recovery targets, customer communication, recovery tests and operational workarounds.",
+     "href": "/resources/guard-software-continuity-review/"
+    },
+    {
+     "title": "Set vendor data retention and deletion terms for guard software",
+     "body": "Define what a software vendor keeps, returns, archives or deletes at contract end, including backups, legal holds, proof of deletion and timing.",
+     "href": "/resources/guard-software-data-retention-terms/"
+    },
+    {
+     "title": "Plan guard-management software implementation milestones",
+     "body": "Plan a buyer-side guard-software implementation with milestones, owners, dependencies, decision gates, acceptance evidence and service handoff.",
+     "href": "/resources/guard-software-implementation-plan/"
+    },
+    {
+     "title": "Check buyer readiness before a guard-software rollout",
+     "body": "Check buyer-side ownership, funding, support, systems and software-training plans before rolling out a guard-management platform.",
+     "href": "/resources/guard-software-buyer-readiness/"
+    },
+    {
+     "title": "Plan rollout communications for guard-management software",
+     "body": "Plan who needs to hear about a guard-software change, when to tell them, what will change, where to get help and how feedback is handled.",
+     "href": "/resources/guard-software-rollout-communications/"
+    },
+    {
+     "title": "Build a training matrix around the work",
+     "body": "A practical training matrix for security teams that separates required credentials, site-specific instruction and demonstrated skills by role and post.",
+     "href": "/resources/guard-training-matrix/"
+    },
+    {
+     "title": "Turn a drill into one useful improvement",
+     "body": "A short debrief structure for security drills: compare observations with the exercise objective, agree a safe improvement and assign follow-up.",
+     "href": "/resources/guard-drill-debrief/"
+    },
+    {
+     "title": "Check what changed after guard training",
+     "body": "A security supervisor follow-up for new training: observe the skill when there is a safe chance to use it, coach clearly and check again.",
+     "href": "/resources/supervisor-training-follow-up/"
+    },
+    {
+     "title": "Supervise an overnight shift without relying on memory",
+     "body": "A safety-first overnight supervisor routine for coverage, relief, communication and open work, without relying on one dashboard or a generic shift formula.",
+     "href": "/resources/supervisor-night-shift-checks/"
+    },
+    {
+     "title": "Hand over a temporary supervisor role clearly",
+     "body": "A temporary supervisor handoff that records delegated authority, pending decisions, escalation contacts and when the assignment ends.",
+     "href": "/resources/acting-supervisor-handoff/"
+    },
+    {
+     "title": "Verify the fix before closing the action",
+     "body": "A simple corrective-action closeout check: define the expected change, choose safe evidence, listen to affected workers and reopen the item if the hazard remains.",
+     "href": "/resources/corrective-action-verification/"
+    },
+    {
+     "title": "Check on a guard without false assurance",
+     "body": "A privacy-aware supervisor process for checking on guards at isolated posts, escalating unanswered check-ins and avoiding false assurance.",
+     "href": "/resources/supervisor-welfare-check/"
+    },
+    {
+     "title": "Match post requirements to verified guard skills",
+     "body": "A scheduler's method for matching post tasks to verified guard skills, keeping credentials separate from demonstrated competence and assignment rules.",
+     "href": "/resources/scheduler-post-competency-matrix/"
+    },
+    {
+     "title": "Plan reserve cover before absences overlap",
+     "body": "A scheduler's process for forecasting overlapping planned absences, preserving required coverage and confirming reserve availability without relying on stale replies.",
+     "href": "/resources/scheduler-planned-absence-reserve/"
+    },
+    {
+     "title": "Prepare a control room shift before monitoring",
+     "body": "A control-room operator's shift-start checklist for approved contacts, current instructions, equipment status, open records and authority boundaries.",
+     "href": "/resources/control-room-shift-readiness/"
+    },
+    {
+     "title": "Plan control-room work so attention can recover",
+     "body": "A human-factors checklist for control-room leaders to review monitoring workload, task variety, break arrangements and safe handoffs.",
+     "href": "/resources/control-room-workload-rotation/"
+    },
+    {
+     "title": "Review the alarm log for handoff gaps",
+     "body": "A record-quality checklist for reviewing and handing over control-room alarm entries without confusing an alert, an investigation and a confirmed incident.",
+     "href": "/resources/control-room-alarm-log-review/"
     }
-  ],
-  "links": [
+   ]
+  },
+  {
+   "h2": "Reporting, records and client administration",
+   "p": "The guides below are about the paperwork side of the job: what a client is told and when, how a record is kept straight, and what happens when somebody asks for it. They sit alongside the operating guides above rather than repeat them.",
+   "cards": [
     {
-      "label": "Showing a patrol happened",
-      "href": "/resources/proving-a-patrol-happened/"
+     "title": "What a client should get daily, weekly and monthly",
+     "body": "A reporting calendar for a contract: the daily report, the weekly exceptions and the monthly review.",
+     "href": "/resources/client-reporting-cadence/"
     },
     {
-      "label": "A timesheet needs a place, not just a time",
-      "href": "/resources/geofenced-clock-in/"
+     "title": "Check a client report before you send it",
+     "body": "Six checks on the content and the day's records, and how to word a gap you cannot explain yet.",
+     "href": "/resources/report-checks-before-sending/"
     },
     {
-      "label": "Payroll from attendance, invoices from the same hours",
-      "href": "/resources/guard-payroll-from-attendance/"
+     "title": "Why the dashboard and the client report disagree",
+     "body": "The board reads the company today; the report reads one site and one day. Four reasons the numbers differ.",
+     "href": "/resources/dashboard-vs-report-numbers/"
     },
     {
-      "label": "What belongs in a client daily report",
-      "href": "/resources/client-daily-report/"
+     "title": "Agree incident severity levels before you need them",
+     "body": "Three levels, each with examples, a call list and a reporting speed, so two supervisors log the same event the same way.",
+     "href": "/resources/incident-severity-levels/"
     },
     {
-      "label": "Roster mistakes that cost money",
-      "href": "/resources/roster-mistakes/"
+     "title": "What an incident photo has to show",
+     "body": "The three shots worth taking, what not to photograph, and how to describe a photo so it survives a client report.",
+     "href": "/resources/incident-photo-standards/"
     },
     {
-      "label": "Building a week of shifts that holds",
-      "href": "/resources/shift-scheduling/"
+     "title": "Review the incident log once a month",
+     "body": "An internal read of one site's month: repeated types, open items, thin entries and the one instruction worth changing.",
+     "href": "/resources/incident-log-monthly-review/"
     },
     {
-      "label": "Writing an incident report a client can use",
-      "href": "/resources/writing-incident-reports/"
+     "title": "Reporting a month with nothing in it",
+     "body": "Coverage and tour records are the evidence of a quiet month. What to send instead of a blank page.",
+     "href": "/resources/quiet-month-client-report/"
     },
     {
-      "label": "Running several sites without losing the week",
-      "href": "/resources/multi-site-management/"
+     "title": "One name per site, one name per guard",
+     "body": "Naming rules that keep records joinable, and what to do about the duplicates already in the system.",
+     "href": "/resources/record-naming-standards/"
     },
     {
-      "label": "A guard's first week",
-      "href": "/resources/guard-onboarding/"
+     "title": "The documents to keep for each site",
+     "body": "A per-site folder list: contract, current instructions, contacts, access notes and certificates.",
+     "href": "/resources/site-document-file/"
     },
     {
-      "label": "Questions to ask before you buy guard software",
-      "href": "/resources/buying-guard-software/"
+     "title": "Keep one current version of each site's instructions",
+     "body": "Who approves a change, how a version is numbered, where the current copy lives and how an old one is retired.",
+     "href": "/resources/post-orders-version-control/"
+    },
+    {
+     "title": "Taking an inventory of the records you keep",
+     "body": "List what you hold and who owns it, source each retention period, and get the schedule approved.",
+     "href": "/resources/record-retention-schedule/"
+    },
+    {
+     "title": "What to send when a guard disputes their hours",
+     "body": "The four records a dispute needs, and how to answer with the arithmetic instead of a promise.",
+     "href": "/resources/timesheet-dispute-pack/"
+    },
+    {
+     "title": "When a client or auditor asks for the records",
+     "body": "Scope the request in three questions, say what each file is, redact what is not theirs.",
+     "href": "/resources/client-record-request/"
+    },
+    {
+     "title": "A monthly incident summary a client can read",
+     "body": "One line per incident, repeats grouped, and what stays out of the version the client receives.",
+     "href": "/resources/incident-summary-for-client/"
+    },
+    {
+     "title": "Keep a record of the client report links you send",
+     "body": "A six-column register for report links, so a link can be withdrawn when it has to be.",
+     "href": "/resources/report-link-register/"
+    },
+    {
+     "title": "A register for guard documents",
+     "body": "What to keep on file for each guard, how to track expiry, and how it stays in step with the app.",
+     "href": "/resources/guard-document-register/"
+    },
+    {
+     "title": "Documenting a gap in the shift record",
+     "body": "What a record can and cannot show, how to word a missing clock-in in the report, and what not to backfill.",
+     "href": "/resources/shift-record-gaps/"
     }
-  ],
-  "claims": [
-    {
-      "text": "The demo opens a seeded company without a password.",
-      "screen": "App: /login/, live demo entry"
-    },
-    {
-      "text": "The app has screens for dashboard, schedule, guards, sites, clients, alerts, reports, patrols, payroll and a guard view.",
-      "screen": "App: top navigation on any signed-in screen"
-    }
-  ],
-  "sources": [
-    "https://patrovex.netlify.app/login/",
-    "https://patrovex-site.netlify.app/features/"
-  ],
-  "excluded": [
-    {
-      "item": "Customer stories and quotes",
-      "why": "No customer has agreed to be named."
-    },
-    {
-      "item": "Statistics about the industry",
-      "why": "Nothing verified to cite, and an invented figure is worse than no figure."
-    },
-    {
-      "item": "A newsletter signup or gated download",
-      "why": "No mailing list exists behind it."
-    }
-  ]
+   ]
+  },
+  {
+   "h2": "How these are written",
+   "p": [
+    "Each guide describes something the app does today. Where the app does not do a thing, the guide says so in the same place it says what the app does, because a reader who finds the gap later stops trusting the rest.",
+    "There is no customer story on this site yet. When there is a company willing to be named, it will be a real one with a real site, and not before."
+   ]
+  },
+  {
+   "h2": "The app behind the guides",
+   "p": [
+    "The demo opens a seeded security company with guards, sites, a week of shifts, patrol routes and incidents. No password, nothing to install, nothing to sign."
+   ]
+  },
+  {
+   "h2": "Printable forms",
+   "p": [
+    "Three blank A4 forms for the records a guard still writes by hand: a security incident report, a shift handover sheet and a patrol activity log. They complement the guides above rather than repeat them, and the times on them are written by hand.",
+    "<a href='/resources/forms/' style='color:var(--brand);font-weight:600'>Open the printable forms</a>."
+   ]
+  }
+ ],
+ "links": [
+  {
+   "label": "Showing a patrol happened",
+   "href": "/resources/proving-a-patrol-happened/"
+  },
+  {
+   "label": "A timesheet needs a place, not just a time",
+   "href": "/resources/geofenced-clock-in/"
+  },
+  {
+   "label": "Payroll from attendance, invoices from the same hours",
+   "href": "/resources/guard-payroll-from-attendance/"
+  },
+  {
+   "label": "What belongs in a client daily report",
+   "href": "/resources/client-daily-report/"
+  },
+  {
+   "label": "Roster mistakes that cost money",
+   "href": "/resources/roster-mistakes/"
+  },
+  {
+   "label": "Building a week of shifts that holds",
+   "href": "/resources/shift-scheduling/"
+  },
+  {
+   "label": "Writing an incident report a client can use",
+   "href": "/resources/writing-incident-reports/"
+  },
+  {
+   "label": "Running several sites without losing the week",
+   "href": "/resources/multi-site-management/"
+  },
+  {
+   "label": "A guard's first week",
+   "href": "/resources/guard-onboarding/"
+  },
+  {
+   "label": "Questions to ask before you buy guard software",
+   "href": "/resources/buying-guard-software/"
+  },
+  {
+   "label": "Six numbers worth checking every morning",
+   "href": "/resources/guard-company-kpis/"
+  },
+  {
+   "label": "The maths between a clock-out and a payslip",
+   "href": "/resources/overtime-and-pay-maths/"
+  },
+  {
+   "label": "From post order to a duty that has a time",
+   "href": "/resources/post-orders/"
+  },
+  {
+   "label": "The no-show, caught before the client calls",
+   "href": "/resources/reducing-no-shows/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The demo opens a seeded company without a password.",
+   "screen": "App: /login/, live demo entry"
+  },
+  {
+   "text": "The app has screens for dashboard, schedule, guards, sites, clients, alerts, reports, patrols, payroll and a guard view.",
+   "screen": "App: top navigation on any signed-in screen"
+  }
+ ],
+ "sources": [
+  "https://patrovex.netlify.app/login/",
+  "https://patrovex-site.netlify.app/features/"
+ ],
+ "excluded": [
+  {
+   "item": "Customer stories and quotes",
+   "why": "No customer has agreed to be named."
+  },
+  {
+   "item": "Statistics about the industry",
+   "why": "Nothing verified to cite, and an invented figure is worse than no figure."
+  },
+  {
+   "item": "A newsletter signup or gated download",
+   "why": "No mailing list exists behind it."
+  }
+ ]
 }

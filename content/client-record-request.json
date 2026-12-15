@@ -1,0 +1,77 @@
+{
+  "path": "/resources/client-record-request/",
+  "title": "When a client or auditor asks for the records | Patrovex",
+  "description": "How to answer a records request: scope it in three questions, say what each file is, redact what is not theirs, and keep a note of what went out.",
+  "h1": "When a client or auditor asks for the records",
+  "lede": "A records request is a scope question before it is a filing question. Most of the trouble comes from sending too much, not too little.",
+  "blocks": [
+    {
+      "h2": "Three questions before you open anything",
+      "bullets": [
+        "Which site, and which dates? A request for the records usually means one site and one period, not the company.",
+        "What decision are the records meant to support? A service review, an insurance claim, a dispute and an audit each need different evidence.",
+        "Who will hold them afterwards, and for how long? That answer decides how much you redact."
+      ]
+    },
+    {
+      "h2": "What you can answer from the app",
+      "bullets": [
+        "Attendance per guard and per site for the period.",
+        "The seven day timesheet for a named guard.",
+        "Incident records with photos, filtered by site and type.",
+        "Patrol history: checkpoints scanned against expected, per tour.",
+        "The daily report for a site and a day, as the link you already sent.",
+        "Invoice rows for a period, and the attendance they were built from."
+      ]
+    },
+    {
+      "h2": "What you assemble by hand",
+      "p": [
+        "The covering note, saying what each file is and which period it covers. Without it, the recipient invents their own reading of the folder.",
+        "The contract clause that requires the record, if the request is contractual. And anything that lives in the site folder rather than the app.",
+        "There is no export button. For a large volume, ask for an export and allow time for it before promising a date."
+      ]
+    },
+    {
+      "h2": "Redact before you send",
+      "bullets": [
+        "Other clients' names and sites.",
+        "Guards' personal contact details that the question does not need.",
+        "Anything about a person who is not the subject of the request.",
+        "Internal notes written for the office, including the review in <a href='/resources/incident-log-monthly-review/' style='color:var(--brand);font-weight:600'>the monthly incident log review</a>."
+      ]
+    },
+    {
+      "h2": "Keep a note of what went out",
+      "p": [
+        "One line per request: date, recipient, scope, files sent, who sent them. The same discipline as <a href='/resources/report-link-register/' style='color:var(--brand);font-weight:600'>the register of client report links</a>, and for the same reason: a record you handed over is one you may have to withdraw or explain.",
+        "If the request came with a deadline, write the date you promised and the date you sent. Those two dates are the first thing anybody checks when a request is late."
+      ]
+    },
+    {
+      "h2": "What it is not",
+      "p": [
+        "Answering a request is not the same as the monthly review with the client, which is a conversation about service: <a href='/resources/monthly-client-service-review/' style='color:var(--brand);font-weight:600'>running a monthly service review</a>.",
+        "And it is not a legal opinion. If the request comes from a regulator or a lawyer, answer the scope question with whoever advises you before you send anything."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Incident records can be filtered by site and by type.",
+      "screen": "App: Incidents, log filters"
+    },
+    {
+      "text": "Patrol history shows checkpoints scanned against expected per tour.",
+      "screen": "App: Patrols, history"
+    },
+    {
+      "text": "There is no export button in the app.",
+      "screen": "/faq/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/faq/"
+  ]
+}

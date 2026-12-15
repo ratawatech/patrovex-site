@@ -1,0 +1,58 @@
+{
+  "path": "/resources/supervisor-training-follow-up/",
+  "title": "Check whether guard training transferred to the job | Patrovex",
+  "description": "A security supervisor follow-up for new training: observe the skill when there is a safe chance to use it, coach clearly and check again.",
+  "h1": "Check what changed after guard training",
+  "lede": "A completion record shows that a guard attended. A supervisor follow-up checks whether the new skill is clear and usable in the work it was meant to support.",
+  "blocks": [
+    {
+      "h2": "Wait for a fair chance to use the skill",
+      "p": "Start with the training objective. What should the guard be able to do, under what conditions and with what support? Do not evaluate a person before they have had a reasonable opportunity to practice. If the task is rare or high risk, use a planned exercise or demonstration approved by the employer instead of waiting for a real incident."
+    },
+    {
+      "h2": "Observe one specific behavior",
+      "p": "Use an observable action rather than a vague rating. For example, note whether a guard used the approved reporting route and confirmed the location back to the caller. Ask what was difficult, provide a concrete next step and tell the guard what evidence will show the skill is ready. Keep the discussion focused on the behavior, not personal labels.",
+      "bullets": [
+        "Use the same task standard for guards in the same role",
+        "Record the date, objective and observation in the approved personnel system",
+        "Note whether the skill was demonstrated, needs practice or could not be assessed",
+        "Set a follow-up only when the evidence calls for one"
+      ]
+    },
+    {
+      "h2": "Repeat the check, then update the record",
+      "p": "A single observation may not represent every shift or condition. Give the person another chance when the task appears again or use a second planned practice. If the skill is still unclear, check whether the instruction, equipment or work setup contributed before assigning more training. For example, after a session on reporting an equipment fault, a supervisor can ask the guard to explain the approved route during a routine check. If a safe chance to observe the skill does not arise, record that it remains unassessed rather than inventing a test. <a href='/resources/guard-training-matrix/' style='color:var(--brand);font-weight:600'>The training matrix</a> helps define the target, and <a href='/resources/supervisor-shift-feedback/' style='color:var(--brand);font-weight:600'>the supervisor feedback guide</a> covers a useful coaching conversation."
+    },
+    {
+      "kind": "band",
+      "h2": "Keep training evidence in the right system",
+      "p": "OSHA's training guidance discusses role-specific knowledge and worker participation; ASIS's article on <a href='https://www.asisonline.org/security-management-magazine/articles/2008/03/assessing-training-results/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>assessing training results</a> notes that new skills need a fair opportunity to show up in work behavior. Patrovex does not store training sessions or skill evaluations, so keep those records in the employer's approved system."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex does not store training sessions or skill evaluations.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/safety-management/education-training",
+    "https://www.asisonline.org/security-management-magazine/articles/2008/03/assessing-training-results/",
+    "https://www.asisonline.org/security-management-magazine/articles/2020/07/guard-training-programs-a-development-guide/",
+    "https://patrovex-site.netlify.app/resources/guard-training-matrix/"
+  ],
+  "excluded": [
+    {
+      "item": "A one-time score that measures every guard's overall ability",
+      "why": "A fair review is tied to a defined role task and appropriate evidence."
+    },
+    {
+      "item": "A claim that an evaluation replaces required certification",
+      "why": "Local rules and employer policies determine credential requirements."
+    },
+    {
+      "item": "A claim that Patrovex tracks skill demonstrations",
+      "why": "That is not in the current product."
+    }
+  ]
+}

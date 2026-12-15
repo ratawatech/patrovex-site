@@ -1,0 +1,90 @@
+{
+  "path": "/operations/water-treatment-security/",
+  "title": "Water works guard cover: remote sites and lone posts | Patrovex",
+  "description": "Guard cover at a water or wastewater works: unmanned sites, visits that need a record, escalation to the utility's control room, and the limits of a guard management tool.",
+  "h1": "Guard cover at a water or wastewater works",
+  "lede": "A utility estate is usually a handful of manned sites and a much larger number of unmanned ones. The guard company's value is that every visit leaves a record and every exception reaches the right person, not that a guard stands at every gate.",
+  "blocks": [
+    {
+      "h2": "Most of the work is visits, not posts",
+      "p": "Treat each works as its own site with its own address and geofence, whether or not it is permanently staffed. A guard or a mobile patrol clocks in at the site, walks the round if the site has checkpoints, records anything unusual and leaves. The record then answers the question a utility asks most often: was the site visited, when, and what was found. A mobile patrol with twelve sites in a night is exactly the case where a paper sheet stops being credible."
+    },
+    {
+      "h2": "Remote sites need a rule about working alone",
+      "p": "Many of these sites are isolated, which is a safety question before it is a security one. Patrovex has no lone worker check-in timers and no escalation if a guard stops responding, so the arrangement has to live in your own procedure: who the guard reports to on arrival and on leaving, what happens if they miss a call, and whether a second person is required for certain sites. Write that into the assignment instructions and brief it, rather than assuming the app covers it."
+    },
+    {
+      "h2": "Where the utility's control room takes over",
+      "p": "The utility owns the site, the plant and the response. A guard's job is to observe, record and report to the contact the utility named, and to avoid touching plant, valves, hatches or electrical panels. Note the time of the report, the person who took it and the instruction received. The EPA's material on <a href='https://www.epa.gov/waterresilience/resources-design-and-implement-physical-security-monitoring-surveillance-and' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>physical security monitoring for water utilities</a> treats detection, assessment and response as one system owned by the utility; a contract guard is one input to it."
+    },
+    {
+      "h2": "What the utility will ask to see",
+      "bullets": [
+        "A visit record per site with the time on site and the guard's name",
+        "Rounds walked, where the site has checkpoints, with scans timed",
+        "Incidents with the action taken and the person informed",
+        "A monthly summary of visits and exceptions for the contract review",
+        "Confirmation that the same guard was not signed in at two sites at once"
+      ]
+    },
+    {
+      "h2": "Keep the site list current",
+      "p": "Utility estates change: a site is sold, a treatment works is upgraded, a compound is added. A stale site list is the most common reason a visit record looks wrong. Give one person on your side the job of updating sites and geofences when the client tells you about a change, and check the list at each contract review."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No lone worker monitoring, check-in timers or automatic escalation",
+        "No integration with SCADA, telemetry, alarms or the utility's control room",
+        "No CCTV monitoring or alarm receiving",
+        "No live vehicle tracking for a mobile patrol; the record is the clock-in and the checkpoint scan"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "What a monthly utility review should show",
+      "p": "Utility contracts are reviewed on evidence, and a review that opens with a list of visits is easier to defend than one that opens with a description of the service. Bring the visits made against the visits planned, the sites where a visit produced no clock-in, the incidents with their actions, and the exceptions that are still open. Where a site was added or removed during the month, say so, because a visit count that silently changes shape is the first thing a client's analyst notices.",
+      "bullets": [
+        "Visits planned against visits recorded, per site",
+        "Missed visits with a reason and the action taken",
+        "Incidents by site, with the action and the person informed",
+        "Sites added or removed in the period, and the date the change was agreed",
+        "Open exceptions carried into the next month with an owner"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/geofenced-clock-in/' style='color:var(--brand);font-weight:600'>geofenced clock-in</a>, <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>what a checkpoint record shows</a> and <a href='/resources/multi-site-management/' style='color:var(--brand);font-weight:600'>running several sites without losing the week</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Each site carries its own address, geofence and records, and clock-in is checked against that geofence.",
+      "screen": "Site: /features/, App: Sites"
+    },
+    {
+      "text": "There is no lone worker monitoring, SCADA integration or live vehicle tracking.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.epa.gov/waterresilience/resources-design-and-implement-physical-security-monitoring-surveillance-and",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/geofenced-clock-in/"
+  ],
+  "excluded": [
+    {
+      "item": "Site layouts, access points or alarm response procedures",
+      "why": "Utility security plans are sensitive and site specific."
+    },
+    {
+      "item": "Water quality or treatment process guidance",
+      "why": "Outside a guard company's scope."
+    },
+    {
+      "item": "A claim that Patrovex monitors a guard working alone",
+      "why": "Lone worker timers are not built."
+    }
+  ]
+}

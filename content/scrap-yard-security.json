@@ -1,0 +1,89 @@
+{
+  "path": "/operations/scrap-yard-security/",
+  "title": "Scrap yard guard shifts: weighbridge, gate and yard record | Patrovex",
+  "description": "Guard cover at a scrap yard or recycling site: gate and weighbridge traffic, what the guard records, night cover, and where the site's own licensing rules decide.",
+  "h1": "Guard cover at a scrap yard and recycling site",
+  "lede": "A scrap yard is a busy gate with a weighbridge, a noisy yard and stock that is worth stealing twice. The guard's record is about traffic in and out and what the yard looked like when the gate closed.",
+  "blocks": [
+    {
+      "h2": "The gate is a traffic job",
+      "p": "Most of the day is vehicles arriving with metal and leaving empty, weighed on a bridge that belongs to the site's own system. Patrovex has no weighbridge or vehicle register, so the site's paperwork carries the transaction. The guard's contribution is the post being manned, the gate being controlled, and a note when something was out of the ordinary: a vehicle that arrived outside hours, a load that looked wrong, a driver who would not wait for the office."
+    },
+    {
+      "h2": "Metal theft is the reason the yard exists in a security conversation",
+      "p": "The Recycled Materials Association publishes <a href='https://www.recycledmaterials.org/simple-steps-help-prevent-metals-theft-at-recycled-materials-facilities/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>practical steps to prevent metals theft at recycled materials facilities</a>, and most of them are site design and process rather than guard presence. Read it with the client and agree which parts are yours. A guard company should not be the answer to a yard that leaves cable in the open overnight."
+    },
+    {
+      "h2": "What to record, and what not to",
+      "bullets": [
+        "Time on post, gate open and gate locked, against the roster",
+        "Rounds with checkpoint scans where the site wants proof",
+        "Incidents with a time, an area and the action taken",
+        "Anything found open, cut, burnt or moved, described rather than explained",
+        "Who was informed, and what the site asked for next"
+      ]
+    },
+    {
+      "h2": "Fire and night cover",
+      "p": "Scrap yards carry a fire risk that has nothing to do with intruders. A guard on a night shift is often the first person to see smoke or a hot pile, so the escalation path to the site's duty contact has to be current and known. Keep that contact list in the assignment instructions, and record the time of the call and who answered. Do not let a guard attempt to deal with a fire beyond what their training and the site plan allow."
+    },
+    {
+      "h2": "Licensing and paperwork stay with the site",
+      "p": "Scrap handling is licensed and inspected in most jurisdictions, with records of what was bought and from whom. A guard company has no part in that record and should not be asked to keep it. Say so in the contract: the guard controls the gate, the site keeps the register."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No weighbridge, vehicle or load register",
+        "No licence or compliance record keeping",
+        "No CCTV, fire alarm or suppression integration",
+        "No push alerts, so a night guard's report reaches the board, not a phone"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "The weighbridge queue",
+      "p": "When the queue reaches the road, the guard is the person a driver argues with. The guard's job is order at the gate, not the weight or the price, and saying that plainly is part of the assignment. Where the yard wants vehicles held outside, agree where they wait and who decides when the gate closes to new arrivals. A short note when the queue blocked the road protects the guard and gives the site manager something to act on with the weighbridge team.",
+      "bullets": [
+        "The holding area agreed, so a guard is not improvising on a public road",
+        "Who decides to close the gate to new arrivals, and how the guard is told",
+        "A note when the queue reached the road, with the time",
+        "No discussion of weight, price or paperwork left to the guard"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>writing an incident report</a>, <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>showing a patrol happened</a> and <a href='/resources/control-room-incident-triage/' style='color:var(--brand);font-weight:600'>a control room routine for the first report</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records shifts, geofenced clock-in, checkpoint tours, incidents and a daily report per site.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no weighbridge, vehicle register or fire alarm integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.recycledmaterials.org/simple-steps-help-prevent-metals-theft-at-recycled-materials-facilities/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/writing-incident-reports/"
+  ],
+  "excluded": [
+    {
+      "item": "Weighbridge or licensing procedure",
+      "why": "The site's own regulated records own this."
+    },
+    {
+      "item": "Firefighting instructions",
+      "why": "Belongs to the site's fire plan and the guard's training."
+    },
+    {
+      "item": "A claim that Patrovex monitors fire or intrusion alarms",
+      "why": "No alarm integration exists."
+    }
+  ]
+}

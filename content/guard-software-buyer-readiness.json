@@ -1,0 +1,73 @@
+{
+  "path": "/resources/guard-software-buyer-readiness/",
+  "title": "Check buyer readiness before a guard-software rollout | Patrovex",
+  "description": "Check buyer-side ownership, funding, support, systems and software-training plans before rolling out a guard-management platform.",
+  "h1": "Check buyer readiness before a guard-software rollout",
+  "lede": "A system can be ready while the organization is not. Check that a buyer has assigned owners, time, support and a software-training plan before setting the launch date.",
+  "blocks": [
+    {
+      "h2": "Name the buyer-side owners",
+      "p": "<a href='https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf' style='color:var(--brand);font-weight:600'>British Columbia's technology-purchase readiness checklist</a> covers goals, stakeholders, requirements, technical fit, funding, supplier support and training planning. The checklist is intended for public-sector buyers; use it as a reminder to test capacity, not as a legal rule."
+    },
+    {
+      "h2": "Verify resources are available",
+      "bullets": [
+        "Is budget approved for the subscription, implementation and ongoing support?",
+        "Can the buyer's technical and operations staff attend the milestones on the plan?",
+        "Are device, network and account prerequisites understood?",
+        "Is there a named support route for the first weeks after launch?",
+        "Can managers review feedback and resolve issues without dropping current service?"
+      ],
+      "p": "Check the supplier's implementation responsibilities against the buyer's own. If a task depends on a client, payroll provider or local IT team, name that dependency and obtain agreement before committing to a date."
+    },
+    {
+      "h2": "Confirm a software-training plan exists",
+      "p": "Do not assume an email with a login counts as training. A manager may need time to learn the workflow before supporting a shift team. Record what remains to be prepared, who owns it and when it must be ready."
+    },
+    {
+      "h2": "Set a readiness gate",
+      "p": "Before launch, review unresolved access, support, contract, training and operational questions. Decide who can accept a remaining low-impact issue and who can stop the rollout. The <a href='/resources/guard-software-implementation-plan/' style='color:var(--brand);font-weight:600'>implementation plan</a> contains milestones and dependencies; this checklist asks whether the buyer has the capacity to complete them."
+    },
+    {
+      "h2": "A buyer readiness check before the date is announced",
+      "bullets": [
+        "An operational owner, decision-maker, technical contact and contract owner have accepted their roles.",
+        "Budget and the quoted plan are approved, including setup and support costs.",
+        "The buyer has checked devices, network access, accounts and any required connections.",
+        "A software-training plan, materials and time are confirmed with the supplier and managers.",
+        "Support contacts, issue reporting and escalation responsibilities are known.",
+        "The team has a way to collect questions and decide whether a blocker pauses launch."
+      ],
+      "p": "The buyer does not need to write all frontline training content in this readiness check. It does need to confirm who will prepare it, who will deliver it, whether the right user groups are covered, and how missing training will be handled. If the plan relies on the supplier, verify the included sessions and materials against the quote.",
+      "note": "Readiness means the organization can use and support the service, not simply that a training email has been sent."
+    },
+    {
+      "h2": "Make readiness measurable",
+      "p": "Review the open items with the people who will operate and support the service. Decide which ones block launch and who can accept any remaining risk. If a dependency is outside the buyer's control, ask the supplier or partner to confirm the date and escalation route. Keep this checklist separate from frontline training materials and the operational handover."
+    }
+  ],
+  "claims": [
+    {
+      "text": "BC's 2025 checklist includes stakeholders, technical readiness, financial considerations, support and training planning for technology purchases.",
+      "screen": "BC Organizational Readiness Checklist"
+    }
+  ],
+  "sources": [
+    "https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf",
+    "https://www.gov.uk/government/publications/gate-review-4-readiness-for-service/gate-4-review-readiness-for-service"
+  ],
+  "excluded": [
+    {
+      "item": "Frontline guard training instructions or site procedures",
+      "why": "This guide covers buyer readiness, not operational training content."
+    },
+    {
+      "item": "A promise that the vendor's training is sufficient",
+      "why": "The buyer needs to check the actual plan and its scope."
+    },
+    {
+      "item": "A guaranteed go-live date",
+      "why": "Readiness depends on owners, dependencies and unresolved risks."
+    }
+  ]
+}

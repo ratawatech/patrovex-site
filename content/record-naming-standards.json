@@ -1,0 +1,75 @@
+{
+  "path": "/resources/record-naming-standards/",
+  "title": "One name per site, one name per guard | Patrovex",
+  "description": "Naming rules that keep records joinable: site names, client names, guard names, and what to do about the duplicates already in the system.",
+  "h1": "One name per site, one name per guard",
+  "lede": "Most reporting problems start as a naming problem. Two spellings of one site split its month in half, and nobody notices until the invoice is queried.",
+  "blocks": [
+    {
+      "h2": "Site names",
+      "bullets": [
+        "Name the site as the client names it, not as the guards name it. The nickname at the gate is not the name on the contract.",
+        "One site record per address. A building with two entrances is one site with two posts, not two sites.",
+        "Put the city in the name only when two sites would otherwise share a name.",
+        "Never put a guard's name in a site name. Guards change; sites do not."
+      ]
+    },
+    {
+      "h2": "Client names",
+      "bullets": [
+        "The legal or trading name in the client record, spelled the way it appears on the contract.",
+        "One client record per client, however many sites they have. A client with five sites and five client records has five invoices and one annoyed accounts department.",
+        "A subsidiary is a separate client only if it is invoiced separately."
+      ]
+    },
+    {
+      "h2": "Guard names",
+      "bullets": [
+        "Spelled as on the licence or identity document, including the order of family and given names.",
+        "One record per person. A guard who leaves and returns is reactivated, not created twice.",
+        "No initials in place of a name, and no nicknames. The name on the timesheet is the name on the payslip."
+      ]
+    },
+    {
+      "h2": "What duplicates do to the numbers",
+      "p": [
+        "A duplicated site splits its attendance, its incidents and its client reports, so each half looks quiet. A duplicated guard splits a timesheet, so a week of hours appears as two short weeks and overtime never triggers.",
+        "None of this looks like a data problem at the time. It looks like a quiet site and a guard who works fewer hours than they say."
+      ]
+    },
+    {
+      "h2": "Cleaning up what already exists",
+      "bullets": [
+        "List the sites under each client and compare the list with the contract. The extras are usually duplicates or closed sites.",
+        "For each duplicate, look at the shifts booked against it before changing anything. Future shifts can be moved to the surviving record.",
+        "Leave the old record in place rather than deleting history. A record with shifts, incidents or reports attached should not be removed without checking what depends on it.",
+        "Do the same for guards, and check the licence expiry on the surviving record before you retire the other one."
+      ]
+    },
+    {
+      "h2": "The rule that prevents most of it",
+      "p": [
+        "Whoever creates a site or a guard checks the list first, and the list is short enough to check. That is the whole standard, and it fails when the list is long, unsorted and full of closed records.",
+        "The per-site view of the same problem is in <a href='/resources/multi-site-management/' style='color:var(--brand);font-weight:600'>running several sites without losing the week</a>, and the documents that hang off each site are in <a href='/resources/site-document-file/' style='color:var(--brand);font-weight:600'>the documents to keep for each site</a>."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "A site record holds the client, the address, the geofence radius and the coordinates.",
+      "screen": "App: Sites, site record"
+    },
+    {
+      "text": "A guard record holds name, phone, role, licence number and expiry.",
+      "screen": "App: Guards, guard record"
+    },
+    {
+      "text": "Client records hold the contact, the sites and the shifts booked in the last fourteen days.",
+      "screen": "App: Clients, client record"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/multi-site-management/"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "path": "/resources/guard-software-support-model/",
+  "title": "Compare support and escalation terms for guard software | Patrovex",
+  "description": "Compare who answers support requests, when help is available, response targets, escalation paths, maintenance notices and service remedies.",
+  "h1": "Compare support and escalation terms for guard software",
+  "lede": "A support plan should tell your team how to get help when the schedule, attendance record or client report is time-sensitive. A product page that says 'support included' does not answer how that works.",
+  "blocks": [
+    {
+      "h2": "Name the hours and route for help",
+      "p": "<a href='https://www.security.sa.gov.au/cyber-security/sacsf/sacsf-guideline-18.0-cloud-security' style='color:var(--brand);font-weight:600'>South Australia's cloud security guideline</a> says agencies should assess the risks of a cloud service before implementation. It does not set a support target for your company, so decide the hours, escalation route and service commitment you need, then ask for it in the written agreement. The <a href='https://www.cityofrochester.gov/sites/default/files/2026-10/COR_Standard_SaaS_Contract_Template.pdf' style='color:var(--brand);font-weight:600'>City of Rochester SaaS template</a> is one public example of a contract structure, not a standard to copy."
+    },
+    {
+      "h2": "Separate response, progress and resolution",
+      "p": "A response target says when a person acknowledges a ticket; it does not say when service will be restored. Ask how incidents are classified, who assigns severity, what information the buyer must provide, and how often the vendor sends updates. Confirm whether response and resolution targets differ by plan, issue type or time of day.",
+      "bullets": [
+        "What counts as a critical outage for the service you are buying?",
+        "Who can raise a high-severity incident and who receives the updates?",
+        "Can support see the affected site or account without overbroad access?",
+        "What notice is given for planned maintenance or changes?",
+        "What service credits, remedies or escalation rights apply if a target is missed?"
+      ]
+    },
+    {
+      "h2": "Check that the contract matches the support page",
+      "p": "Keep continuity and recovery questions separate: support describes who responds, while the <a href='/resources/guard-software-continuity-review/' style='color:var(--brand);font-weight:600'>continuity review</a> asks whether the service can recover. For other SaaS agreement terms, use the <a href='/resources/guard-software-contract-review/' style='color:var(--brand);font-weight:600'>contract review checklist</a>."
+    },
+    {
+      "h2": "Use the same outage scenarios with each supplier",
+      "p": "A useful comparison table has one row per plan and columns for coverage hours, time zone, channels, severity definitions, response target, resolution target, escalation contact, maintenance notice, status updates and remedies. Mark an item 'not stated' when the agreement is silent. Do not infer that a higher-priced plan includes better support unless the provider documents that difference.",
+      "note": "Review the actual schedule or SLA with the contract owner. A sales slide is not the service commitment."
+    },
+    {
+      "h2": "Track support changes after signing",
+      "p": "Record incidents your team encounters and the time it took to get a useful response. Use that history in the next service review. If an issue was resolved through a workaround, keep the workaround and final fix distinct so managers know whether the risk is still present."
+    }
+  ],
+  "claims": [
+    {
+      "text": "South Australia's cloud security guideline calls for risk assessment before a service is implemented.",
+      "screen": "SACSF Guideline 18.0, Cloud Security"
+    }
+  ],
+  "sources": [
+    "https://www.security.sa.gov.au/cyber-security/sacsf/sacsf-guideline-18.0-cloud-security",
+    "https://www.cityofrochester.gov/sites/default/files/2026-10/COR_Standard_SaaS_Contract_Template.pdf"
+  ],
+  "excluded": [
+    {
+      "item": "A standard uptime or response percentage",
+      "why": "The target should reflect the service, plan and buyer's requirements."
+    },
+    {
+      "item": "A promise that a vendor will resolve every issue within a fixed time",
+      "why": "Resolution depends on the cause and the written contract."
+    },
+    {
+      "item": "A continuity or backup certification",
+      "why": "Support terms and recovery evidence are separate checks."
+    }
+  ]
+}

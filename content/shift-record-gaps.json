@@ -1,0 +1,88 @@
+{
+  "path": "/resources/shift-record-gaps/",
+  "title": "Documenting a gap in the shift record | Patrovex",
+  "description": "How to describe what a shift record does and does not show: missing clock-ins, clock-ins refused outside the geofence, and shifts with no clock-out.",
+  "h1": "Documenting a gap in the shift record",
+  "lede": "Every system has gaps. The difference between a gap and a problem is whether the record says it is there, and whether the client hears it from you first.",
+  "blocks": [
+    {
+      "h2": "Three kinds of gap",
+      "bullets": [
+        "No clock-in at all. As far as the record goes, the shift started uncovered.",
+        "A clock-in refused outside the geofence. The guard may have been on site; the record does not show it, and the distance from the site is shown instead.",
+        "No clock-out. The hours stop at the last recorded event, and the shift reads short."
+      ]
+    },
+    {
+      "h2": "What the record can and cannot say",
+      "p": [
+        "A clock-in record says where the phone was when the guard pressed the button, and when. It does not say the guard was at the post all night, and it does not say they were not.",
+        "A missing record says the record is missing. It does not establish what anybody did. That distinction is the whole of this page, and it is the one a client will test."
+      ]
+    },
+    {
+      "h2": "What not to do",
+      "bullets": [
+        "Do not add a time you did not see. A backfilled clock-in with no note is the thing that turns a small gap into a credibility problem.",
+        "Do not delete the shift to make the day look tidy. The deletion is a second record problem.",
+        "Do not leave the gap unmentioned and hope the client does not compare the report with the invoice."
+      ]
+    },
+    {
+      "h2": "How to word it in the report",
+      "p": [
+        "A short note in the daily report, in the same place as the day's other notes: the shift, what the record shows, what you were told, and what you are doing about it.",
+        "For example: night shift at the rear gate shows no clock-in; the guard says the phone had no signal in the basement; the supervisor attended at 19:40 and confirmed the post was covered. That is four facts and one open question, and it can be read by somebody who was not there."
+      ]
+    },
+    {
+      "h2": "Tell the client before they find it",
+      "p": [
+        "A gap explained on the day reads as management. The same gap found three weeks later in an invoice reconciliation reads as concealment, whatever the truth is.",
+        "Where the gap affects hours a client is billed for, say so in the same note and say what the hours will be. Leave the payroll correction to the payrun process, not to the client report."
+      ]
+    },
+    {
+      "h2": "Then fix the cause",
+      "bullets": [
+        "A geofence radius too small for the post, so a guard standing at the gate is outside the circle.",
+        "A site with no signal where the guard actually stands.",
+        "A guard who starts work before clocking in, because that is how the previous supervisor ran it.",
+        "A shift edited after the week closed, so the roster and the attendance disagree.",
+        "Each has a different fix. Naming the cause in the note is what stops the same gap appearing every month."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "It does not tell you a gap is there unless you look: an uncovered shift and a late clock-in appear on the alerts board, a missing clock-out does not.",
+        "Nothing is pushed or emailed to a client. The note is written by you."
+      ]
+    },
+    {
+      "h2": "Where this sits",
+      "p": [
+        "The geofence side of a refused clock-in is in <a href='/resources/geofenced-clock-in/' style='color:var(--brand);font-weight:600'>A timesheet needs a place, not just a time</a>, and the wording that goes to the client is part of <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>what belongs in a client daily report</a>.",
+        "The gap itself is recorded once, in the day's note, and not re-explained in every later report."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "A clock-in outside the geofence is refused and the distance from the site is shown.",
+      "screen": "App: guard view, My shift"
+    },
+    {
+      "text": "A shift that started with nobody clocked in appears on the alerts board.",
+      "screen": "App: Alerts, shift alerts"
+    },
+    {
+      "text": "The daily report carries an optional note for the client.",
+      "screen": "App: Reports, Daily activity report"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/geofenced-clock-in/"
+  ]
+}

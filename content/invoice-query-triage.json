@@ -1,0 +1,27 @@
+{
+  "path": "/resources/invoice-query-triage/",
+  "title": "Work through a client query about an invoice | Patrovex",
+  "description": "Trace a specific invoice question back to the period, site, attendance and agreed rate before making a correction.",
+  "h1": "Work through a client query about an invoice",
+  "lede": "When a client says an invoice looks high, the fastest useful reply starts with the line they mean. A complaint about one site or weekend is easier to settle than a discussion about the whole total.",
+  "blocks": [
+    {
+      "h2": "Narrow it to a line",
+      "p": [
+        "Ask for the invoice reference, site and dates in question. Compare the billed line with the relevant agreed rate and billing unit. Then check which approved attendance or other supporting record was used. A payment date or receipt belongs in a different check from whether the invoice was correct in the first place."
+      ]
+    },
+    {
+      "h2": "Explain differences with an example, not a guess",
+      "p": [
+        "If the client expected 30 hours and the invoice says 32, look for a confirmed additional assignment or a duplicated entry before offering a reason. If the supporting record is missing, say what is being checked and give it an owner. Do not send a payroll file to settle a two-hour question when a site-specific summary is enough."
+      ]
+    },
+    {
+      "h2": "Separate clarification and correction",
+      "p": [
+        "If the invoice is right, explain the line and reference the record that supports it. If it is wrong, use the normal invoice correction process and make clear which version replaces it. <a href=\"/payroll-and-invoices/\">Payroll and invoices</a> explains the product's starting point; collection and payment reconciliation must still be handled through your own process."
+      ]
+    }
+  ]
+}

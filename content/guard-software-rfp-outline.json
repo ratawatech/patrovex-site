@@ -1,0 +1,73 @@
+{
+  "path": "/resources/guard-software-rfp-outline/",
+  "title": "What to include in a guard-management software RFP | Patrovex",
+  "description": "Outline a fair software request for proposals with service scope, requirements, supplier evidence, implementation, support, pricing and evaluation rules.",
+  "h1": "What to include in a guard-management software RFP",
+  "lede": "An RFP turns an approved need into a common set of questions. Vendors should be able to answer the same scope, and your team should know how answers will be reviewed.",
+  "blocks": [
+    {
+      "h2": "Keep the request clear and even-handed",
+      "p": "<a href='https://canadabuys.canada.ca/en/buyer-s-portal/buyer-s-guide/plan/define-requirement/review-statement-work' style='color:var(--brand);font-weight:600'>CanadaBuys guidance</a> says a statement of work should make requirements, deliverables, schedule and responsibilities clear before offers are requested. The <a href='https://ets.hawaii.gov/wp-content/uploads/2024/01/ETS-IT-RFP-Checklist-2023-09-07.pdf' style='color:var(--brand);font-weight:600'>Hawaii ETS IT RFP checklist</a> is designed for large public-sector software procurements; use it as an outline aid, not as a private-company template or a legal rule."
+    },
+    {
+      "h2": "A practical RFP structure",
+      "bullets": [
+        "Purpose, current process, intended outcomes and scope",
+        "User groups, sites, scale assumptions and operating scenarios",
+        "Mandatory requirements and response format for each one",
+        "Data, privacy, security, integration and accessibility questions",
+        "Implementation responsibilities, milestones, dependencies and acceptance evidence",
+        "Support hours, incident escalation, maintenance and continuity questions",
+        "Price form that separates recurring, one-time and optional charges",
+        "Evaluation criteria, weights, minimum gates and decision timetable",
+        "Contract terms, proposed changes, renewal and exit requirements"
+      ]
+    },
+    {
+      "h2": "Write questions vendors can answer consistently",
+      "p": "Do not ask for information you will not use. Keep proprietary or sensitive site details out of a public solicitation unless approved; use synthetic examples where possible. Identify who will answer vendor questions and how clarifications will be shared so every bidder sees the same material."
+    },
+    {
+      "h2": "Make the evaluation method visible before responses arrive",
+      "p": "Use the <a href='/resources/guard-software-requirements-brief/' style='color:var(--brand);font-weight:600'>requirements brief</a> to confirm the need, then keep the <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>scorecard</a> and <a href='/resources/guard-software-evaluation-evidence-log/' style='color:var(--brand);font-weight:600'>evidence log</a> as separate working records."
+    },
+    {
+      "h2": "Set the response process before release",
+      "p": "Choose a response format that makes review easier: one response per requirement, a separate price table, a list of assumptions and a clear section for exceptions. Ask suppliers to identify which functions require another plan, professional service or third-party product. If you ask for a technical diagram or security report, explain how it will be handled and who can review it.",
+      "note": "Before release, have operations validate the workflow scope, finance validate the price form, and procurement or counsel review the process and contract language."
+    },
+    {
+      "h2": "Give vendors a clear way to ask for clarification",
+      "p": "Also explain the next stages after responses arrive: mandatory review, technical evaluation, demonstrations, reference checks, due diligence and contract negotiation. Say which stages are planned and which may be skipped. Make the response template consistent enough that evaluators can find the same information in each proposal without guessing where it lives."
+    }
+  ],
+  "claims": [
+    {
+      "text": "CanadaBuys guidance lists clear requirements, deliverables, schedules and responsibilities as SOW review checks.",
+      "screen": "CanadaBuys, Review a statement of work"
+    },
+    {
+      "text": "Hawaii ETS publishes an IT RFP checklist for large software-related procurements that includes requirements, implementation and contract items.",
+      "screen": "Hawaii ETS IT RFP Checklist, 2023"
+    }
+  ],
+  "sources": [
+    "https://canadabuys.canada.ca/en/buyer-s-portal/buyer-s-guide/plan/define-requirement/review-statement-work",
+    "https://ets.hawaii.gov/wp-content/uploads/2024/01/ETS-IT-RFP-Checklist-2023-09-07.pdf",
+    "https://spo.hawaii.gov/procurement-wizard/manual/develop-proposal-eval-strategy/"
+  ],
+  "excluded": [
+    {
+      "item": "A solicitation template to copy verbatim",
+      "why": "Procurement rules and contract language depend on the buyer's jurisdiction."
+    },
+    {
+      "item": "Specific site security procedures or sensitive facility details",
+      "why": "Those belong in approved buyer-controlled documents, not a general public guide."
+    },
+    {
+      "item": "A promise that a vendor response is independently verified",
+      "why": "The buyer still needs an evidence review."
+    }
+  ]
+}

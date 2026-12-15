@@ -1,0 +1,76 @@
+{
+  "path": "/resources/guard-software-requirements-brief/",
+  "title": "Write a requirements brief before buying guard software | Patrovex",
+  "description": "Turn guard-company workflows into clear software requirements, priorities, constraints and decision measures before speaking to vendors.",
+  "h1": "Write a requirements brief before buying guard software",
+  "lede": "A short internal brief keeps a software search focused on the work your team needs to do. It is not a feature wish list and it is not yet an RFP.",
+  "blocks": [
+    {
+      "h2": "Start with the work that is hard today",
+      "p": "<a href='https://canadabuys.canada.ca/en/buyer-s-portal/buyer-s-guide/plan/define-requirement/review-statement-work' style='color:var(--brand);font-weight:600'>CanadaBuys' statement-of-work guide</a> says requirements, deliverables, schedule and responsibilities should be clear before offers are requested. <a href='https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf' style='color:var(--brand);font-weight:600'>British Columbia's technology-purchasing readiness checklist</a> also asks buyers to define business goals, requirements and success measures before selecting a product. Those are public-sector guides, but the discipline is useful for a private buyer too."
+    },
+    {
+      "h2": "Map the workflows and boundaries",
+      "p": "Pick a small set of workflows that represent an ordinary week and a difficult one. For example, a shift changes at short notice, a clock-in needs review, a client asks about a report, or a supervisor has to find an open issue. For each workflow, write the people involved, the information they need, the handoff, the expected outcome and what happens if the system is unavailable.",
+      "bullets": [
+        "Which sites, guard counts, shifts and user groups are in scope?",
+        "Which record or system is the source of truth for each field?",
+        "Which actions need a person to approve or correct them?",
+        "What must the product connect to, and what can remain manual?",
+        "What is outside scope for this purchase?"
+      ]
+    },
+    {
+      "h2": "Separate must-haves from preferences",
+      "p": "Mark a requirement as mandatory only when failure would make the product unsuitable or the purchase impossible. For everything else, name the priority and why it matters. Add a way to verify each item: a document, a live demonstration, a test account, a written supplier response or a contract term. Do not use words such as 'easy' or 'real time' without saying what a buyer would observe.",
+      "note": "This internal brief defines the need. The <a href='/resources/guard-software-rfp-outline/' style='color:var(--brand);font-weight:600'>RFP outline</a> turns selected requirements into a comparable request to vendors."
+    },
+    {
+      "h2": "Record constraints and measures",
+      "p": "A requirements brief is ready when an operations manager, a guard representative, finance and the person responsible for technology can explain the same need and agree what evidence would count. Keep the approved version and note who can change its scope."
+    },
+    {
+      "h2": "Turn the brief into a working record",
+      "p": "Review the brief once with the people who will evaluate proposals. If a requirement cannot be measured, make the decision rule more specific before contacting vendors. Keep the approved copy dated so an updated scope is visible.",
+      "bullets": [
+        "Scope: which company, site types and workflows are included?",
+        "Priority: what fails if the requirement is not met?",
+        "Evidence: how will the buyer know the requirement is met?",
+        "Dependency: which internal team or outside system must be involved?",
+        "Exclusion: what does this purchase deliberately not cover?"
+      ]
+    },
+    {
+      "h2": "Test the brief against a real decision",
+      "p": "Keep the source of each requirement visible: a client contract, a staff workflow, an existing system dependency or an approved business objective. That makes it easier to explain why the request exists if a vendor challenges it or a stakeholder asks to remove it. Revisit the list before release, not after proposals arrive."
+    }
+  ],
+  "claims": [
+    {
+      "text": "CanadaBuys recommends clearly identifying requirements, deliverables, schedules and responsibilities before solicitation.",
+      "screen": "CanadaBuys, Review a statement of work, published 2026-01-30"
+    },
+    {
+      "text": "British Columbia's readiness checklist covers goals, requirements, success measures, stakeholders and system fit.",
+      "screen": "BC Organizational Readiness Checklist, updated 2025-08-08"
+    }
+  ],
+  "sources": [
+    "https://canadabuys.canada.ca/en/buyer-s-portal/buyer-s-guide/plan/define-requirement/review-statement-work",
+    "https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf"
+  ],
+  "excluded": [
+    {
+      "item": "A fixed set of features every guard company needs",
+      "why": "Site, contract and operational requirements vary."
+    },
+    {
+      "item": "A price estimate or promised savings",
+      "why": "No buyer-specific system scope or cost baseline was supplied."
+    },
+    {
+      "item": "A ready-to-issue procurement document",
+      "why": "The brief is an internal starting point and needs buyer review."
+    }
+  ]
+}

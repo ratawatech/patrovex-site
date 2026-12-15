@@ -1,0 +1,27 @@
+{
+  "path": "/resources/policy-change-briefing/",
+  "title": "Brief guards on a change to site instructions | Patrovex",
+  "description": "Make a revised instruction easy to find, easy to repeat back and hard to confuse with the old version.",
+  "h1": "Brief guards on a change to site instructions",
+  "lede": "A change is not fully handed over because someone sent a new document. The people working the post need to know which instruction changed, when it starts and who answers questions about it.",
+  "blocks": [
+    {
+      "h2": "Say what changed in one line",
+      "p": [
+        "Give the instruction a version or effective date. Summarise the difference in ordinary words and point to the approved copy. If several items changed, separate what applies to the next shift from what starts later. Replace old copies where possible rather than asking guards to reconcile two versions at the post."
+      ]
+    },
+    {
+      "h2": "Ask for a useful check-back",
+      "p": [
+        "Ask the incoming guard to tell you how the change affects the first part of their shift. Example: if the handover contact changed, check who the guard will contact and where they can find the details. Keep a short acknowledgement in the agreed place. Do not treat silence or a group message delivery receipt as proof of understanding."
+      ]
+    },
+    {
+      "h2": "Bring the next supervisor into the loop",
+      "p": [
+        "Give the next supervisor the effective date, the shifts already briefed and any questions still open. Ask them to verify that the superseded instruction is no longer being used. See the <a href=\"/resources/post-orders/\">post-order guide</a> for writing duties and the <a href=\"/resources/new-client-site-handoff/\">new-site handoff</a> for putting the first set of instructions in place."
+      ]
+    }
+  ]
+}

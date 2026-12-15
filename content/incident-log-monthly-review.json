@@ -1,0 +1,70 @@
+{
+  "path": "/resources/incident-log-monthly-review/",
+  "title": "Review the incident log once a month | Patrovex",
+  "description": "An internal monthly read of one site's incident log: repeated types, open items, thin entries, and the one instruction worth changing.",
+  "h1": "Review the incident log once a month",
+  "lede": "The log is written one incident at a time and usually read one incident at a time. Read a month of one site in one sitting and you see the site's real problems, which are rarely the ones in the post order.",
+  "blocks": [
+    {
+      "h2": "One site, one month, one sitting",
+      "p": [
+        "Filter the log to a single site and read the month in order. Thirty minutes is enough for most sites, and it is a different exercise from answering a client's question about one incident.",
+        "This is an internal review. It is not the client-facing summary, and it should not be sent as one: it contains open questions, staff names and things you are not ready to put in writing for a client. The client version is <a href='/resources/incident-summary-for-client/' style='color:var(--brand);font-weight:600'>a monthly incident summary a client can read</a>."
+      ]
+    },
+    {
+      "h2": "Four things to count",
+      "bullets": [
+        "The same type at the same place. Three propped doors in a month is a door problem, not three guard problems.",
+        "Incidents still open. An incident that has been open for three weeks is either a client decision or nobody's job.",
+        "Entries with no action taken. These are the ones that read as unfinished if a client ever sees them.",
+        "Incidents logged in the same hour of the shift. A pattern at 03:00 is a patrol or lighting question, not bad luck."
+      ]
+    },
+    {
+      "h2": "The entries that will not survive a question",
+      "p": [
+        "An entry that says nothing found tells a client nothing, because it does not say what was checked. An entry that says patrol completed on a tour the app marks incomplete will be found.",
+        "The test is simple: could somebody who was not there ask one question this record cannot answer? If yes, the record is thin, and the fix is in the checklist, not in the guard. <a href='/resources/duty-checklist-review/' style='color:var(--brand);font-weight:600'>Reviewing a site duty checklist</a> is the place to start."
+      ]
+    },
+    {
+      "h2": "Change one instruction, not five",
+      "p": [
+        "Pick the single instruction that would have prevented the most common incident this month, and revise it through the normal route: <a href='/resources/policy-change-briefing/' style='color:var(--brand);font-weight:600'>briefing guards on a change to site instructions</a>.",
+        "Five changes at once are not read. One change, with a date on it, is."
+      ]
+    },
+    {
+      "h2": "Write three lines and stop",
+      "p": [
+        "What repeated, what is open, what changed. Three lines at the end of the review, dated, in the site folder. Next month's review starts by reading them.",
+        "That is what makes the review worth the half hour: it is the only place the month is looked at as a whole."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no trend chart, no automatic summary and no export button. The log is read on screen and counted by hand. If you need the rows outside the app, ask for an export and allow time for it."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The incident log can be filtered by site and by type.",
+      "screen": "App: Incidents, log filters"
+    },
+    {
+      "text": "Incidents are marked open or closed.",
+      "screen": "App: Incidents, incident record"
+    },
+    {
+      "text": "There is no export button in the app.",
+      "screen": "App: Incidents; /faq/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/faq/"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "path": "/resources/guard-software-procurement-decision-note/",
+  "title": "Write a procurement decision note for guard software | Patrovex",
+  "description": "Document a guard-software procurement recommendation with options, evidence, trade-offs, costs, unresolved risks, conditions and the required approval.",
+  "h1": "Write a procurement decision note for guard software",
+  "lede": "A decision note lets someone who did not attend the demos understand the choice. It should summarize the result without replacing the scorecard or evidence log.",
+  "blocks": [
+    {
+      "h2": "Lead with the decision requested",
+      "p": "State what approval is needed, who can give it and by when. Name the recommended option and the next commitment it would create, such as starting contract review or planning a rollout. If the decision is not ready, say which question remains open and who owns it. Do not bury the ask in a long procurement history."
+    },
+    {
+      "h2": "Summarize how the options were compared",
+      "p": "<a href='https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf' style='color:var(--brand);font-weight:600'>British Columbia's technology readiness checklist</a> asks buyers to define goals, review suppliers and consider costs, training and support. <a href='https://spo.hawaii.gov/procurement-wizard/manual/develop-proposal-eval-strategy/' style='color:var(--brand);font-weight:600'>Hawaii's public-procurement guidance</a> is an example of a structured evaluation with criteria and cost. These sources are not a private buyer's approval policy; use your own delegation and purchasing rules."
+    },
+    {
+      "h2": "Make trade-offs and risks visible",
+      "bullets": [
+        "What the recommended option does better for the stated need, and what it does not cover.",
+        "What the alternative options do better, and why they were not selected.",
+        "The full cost assumptions, term, optional charges and renewal conditions.",
+        "Unresolved security, privacy, integration, support or implementation questions.",
+        "Conditions that must be met before signature or rollout, with an owner and date."
+      ]
+    },
+    {
+      "h2": "Separate recommendation from approval",
+      "p": "A decision note records the recommendation. It does not sign a contract, accept a quote or approve a spend unless the authorized person takes that step under the organization's process. Keep the approval and date with the final note. If an assumption changes, update the note rather than carrying forward an old recommendation as if it still holds."
+    },
+    {
+      "h2": "A short structure to reuse",
+      "p": "Decision requested; business need; options considered; evaluation method; recommendation; cost and term; risks and conditions; approvals; next milestone. Add an appendix reference for the <a href='/resources/guard-software-evaluation-scorecard/' style='color:var(--brand);font-weight:600'>scorecard</a> and <a href='/resources/guard-software-evaluation-evidence-log/' style='color:var(--brand);font-weight:600'>evidence log</a>. Keep the note concise enough that a manager can review it before the decision meeting."
+    },
+    {
+      "h2": "A one-page decision record",
+      "p": "If price, security evidence or implementation scope is still uncertain, state the decision that remains open. A conditional recommendation should say what must be verified, who will verify it and when. Do not hide a risk in an appendix if it could change the result. If the project changes materially, revisit the note instead of treating the earlier approval as a blank cheque.",
+      "note": "Use the evidence log for source records and the scorecard for ratings. The decision note should synthesize them, not duplicate them."
+    },
+    {
+      "h2": "Be clear about conditions and timing",
+      "p": "The note should also identify the next approval needed, the person responsible for the agreement and the date when the recommendation expires or must be revisited. If the quote, scope or risk assessment changes before signature, compare the new facts with the basis of the original recommendation."
+    }
+  ],
+  "claims": [
+    {
+      "text": "British Columbia's readiness checklist covers goals, supplier research, costs, training and support in technology-purchase readiness.",
+      "screen": "BC Organizational Readiness Checklist, updated 2025-08-08"
+    }
+  ],
+  "sources": [
+    "https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/solicitation-and-contract-options/digital_readiness_checklist.pdf",
+    "https://spo.hawaii.gov/procurement-wizard/manual/develop-proposal-eval-strategy/"
+  ],
+  "excluded": [
+    {
+      "item": "A substitute for the buyer's approval workflow",
+      "why": "Approval authority and records are set by the organization."
+    },
+    {
+      "item": "A decision on a named product",
+      "why": "No supplier proposals were evaluated for this guide."
+    },
+    {
+      "item": "A copied score table",
+      "why": "The scorecard and evidence log remain separate records."
+    }
+  ]
+}

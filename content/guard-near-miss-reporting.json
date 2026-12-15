@@ -1,0 +1,63 @@
+{
+  "path": "/resources/guard-near-miss-reporting/",
+  "title": "Near-miss reporting for security guards | Patrovex",
+  "description": "How a security guard can report a near miss clearly, preserve what was observed, protect privacy and give a supervisor enough detail to follow up.",
+  "h1": "Report a near miss before it is forgotten",
+  "lede": "A near miss is a close call where someone could have been hurt or something could have gone wrong, even if no injury or damage followed. A short, factual report gives the team a chance to fix a hazard before another shift meets it.",
+  "blocks": [
+    {
+      "h2": "Separate the event from the outcome",
+      "p": "Write down what nearly happened, not just that nobody was hurt. A loose cable that someone stepped over, a door that swung into a walkway or a vehicle that stopped short are different observations. Record the location, time, people involved by role where possible, what happened immediately before the close call and what made it safe to continue. Do not blame a person or guess at intent."
+    },
+    {
+      "h2": "Make the record useful for a fix",
+      "p": "OSHA recommends investigating close calls to identify hazards and causes, then implementing corrective action. Its worker participation guidance also says people need to feel able to report concerns without retaliation. A guard should know which channel to use, who receives the report and how to raise an urgent hazard while still at the site.",
+      "bullets": [
+        "Describe the condition or sequence in plain words",
+        "Say whether the hazard is still present and whether anyone remains at risk",
+        "List the immediate steps already taken and who was told",
+        "Attach only the evidence allowed by the site and contract",
+        "Leave a question marked open when it needs a supervisor or site owner to decide"
+      ]
+    },
+    {
+      "h2": "Follow up without turning it into blame",
+      "p": "The supervisor should acknowledge the report, decide who can assess the condition, and tell the guard whether the immediate issue is controlled. A later review asks whether the change worked, not only whether a work order was marked done. If the condition returns, reopen the follow-up and record what changed. <a href='/resources/security-supervisor-daily-checklist/' style='color:var(--brand);font-weight:600'>Use the supervisor checklist</a> to give open work an owner and a next review time."
+    },
+    {
+      "h2": "Near miss or incident?",
+      "p": "Use the organization's own categories. If a person was injured, property was damaged or an incident occurred, follow the incident reporting process even when the event also included a near miss. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>The incident report guide</a> covers objective facts, while this page focuses on close calls and hazards."
+    },
+    {
+      "kind": "band",
+      "h2": "Use the approved reporting route",
+      "p": "Patrovex does not have a separate near-miss workflow or an automatic safety investigation. Keep the report in the employer's approved safety system and do not enter private health or personnel details into the shared demo. Read OSHA's <a href='https://www.osha.gov/incident-investigation/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>incident investigation overview</a> and <a href='https://www.osha.gov/safety-management/worker-participation' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>worker participation guidance</a>; local rules and the employer's process determine what must be reported."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex has no dedicated near-miss workflow or automatic safety investigation.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/incident-investigation/",
+    "https://www.osha.gov/safety-management/worker-participation",
+    "https://www.osha.gov/safety-management/hazard-prevention",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Legal advice about which near misses must be reported",
+      "why": "Reporting duties depend on jurisdiction and the site process."
+    },
+    {
+      "item": "A root-cause conclusion based on one short report",
+      "why": "A review may need information from several workers and the site owner."
+    },
+    {
+      "item": "A claim that a software entry alone fixes a hazard",
+      "why": "A named owner must implement and verify the action."
+    }
+  ]
+}

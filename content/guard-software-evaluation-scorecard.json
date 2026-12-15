@@ -1,0 +1,65 @@
+{
+  "path": "/resources/guard-software-evaluation-scorecard/",
+  "title": "Score security guard software against the work | Patrovex",
+  "description": "Build a vendor scorecard with mandatory gates, weighted criteria, consistent rating definitions and a clear separation from price and evidence notes.",
+  "h1": "Score security guard software against the work",
+  "lede": "A scorecard is useful only when the criteria and rating rules are chosen before vendors are compared. It is one part of an evaluation, not a substitute for evidence or a final decision.",
+  "blocks": [
+    {
+      "h2": "Choose criteria from the approved requirements",
+      "p": "<a href='https://spo.hawaii.gov/procurement-wizard/manual/develop-proposal-eval-strategy/' style='color:var(--brand);font-weight:600'>Hawaii's procurement guidance</a> describes evaluation using mandatory requirements, evaluation criteria and cost/price, and says criteria should be tailored to the procurement. That rule applies to Hawaii public procurement. Private buyers can still use the same discipline without treating it as a legal requirement."
+    },
+    {
+      "h2": "Write the rating scale before scoring",
+      "p": "Define what a low, middle and high rating mean in observable terms. One simple scale might distinguish 'not addressed', 'vendor assertion only', 'documented response', and 'demonstrated against the stated scenario'. Keep a separate evidence reference beside each rating. If two evaluators disagree, record why before settling the score instead of averaging away the difference.",
+      "bullets": [
+        "List each criterion and its weight; check that weights add to the total you chose.",
+        "Set any minimum technical or operational threshold in advance.",
+        "Decide how price is normalized, including term, units and one-time costs.",
+        "Make clear how missing answers, exceptions and assumptions are treated.",
+        "Do not change weights after proposals arrive without following your procurement rules."
+      ]
+    },
+    {
+      "h2": "Use the score as a comparison aid",
+      "p": "The <a href='/resources/guard-software-evaluation-evidence-log/' style='color:var(--brand);font-weight:600'>evidence log</a> records claims and proof without ranking suppliers. The <a href='/resources/guard-software-procurement-decision-note/' style='color:var(--brand);font-weight:600'>decision note</a> explains what the team recommends and why."
+    },
+    {
+      "h2": "Check for bias and gaps before using it",
+      "p": "Ask someone outside the project to read the criteria. Could two reviewers interpret the same answer similarly? Are any weights really just a preference? Is the cost score compatible with the written pricing form? Did the team include a user who understands the actual shift work? Keep the scoring sheet versioned and restrict editing while evaluation is under way."
+    },
+    {
+      "h2": "Keep scoring consistent across reviewers",
+      "p": "Choose weights because the requirement matters, not because the arithmetic makes a preferred product win. For example, an operations team may decide that workflow fit and support are more important than a visual feature count. Keep any such choice tied to the approved brief, and document conflicts of interest or recusal rules before scoring begins.",
+      "note": "A scorecard supports a decision; it does not make one. Read the written exceptions, contract risk and unresolved evidence before recommending an award."
+    },
+    {
+      "h2": "Avoid false precision in the total",
+      "p": "After scoring, compare the close items qualitatively. A small mathematical difference should not erase a meaningful contract exception or missing security answer. Explain those issues in the decision note and identify whether the procurement rules permit clarification or require a new process."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hawaii Procurement guidance distinguishes mandatory requirements, evaluation criteria and cost/price, and states that its agencies should tailor and disclose criteria under Hawaii rules.",
+      "screen": "Hawaii Procurement Wizard, proposal evaluation strategy"
+    }
+  ],
+  "sources": [
+    "https://spo.hawaii.gov/procurement-wizard/manual/develop-proposal-eval-strategy/",
+    "https://www.cisa.gov/software-acquisition-guide/tool"
+  ],
+  "excluded": [
+    {
+      "item": "A universal set of score weights",
+      "why": "The right weights depend on the buyer's requirements and procurement rules."
+    },
+    {
+      "item": "A recommendation to select the highest total automatically",
+      "why": "Mandatory failures, contract exceptions and unpriced risks still need review."
+    },
+    {
+      "item": "A verified ranking of named products",
+      "why": "No named vendors were evaluated for this guide."
+    }
+  ]
+}

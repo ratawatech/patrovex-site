@@ -1,0 +1,72 @@
+{
+  "path": "/resources/site-manager-security-briefing/",
+  "title": "Security briefing checklist for site managers | Patrovex",
+  "description": "A site manager checklist for briefing contract guards on changed conditions, contractor activity, contacts, restricted areas and the next review time.",
+  "h1": "A site briefing guards can act on",
+  "lede": "A site changes faster than a printed post order. A short briefing gives the guard the conditions that are different today, the limits that still apply, and the person to contact when a detail is unclear.",
+  "blocks": [
+    {
+      "h2": "Brief changes, not the whole building",
+      "p": "Use the briefing to explain what has changed since the last shift. A new contractor, a blocked entrance, a delivery outside its normal window, a maintenance job, an event or a temporary restricted area can change what the guard should expect. Keep the routine duties in the post order and make the change easy to distinguish from standing instructions.",
+      "bullets": [
+        "What changed and when the change starts",
+        "Which entrance, floor, yard or work area is affected",
+        "Who is expected on site, and how the guard should verify the visit under the approved process",
+        "Any known hazard or temporary restriction, plus who can clarify it",
+        "The end time or condition that makes the briefing expire"
+      ]
+    },
+    {
+      "h2": "Confirm contacts and the route for urgent issues",
+      "p": "Give the guard a current contact by role for ordinary questions, after-hours problems and urgent incidents. Confirm which channel to use and what information the site contact needs. If emergency procedures, alarms or evacuation routes changed, use the site's approved plan and training. A quick briefing is not a substitute for changing the official plan or training people on it."
+    },
+    {
+      "h2": "Check understanding before the shift begins",
+      "p": "Ask the guard to repeat the affected location, the change, the time it applies and who to call. A read-back catches a wrong door or end time before the post starts. If a contractor or site representative is also involved, make sure they know the same boundary and the way to report an issue. OSHA's guidance for host employers, contractors and staffing agencies stresses communicating site hazards and how to raise a concern before work begins; use its <a href='https://www.osha.gov/safety-management/communication' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>communication and coordination guidance</a> as a planning prompt."
+    },
+    {
+      "h2": "Keep the briefing traceable",
+      "p": "Record who gave the update, when it was given, who received it and when it stops applying. If another briefing replaces it, mark the older instruction as superseded so a later shift does not act on both. Keep the audience limited to people who need the information. Do not place alarm codes, key locations or private details in a general handover or group message. CISA's <a href='https://www.cisa.gov/sites/default/files/2023-09/CISA_Security_Planning_Workbook_508-FINAL.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>Security Planning Workbook</a> is a useful prompt for identifying roles, contacts, risks and communications, but each organization should protect the completed plan under its own rules."
+    },
+    {
+      "h2": "When the update affects an emergency plan",
+      "p": "A changed work area or contact number can affect an emergency response. Ask the person responsible for the site's plan to review it, rather than relying on a verbal note that only covers one shift. OSHA's emergency action plan guidance says plans should be site-specific, communicated and reviewed with employees. Read its <a href='https://www.osha.gov/etools/evacuation-plans-procedures/eap/develop-implement/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>develop and implement an emergency action plan guidance</a>; applicable rules and response procedures depend on the workplace and jurisdiction."
+    },
+    {
+      "kind": "band",
+      "h2": "Know what the software does not hold",
+      "p": "Patrovex can assign a timed duty to a site and guard, but it does not store the site's post order documents, keep a temporary change log or manage visitors. Keep the controlled site instructions in the approved location. See <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>how to separate timed duties from written post orders</a> and <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the guard handover checklist</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex duties have a site, a guard and a due time, but the app does not store post order documents.",
+      "screen": "App: Alerts; Site: /resources/post-orders/"
+    },
+    {
+      "text": "Patrovex does not have visitor management or an in-app chat feature.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/safety-management/communication",
+    "https://www.cisa.gov/sites/default/files/2023-09/CISA_Security_Planning_Workbook_508-FINAL.pdf",
+    "https://www.osha.gov/etools/evacuation-plans-procedures/eap/develop-implement/",
+    "https://patrovex-site.netlify.app/resources/post-orders/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A substitute for a site's controlled emergency plan",
+      "why": "Briefing notes do not replace the owner's approved plan or required training."
+    },
+    {
+      "item": "Security-sensitive alarm, key or access instructions in public notes",
+      "why": "Those details need a protected, approved distribution channel."
+    },
+    {
+      "item": "A claim that Patrovex stores site plans or visitor logs",
+      "why": "Those features are not in the current app."
+    }
+  ]
+}

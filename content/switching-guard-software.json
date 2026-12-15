@@ -1,0 +1,80 @@
+{
+  "path": "/resources/switching-guard-software/",
+  "title": "Switching security guard software: a safe migration checklist | Patrovex",
+  "description": "Plan a security software switch with a data inventory, export test, field mapping, pilot, parallel checks, rollback plan and confirmed exit terms.",
+  "h1": "Switching guard-management software without losing the record",
+  "lede": "A software change touches more than the login. Guards, sites, schedules, attendance, incident records, patrol history and client reports may all have different fields and retention needs. Move in stages, and verify the new system before closing the old one.",
+  "blocks": [
+    {
+      "h2": "Start with the reason for changing",
+      "p": "Before giving notice, check the current agreement for renewal dates, termination notice, export assistance, data return, fees and access after the end date. The <a href='https://assets.gov.ie/static/documents/OGP_Cloud_Services_Procurement_Guidance_Note_-_May_2025.pdf' style='color:var(--brand);font-weight:600'>Government of Ireland's May 2025 cloud procurement guidance</a> includes contract termination and exit management as planning areas. Its guidance applies to Irish public procurement, but the questions are useful to take to any software vendor."
+    },
+    {
+      "h2": "Inventory the records and their owners",
+      "p": "Make a list of the records the team depends on, who owns them, how long they must be retained, and which records need attachments or audit history. Do not assume every item in the old system should be copied into the new one. Ask the people who use the records, and check the applicable contract and retention rules before deleting or transferring personal information.",
+      "bullets": [
+        "People, roles, licence dates and site assignments",
+        "Sites, client links, shift history and attendance corrections",
+        "Incident reports, photos, patrol routes and checkpoint history",
+        "Pay and invoice records that must reconcile to the original period",
+        "Open items, upcoming shifts, access permissions and named contacts"
+      ]
+    },
+    {
+      "h2": "Test the export before the deadline",
+      "p": "The <a href='https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/multiple-award-schedule-it/cloud-and-cloud-related-services/cloud-sin-ordering-guidance' style='color:var(--brand);font-weight:600'>US General Services Administration's cloud buying guidance</a> asks agencies to consider data portability, migration, data recovery and exit procedures, and warns that egress charges can affect the ability to move. That is federal cloud-procurement guidance, not a rule for guard software, but the exit questions are useful for a buyer's planning."
+    },
+    {
+      "h2": "Map and check a small pilot",
+      "p": "For one example of a staged import flow, <a href='https://attlock.com/platform/security-companies' style='color:var(--brand);font-weight:600'>Attlock describes</a> exporting records, mapping columns, resolving validation issues and reviewing the import before creating records. That is one vendor's stated workflow, not proof that another product offers the same process."
+    },
+    {
+      "h2": "Run the changeover in a controlled window",
+      "p": "Set a cutover date that avoids the busiest roster handoff. Tell managers and guards which system is authoritative during each stage. For a short period, check a small set of critical records in both systems: the next shift, clock-in, a patrol scan, an incident and the resulting report. Assign one person to resolve differences. Do not let two systems silently become the source of truth for the same shift.",
+      "bullets": [
+        "Freeze or record the final changes in the old system before the last export.",
+        "Confirm that future shifts and open incidents are present in the new system.",
+        "Check staff access and remove accounts that should not carry over.",
+        "Agree how to revert or keep the old system available if a critical workflow fails.",
+        "Keep an owner and a date for final reconciliation."
+      ]
+    },
+    {
+      "h2": "Do not close the old account until the checks pass",
+      "p": "For a vendor-evaluation checklist, see <a href='/resources/buying-guard-software/' style='color:var(--brand);font-weight:600'>questions to ask before buying guard software</a>. Do not enter real guard or incident data into Patrovex's public demo; it is seeded and shared."
+    }
+  ],
+  "claims": [
+    {
+      "text": "GSA cloud procurement guidance covers data portability, migration support, data recovery and exit procedures.",
+      "screen": "GSA Cloud SIN Ordering Guidance"
+    },
+    {
+      "text": "Ireland's OGP cloud guidance includes contract termination and exit management.",
+      "screen": "OGP Cloud Services Procurement Guidance Note, May 2025"
+    },
+    {
+      "text": "Attlock describes an import workflow with column mapping, validation and review before records are created.",
+      "screen": "Attlock security company product page"
+    }
+  ],
+  "sources": [
+    "https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/multiple-award-schedule-it/cloud-and-cloud-related-services/cloud-sin-ordering-guidance",
+    "https://assets.gov.ie/static/documents/OGP_Cloud_Services_Procurement_Guidance_Note_-_May_2025.pdf",
+    "https://attlock.com/platform/security-companies"
+  ],
+  "excluded": [
+    {
+      "item": "A promise that all records can be migrated automatically",
+      "why": "Formats, attachments, history and contracts differ by system."
+    },
+    {
+      "item": "A fixed legal retention period",
+      "why": "Retention depends on the buyer's jurisdiction, client contracts and record type."
+    },
+    {
+      "item": "Any instruction to put live data into the Patrovex public demo",
+      "why": "The demo is shared and uses seeded data only."
+    }
+  ]
+}

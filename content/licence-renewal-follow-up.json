@@ -1,0 +1,27 @@
+{
+  "path": "/resources/licence-renewal-follow-up/",
+  "title": "Follow up on licences before renewals become urgent | Patrovex",
+  "description": "Turn licence dates into a short follow-up routine without making the roster a substitute for verification.",
+  "h1": "Follow up on licences before renewals become urgent",
+  "lede": "A licence date is only a useful reminder if someone follows it through. The office needs to know what the record says, what the guard has supplied and who decides whether an assignment can go ahead.",
+  "blocks": [
+    {
+      "h2": "Separate a notice from a decision",
+      "p": [
+        "Use the licence record to identify what needs checking. An upcoming, missing or expired date is a prompt to review the paperwork, not a conclusion about someone's eligibility. Record who will check it and what evidence is outstanding. Follow the applicable rules and your own review process rather than relying on a label on the roster."
+      ]
+    },
+    {
+      "h2": "Handle two common cases differently",
+      "p": [
+        "If a guard says the renewal was submitted but the date has not changed, do not overwrite the existing date with a guess. Note that confirmation is pending. If the date is simply missing because an old record was imported, find the original source and enter the verified date under the proper account."
+      ]
+    },
+    {
+      "h2": "Give scheduling a usable answer",
+      "p": [
+        "Before new assignments are confirmed, tell the scheduler whether the review is done or still open and who can answer it. Avoid copying personal licence details into a client summary. Use <a href=\"/guard-records/\">Guard records</a> for what the application tracks and <a href=\"/alerts/\">Alerts</a> for the board that helps surface records needing review."
+      ]
+    }
+  ]
+}

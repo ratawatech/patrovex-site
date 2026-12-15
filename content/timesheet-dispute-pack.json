@@ -1,0 +1,75 @@
+{
+  "path": "/resources/timesheet-dispute-pack/",
+  "title": "What to send when a guard disputes their hours | Patrovex",
+  "description": "The four records a guard dispute needs, how to read them before you answer, and how to reply with the arithmetic instead of a promise.",
+  "h1": "What to send when a guard disputes their hours",
+  "lede": "A dispute handled with four records ends in a day. One handled with a promise to look into it ends in a resignation, and the record was there the whole time.",
+  "blocks": [
+    {
+      "h2": "The four records",
+      "bullets": [
+        "The rostered shift, from the week grid: the guard, the site, the start and the end.",
+        "The clock-in and clock-out for that day, with the minutes against the rostered start.",
+        "The guard's seven day timesheet, showing site, in, out, hours and the difference from the roster.",
+        "The payrun row for that guard and that site, with the overtime line if there is one."
+      ]
+    },
+    {
+      "h2": "Read them before you answer",
+      "p": [
+        "Three causes cover most disputes. A shift with no clock-out, where the hours stop early. A clock-in refused outside the geofence, where the guard was on site but the record does not show it. A shift changed after the week closed, where the roster and the attendance no longer agree.",
+        "Name which one it is before you reply. A reply that describes the cause is answered in one message; a reply that asks the guard to explain again is answered in five."
+      ]
+    },
+    {
+      "h2": "Answer with the arithmetic",
+      "p": [
+        "Hours at the rate, overtime after the threshold, and the total. Show the sum rather than the conclusion, and say which row each number came from.",
+        "Where the guard's own count differs, put the two counts side by side. Most disagreements end when the difference turns out to be one shift, or one hour at the overtime boundary. <a href='/resources/overtime-and-pay-maths/' style='color:var(--brand);font-weight:600'>The maths between a clock-out and a payrun</a> sets out the three errors that make a payrun wrong."
+      ]
+    },
+    {
+      "h2": "When the record is wrong",
+      "bullets": [
+        "Say plainly what the record shows, what it should show, and how you know.",
+        "Correct the record first, then rebuild the payrun from it. A payrun edited on its own will disagree with attendance at the next audit.",
+        "Give the date the correction will be paid, and confirm it when it is."
+      ]
+    },
+    {
+      "h2": "Keep the answer in one place",
+      "p": [
+        "One message, with the records attached or described, and one closing line saying what happens next. A dispute spread across four channels is a dispute that gets reopened.",
+        "If the same gap keeps producing disputes at one site, the cause is the site, not the guards. <a href='/resources/geofenced-clock-in/' style='color:var(--brand);font-weight:600'>A timesheet needs a place, not just a time</a> covers the geofence side."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "No payslips are issued and no payment is made. Nothing is emailed to a guard from inside the app. The pack is assembled by hand and sent by you."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The guard view shows the last seven days as a timesheet with site, in, out, hours and the difference from the roster.",
+      "screen": "App: guard view, My timesheet"
+    },
+    {
+      "text": "Late is recorded in minutes against the rostered start.",
+      "screen": "App: guard view, My timesheet; Dashboard"
+    },
+    {
+      "text": "Payruns are built from approved attendance with overtime after the threshold set for the company.",
+      "screen": "App: Payroll, payrun"
+    },
+    {
+      "text": "Nothing is emailed from the app and no payment is taken.",
+      "screen": "/features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/geofenced-clock-in/"
+  ]
+}

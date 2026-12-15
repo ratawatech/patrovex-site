@@ -1,0 +1,27 @@
+{
+  "path": "/resources/monthly-client-service-review/",
+  "title": "Run a monthly service review with a client | Patrovex",
+  "description": "Use a small set of comparable site records to review service, settle questions and agree next month's actions.",
+  "h1": "Run a monthly service review with a client",
+  "lede": "A monthly meeting works better when both sides review the same period and know why a number might change. Start with a few questions about the agreed service rather than a long slide deck of totals.",
+  "blocks": [
+    {
+      "h2": "Agree the date range and sites",
+      "p": [
+        "List the sites and dates included before adding up records. If a new post opened halfway through the month, show it separately instead of comparing its total with a full month. Bring a few examples of exceptions and explain what was resolved versus what still needs a decision."
+      ]
+    },
+    {
+      "h2": "Use measures the client can read back",
+      "p": [
+        "Choose a number that addresses each question. For a question about coverage, start with the agreed schedule and matching attendance. Do not use incident count alone to say that a site became safer or less safe. A change in what gets recorded can move that count without a change on the ground."
+      ]
+    },
+    {
+      "h2": "Finish on work someone can own",
+      "p": [
+        "Write down the next action, its owner and when the client can expect an update. Keep internal pay details and staff feedback out of the meeting notes unless there is a separate reason to share them. The <a href=\"/resources/guard-company-kpis/\">operations metrics guide</a> offers measures to pick from, and the <a href=\"/resources/client-daily-report/\">daily report guide</a> covers the shorter report between meetings."
+      ]
+    }
+  ]
+}

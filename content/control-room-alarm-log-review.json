@@ -1,0 +1,64 @@
+{
+  "path": "/resources/control-room-alarm-log-review/",
+  "title": "Review control-room alarm records at handover | Patrovex",
+  "description": "A record-quality checklist for reviewing and handing over control-room alarm entries without confusing an alert, an investigation and a confirmed incident.",
+  "h1": "Review the alarm log for handoff gaps",
+  "lede": "A control-room alarm log is useful only if the next operator can tell what was received, what was acknowledged and who owns the next update. This guide is about record quality, not alarm triage or technical response.",
+  "blocks": [
+    {
+      "h2": "Keep one entry tied to one event",
+      "p": "Use the site's approved record system and reference method. For each entry, keep the time received, source, location at the level the system permits, status, person who acknowledged it and next owner. Keep the report factual. An alarm is a signal to follow the procedure; it is not by itself proof that an incident occurred."
+    },
+    {
+      "h2": "Check the handoff fields",
+      "p": "At shift change, review open entries for gaps before accepting the desk. The outgoing operator explains what is still active; the incoming operator repeats the status and next action for items that need attention.",
+      "bullets": [
+        "Is the entry time clear and tied to the source record?",
+        "Does the current status distinguish received, acknowledged and resolved?",
+        "Is there a named role or person responsible for the next update?",
+        "Is the next check time or trigger recorded when one is required?",
+        "Was a duplicate or false alert linked to the right entry rather than silently deleted?"
+      ]
+    },
+    {
+      "h2": "Correct the record without hiding history",
+      "p": "If a timestamp, status or owner is wrong, use the site's correction process so the original information and the correction remain traceable. Do not delete an entry just because the event was a false alarm or did not require a response. Where an entry may expose personal or security-sensitive information, restrict access to the approved audience. An entry marked 'acknowledged' with no next owner is still open; ask the responsible person for the latest status, record the time and keep the next update assigned. Do not change it to 'resolved' because the previous operator left. If two entries refer to one event, link or cross-reference them using the approved process instead of deleting one."
+    },
+    {
+      "h2": "Use the response plan for decisions",
+      "p": "This checklist does not decide what an alarm means or who should respond. Follow the controlled site procedure for urgency and escalation. <a href='/resources/control-room-incident-triage/' style='color:var(--brand);font-weight:600'>The incident triage guide</a> covers the first report; this page covers the record passed to the next operator."
+    },
+    {
+      "kind": "band",
+      "h2": "Patrovex does not maintain alarm logs",
+      "p": "Patrovex has incident records but no alarm-monitoring or control-room event log. Keep the authoritative record in the site's approved system. NPSA's <a href='https://www.npsa.gov.uk/system/files/documents/npsa-control-rooms-guidance-dec-2016.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>Control Rooms Guidance</a> is written for UK critical infrastructure and should be adapted to the organization's own procedures."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex has incident records but no alarm-monitoring or control-room event log.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.npsa.gov.uk/system/files/documents/npsa-control-rooms-guidance-dec-2016.pdf",
+    "https://www.hse.gov.uk/humanfactors/topics/communications.htm",
+    "https://www.osha.gov/etools/evacuation-plans-procedures/eap/reporting-emergencies",
+    "https://patrovex-site.netlify.app/resources/control-room-incident-triage/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Instructions for interpreting a real alarm or incident",
+      "why": "The site plan and trained operator determine response."
+    },
+    {
+      "item": "Actual alarm thresholds, system names, locations or coverage weaknesses",
+      "why": "Those details are sensitive and site-specific."
+    },
+    {
+      "item": "A claim that an alarm record proves an incident occurred",
+      "why": "An alert and a confirmed incident are different record states."
+    }
+  ]
+}

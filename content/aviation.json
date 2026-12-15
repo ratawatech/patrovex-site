@@ -1,0 +1,81 @@
+{
+  "path": "/industries/aviation/",
+  "title": "Security for airports and air cargo sites | Patrovex",
+  "description": "Gate shifts and perimeter rounds at an airport or cargo site, with scanned checkpoints, incident records and a daily report for the site operator.",
+  "h1": "Gate shifts and perimeter rounds at an aviation site",
+  "lede": "An airport or a cargo apron is a fence, a set of gates, and a long stretch of hours where nothing happens until it does. The guard company's job is to prove the hours were covered and the fence was walked.",
+  "blocks": [
+    {
+      "h2": "Posts that have to be filled on time",
+      "p": "Aviation work is unforgiving about a late post. A gate that opens late holds up vehicles that have nowhere else to wait.",
+      "bullets": [
+        "Gate and vehicle checkpoint posts, cargo yard, apron access, and a control room post if the contract has one",
+        "Shifts are rostered by post on the week grid, so the same post does not go unfilled twice",
+        "On time or late is recorded in minutes against the rostered start, and an early clock-in is shown as early",
+        "A shift that started with nobody clocked in appears on the dashboard and on the alerts board"
+      ]
+    },
+    {
+      "h2": "The perimeter round",
+      "p": "A perimeter round is only useful if it can be shown to have happened. A route with ordered checkpoints does that: fence line, cargo doors, fuel point, airside gate.",
+      "bullets": [
+        "Each checkpoint has one short code printed on a tag and stuck where the checkpoint is",
+        "The guard scans the tags on their phone, in order, and the tour is stamped with the time of every scan",
+        "Tour history keeps the last twenty tours per site, and a tour with a missing checkpoint is marked incomplete",
+        "A checkpoint scanned twice in one tour counts once, so a second walk past does not hide a missed one"
+      ]
+    },
+    {
+      "h2": "When something happens at the fence",
+      "p": "At a fence, the incidents worth recording are attempts as much as losses: an unauthorised approach, a cut chain, a door found open. Write it down while the guard is still at the spot, with the type, the severity, the action taken and a photo if the light allows. Filter the log by site and by type when the operator asks what has been happening at the north gate."
+    },
+    {
+      "h2": "What it does not cover",
+      "p": "Worth knowing before it is put in front of an airport operator.",
+      "bullets": [
+        "No access control, badge issue, screening or escort records",
+        "No CCTV or alarm integration",
+        "No live GPS trail along the patrol path; the proof is the scan at each checkpoint",
+        "No regulatory certification of any kind. This is an operational record, not a compliance certificate"
+      ]
+    },
+    {
+      "h2": "What to look for in the demo",
+      "p": "Open Sites and look at how a fence radius is set for a large yard. Open Patrols, run a tour and close it, then read the tour history. Open Reports to see an unauthorised access incident with its severity and the action taken."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Shifts are rostered on a week grid, with late minutes recorded against the rostered start.",
+      "screen": "https://patrovex.netlify.app/schedule/"
+    },
+    {
+      "text": "Sites hold a geofence radius and coordinates used to check a clock-in.",
+      "screen": "https://patrovex.netlify.app/sites/"
+    },
+    {
+      "text": "Patrol routes are ordered checkpoints with tag codes, and tour history keeps the last twenty tours per site.",
+      "screen": "https://patrovex.netlify.app/patrol/"
+    },
+    {
+      "text": "Incident kinds include unauthorised access, trespass, theft, damage, vandalism, injury, medical and fire.",
+      "screen": "https://patrovex.netlify.app/reports/"
+    }
+  ],
+  "sources": [
+    "https://patrovex.netlify.app/schedule/",
+    "https://patrovex.netlify.app/sites/",
+    "https://patrovex.netlify.app/patrol/",
+    "https://patrovex.netlify.app/reports/"
+  ],
+  "excluded": [
+    {
+      "item": "Regulator names and screening standards",
+      "why": "No certification or authority to claim, and the rules differ by country."
+    },
+    {
+      "item": "Named airports or cargo operators",
+      "why": "No customer has agreed to be named."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "path": "/resources/guard-equipment-readiness/",
+  "title": "Security guard equipment readiness before a shift | Patrovex",
+  "description": "A simple pre-shift equipment check for security guards: confirm assigned items are present, serviceable, familiar and reported through the right channel.",
+  "h1": "Check assigned equipment before the shift",
+  "lede": "A guard should not discover a dead radio or damaged safety item when a task already needs it. A short readiness check confirms the assigned equipment is present, suitable for the post and handled under the employer's instructions.",
+  "blocks": [
+    {
+      "h2": "Check the condition and the assignment",
+      "p": "Use the equipment list and inspection method approved by the employer. Confirm each assigned item is present, charged or otherwise ready for its intended use, and free of obvious damage. Check that the guard knows the limitations and the reporting route. Personal protective equipment must match the hazard and the worker's training; a generic checklist cannot decide what is needed at a particular site.",
+      "bullets": [
+        "Compare the items with the authorized issue list for the role",
+        "Look for damage or a warning that would make an item unsafe to use",
+        "Follow the manufacturer's instructions for testing, cleaning and storage",
+        "Report a missing or damaged item before the assignment starts",
+        "Do not repair, modify or substitute equipment unless the employer's process authorizes it"
+      ]
+    },
+    {
+      "h2": "Record the exception, not a false pass",
+      "p": "If an item fails the check, mark it as unavailable and tell the supervisor through the approved route. Record who was told and what temporary decision was made. If the item is required for safe work, use the employer's stop-work or reassignment rule. Do not hide a failure by checking a box or borrowing an item that has not been inspected. Before a newly assigned item is used, the guard should know how it works, what it cannot do and how to report a fault. If the task requires training the guard has not received, stop and ask the supervisor rather than improvising."
+    },
+    {
+      "h2": "Close the loop when an item is replaced",
+      "p": "The supervisor or equipment owner should confirm whether the item was repaired, replaced or removed from use. Keep a record of the new item's identifier only if the organization uses one, and protect any personal or asset data according to its rules. Do not share inventories or equipment locations publicly. For a general equipment checklist, see the <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>post order guide</a> and <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>guard handover guide</a>."
+    },
+    {
+      "kind": "band",
+      "h2": "No equipment inventory in Patrovex",
+      "p": "The current app does not track a guard's radio, keys, uniform or PPE. Keep the authoritative issue and maintenance record in the employer's approved system. OSHA's <a href='https://www.osha.gov/sites/default/files/2024-04/PPE_English_OSHA_THAP-508.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>PPE training material</a> is a general introduction to selection, limitations, inspection and care; follow the specific instructions and local requirements that apply to each item."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex does not keep an equipment inventory or inspection record.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/sites/default/files/2024-04/PPE_English_OSHA_THAP-508.pdf",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/post-orders/"
+  ],
+  "excluded": [
+    {
+      "item": "A universal equipment list for every guard post",
+      "why": "Items depend on the hazards, contract, training and employer policy."
+    },
+    {
+      "item": "Instructions for maintaining security devices or site access systems",
+      "why": "Such procedures need the owner's controlled instructions."
+    },
+    {
+      "item": "A claim that Patrovex tracks equipment",
+      "why": "The current product has no equipment register."
+    }
+  ]
+}

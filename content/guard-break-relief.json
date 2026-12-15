@@ -1,0 +1,58 @@
+{
+  "path": "/resources/guard-break-relief/",
+  "title": "Break relief for a fixed security post | Patrovex",
+  "description": "A clear handoff for relieving a fixed post during a break: confirm cover, pass the current status, keep the record accurate and escalate a missed relief.",
+  "h1": "Relieve a fixed post without losing cover",
+  "lede": "A break is a real handover, even when the person leaving the post expects to be back soon. The relief guard needs enough information to take responsibility, and the site needs a clear process if the relief does not arrive.",
+  "blocks": [
+    {
+      "h2": "Confirm the relief before leaving",
+      "p": "The outgoing guard should confirm that the authorized relief person is present and has accepted the post. When no relief arrives, the outgoing guard should remain where the coverage plan requires and contact the supervisor through the approved route. The supervisor can decide whether to send an approved replacement, adjust the service or notify the site contact. The guard should not leave the post or move to a different location on an informal promise. Record the time the relief was expected, the contact made and the decision received, then update the next shift if the issue is still open.",
+      "bullets": [
+        "Confirm who is taking over and when the change begins",
+        "Pass on the current status of the post and any open item that affects the next few minutes",
+        "Use the approved log to note the relief time and any exception",
+        "Tell the supervisor if the relief is late, unavailable or not approved for that assignment"
+      ]
+    },
+    {
+      "h2": "Keep the handoff short and relevant",
+      "p": "A break relief does not need a full shift history. It does need the current task, the condition that should be watched and the person to contact for a decision. If an event needs a longer record, make the incident entry separately and refer to its status in the handoff. <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>Use the shift handover guide</a> for open incidents and the <a href='/resources/shift-scheduling/' style='color:var(--brand);font-weight:600'>guard scheduling guide</a> for the weekly roster."
+    },
+    {
+      "h2": "The supervisor owns the coverage decision",
+      "p": "The supervisor should know who can authorize a temporary change, what client contact must be informed and how to document an exception. Do not ask the outgoing guard to make a coverage promise they do not have authority to make. If an approved relief cannot be found, follow the site's planned contingency rather than improvising a new post or moving a guard without checking the assignment."
+    },
+    {
+      "kind": "band",
+      "h2": "Follow local break rules and keep expectations honest",
+      "p": "Break timing and coverage obligations depend on local law, the employment arrangement and the service contract. This guide sets no threshold. Patrovex can hold roster and attendance records, but it does not schedule break relief or confirm that a post is covered during a break. Use the employer's approved process and record actual times rather than editing the roster to match the plan."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records roster and attendance but does not schedule break relief.",
+      "screen": "App: Schedule, Attendance; Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm",
+    "https://www.hse.gov.uk/humanfactors/topics/good-practice-guidelines.htm",
+    "https://patrovex-site.netlify.app/resources/shift-scheduling/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Legal advice on break timing or on-duty breaks",
+      "why": "Requirements depend on location, contract and worker status."
+    },
+    {
+      "item": "A universal staffing ratio or relief deadline",
+      "why": "Coverage requirements differ by site and service agreement."
+    },
+    {
+      "item": "A product promise that the app assigns break relief",
+      "why": "The current app does not have a break relief scheduler."
+    }
+  ]
+}

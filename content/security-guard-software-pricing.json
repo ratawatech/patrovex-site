@@ -1,0 +1,63 @@
+{
+  "path": "/resources/security-guard-software-pricing/",
+  "title": "Security guard software pricing: compare real costs | Patrovex",
+  "description": "Compare per-guard and per-site pricing, included features, add-ons, setup and exit costs before buying security guard management software.",
+  "h1": "Security guard software pricing: compare the whole bill",
+  "lede": "A low monthly rate can become an expensive plan if the number of billable guards, sites, admin users or add-ons changes the total. Compare the unit, what it includes, and what happens when your operation changes.",
+  "blocks": [
+    {
+      "h2": "Start with the unit on the quote",
+      "p": "Ask what the vendor counts. A quote may be built around active guards, all rostered guards, sites, staff accounts, a company-wide tier, or a base fee plus usage. Two monthly totals are not comparable until both vendors price the same unit and define it the same way.<br><br>Some providers split the bill across units. For example, when checked on 15 December 2026, <a href='https://praetor.ai/pricing' style='color:var(--brand);font-weight:600'>Praetor's pricing page</a> listed its main tiers per guard and a separate per-site client portal price. <a href='https://opspot.io/pricing/' style='color:var(--brand);font-weight:600'>Opspot's pricing page</a> showed a paid per-guard tier alongside a free tier with limits. These are examples of how plans are presented, not a price average or endorsement. Check the vendor's current quote and terms before relying on a number."
+    },
+    {
+      "h2": "Build one like-for-like example",
+      "p": "Choose an ordinary month for your company and give every vendor the same inputs: the number of guards on payroll, the number scheduled, active sites, office users, clients who need reports, and the number of shifts. Then ask for a second quote for a busy month. A plan that works at 30 guards may price differently at 50, or may require a higher tier before the invoice catches up.",
+      "bullets": [
+        "Does an inactive, seasonal or recently departed guard count toward billing?",
+        "Are supervisors and administrators included, or billed as seats?",
+        "Are sites, client logins, patrol checkpoints, storage or report links capped?",
+        "Does the price change at a tier boundary, and is the whole account repriced or only the additional guards?",
+        "Is the quote monthly or annual, in which currency, and before or after tax?"
+      ]
+    },
+    {
+      "h2": "Separate the subscription from the work of getting started",
+      "p": "The subscription is only one line. Ask for a written first-year total that lists onboarding, data import, configuration, training, integrations, devices, support, and any minimum term. Some of these may be included, optional or unavailable. Do not treat an item as free because it is missing from a sales slide. Ask the vendor to mark each line included, optional, or separately priced.",
+      "bullets": [
+        "Setup and migration: who maps old records, resolves errors and checks the import?",
+        "Training: how many sessions are included, and who trains new starters later?",
+        "Support: what channels and hours are covered, and is urgent support extra?",
+        "Expansion: what happens when a new site, client or guard is added mid-term?",
+        "Leaving: what export formats, assistance, timing and fees apply at contract end?"
+      ]
+    },
+    {
+      "h2": "Compare what each plan actually includes",
+      "p": "Put the functions you need in a grid, then mark each one included, limited, add-on, or not available. For a guard operation, check scheduling, attendance records, patrol evidence, incident records, client reporting, payroll inputs and the ability to export data. A lower plan may show a feature name but impose a cap or require a higher tier. Ask the vendor to demonstrate the exact plan you were quoted, not a different package.",
+      "note": "A feature the team will not use is not a saving. A feature you must buy elsewhere is still part of the cost of the operation."
+    },
+    {
+      "h2": "Use a one-page quote comparison",
+      "p": "This is a narrower follow-on to the <a href='/resources/buying-guard-software/' style='color:var(--brand);font-weight:600'>questions to ask before you buy guard software</a>. For Patrovex's current published plan and product limits, read the <a href='/pricing/' style='color:var(--brand);font-weight:600'>pricing page</a> and <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a>, then confirm any quote directly."
+    }
+  ],
+  "sources": [
+    "https://praetor.ai/pricing",
+    "https://opspot.io/pricing/",
+    "https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/multiple-award-schedule-it/cloud-and-cloud-related-services/cloud-sin-ordering-guidance"
+  ],
+  "excluded": [
+    {
+      "item": "Exact competitor prices",
+      "why": "Prices and plan terms change; the guide compares units and asks readers to verify current quotes."
+    },
+    {
+      "item": "A market-wide average or claim that one pricing model is cheapest",
+      "why": "The total depends on how a buyer's guard count, sites, users and usage fit each plan."
+    },
+    {
+      "item": "Savings promised by switching",
+      "why": "No customer cost data or measured outcome supports a guaranteed saving."
+    }
+  ]
+}

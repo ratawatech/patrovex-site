@@ -1,0 +1,58 @@
+{
+  "path": "/resources/scheduler-planned-absence-reserve/",
+  "title": "Plan reserve cover for overlapping planned absences | Patrovex",
+  "description": "A scheduler's process for forecasting overlapping planned absences, preserving required coverage and confirming reserve availability without relying on stale replies.",
+  "h1": "Plan reserve cover before absences overlap",
+  "lede": "A reserve list helps only when the team knows which future dates may create a coverage gap and has confirmed who is actually available. Plan around the work first, then protect private leave details.",
+  "blocks": [
+    {
+      "h2": "Forecast at the coverage level",
+      "p": "Review the approved schedule for planned absences that overlap on dates, sites or required skills. The scheduler needs to know which posts may be short, not the personal reason someone is away. Use the employer's leave process to determine whether an absence is approved, and do not change it based on a scheduling guess.",
+      "bullets": [
+        "Compare the number and type of posts that must be covered with the people available",
+        "Look for overlaps across sites and assignments, not only within one roster row",
+        "Check which reserve staff have the verified skills and credentials for those posts",
+        "Mark a potential gap early and give it to the person responsible for the plan"
+      ]
+    },
+    {
+      "h2": "Confirm willingness and availability",
+      "p": "A message from last month is not a current commitment. Contact reserve staff through the agreed channel, confirm the dates and location they can cover, and record the answer with its time. Recheck if the assignment changes. Do not assign someone to overlapping work or assume they accepted because they were once available. For example, if two upcoming posts require the same verified skill while several people are already scheduled elsewhere, compare the planned absences with the reserve list, confirm who can take each post and bring any remaining gap to the operations lead before publishing."
+    },
+    {
+      "h2": "Escalate the gap before publishing",
+      "p": "If there are not enough qualified people, tell the operations lead before publishing the final schedule. The lead can use the contract's change process, request another approved resource or discuss a service adjustment with the client. Do not hide an uncovered post by assigning an unverified person. <a href='/resources/last-minute-cover-availability/' style='color:var(--brand);font-weight:600'>Use the short-notice cover list</a> for urgent gaps, and <a href='/resources/shift-scheduling/' style='color:var(--brand);font-weight:600'>the weekly roster guide</a> for the normal schedule."
+    },
+    {
+      "kind": "band",
+      "h2": "Keep leave and availability records separate",
+      "p": "Store leave decisions in the employer's approved system and keep the schedule limited to information needed for coverage. Patrovex can show the roster, but it does not forecast absences or maintain a reserve pool. This guide gives no leave-law advice; use current local rules and the employer's policy."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex does not forecast planned absences or maintain a reserve pool.",
+      "screen": "App: Schedule; Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.hse.gov.uk/humanfactors/topics/good-practice-guidelines.htm",
+    "https://patrovex-site.netlify.app/resources/last-minute-cover-availability/",
+    "https://patrovex-site.netlify.app/resources/shift-scheduling/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Legal advice on leave approval or protected absences",
+      "why": "Rules depend on jurisdiction and the employer's policy."
+    },
+    {
+      "item": "A public roster listing private reasons for leave",
+      "why": "The coverage plan only needs operational availability information."
+    },
+    {
+      "item": "An assignment based on a stale availability reply",
+      "why": "Availability should be confirmed for the actual dates and site."
+    }
+  ]
+}

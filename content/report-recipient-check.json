@@ -1,0 +1,27 @@
+{
+  "path": "/resources/report-recipient-check/",
+  "title": "Check who should receive a client report | Patrovex",
+  "description": "Keep shared reports on the right account, at the right site and with the right recipient.",
+  "h1": "Check who should receive a client report",
+  "lede": "A report can be accurate and still be sent to the wrong place. Check the intended reader before sending it, especially when one client runs several sites or a new person takes over the account.",
+  "blocks": [
+    {
+      "h2": "Keep a current contact list",
+      "p": [
+        "Record which person or mailbox is meant to receive each site report, and who can confirm a change. Avoid copying a recipient list from an old thread just because the subject line matches. If a client asks to include a new person, verify the request through the existing account process before sending anything."
+      ]
+    },
+    {
+      "h2": "Open the version you plan to send",
+      "p": [
+        "Check the site, date and items included. A link that opens without a login should be treated as something a recipient could forward. If it contains incident details or images, check that they are appropriate for this recipient under the agreed process. Use a redacted or reduced version instead if the full record is not needed."
+      ]
+    },
+    {
+      "h2": "Record the send and the owner",
+      "p": [
+        "Keep a note of which address received which report and when. If a bad link goes out, use the existing correction process, including checking whether it can be revoked and what might already have been saved. See <a href=\"/client-reports/\">Client reports</a> and the <a href=\"/security/\">limits of a shared link</a> before making any promise about removing access."
+      ]
+    }
+  ]
+}

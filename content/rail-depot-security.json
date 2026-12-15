@@ -1,0 +1,89 @@
+{
+  "path": "/operations/rail-depot-security/",
+  "title": "Rail depot guard cover: access, walking routes and records | Patrovex",
+  "description": "Guard cover at a rail depot or siding: shift cover at a site with its own safety rules, what a guard records, and why the depot's access and walking rules are not the guard company's to set.",
+  "h1": "Guard cover at a rail depot and siding",
+  "lede": "A depot is a workplace where the track is the hazard and the operator's safety rules come first. A guard post there is mostly about who gets in, who is on site and what happened, recorded in a way the operator can use.",
+  "blocks": [
+    {
+      "h2": "The depot's safety rules come before the guard's routine",
+      "p": "Walking near the line, crossing it, and being on site while movements are underway are governed by the operator's rules and by the competence of the person doing it. RSSB publishes <a href='https://www.rssb.co.uk/standards/where-we-use-rail-standards/traffic-operation-and-management/rules-on-walking-on-or-near-the-line' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>rules on walking on or near the line</a>, and a contract guard is normally not a track-competent person. Agree in writing where the guard may go, which gates they control, and what they do when something is wrong on the track side: report it, do not go and look."
+    },
+    {
+      "h2": "Gate and site access",
+      "p": "Most depot posts are at a vehicle gate or a pedestrian entrance, with the operator's own access control doing the authorising. The guard confirms that the post is manned and that the site's rules are being followed. Where the depot runs a signing-in book, that book stays with the depot; Patrovex has no visitor register. Keep the two records separate and be clear which one the operator will produce in an investigation."
+    },
+    {
+      "h2": "A record of the shift, not of the railway",
+      "bullets": [
+        "Who was rostered at the post and whether they clocked in at the site",
+        "When the gate was opened, closed and locked, if that is the guard's job",
+        "Rounds walked, with checkpoint scans where the depot wants proof",
+        "Incidents: trespassers, damage, a door found open, an unauthorised vehicle",
+        "Who was informed, and what the operator asked for next"
+      ]
+    },
+    {
+      "h2": "Handover where the next shift is the same post",
+      "p": "Depot posts often repeat shift for shift, which makes handover easy to skip. Keep it written: open incidents, any change to the depot's instructions, outstanding duties and anything the incoming guard must not do. A verbal handover at the gate is fine as an addition, never as the only record."
+    },
+    {
+      "h2": "The reporting line",
+      "p": "A daily report per site and date, with shifts, attendance and incidents, is usually what a depot manager wants. Keep it free of operational railway detail: no train movements, no signal or possession information, no photographs of track or equipment unless the operator's plan allows it. Where the depot asks for a monthly summary of trespass incidents and patrol exceptions, it comes from the same records."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No access control, gate interlock or barrier integration",
+        "No track competence, permit or possession records",
+        "No CCTV or alarm integration",
+        "No visitor, contractor or vehicle register"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "When the depot changes its instructions",
+      "p": "Depots change instructions quietly: a gate is closed for works, a walking route moves, a contractor gains a new pass. The guard on the night shift often hears about it last. Keep one version of the instruction, dated, and brief the change at handover rather than leaving it in an email nobody reads at 3am. Where the change affects where a guard may walk, confirm it with the depot's own safety contact before the next shift, because a guard is not the person to judge whether a route is safe.",
+      "bullets": [
+        "One dated version of the site instruction, held in one place",
+        "Changes briefed at handover and recorded in the handover note",
+        "Safety-related changes confirmed by the depot, not by the office",
+        "A record of who was briefed, and when"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>turning a post order into duties</a>, <a href='/resources/site-manager-security-briefing/' style='color:var(--brand);font-weight:600'>a site briefing guards can act on</a> and <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the shift handover checklist</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records shifts, geofenced clock-in, checkpoint tours, incidents and a daily report per site.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no access control, track permit or visitor register.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.rssb.co.uk/standards/where-we-use-rail-standards/traffic-operation-and-management/rules-on-walking-on-or-near-the-line",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/post-orders/"
+  ],
+  "excluded": [
+    {
+      "item": "Track access or walking route instructions",
+      "why": "Competence and the operator's rulebook govern these; a vendor page must not restate them."
+    },
+    {
+      "item": "Depot layout, gate locations or possession procedure",
+      "why": "Operationally sensitive and site specific."
+    },
+    {
+      "item": "A claim that Patrovex manages track permits",
+      "why": "The product has no permit records."
+    }
+  ]
+}

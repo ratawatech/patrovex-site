@@ -1,0 +1,30 @@
+{
+  "path": "/resources/supervisor-post-review/",
+  "title": "Run a supervisor post review | Patrovex",
+  "description": "Compare what a post was asked to do with the available records, document exceptions and give each follow-up an owner.",
+  "h1": "Run a supervisor post review",
+  "lede": "A supervisor review is a small check on whether instructions, shifts and records agree. It works best when the aim is to fix one unclear or repeated issue, rather than give every post an unexplained score.",
+  "blocks": [
+    {
+      "h2": "Start with the instruction in effect",
+      "p": [
+        "For one site and one shift, identify the version of the post instructions the guard actually had. Pick two or three items that can be checked, such as who took over, whether a scheduled duty has a record, and whether an open issue reached the right person.",
+        "A missing entry says the record is missing. It does not automatically establish what somebody did or did not do. Write the question that remains and ask the person closest to the shift."
+      ]
+    },
+    {
+      "h2": "Label what the record supports",
+      "p": [
+        "Use three plain labels: recorded, not recorded, and needs follow-up. Attach a reference to the existing report or log instead of rewriting the story from memory. Keep employee feedback separate from a report meant for a client.",
+        "Example: a handover says a light was out, but has no named recipient. Mark the observation as recorded and the follow-up as unclear. Ask who owns the repair request; do not mark it closed because the next shift did not mention it."
+      ]
+    },
+    {
+      "h2": "Finish with a name and a date",
+      "p": [
+        "For each unresolved item, note who will check it and when. When the next review comes around, look for the result, not a second copy of the same note. If the instruction was ambiguous, update it through the site’s existing approval process.",
+        "Patrovex has separate screens for duties and incident records. This review is a manual checklist, not an inspection or work-order feature. See <a href=\"/resources/post-orders/\">turning post orders into duties</a> and <a href=\"/resources/proving-a-patrol-happened/\">what a patrol record can show</a>."
+      ]
+    }
+  ]
+}

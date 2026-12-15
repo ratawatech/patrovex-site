@@ -1,0 +1,78 @@
+{
+  "path": "/resources/client-reporting-cadence/",
+  "title": "What a client should get daily, weekly and monthly | Patrovex",
+  "description": "A reporting calendar for a security contract: the daily report, the weekly exception summary and the monthly review, what belongs in each and what does not.",
+  "h1": "What a client should get daily, weekly and monthly",
+  "lede": "Most reporting arguments are not about the numbers. They are about a client expecting a weekly summary nobody agreed to send, or a monthly review that arrives with no daily reports behind it.",
+  "blocks": [
+    {
+      "h2": "Agree the calendar before the first month",
+      "p": [
+        "Write the reporting commitments into the contract as a calendar: what the client gets, for which site, on which day and by what time. A commitment nobody wrote down is a commitment somebody will remember differently at month end.",
+        "Four lines are usually enough: a daily report per site, a weekly exception summary, a monthly review, and an incident note sent the same day when something crosses the severity you agreed."
+      ],
+      "bullets": [
+        "Daily: one report per site per day, at a fixed time.",
+        "Weekly: one page of exceptions, not a second copy of the dailies.",
+        "Monthly: the numbers, a comparison with last month, and the actions agreed.",
+        "Same day: an incident the client will hear about from somebody else."
+      ]
+    },
+    {
+      "h2": "Daily is about one site and one day",
+      "p": [
+        "The daily report answers whether the site was covered and whether anything happened. Shifts booked, guards on site, on time, late, no clock-in, the incidents with the action taken, and one note in your own words.",
+        "It is deliberately narrow. A daily report that tries to carry the month is the reason clients stop opening it. The detail of what belongs in it is in <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>what belongs in a client daily report</a>."
+      ]
+    },
+    {
+      "h2": "Weekly is about exceptions",
+      "bullets": [
+        "Late minutes for the week, per site, not per guard.",
+        "Any shift that started uncovered, and what covered it.",
+        "Incidents still open, with the date they opened.",
+        "Patrol tours marked incomplete, by site and by route.",
+        "Anything due in the next seven days that the client needs to act on."
+      ]
+    },
+    {
+      "h2": "Monthly is a comparison",
+      "p": [
+        "The monthly review is the only one where the client is looking for a trend. Coverage against last month, late minutes against last month, incidents by type, and the two or three things you said you would fix, with what happened to them.",
+        "The meeting itself is covered in <a href='/resources/monthly-client-service-review/' style='color:var(--brand);font-weight:600'>running a monthly service review</a>. This page is only about the written calendar that feeds it."
+      ]
+    },
+    {
+      "h2": "A quiet month is still a month",
+      "p": [
+        "A month with no incidents is not a month with nothing to report. Coverage and tour records are the evidence that the site was looked after, and they carry the report. That is a separate question from the calendar, and it is written up in <a href='/resources/quiet-month-client-report/' style='color:var(--brand);font-weight:600'>reporting a month with nothing in it</a>."
+      ]
+    },
+    {
+      "h2": "What the app does and does not do",
+      "p": [
+        "The app builds a daily report for one site and one day, and shares it as a link the client opens without a login. The link expires after thirty days and can be revoked.",
+        "There is no weekly or monthly template, no scheduled sending and no email from inside the app. You assemble those two from the same screens and send them yourself."
+      ],
+      "note": "If the calendar says a time, keep the time. A report that lands at seven in the morning gets read. One that lands at four in the afternoon gets filed with the invoices."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A daily report is built for one site and one day and shared as a link that opens without a login.",
+      "screen": "App: Reports, Daily activity report; /features/"
+    },
+    {
+      "text": "The client link expires and can be revoked.",
+      "screen": "App: Reports, Create client link; stated on /features/"
+    },
+    {
+      "text": "Nothing is emailed or scheduled from inside the app.",
+      "screen": "App: Reports; stated on /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/client-daily-report/"
+  ]
+}

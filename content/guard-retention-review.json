@@ -1,0 +1,30 @@
+{
+  "path": "/resources/guard-retention-review/",
+  "title": "Use handovers to spot why guards leave | Patrovex",
+  "description": "A practical retention review for guard companies: separate preventable post problems from isolated complaints and check whether the fix helped.",
+  "h1": "Use handovers to spot why guards leave",
+  "lede": "An exit interview tells you why one person left. Handovers and short check-ins can show which problems keep coming back before the next person reaches the same point.",
+  "blocks": [
+    {
+      "h2": "Separate the post problem from the person",
+      "p": [
+        "When several people flag the same post, check what that post asks of them before assuming the problem is motivation. Compare assignment changes, travel expectations, unclear instructions and whether breaks can actually be covered.",
+        "Use the same questions with people who stay. Ask which part of the shift is harder than it needs to be and what the incoming guard should know. Record the issue and follow-up without putting personal details into a client report."
+      ]
+    },
+    {
+      "h2": "Make one fix the next shift can feel",
+      "p": [
+        "A supervisor can own a small change: confirm a relief time in advance, clarify which contact is responsible for a recurring issue, or write the missing first-hour instructions. Pick one change per recurring problem so it is clear what you are testing.",
+        "Example: three handovers at one post mention late relief. Before changing everyone’s schedule, compare the rostered handover time with when the change actually happened. If the outgoing guard is regularly left waiting, agree who checks relief and who is called if it is late."
+      ]
+    },
+    {
+      "h2": "Review the result rather than the promise",
+      "p": [
+        "Ask the next few guards at that post whether the change happened. Compare old and new handovers on the same shift type. A week with fewer complaints may mean the problem improved, or simply that fewer people wrote a note. Ask rather than guessing.",
+        "For the part you can set up before a first assignment, use the <a href=\"/resources/guard-onboarding/\">first-week guide</a>. For a simple way to pass an unresolved issue to the next shift, use the <a href=\"/resources/forms/\">printable handover sheet</a>. Patrovex does not measure morale or predict resignations."
+      ]
+    }
+  ]
+}

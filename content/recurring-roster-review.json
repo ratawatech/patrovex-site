@@ -1,0 +1,27 @@
+{
+  "path": "/resources/recurring-roster-review/",
+  "title": "Review a recurring guard roster before copying it | Patrovex",
+  "description": "Run a weekly exception check before copying an established roster to the next week.",
+  "h1": "Review a recurring guard roster before copying it",
+  "lede": "A recurring roster is a useful starting point, but the dates, people and client instructions that made it work last week may no longer hold. Copy the pattern only after you have checked the exceptions.",
+  "blocks": [
+    {
+      "h2": "Make a short exception list",
+      "p": [
+        "Compare the upcoming week with the normal pattern. Look for changes in site hours, approved absences, temporary cover and assignments that end this week. Write each change against a date and a post. A note that says 'Saturday different' will not tell the next scheduler which shift to fix."
+      ]
+    },
+    {
+      "h2": "Rehearse a week with one change",
+      "p": [
+        "Suppose a site's Friday closing time moved from 21:00 to 23:00 for one evening. Do not carry that extension into the following Friday just because it is in the last roster. Check whether it was a permanent change, who confirmed it and whether the handover moved with it. Leave the usual hours in place until you know."
+      ]
+    },
+    {
+      "h2": "Compare before handing it over",
+      "p": [
+        "Read the finished schedule in two directions: by post, to check coverage, and by person, to spot clashes or badly placed relief. Give unresolved changes to one named scheduler. Use the <a href=\"/resources/shift-scheduling/\">shift scheduling guide</a> for building the week. This checklist works with a manual copy; it does not depend on automatic repeat shifts."
+      ]
+    }
+  ]
+}

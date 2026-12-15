@@ -1,0 +1,65 @@
+{
+  "path": "/resources/incident-photo-standards/",
+  "title": "What an incident photo has to show | Patrovex",
+  "description": "A short standard for incident photos: the three shots worth taking, what not to photograph, and how to describe a photo so it still makes sense in a client report.",
+  "h1": "What an incident photo has to show",
+  "lede": "A photo attached to an incident is evidence only if somebody can tell what it shows, where it was taken and when. Most weak incident photos are not blurred. They are unlabelled.",
+  "blocks": [
+    {
+      "h2": "Three photos, in order",
+      "bullets": [
+        "The wide shot: the place, so somebody who has never been to the site can see where the thing is.",
+        "The close shot: the thing itself, close enough to read damage, a break or a mark.",
+        "The after shot: what was done. The door secured, the item moved, the spill cordoned."
+      ]
+    },
+    {
+      "h2": "What not to photograph",
+      "bullets": [
+        "Faces, when the person is not the subject of the incident.",
+        "Documents, screens or badges carrying personal data.",
+        "Residents, patients or guests in a building where they have an expectation of privacy.",
+        "A scene you have not made safe, when the photo means standing somewhere you should not."
+      ]
+    },
+    {
+      "h2": "Describe it in the incident",
+      "p": [
+        "One line per photo in the description: what it shows and where it was taken. Photo 1, rear gate, latch broken, 02:14. Photo 2, close view of the latch.",
+        "The description is what the client reads. The photo is what they check. A photo with no line beside it is checked against nothing."
+      ]
+    },
+    {
+      "h2": "Photos travel further than the incident",
+      "p": [
+        "The daily report link shows that day's incident photos to whoever holds the link, so treat every photo as one a client may see. The link expires after thirty days and can be revoked, though photo links already handed out can keep working until they expire.",
+        "That is the reason for the standard: a photo taken badly is not private, it is published to the wrong audience."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Photos are attached to the incident and stored privately per company. There is no annotation, no cropping, no redaction and no retention rule inside the app, and nothing is removed automatically.",
+        "If a photo should not be kept, a person has to remove it. That decision is covered with the rest of the record in <a href='/resources/record-retention-schedule/' style='color:var(--brand);font-weight:600'>taking an inventory of the records you keep</a>."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Photos are attached to the incident record and stored privately per company.",
+      "screen": "App: Incidents, incident form; /privacy/"
+    },
+    {
+      "text": "The daily report link shows that day's incident photos to whoever holds it.",
+      "screen": "App: Reports, Create client link; /privacy/"
+    },
+    {
+      "text": "The link expires after thirty days and can be revoked; photo links already handed out can keep working until they expire.",
+      "screen": "/privacy/; /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/privacy/",
+    "https://patrovex-site.netlify.app/features/"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "path": "/resources/supervisor-welfare-check/",
+  "title": "Welfare checks for guards on isolated posts | Patrovex",
+  "description": "A privacy-aware supervisor process for checking on guards at isolated posts, escalating unanswered check-ins and avoiding false assurance.",
+  "h1": "Check on a guard without false assurance",
+  "lede": "A message that was sent is not proof that a guard is safe. A welfare check needs an agreed method, a clear owner and a response when the guard cannot answer.",
+  "blocks": [
+    {
+      "h2": "Agree the process before the assignment",
+      "p": "Use the employer's approved lone-worker or welfare procedure. Define who initiates a check, what counts as confirmation, who follows up if there is no reply and how the process changes during an emergency. The method must fit the site's risk assessment and the guard's work, rather than becoming a message sent for its own sake.",
+      "bullets": [
+        "Name the supervisor or control-room role responsible for the check",
+        "Use a channel the guard can access and knows how to answer",
+        "Agree the escalation route for a missed response before the shift begins",
+        "Tell the guard how to report a problem privately or request help",
+        "Record only the operational facts needed for the follow-up"
+      ]
+    },
+    {
+      "h2": "Respond to the status, not just the timestamp",
+      "p": "A brief confirmation should let the guard say whether work is proceeding, whether a site condition changed and whether they need assistance. If there is no response, follow the agreed escalation plan. Do not close an unanswered check as complete because the phone rang or the system showed a sent message. Do not ask for personal medical information when a work-related status is enough. The record can stay simple: time and channel used, whether a reply arrived, who took the next step and the outcome. If the response is delayed, write the escalation action, not a guessed reason for the delay."
+    },
+    {
+      "h2": "Keep the process proportionate",
+      "p": "Review whether the check method is useful, whether the guard can use it and whether the supervisor can act on a report. If the work needs active monitoring, use a system designed for that purpose. A manual call can miss a problem, so it should not be described as guaranteed protection. <a href='/resources/guard-fatigue-and-night-work/' style='color:var(--brand);font-weight:600'>Review the work-related fatigue guide</a> and <a href='/resources/guard-break-relief/' style='color:var(--brand);font-weight:600'>the relief process</a> when the issue is workload or coverage rather than a missed check."
+    },
+    {
+      "kind": "band",
+      "h2": "Patrovex is not a lone-worker system",
+      "p": "Patrovex has no lone-worker timers, automatic escalation or phone push alerts. Use the employer's approved welfare system and emergency plan. NPSA's <a href='https://www.npsa.gov.uk/system/files/documents/npsa-guard-force-motivation_0.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>security workforce guidance</a> and HSE's <a href='https://www.hse.gov.uk/humanfactors/topics/fatigue.htm' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>fatigue guidance</a> are general references; they do not replace a site-specific risk assessment."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex has no lone-worker check-in timer, automatic escalation or phone push alert.",
+      "screen": "Site: /features/ and /alerts/"
+    }
+  ],
+  "sources": [
+    "https://www.npsa.gov.uk/system/files/documents/npsa-guard-force-motivation_0.pdf",
+    "https://www.hse.gov.uk/humanfactors/topics/fatigue.htm",
+    "https://www.osha.gov/safety-management/worker-participation",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A fixed check-in interval or response threshold",
+      "why": "Those decisions depend on risk assessment, the system and local policy."
+    },
+    {
+      "item": "A promise that a manual welfare call guarantees safety",
+      "why": "A missed check can still occur and needs a response plan."
+    },
+    {
+      "item": "Medical or personal details in a general activity log",
+      "why": "Use only the approved records and minimum necessary information."
+    }
+  ]
+}

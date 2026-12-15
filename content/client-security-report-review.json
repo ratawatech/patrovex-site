@@ -1,0 +1,75 @@
+{
+  "path": "/resources/client-security-report-review/",
+  "title": "Client guide to reviewing security reports | Patrovex",
+  "description": "A client-side checklist for reviewing contract security reports, separating confirmed facts from open actions and asking for a useful follow-up.",
+  "h1": "A client's guide to reading a security report",
+  "lede": "A report is useful when it lets the site contact answer three questions: what happened during this period, what still needs attention, and who is handling the next step. The reader's job is to spot gaps and ask a clear follow-up, not to infer a story from a number.",
+  "blocks": [
+    {
+      "h2": "Start with the scope",
+      "p": "Check that the report names the right site, date or period, and service covered. Compare it with the contract and the site's current instructions. A report for one entrance or one day should not be treated as a summary of the whole property or month. If the scope is missing, ask the provider to confirm it before comparing periods."
+    },
+    {
+      "h2": "Read the record in layers",
+      "p": "Separate the routine shift picture from an incident and from an action that remains open. A daily activity report may show coverage, patrols or recorded incidents. An incident report should give the time, location, observed facts, actions taken and people notified. A trend review compares several periods and explains changes rather than just adding another table.",
+      "bullets": [
+        "Coverage: which posts or shifts were covered, and where there was a change",
+        "Activity: what routine checks or patrols are recorded for the period",
+        "Incidents: what was observed, what response followed and what remains unknown",
+        "Open actions: the owner, due time and next update for each item",
+        "Exceptions: missing records, late starts or work that could not be completed"
+      ]
+    },
+    {
+      "h2": "Ask questions that can be answered",
+      "p": "If a line does not make sense, point to the exact date, site and entry. Ask what the report confirms, what it does not establish and what will happen next. For example: 'The report shows the east gate check was missed on Tuesday. Was the check rescheduled, and who will confirm the replacement time?' That is easier to act on than 'Why was security bad?'. Keep opinions about cause separate from recorded observations."
+    },
+    {
+      "h2": "Match the report to the service agreement",
+      "p": "The service agreement and site instructions define what the provider was asked to do. Use those documents to decide whether a missing patrol, an unexpected visitor or an unfilled post needs a follow-up. A report does not change the contract, and a daily total on its own does not explain whether a service target was met. If the provider says an item is outside scope, ask which clause or instruction they are relying on and record the agreed next step."
+    },
+    {
+      "h2": "Share links and photos with care",
+      "p": "A report link is convenient, but treat it like a document you are handing over. Patrovex's daily report link is for one site and one day, opens without a client login, and can include incident photos. Anyone who has the link can open it while it remains active. Send it only to the intended people using the channel agreed with the provider. The report page can be revoked, but photo links already issued may continue to work until they expire, and a copy someone saved cannot be recalled."
+    },
+    {
+      "h2": "What to do with a useful report",
+      "p": "Keep the report with the contract records for the period, note any follow-up and who owns it, and compare recurring exceptions at a regular review. Do not treat a missing line as proof that an event did not happen; ask whether it was not observed, not recorded or outside the report's scope. See <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>what belongs in a client daily report</a> and <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>how an incident report is written</a>."
+    },
+    {
+      "h2": "Further reading",
+      "p": "CISA's facility security plan guide covers responsibilities, documentation and control of plan information for US federal facilities. It is a reference, not a contract template for every site. Read the <a href='https://www.cisa.gov/sites/default/files/publications/ISC-Facility-Security-Plan-Guide-2015-508.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>CISA Facility Security Plan guide</a> and adapt record handling to your own agreement and local requirements."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A Patrovex daily report is limited to one site and one day and opens from a link without a client login.",
+      "screen": "App: Reports, Daily activity report; Site: /features/"
+    },
+    {
+      "text": "A report link can be revoked, but copies already opened or saved are not recalled.",
+      "screen": "Site: /features/ and /help/"
+    }
+  ],
+  "sources": [
+    "https://www.cisa.gov/sites/default/files/publications/ISC-Facility-Security-Plan-Guide-2015-508.pdf",
+    "https://www.cisa.gov/sites/default/files/2023-09/CISA_Security_Planning_Workbook_508-FINAL.pdf",
+    "https://patrovex-site.netlify.app/resources/client-daily-report/",
+    "https://patrovex-site.netlify.app/resources/writing-incident-reports/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Legal advice on records retention or evidence rules",
+      "why": "Those rules vary by jurisdiction and contract."
+    },
+    {
+      "item": "A claim that a report proves every activity occurred",
+      "why": "Reports only show the records captured for their stated scope."
+    },
+    {
+      "item": "A claim that Patrovex sends reports automatically",
+      "why": "The report link is created in the app and the user sends it themselves."
+    }
+  ]
+}

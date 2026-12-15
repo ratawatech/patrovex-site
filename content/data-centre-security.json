@@ -1,0 +1,98 @@
+{
+  "path": "/operations/data-centre-security/",
+  "title": "Data centre guard shifts: the records a 24/7 post needs | Patrovex",
+  "description": "What a guard company keeps straight on a data centre contract: continuous shift cover, who was on site, handover notes, and a client report that carries no sensitive detail.",
+  "h1": "Running the guard post at a data centre",
+  "lede": "A data centre contract is judged on continuity and on paperwork. The operator's own security team owns access rules, escort arrangements and the equipment inside the halls. The guard company owns whether the post was covered, who was there, and what was reported.",
+  "blocks": [
+    {
+      "h2": "The post is a rota problem before it is anything else",
+      "p": "Most data centre contracts are written as continuous cover, which means relief and overnight shifts rather than a single day guard. Put the whole month on the week grid so a gap is visible before it becomes an uncovered post, and check each morning which shifts started with nobody clocked in. A missed clock-in on a post that must never be empty is the failure a client notices first, and it is the one the alerts board answers without anyone ringing the guard."
+    },
+    {
+      "h2": "Two sets of records, and which one answers which question",
+      "p": "The operator's access control and visitor escort records answer who entered a hall, when, and who signed them in. The guard company's records answer who was on post, what they reported, and what the client was told. Patrovex holds the second set only: it has no visitor sign-in, no badge printing and no connection to a building access system. Keep the two apart on purpose, and say in the contract which record the client will be shown when a question comes up."
+    },
+    {
+      "h2": "Keep sensitive detail out of the shared report",
+      "p": "The daily client report is a link that opens without a login, so treat it as a document that could be forwarded. It carries the site name, the date, the shifts booked, who clocked in, and a plain-language incident summary with the action taken. It should not carry hall or cabinet locations, access codes, alarm states, client staff names beyond the agreed contact, or photographs of secure areas unless the operator's own plan permits them. The link expires after thirty days and can be revoked, which helps when a recipient changes."
+    },
+    {
+      "h2": "A handover that survives a 24-hour rota",
+      "p": "With three shifts a day, the handover note is the only thing joining one guard's knowledge to the next. Keep it short and specific: open incidents with the next action, any instruction the operator changed since the last shift, duties still due, and anything the incoming guard must not do without the duty manager. Duties in Patrovex carry a due time, so an unfinished one turns from a warning to missed on the board instead of living in a WhatsApp thread."
+    },
+    {
+      "h2": "The incident record",
+      "p": "Log the type, the severity, what was done and who was told, then attach a photo only where the site's rules allow photography at all. Write what was seen and heard rather than a conclusion about who caused it. If a fact turns out to be wrong, add a correction as a separate note so the original entry stays readable; the incident correction note guide covers that routine."
+    },
+    {
+      "h2": "Agree these points before the first shift",
+      "bullets": [
+        "Which records the operator wants each day, and which they keep themselves",
+        "Whether photographs are permitted anywhere on site, and where they are not",
+        "The named contact for each escalation, and the hours that contact covers",
+        "What the guard must not do: no resetting alarms, no admitting contractors without the operator's approval, no moving equipment",
+        "How a relief guard is briefed when the post turns over mid-week",
+        "Whether the client report goes to the operator's security team or to a facilities contact"
+      ]
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "p": "Worth settling with the client before a contract is signed, because a data centre buyer will ask.",
+      "bullets": [
+        "No visitor, contractor or escort register; the operator's system holds that",
+        "No integration with access control, CCTV, alarms or a building management system",
+        "No live guard tracking and no push alerts to a phone; alerts sit on the browser board",
+        "No document upload, so clearance certificates and training records stay in your own files",
+        "No lone worker check-in timers"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "When a guard calls in sick at two in the morning",
+      "p": "Continuous cover means the office needs a plan that works while everyone is asleep: who is called first, who is called second, and what the client is told if neither answers. Keep a short, current list of people who will take a night at short notice, and treat an offer older than a fortnight as a lead rather than a promise. If the post cannot be covered, the client hears it from you before they find it, and the incident record carries the time you knew, who you called and what was agreed.",
+      "bullets": [
+        "One named person on call each night, not a group message",
+        "A second name for every night, because the first will sometimes not answer",
+        "The client contact who can authorise a short gap, and their number on paper",
+        "A record of the gap itself, so the month-end conversation is about the facts",
+        "A review after each gap: was it the roster, the relief list or one person's reliability"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "The Hong Kong Digital Policy Office publishes a <a href='https://www.digitalpolicy.gov.hk/en/our_work/data_governance/policies_standards/practice_guides/doc/Practice_Guide_on_Data_Centre_Security.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>practice guide on data centre security</a> that separates physical security duties from the operator's own controls, which is the split described here. For the guard company side, see <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the shift handover checklist</a> and <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>what a checkpoint record shows</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex keeps the guard roster, geofenced clock-in, checkpoint tours, incident records with photos, duties with due times, and a shareable daily client report.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no visitor management, no access-control or CCTV integration, no live guard tracking and no push alerts.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.digitalpolicy.gov.hk/en/our_work/data_governance/policies_standards/practice_guides/doc/Practice_Guide_on_Data_Centre_Security.pdf",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/guard-shift-handover/",
+    "https://patrovex-site.netlify.app/resources/proving-a-patrol-happened/"
+  ],
+  "excluded": [
+    {
+      "item": "Access procedures, escort rules or room-entry protocols",
+      "why": "Those belong to the operator's security plan, and publishing them would be a security risk."
+    },
+    {
+      "item": "Advice on defeating or bypassing access control",
+      "why": "Out of scope for a guard company guide and unsafe to publish."
+    },
+    {
+      "item": "A claim that Patrovex integrates with building access control or CCTV",
+      "why": "No such integration exists in the product."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "path": "/resources/quiet-month-client-report/",
+  "title": "Reporting a month with nothing in it | Patrovex",
+  "description": "How to report a month with no incidents without looking like nobody was watching: coverage, tours and the small things that were handled.",
+  "h1": "Reporting a month with nothing in it",
+  "lede": "A quiet month is a good month, but a client who gets a blank page wonders what they are paying for. The evidence of a quiet month is coverage and tours, not incidents. This is a different question from how often you report, which is set out in <a href='/resources/client-reporting-cadence/' style='color:var(--brand);font-weight:600'>the reporting calendar</a>.",
+  "blocks": [
+    {
+      "h2": "Lead with coverage",
+      "bullets": [
+        "Shifts booked against shifts covered, per site.",
+        "Late minutes for the month, and the worst single day if there was one.",
+        "Any shift that started uncovered, what covered it, and how long it took.",
+        "Guards on site against guards rostered. A quiet month with full cover is the whole story."
+      ]
+    },
+    {
+      "h2": "Then the tours",
+      "p": [
+        "Checkpoint scans against expected, per site and per route, with the tours that came back incomplete named rather than averaged away.",
+        "A month with no incidents and complete tour records is a strong month. Say so plainly instead of apologising for the lack of news."
+      ]
+    },
+    {
+      "h2": "Then the small things",
+      "p": [
+        "The propped fire door, the broken latch, the car left in the yard overnight. Incidents that were handled in ten minutes still belong in a line, because they show the site was watched between the events that matter.",
+        "They also give the client something to act on, which is what they are paying for at the end of a quiet month."
+      ]
+    },
+    {
+      "h2": "Say what did not happen",
+      "p": [
+        "One sentence: no incidents were logged at this site in November. That sentence is the report, and it is more useful than a page of routine activity invented to fill space.",
+        "Padding trains the client to skim. If they skim a quiet month, they will skim the month with the incident in it."
+      ]
+    },
+    {
+      "h2": "When the client asks for more",
+      "p": [
+        "If a client wants more than coverage and tours for a quiet month, the honest answer is that there is nothing else to show, and a list of what would be recorded if something had happened.",
+        "Do not invent activity, and do not dress routine checks as findings. The records either exist or they do not."
+      ]
+    },
+    {
+      "h2": "What the app does and does not do",
+      "p": [
+        "Coverage, late minutes, missed clock-ins and tour completion all come from the same screens as any other month. The daily report per site and day carries the detail if the client wants a day.",
+        "There is no monthly summary screen and nothing is emailed. The month is assembled by hand from the reports and the patrol history."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrol history shows checkpoints scanned against expected per tour and marks a tour incomplete.",
+      "screen": "App: Patrols, history"
+    },
+    {
+      "text": "The dashboard shows shifts today, who clocked in, late and uncovered shifts.",
+      "screen": "App: Dashboard"
+    },
+    {
+      "text": "There is no monthly summary screen and nothing is emailed from the app.",
+      "screen": "App: Reports; stated on /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/client-daily-report/"
+  ]
+}

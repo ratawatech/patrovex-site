@@ -1,0 +1,88 @@
+{
+  "path": "/operations/pharmaceutical-site-security/",
+  "title": "Pharma plant guard shifts: controlled areas and records | Patrovex",
+  "description": "Guard cover at a pharmaceutical plant: rota cover for a site with graded areas, what a guard records when the quality system owns entry approval, and how to keep reports free of process detail.",
+  "h1": "Guard cover at a pharmaceutical plant",
+  "lede": "A pharma site is not a factory with a different sign on the gate. Entry to production areas is approved inside the client's quality system, and a guard who invents an entry rule creates a deviation rather than a service.",
+  "blocks": [
+    {
+      "h2": "How this differs from a general manufacturing or healthcare post",
+      "p": "On a manufacturing contract a guard often controls the gate and walks the plant perimeter. On a pharma site the same post is surrounded by a quality system: approved entry lists, gowning rules, cleaning states, and a change-control process that applies to instructions as much as to equipment. The guard company does not set any of that. What it must do is make sure the guard on post knows which areas they may enter, which they may only observe, and who approves anyone else, and that the rota never leaves that knowledge with one person."
+    },
+    {
+      "h2": "Cover the post, not the process",
+      "p": "Keep the week grid complete across shifts and relief, and check the morning board for a shift that started uncovered and for late clock-ins in minutes. A pharma client will accept a late guard who is recorded and covered faster than a tidy story about a quiet night. Where the client runs a permit or gate pass for each visitor, the pass lives in their system; the guard's record shows that the post was manned and that the client's instruction was followed."
+    },
+    {
+      "h2": "Incidents that stay inside the right boundary",
+      "p": "Record what happened at the post: an unauthorised person at a door, a damaged seal, a delivery that arrived outside its window, a contractor without an escort. Note the time, the area in the client's own naming, who was informed and what the client decided. Leave out batch numbers, product names, process parameters and any detail that would let a reader reconstruct a production step. If a photograph would capture a process area, do not take it unless the client's plan allows it in writing."
+    },
+    {
+      "h2": "Corrections, because quality teams ask",
+      "bullets": [
+        "Add a correction as a separate note instead of editing the original entry",
+        "Keep the original text readable so the sequence stays clear",
+        "Record who gave the corrected information and when",
+        "Point the client to the incident record rather than retelling it in email"
+      ]
+    },
+    {
+      "h2": "What the contract should say",
+      "p": "Name the client roles that can change a guard instruction, the escalation path for an out-of-hours incident, whether the guard may sign for a delivery, and which records the client's quality team wants to see at audit. A guard company that answers those four questions in the contract spends far less time arguing about an incident three months later."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No cleanroom, gowning or access-control system and no integration with one",
+        "No batch, deviation or quality management workflow",
+        "No document upload, so training and clearance files stay in your own system",
+        "No live guard tracking or push alerts"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "What a client audit asks for",
+      "p": "Sooner or later the client's quality team will audit the security contract, and the questions are predictable: who was on post, were they trained on the site's rules, what happened that month, and how was it handled. A guard company that can produce a roster, an attendance record and a list of incidents with actions taken answers most of it without a scramble. The gaps are usually training evidence and instruction versions, and neither lives in a guard management tool, so keep them in your own files and say where they are.",
+      "bullets": [
+        "A named training record per guard, with the date of the site briefing",
+        "One version of the site instruction, and a note of when it changed",
+        "Incident records that show the action taken, not only the observation",
+        "A monthly summary the client can attach to their own report"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/incident-correction-note/' style='color:var(--brand);font-weight:600'>adding a correction to an incident record</a>, <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>turning a post order into duties</a> and <a href='/resources/report-recipient-check/' style='color:var(--brand);font-weight:600'>checking who should receive a client report</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records shifts, geofenced clock-in, duties with due times, incidents and a shareable daily report.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no cleanroom or access-control integration and no quality management workflow.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/incident-correction-note/",
+    "https://patrovex-site.netlify.app/resources/post-orders/"
+  ],
+  "excluded": [
+    {
+      "item": "GMP requirements or cleanroom entry procedure",
+      "why": "The client's quality system and regulators own these, and they differ by site."
+    },
+    {
+      "item": "Anything that describes a production process or batch handling",
+      "why": "Out of scope and commercially sensitive to the client."
+    },
+    {
+      "item": "A claim that Patrovex supports audit trails for GMP compliance",
+      "why": "The product is not a quality or compliance system."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "path": "/resources/control-room-incident-triage/",
+  "title": "Control room incident triage SOP for security teams | Patrovex",
+  "description": "A practical control room incident triage routine: capture the facts, follow the site plan, notify the right people, keep a timeline and hand over open actions.",
+  "h1": "A control room routine for the first report",
+  "lede": "The control room may be the first place a call, alarm or camera observation reaches. Its job is to get the right response moving and keep a reliable record, not to invent a response plan while an event is unfolding.",
+  "blocks": [
+    {
+      "h2": "Use the site plan before a generic script",
+      "p": "Before a shift, confirm the site's approved contact list, emergency reporting method, authority to notify people, and what the control room is expected to do. A control room that only receives calls needs a different routine from one that can dispatch staff. Keep emergency numbers and escalation steps in the site plan, where the responsible owner can update them."
+    },
+    {
+      "h2": "The first report: record facts, not a theory",
+      "p": "Ask for enough information to pass the report on without making the caller repeat it: who is calling and how to call back, what they saw or heard, where it is, when it started or was noticed, whether anyone may be in immediate danger, and what has already been done. If a fact is uncertain, label it as uncertain. Do not turn a description into a conclusion about who caused the event.",
+      "bullets": [
+        "Acknowledge the report and note the time it reached the desk",
+        "Confirm the location in words the responding person will recognize",
+        "Ask whether there is an immediate threat to a person or a continuing hazard",
+        "Record the source of each update, such as a caller, alarm panel or guard report",
+        "Use the organization's approved priority labels instead of making up new ones"
+      ]
+    },
+    {
+      "h2": "Notify, assign and keep the loop closed",
+      "p": "Follow the site's notification sequence. For an immediate threat or serious emergency, use the local emergency-service procedure instead of relying on a routine internal queue. Name who is responsible for the next update, who has been contacted and when they acknowledged it. If the first contact does not answer, use the next approved contact. Do not send a guard into a hazardous situation unless the site plan and their training say that is their role.",
+      "bullets": [
+        "Use the designated channel for each contact and limit details to what that person needs",
+        "Keep a time-stamped event log as the situation changes",
+        "Record instructions received and who gave them, without rewriting them from memory later",
+        "Confirm that a receiving person has the report and knows the next action",
+        "Escalate again if the situation changes or a promised update does not arrive"
+      ]
+    },
+    {
+      "h2": "Close or hand over the event",
+      "p": "An event is not closed just because the first call ended. Record the latest known status, unresolved questions, contacts already made, next owner and next check time. At a desk change, hand over open events verbally and in the log, then ask the incoming operator to confirm the high-priority items. Share sensitive details only through channels approved by the site."
+    },
+    {
+      "h2": "Keep the control room role clear",
+      "p": "The UK's National Protective Security Authority control-room guidance is general guidance for organizations and says it should be adapted to the situation. Its practical lesson for a small security operation is to state what the room handles and what it does not. A call-taker, an incident coordinator and an emergency decision-maker are not automatically the same role. Set the boundary before an incident, then train and exercise the process. Read the <a href='https://www.npsa.gov.uk/system/files/documents/npsa-control-rooms-guidance-dec-2016.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>NPSA Control Rooms Guidance</a> and ASIS's <a href='https://www.asisonline.org/security-management-magazine/articles/2024/09/soc/create-an-effective-SOC/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>article on defining an effective security operations center</a>."
+    },
+    {
+      "kind": "band",
+      "h2": "Patrovex is not a dispatch center",
+      "p": "Patrovex has a browser-based alerts board and incident records. It does not provide live guard tracking, alarm dispatch, control room call handling, phone push alerts or in-app chat. Use your established communication and emergency systems for live response. For report writing, see <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>the incident report guide</a> and <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the guard shift handover checklist</a>."
+    },
+    {
+      "h2": "Further reading",
+      "p": "OSHA explains that workers should know how to report emergencies using the site's chosen method. CISA's ChemLock guidance says incident reports should capture who or what was seen, when, where and why it raised concern. These are useful starting points, but each site needs its own approved response plan: <a href='https://www.osha.gov/etools/evacuation-plans-procedures/eap/reporting-emergencies' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>OSHA emergency reporting</a> and <a href='https://www.cisa.gov/resources-tools/programs/chemlock/reporting-suspicious-activities-incidents' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>CISA incident reporting guidance</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex has a browser alerts board and incident records, not a live dispatch or control room system.",
+      "screen": "Site: /features/, App: Alerts and Reports"
+    },
+    {
+      "text": "The product has no live guard tracking, push alerts or in-app chat.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.npsa.gov.uk/system/files/documents/npsa-control-rooms-guidance-dec-2016.pdf",
+    "https://www.asisonline.org/security-management-magazine/articles/2024/09/soc/create-an-effective-SOC/",
+    "https://www.osha.gov/etools/evacuation-plans-procedures/eap/reporting-emergencies",
+    "https://www.cisa.gov/resources-tools/programs/chemlock/reporting-suspicious-activities-incidents",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A universal emergency response sequence",
+      "why": "The right steps depend on the site plan, local responders and the event."
+    },
+    {
+      "item": "Tactical instructions for guards",
+      "why": "The guide is about information handling and escalation, not physical response tactics."
+    },
+    {
+      "item": "A claim that Patrovex dispatches staff or monitors live locations",
+      "why": "Those functions are not in the current product."
+    }
+  ]
+}

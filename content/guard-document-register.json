@@ -1,0 +1,71 @@
+{
+  "path": "/resources/guard-document-register/",
+  "title": "A register for guard documents | Patrovex",
+  "description": "What to keep on file for each guard, how to track expiry, and how the licence record in the app relates to the documents in the folder.",
+  "h1": "A register for guard documents",
+  "lede": "The app knows a licence number and an expiry date. It does not hold the card. The register is the bridge between the two, and it is the thing an auditor asks for first.",
+  "blocks": [
+    {
+      "h2": "What to keep",
+      "bullets": [
+        "The licence or registration certificate, with its number and expiry.",
+        "The identity document required where you operate.",
+        "Training certificates the contract or the client requires.",
+        "Right to work or work permit documentation, where that applies.",
+        "The signed acknowledgement that the guard received the site instructions."
+      ]
+    },
+    {
+      "h2": "One row per guard, one column per document",
+      "p": [
+        "Number, issued date, expiry date, who checked it and when. Expiry is the column that matters; the rest exists so the expiry can be verified rather than trusted.",
+        "Where a document has no expiry, say so in the row. An empty cell is read as missing, which is the right reading half the time and a wasted afternoon the other half."
+      ]
+    },
+    {
+      "h2": "Keep the register and the app in step",
+      "bullets": [
+        "The guard record holds the licence number and expiry, and the week grid marks a guard whose licence has expired or is missing.",
+        "A licence expiring within thirty days, and a second band within sixty, shows on the alerts board.",
+        "When a document is renewed, update the register and the guard record on the same day. Two systems with different expiry dates is worse than one.",
+        "When a guard leaves, close the row and leave the history. Do not delete it."
+      ]
+    },
+    {
+      "h2": "Verify, do not transcribe",
+      "p": [
+        "A number typed from a photograph of a card is not a check. Somebody looks at the document, compares the number and the date, and initials the row.",
+        "The register's value is the initials, not the numbers. A register that nobody has verified is a list of claims."
+      ]
+    },
+    {
+      "h2": "What it does not do",
+      "p": [
+        "The app has no document upload and no scanned copy store. The register lives outside it, in a folder or a spreadsheet.",
+        "The follow-up routine for renewals is in <a href='/resources/licence-renewal-follow-up/' style='color:var(--brand);font-weight:600'>following up on licences before renewals become urgent</a>, and how long to keep each document is in <a href='/resources/record-retention-schedule/' style='color:var(--brand);font-weight:600'>taking an inventory of the records you keep</a>."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The guard record holds the licence number and expiry, with days remaining shown.",
+      "screen": "App: Guards, guard record"
+    },
+    {
+      "text": "The week grid marks a guard with an expired or missing licence.",
+      "screen": "App: Schedule, week grid"
+    },
+    {
+      "text": "Licences expiring within thirty and sixty days show on the alerts board.",
+      "screen": "App: Alerts, licence alerts"
+    },
+    {
+      "text": "There is no document upload in the app.",
+      "screen": "/features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/licence-renewal-follow-up/"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "path": "/resources/last-minute-cover-availability/",
+  "title": "Keep a usable list for short-notice cover | Patrovex",
+  "description": "Make a small availability list that helps the office find cover without treating an old yes as a commitment.",
+  "h1": "Keep a usable list for short-notice cover",
+  "lede": "A list of phone numbers is not a cover plan. A useful list tells the scheduler who may be able to help, which sites they know and what still has to be confirmed before anybody is assigned.",
+  "blocks": [
+    {
+      "h2": "Record what expires",
+      "p": [
+        "Keep availability against a date or time window, not a permanent label like 'always free'. Add the sites the person already knows and the contact method they agreed to use. Restrict circulation to the people who need the list. Remove old notes rather than letting a scheduler mistake them for a current answer."
+      ]
+    },
+    {
+      "h2": "Ask about the exact assignment",
+      "p": [
+        "If a Wednesday relief shift opens, tell the person the site, start and finish before asking for an answer. A yes to the afternoon is not a yes to a later end or a different post. Check the rest of their schedule and any site requirements before recording the assignment. Until they accept, leave the shift visibly open."
+      ]
+    },
+    {
+      "h2": "Close the list cleanly",
+      "p": [
+        "Record who accepted and when. If you asked several people, tell anyone still waiting that coverage is settled. Then give the incoming guard the same details as the roster. Follow the <a href=\"/resources/reducing-no-shows/\">no-show guide</a> for the initial gap. This process does not require or assume self-claiming shifts."
+      ]
+    }
+  ]
+}

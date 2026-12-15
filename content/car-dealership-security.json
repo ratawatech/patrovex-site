@@ -1,0 +1,89 @@
+{
+  "path": "/operations/car-dealership-security/",
+  "title": "Car dealership guard cover: keys, lots and overnight posts | Patrovex",
+  "description": "Guard cover at a car dealership or vehicle compound: overnight shifts, key control as the dealer's process, lot checks with a record, and the reports a dealer principal asks for.",
+  "h1": "Guard cover at a car dealership",
+  "lede": "A dealership is a showroom, a workshop and a compound of vehicles that are worth more than the building. The guard's shift is mostly about keys, gates and a record that the vehicles were where they should be.",
+  "blocks": [
+    {
+      "h2": "Key control belongs to the dealer, not the guard",
+      "p": "Most vehicle losses start with a key that was not where it should be. Key cabinets, fobs, tag boards and the sign-out process are the dealer's system, and a guard company should not redesign them. What the guard can do is follow the dealer's closing routine and record that it was done: cabinet secured, gates closed, compound locked, alarms set by whoever is authorised. Marsh's note on <a href='https://www.marsh.com/en/services/risk-advisory/insights/minimizing-vulnerabilities-maximizing-protection.html' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>key control for auto dealerships</a> is written for the dealer's own risk programme, which is the right place for the control itself."
+    },
+    {
+      "h2": "A lot check with a time against it",
+      "p": "An overnight guard walking a compound is doing two jobs: being seen, and producing a record that the lot was checked. Where the dealer wants proof, set checkpoints at the points a guard naturally passes and let the tour history show the scans. Do not promise a vehicle count from the app. A count is a separate routine with its own sheet, and a guard who is asked to count two hundred vehicles in the dark will miss one eventually."
+    },
+    {
+      "h2": "Closing and opening routines",
+      "bullets": [
+        "Who closes, at what time, and what the guard confirms at the end of the routine",
+        "Which gates and shutters are checked, in the dealer's own naming",
+        "What the guard does when a vehicle is found unlocked or a window is down",
+        "Who is called outside hours, and who may authorise entry",
+        "What is recorded for the sales team the next morning"
+      ]
+    },
+    {
+      "h2": "Cover when the site is empty",
+      "p": "Dealerships are often covered by one night guard or a mobile patrol visit. Keep the rota complete, check the morning board for a shift that started with nobody clocked in, and record the visit at the site so a missed patrol is visible the same night rather than at month end. Where a relief guard is used, the handover has to include the closing routine, because a relief who has never closed this site is the usual source of an unlocked shutter."
+    },
+    {
+      "h2": "Reporting to the dealer principal",
+      "p": "A daily report per site and date covers shifts, who clocked in, and the incidents in plain language. Keep vehicle descriptions minimal and avoid recording customer details. Where the dealer wants a weekly summary of incidents and patrol exceptions, pull it from the same records rather than writing a separate document from memory."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex does not cover here",
+      "bullets": [
+        "No key cabinet or key sign-out log",
+        "No vehicle register, stock list or count",
+        "No CCTV, alarm or tracker integration",
+        "No visitor or customer sign-in at the showroom"
+      ],
+      "cta": true
+    },
+    {
+      "h2": "The morning after a bad night",
+      "p": "A vehicle found damaged, a shutter found open, a key cabinet found unlocked: the guard's note from the night is what the dealer reads first. Write it before the shift ends, while the times are still exact, and tell the person who opens the site rather than leaving it for the office. A short morning conversation with a written note behind it settles most of these, and it stops a small incident becoming a dispute about whether anything was reported at all.",
+      "bullets": [
+        "The note written before the guard leaves the site",
+        "The opening contact called, not emailed, for anything that affects the day",
+        "A photograph only where the dealer allows one",
+        "The handover to the day team recorded, with the time"
+      ]
+    },
+    {
+      "h2": "Further reading",
+      "p": "For the routines behind this page, see <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>showing a patrol happened</a>, <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the shift handover checklist</a> and <a href='/resources/duty-checklist-review/' style='color:var(--brand);font-weight:600'>reviewing a site duty checklist</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex records the roster, geofenced clock-in, checkpoint tours, incidents and a daily report per site.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "It has no key log, vehicle register or CCTV integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.marsh.com/en/services/risk-advisory/insights/minimizing-vulnerabilities-maximizing-protection.html",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/proving-a-patrol-happened/"
+  ],
+  "excluded": [
+    {
+      "item": "Key cabinet specification or lock hardware advice",
+      "why": "The dealer's risk programme owns the control."
+    },
+    {
+      "item": "A vehicle count or stock reconciliation routine",
+      "why": "Not something the product records, and not a guard's function by default."
+    },
+    {
+      "item": "A claim that Patrovex tracks vehicles",
+      "why": "No tracker or alarm integration exists."
+    }
+  ]
+}

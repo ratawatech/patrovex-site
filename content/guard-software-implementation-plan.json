@@ -1,0 +1,61 @@
+{
+  "path": "/resources/guard-software-implementation-plan/",
+  "title": "Plan guard-management software implementation milestones | Patrovex",
+  "description": "Plan a buyer-side guard-software implementation with milestones, owners, dependencies, decision gates, acceptance evidence and service handoff.",
+  "h1": "Plan guard-management software implementation milestones",
+  "lede": "A contract signature is a start point, not a launch plan. Put the work, owners and dependencies on one timeline before anyone promises a go-live date.",
+  "blocks": [
+    {
+      "h2": "Work backward from the intended service date",
+      "p": "The <a href='https://www.gov.uk/government/publications/gate-review-4-readiness-for-service/gate-4-review-readiness-for-service' style='color:var(--brand);font-weight:600'>UK Government's Gate 4 readiness review</a> examines whether the organization is prepared to move from a specified solution into implementation and service. The <a href='https://ets.hawaii.gov/wp-content/uploads/2024/01/ETS-IT-RFP-Checklist-2023-09-07.pdf' style='color:var(--brand);font-weight:600'>Hawaii ETS IT RFP checklist</a> also asks public buyers to describe staffing and implementation responsibilities. These are public-sector guides, but they show why the buyer's time and decision owners belong on the plan."
+    },
+    {
+      "h2": "Give each milestone an owner and proof",
+      "bullets": [
+        "Name one person accountable for the milestone, even when several teams contribute.",
+        "State the dependency, such as a security review or a supplier configuration decision.",
+        "Define the evidence that closes it: approved settings, a test result or signed acceptance.",
+        "Record who can approve a change to scope, dates or cost.",
+        "Add a decision date for unresolved items before they become launch blockers."
+      ],
+      "p": "A milestone such as 'configure the system' is too broad to manage. Break it into an observable outcome, such as an approved access model or a signed-off integration design. Keep data-transfer and pilot plans in their own working documents; this implementation view is about dependencies and sequence."
+    },
+    {
+      "h2": "Make the handoff part of the plan",
+      "p": "The <a href='/resources/guard-software-buyer-readiness/' style='color:var(--brand);font-weight:600'>buyer readiness checklist</a> covers whether the organization has the people and training resources to use the service. The <a href='/resources/guard-software-rollout-communications/' style='color:var(--brand);font-weight:600'>rollout communications plan</a> covers what affected teams need to hear and when."
+    },
+    {
+      "h2": "Build a dependency-aware timeline",
+      "p": "Ask the supplier to identify work it cannot begin until the buyer provides an answer, account, environment or approval. Add external providers and client contacts as dependencies too. For each one, name a fallback date and the impact if it slips. Review the critical path each week so a late legal or security review does not appear as a last-minute launch surprise.",
+      "note": "This is milestone planning, not a data-migration plan or a field pilot. Keep those tasks in their own approved documents."
+    },
+    {
+      "h2": "Use a weekly implementation review",
+      "p": "Maintain a change log for scope, schedule and cost. If a new request appears, record its impact before accepting it. Keep the risk list focused on items that could affect readiness, service quality or the contract. A short, current plan is more useful than a detailed schedule no one updates."
+    }
+  ],
+  "claims": [
+    {
+      "text": "UK Gate 4 guidance is a readiness review for transition from specification/solution to implementation and go-live.",
+      "screen": "UK Gate 4 Review: Readiness for Service, updated 2026-08-20"
+    }
+  ],
+  "sources": [
+    "https://www.gov.uk/government/publications/gate-review-4-readiness-for-service/gate-4-review-readiness-for-service",
+    "https://ets.hawaii.gov/wp-content/uploads/2024/01/ETS-IT-RFP-Checklist-2023-09-07.pdf"
+  ],
+  "excluded": [
+    {
+      "item": "A data migration or one-site pilot plan",
+      "why": "Those are separate workflows already covered elsewhere."
+    },
+    {
+      "item": "A guaranteed implementation duration",
+      "why": "The timeline depends on scope, supplier commitments and buyer dependencies."
+    },
+    {
+      "item": "A vendor implementation promise",
+      "why": "The signed scope and supplier's named owner determine deliverables."
+    }
+  ]
+}

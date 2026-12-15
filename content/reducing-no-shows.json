@@ -42,7 +42,7 @@
     },
     {
       "h2": "Read it in the demo",
-      "p": "Open Schedule and try to double-book a guard; the grid refuses and names the clash. Open the dashboard and read the coverage card, then open Alerts and look at the shift alerts and the late clock-ins."
+      "p": "In the shared demo, read the schedule, dashboard coverage card and shift alerts without changing any records. Check how a double-booking is handled only in an isolated test workspace."
     }
   ],
   "claims": [

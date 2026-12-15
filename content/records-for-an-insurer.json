@@ -52,7 +52,7 @@
     {
       "kind": "band",
       "h2": "What the app can produce",
-      "p": "Patrovex holds the roster, the clock-in record with its geofence check, the patrol tour history and the incidents for a site, and the daily report can be printed for any day. There is no evidence pack or export bundle in the product, so the pack is assembled by hand from printed and exported records. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
+      "p": "Patrovex holds the roster, the clock-in record with its geofence check, the patrol tour history and the incidents for a site, and the daily report can be printed for any day. There is no evidence pack or export bundle in the product, so the pack is assembled by hand from printed and exported records, and the wage side of the same request is covered in <a href='/resources/payroll-records-retention/' style='color:var(--brand);font-weight:600'>the payroll records you keep</a>. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists what is built.",
       "cta": true
     }
   ],

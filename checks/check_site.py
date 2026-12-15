@@ -75,8 +75,8 @@ def run(root, baseline, expected):
         for name in ('title', 'description', 'h1'):
             if page.count[name] != 1:
                 errors.append(f'{f}: expected one {name}, got {page.count[name]}')
-        if not (guides | industries).issubset(page.header):
-            errors.append(f'{f}: missing a guide or industry from the navigation')
+        if not (industries | {'/resources/'}).issubset(page.header):
+            errors.append(f'{f}: missing a guide hub or industry from the navigation')
         if route(root, f) == '/resources/' and not (guides - {'/resources/'}).issubset(page.body):
             errors.append(f'{f}: guide missing from hub content')
         if operations and '/operations/' not in page.header:

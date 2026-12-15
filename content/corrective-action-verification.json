@@ -1,0 +1,61 @@
+{
+  "path": "/resources/corrective-action-verification/",
+  "title": "Verify a corrective action worked before closing it | Patrovex",
+  "description": "A simple corrective-action closeout check: define the expected change, choose safe evidence, listen to affected workers and reopen the item if the hazard remains.",
+  "h1": "Verify the fix before closing the action",
+  "lede": "A repair marked complete shows that someone did a task. It does not always show that the hazard is controlled. Close an action after checking the expected result, not just the work order status.",
+  "blocks": [
+    {
+      "h2": "Define what success looks like",
+      "p": "Before work begins, write the problem in observable terms and say what should be different afterward. If the action is to change a procedure, the test may be whether the affected team can find and explain the current instruction. If equipment is repaired, the owner may need an authorized functional check. Use the relevant site plan and competent person for technical decisions."
+    },
+    {
+      "h2": "Choose evidence that matches the action",
+      "p": "Use a check that is safe, proportionate and tied to the hazard. Ask the worker who raised the issue whether the condition is still present. Inspect the affected area only when authorized. Check that any temporary measure has an owner and a removal condition. Avoid photos or personal details unless the organization's procedure permits them.",
+      "bullets": [
+        "Record who completed the action and when",
+        "Record who verified it and what they checked",
+        "Note any limitation or condition that remains",
+        "If the control did not work, assign the next action rather than closing the record"
+      ]
+    },
+    {
+      "h2": "Keep the record open when evidence is incomplete",
+      "p": "A missing confirmation is not the same as a successful fix. If the site has not operated under the changed condition yet, set a later review instead of marking the result effective. If the hazard appears again, record the recurrence and revisit the control. <a href='/resources/guard-near-miss-reporting/' style='color:var(--brand);font-weight:600'>The near-miss guide</a> covers how to start the follow-up, and <a href='/resources/guard-drill-debrief/' style='color:var(--brand);font-weight:600'>the exercise debrief guide</a> covers corrective actions after practice."
+    },
+    {
+      "h2": "A simple closeout example",
+      "p": "Suppose a walkway hazard was cleared and a sign was moved. The action is not finished just because the sign was placed. The verifier checks that the path remains clear under normal use, asks the person who raised it whether the issue has returned and records any remaining condition. If the same hazard appears again, the item reopens with a new owner or control. The example is generic; follow the site's approved process for an actual hazard."
+    },
+    {
+      "kind": "band",
+      "h2": "Keep the verification with the approved safety record",
+      "p": "OSHA's hazard-prevention guidance says employers should follow up to confirm that controls are effective. FEMA's exercise improvement planning also tracks corrective actions over time. These are planning references, not a universal closure rule. Patrovex does not manage corrective-action verification, so keep the authoritative record in the employer's approved system. Read <a href='https://www.osha.gov/safety-management/hazard-prevention' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>OSHA's hazard prevention and control guidance</a> and FEMA's <a href='https://preptoolkit.fema.gov/web/hseep-resources/improvement-planning' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>improvement-planning templates</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex does not manage corrective-action verification.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/safety-management/hazard-prevention",
+    "https://preptoolkit.fema.gov/web/hseep-resources/improvement-planning",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A fixed follow-up time for every action",
+      "why": "The owner should set review timing based on the hazard and local process."
+    },
+    {
+      "item": "Technical instructions to test access, alarm or protective equipment",
+      "why": "Those checks must be done by authorized people using site procedures."
+    },
+    {
+      "item": "A claim that the action is effective when there is no evidence",
+      "why": "Completion and effectiveness are different checks."
+    }
+  ]
+}

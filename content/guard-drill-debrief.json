@@ -1,0 +1,63 @@
+{
+  "path": "/resources/guard-drill-debrief/",
+  "title": "Debrief a security exercise and track learning | Patrovex",
+  "description": "A short debrief structure for security drills: compare observations with the exercise objective, agree a safe improvement and assign follow-up.",
+  "h1": "Turn a drill into one useful improvement",
+  "lede": "A drill is not complete when the exercise ends. A short debrief captures what participants could do, what was unclear and what should change before the next practice.",
+  "blocks": [
+    {
+      "h2": "Set a small, safe objective first",
+      "p": "Choose one capability to practice, such as recognizing the site's notification method or knowing who receives an urgent report. Keep the exercise within approved procedures and tell participants what kind of activity they are entering. Do not test a real alarm system, contact emergency responders or expose private site details without authorization."
+    },
+    {
+      "h2": "Record what happened, not what people meant",
+      "p": "After the exercise, ask participants to describe what they saw, what they did and where they paused. Compare those observations with the objective. A missed step may point to unclear instructions, an unavailable contact, a training need or an exercise design problem. Separate evidence from interpretation and invite people who did the task to explain what they experienced.",
+      "bullets": [
+        "What was the exercise objective and who took part?",
+        "What action was observed and at what point?",
+        "What information or resource was missing?",
+        "What worked well enough to keep?",
+        "What single change will be tested next?"
+      ]
+    },
+    {
+      "h2": "Assign a follow-up that can be checked",
+      "p": "For each improvement, name one owner, the next action and the evidence that will show it worked. For example, if participants cannot find the approved reporting procedure during a tabletop, the trainer can brief the correct route and test it at a later exercise without printing any restricted details. A practiced skill may need another demonstration. Close the item only after the check, not because a meeting was held. <a href='/resources/corrective-action-verification/' style='color:var(--brand);font-weight:600'>Use the corrective-action verification guide</a> to define that closeout test."
+    },
+    {
+      "h2": "Keep the notes proportionate",
+      "p": "Store exercise records in the approved location, limit names to those needed for follow-up and avoid publishing real vulnerabilities. Keep the exercise scenario separate from a live incident report. If an actual hazard is found during a drill, stop the exercise and use the site's real reporting route."
+    },
+    {
+      "kind": "band",
+      "h2": "Exercise planning is outside Patrovex",
+      "p": "Patrovex does not schedule or manage drills, exercise attendance or after-action tasks. FEMA's <a href='https://preptoolkit.fema.gov/web/hseep-resources/improvement-planning' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>HSEEP improvement-planning templates</a> describe a structured way to turn exercise observations into tracked improvements. Adapt the format to your organization and keep sensitive scenarios protected."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex has no exercise scheduling or after-action tracking workflow.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://preptoolkit.fema.gov/web/hseep-resources/improvement-planning",
+    "https://www.osha.gov/safety-management/education-training",
+    "https://www.osha.gov/safety-management/hazard-prevention",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A realistic scenario involving actual site access details",
+      "why": "Exercise scenarios should be controlled and site-approved."
+    },
+    {
+      "item": "A claim that a completed exercise proves readiness",
+      "why": "A drill evaluates a defined objective at a point in time."
+    },
+    {
+      "item": "A product promise to store exercise outcomes",
+      "why": "Patrovex does not manage exercise records."
+    }
+  ]
+}

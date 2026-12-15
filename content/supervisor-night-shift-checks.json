@@ -1,0 +1,62 @@
+{
+  "path": "/resources/supervisor-night-shift-checks/",
+  "title": "Supervisor checks for an overnight security shift | Patrovex",
+  "description": "A safety-first overnight supervisor routine for coverage, relief, communication and open work, without relying on one dashboard or a generic shift formula.",
+  "h1": "Supervise an overnight shift without relying on memory",
+  "lede": "Overnight supervision needs a clear plan for who is on duty, how a guard gets help and what happens when a post changes. The goal is a reliable check-in and escalation process, not more messages for their own sake.",
+  "blocks": [
+    {
+      "h2": "Before the shift begins",
+      "p": "Review the approved roster, contact route and site instructions for the night. Confirm who owns supervision, who can approve a change and how a guard reports an urgent issue. Check that planned relief is known and that the people working have the information and equipment their assignment requires.",
+      "bullets": [
+        "Confirm the posts and people scheduled, then compare with actual arrival records",
+        "Make the relief and break arrangement clear under the site's policy",
+        "Check whether any planned work or temporary restriction changes the post",
+        "Share only the emergency instructions needed for the assignment"
+      ]
+    },
+    {
+      "h2": "During the shift, check the exception that matters",
+      "p": "Use the site's agreed check-in method. If a guard reports a hazard, an unplanned extension or a condition that makes work unsafe, acknowledge it and decide the next step. For example, if a routine duty has to move because an area is temporarily unavailable, confirm the change with the authorized site contact, tell the affected guard through the approved channel and record who owns the follow-up. Avoid automatic messages that create a false sense that somebody is monitoring the site. If the procedure requires a live response, name who is responsible and confirm that they received the handoff."
+    },
+    {
+      "h2": "Carry open work into the morning",
+      "p": "Record what happened, what is still unknown, who owns the next action and when it should be reviewed. Keep detailed incident facts in the incident record and hand over only the current status. <a href='/resources/guard-fatigue-and-night-work/' style='color:var(--brand);font-weight:600'>Review the fatigue planning guide</a> and <a href='/resources/guard-break-relief/' style='color:var(--brand);font-weight:600'>the break-relief process</a> when the work plan needs a change."
+    },
+    {
+      "kind": "band",
+      "h2": "No universal overnight formula",
+      "p": "HSE fatigue guidance treats workload, rest and shift design as work-system issues. Use your jurisdiction's rules and the site's risk assessment; this guide gives no hour limits or staffing thresholds. Patrovex's alerts board does not send phone notifications or provide lone-worker monitoring, so an open browser tab is not a safety check."
+    },
+    {
+      "h2": "Further reading",
+      "p": "Read the <a href='https://www.hse.gov.uk/humanfactors/topics/fatigue.htm' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>HSE fatigue guidance</a> and its <a href='https://www.hse.gov.uk/humanfactors/topics/good-practice-guidelines.htm' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>general shift-work planning guidance</a>. They are references, not substitutes for local rules or an employer's risk assessment."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Patrovex alerts board does not send phone notifications or provide lone-worker monitoring.",
+      "screen": "Site: /alerts/ and /features/"
+    }
+  ],
+  "sources": [
+    "https://www.hse.gov.uk/humanfactors/topics/fatigue.htm",
+    "https://www.hse.gov.uk/humanfactors/topics/good-practice-guidelines.htm",
+    "https://www.cdc.gov/niosh/bulletin/2023/fatigue.html",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Specific night-shift patterns, fixed check-in intervals or staffing thresholds",
+      "why": "Those depend on the site plan, local rules and the hazards being managed."
+    },
+    {
+      "item": "A promise that an app dashboard is a substitute for live supervision",
+      "why": "The current alerts board does not send phone notifications or monitor a lone worker."
+    },
+    {
+      "item": "Medical advice about fatigue",
+      "why": "The guide focuses on working conditions and escalation routes."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "path": "/resources/control-room-shift-readiness/",
+  "title": "Control room shift readiness checklist | Patrovex",
+  "description": "A control-room operator's shift-start checklist for approved contacts, current instructions, equipment status, open records and authority boundaries.",
+  "h1": "Prepare a control room shift before monitoring",
+  "lede": "A control room shift should begin with clear roles, current instructions and a known way to raise a problem. This is a readiness check, not a design guide for a real site's security systems.",
+  "blocks": [
+    {
+      "h2": "Confirm the operator's role",
+      "p": "Before taking over, confirm what the room is responsible for, who can approve a decision and which issue must go to the site lead or emergency services. A call-taker, monitor and decision-maker may be different roles. Use the organization's controlled procedures and avoid assuming that yesterday's arrangement still applies."
+    },
+    {
+      "h2": "Check the routine information first",
+      "p": "Use a site-approved checklist that confirms the operator can access the current contact route, reporting method, approved instructions and open-event log. Confirm that the equipment the operator needs is working under the local test procedure. Do not record passwords, access codes or detailed system layouts in a general shift log.",
+      "bullets": [
+        "Who is the supervisor on duty and how can they be reached?",
+        "Which items from the previous shift remain open and who owns them?",
+        "Where is the current controlled procedure if the operator needs to check it?",
+        "What is the approved route for an immediate emergency?",
+        "Who must be told if a system or contact route is unavailable?"
+      ]
+    },
+    {
+      "h2": "Use a two-way shift handoff",
+      "p": "The outgoing operator should review changes and unresolved items with the incoming operator. The incoming operator repeats the owner and next action for anything time-sensitive. If an item cannot be confirmed, keep it open and contact the supervisor rather than silently treating it as complete. A compact handoff line is: item identifier, current status, last confirmed update, next owner and next check. Keep system names, credentials and security-specific location details in the controlled tool, not in a broad handover note. <a href='/resources/control-room-alarm-log-review/' style='color:var(--brand);font-weight:600'>Use the alarm-log handoff review</a> for record quality and <a href='/resources/acting-supervisor-handoff/' style='color:var(--brand);font-weight:600'>the acting supervisor handoff</a> for delegated decisions."
+    },
+    {
+      "kind": "band",
+      "h2": "Follow the site's emergency plan",
+      "p": "OSHA says employees should know how to report emergencies through the site's chosen method. NPSA control-room guidance is written for UK critical infrastructure and must be adapted to the organization. Patrovex is not a control-room console, alarm monitor or live dispatch system. Read <a href='https://www.osha.gov/etools/evacuation-plans-procedures/eap/reporting-emergencies' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>OSHA emergency reporting guidance</a> and the <a href='https://www.npsa.gov.uk/system/files/documents/npsa-control-rooms-guidance-dec-2016.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>NPSA Control Rooms Guidance</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex is not a control-room console, alarm monitor or live dispatch system.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/etools/evacuation-plans-procedures/eap/reporting-emergencies",
+    "https://www.npsa.gov.uk/system/files/documents/npsa-control-rooms-guidance-dec-2016.pdf",
+    "https://www.asisonline.org/security-management-magazine/articles/2024/09/soc/create-an-effective-SOC/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A control-room system architecture or detailed security layout",
+      "why": "That information belongs in a controlled site plan."
+    },
+    {
+      "item": "Alarm codes, passwords or actual contact numbers",
+      "why": "Use the organization's protected procedures."
+    },
+    {
+      "item": "A claim that Patrovex monitors alarms or dispatches guards",
+      "why": "Those capabilities are not in the current product."
+    }
+  ]
+}

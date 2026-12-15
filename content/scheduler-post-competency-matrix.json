@@ -1,0 +1,58 @@
+{
+  "path": "/resources/scheduler-post-competency-matrix/",
+  "title": "Match guard skills to post requirements | Patrovex",
+  "description": "A scheduler's method for matching post tasks to verified guard skills, keeping credentials separate from demonstrated competence and assignment rules.",
+  "h1": "Match post requirements to verified guard skills",
+  "lede": "A scheduler should know the work each post requires before placing a person on it. A current credential is important, but it does not automatically show that someone has practiced every site-specific task.",
+  "blocks": [
+    {
+      "h2": "Translate the post into skills",
+      "p": "Start from the approved post instructions and contract scope. For each task, write the skill a guard needs, the evidence that verifies it and who is qualified to assess it. Keep the list short enough to use during scheduling and specific enough to distinguish a credential from practical ability.",
+      "bullets": [
+        "Required credential and its verification source",
+        "Site-specific briefing or procedure the guard must know",
+        "Practical task skill, with the person who can confirm it",
+        "Any restriction that means the scheduler must ask a supervisor before assignment"
+      ]
+    },
+    {
+      "h2": "Check the evidence, not the assumption",
+      "p": "Use the approved record to verify that evidence is current. Do not infer competence from seniority, a previous employer, a job title or a guard's name appearing on an old roster. If the evidence is missing, leave the assignment unresolved and ask the designated trainer or supervisor. Keep private personnel records out of the public schedule."
+    },
+    {
+      "h2": "Use a match, not a score",
+      "p": "The matrix answers whether a person meets the defined requirements for a post. It is not a rating of the person's overall worth. If a post changes, update the requirements before copying an old assignment. <a href='/resources/guard-training-matrix/' style='color:var(--brand);font-weight:600'>Use the training matrix</a> to separate credentials, site instruction and demonstrated skills, and <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>the post-order guide</a> to identify which work is a timed duty. For example, a post may require a current credential, a site briefing and observed ability to complete an approved reporting task. Record each as its own check; do not collapse them into one green status."
+    },
+    {
+      "kind": "band",
+      "h2": "Do not treat the roster as a qualification record",
+      "p": "Patrovex stores licence numbers and expiry dates, but it does not store training certificates, skill assessments or a post-qualification matrix. Keep the authoritative evidence in the employer's approved system. OSHA's <a href='https://www.osha.gov/safety-management/education-training' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>education and training guidance</a> and ASIS's <a href='https://www.asisonline.org/security-management-magazine/articles/2020/07/guard-training-programs-a-development-guide/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>guard training guide</a> discuss role-specific preparation."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex stores licence numbers and expiry dates, but not training or competence evidence.",
+      "screen": "App: Guards; Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/safety-management/education-training",
+    "https://www.asisonline.org/security-management-magazine/articles/2020/07/guard-training-programs-a-development-guide/",
+    "https://patrovex-site.netlify.app/resources/guard-training-matrix/",
+    "https://patrovex-site.netlify.app/resources/post-orders/"
+  ],
+  "excluded": [
+    {
+      "item": "A universal qualification list for every contract",
+      "why": "Required skills depend on the post, jurisdiction and service agreement."
+    },
+    {
+      "item": "A claim that a licence alone proves readiness for every site task",
+      "why": "Credential status and demonstrated skills are separate checks."
+    },
+    {
+      "item": "A claim that Patrovex stores a skills matrix",
+      "why": "That is not in the current product."
+    }
+  ]
+}

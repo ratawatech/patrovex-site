@@ -1,0 +1,58 @@
+{
+  "path": "/resources/control-room-workload-rotation/",
+  "title": "Workload and breaks in a security control room | Patrovex",
+  "description": "A human-factors checklist for control-room leaders to review monitoring workload, task variety, break arrangements and safe handoffs.",
+  "h1": "Plan control-room work so attention can recover",
+  "lede": "Control-room work can be mentally demanding, repetitive or interrupted. A workable plan considers the tasks, the people doing them and what happens when the workload changes.",
+  "blocks": [
+    {
+      "h2": "Map the work, not just the desk",
+      "p": "List the tasks an operator is expected to handle, how much attention each one needs and what else can interrupt it. A long period of routine monitoring and a burst of incident calls create different demands. Ask operators where the handoffs are unclear and whether administrative tasks are distracting from the room's main responsibilities.",
+      "bullets": [
+        "Separate core monitoring from administrative work where the operation allows it",
+        "Identify tasks that need a second person or supervisor decision",
+        "Make relief arrangements clear before an operator leaves the desk",
+        "Use an approved record to pass on the current state when duties rotate"
+      ]
+    },
+    {
+      "h2": "Rotate tasks only when it is safe and trained",
+      "p": "A change of task can help vary work, but an operator should not be moved to a duty they are not trained or authorized to perform. Before a rotation, say who owns the monitoring responsibility, who covers urgent calls and what the returning operator needs to know. Review the plan after a busy period or when staffing changes. For example, if an operator needs to complete a routine administrative task, decide whether another trained person can cover the monitoring duty; if not, schedule an approved relief and make the handoff explicit before the task changes."
+    },
+    {
+      "h2": "Plan breaks as part of the operation",
+      "p": "HSE's fatigue guidance treats workload, rest and shift design as work-system issues. Make breaks possible under the service plan, confirm who covers the operator's duties and use the agreed escalation route when relief is unavailable. Do not publish a fixed break duration or staffing ratio as a universal rule. Review whether the actual conditions match local policy and risk assessment."
+    },
+    {
+      "kind": "band",
+      "h2": "No alert-monitoring feature in Patrovex",
+      "p": "Patrovex does not provide a CCTV or alarm-monitoring console, live dispatch or workload-rotation planner. NPSA's <a href='https://www.npsa.gov.uk/system/files/documents/npsa-human-factors-in-cctv-control-rooms-a-best-practice-guide.pdf' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>human-factors guide for CCTV control rooms</a> discusses workload and worker wellbeing. Its context is specialist security control rooms, so adapt it to your own operation and training."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex does not provide a CCTV or alarm-monitoring console or a workload rotation planner.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.npsa.gov.uk/system/files/documents/npsa-human-factors-in-cctv-control-rooms-a-best-practice-guide.pdf",
+    "https://www.npsa.gov.uk/system/files/documents/npsa-control-room-security-personnel-capability-major-events.pdf",
+    "https://www.hse.gov.uk/humanfactors/topics/fatigue.htm",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A fixed staffing ratio, screen dwell time or shift pattern",
+      "why": "These depend on the operation, risk assessment and local rules."
+    },
+    {
+      "item": "Instructions about actual cameras, alarms or coverage gaps",
+      "why": "Those details are sensitive and site-specific."
+    },
+    {
+      "item": "A claim that Patrovex runs a control room",
+      "why": "The current product does not provide control-room monitoring."
+    }
+  ]
+}

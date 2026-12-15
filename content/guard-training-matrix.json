@@ -1,0 +1,68 @@
+{
+  "path": "/resources/guard-training-matrix/",
+  "title": "Build a role-based guard training matrix | Patrovex",
+  "description": "A practical training matrix for security teams that separates required credentials, site-specific instruction and demonstrated skills by role and post.",
+  "h1": "Build a training matrix around the work",
+  "lede": "A training spreadsheet is useful only when it says what each role must be able to do, how the team checks that skill and who follows up when something changes. Start with the post, not a list of course titles.",
+  "blocks": [
+    {
+      "h2": "Separate three kinds of readiness",
+      "p": "A guard may hold a current credential and still need site-specific instruction or practice on a task. Keep these records separate so a licence date does not stand in for competence.",
+      "bullets": [
+        "Credential: what the jurisdiction or contract requires and how it is verified",
+        "Site instruction: the approved briefing or procedure the guard needs for a particular assignment",
+        "Demonstrated skill: a task the guard has practiced or shown under an authorized assessment",
+        "Refresher: what needs another review when equipment, duties or site conditions change"
+      ]
+    },
+    {
+      "h2": "Build rows from roles and tasks",
+      "p": "List the role, the post tasks attached to it, the instruction source, the evidence expected, the person who checks it and the next review trigger. Keep one row per meaningful skill. 'Security training complete' is too broad to tell a scheduler whether someone can safely take a particular role."
+    },
+    {
+      "h2": "Keep evidence current and private",
+      "p": "Use the issuing body or employer record to verify a credential. For a practical skill, record who observed it, what was checked and whether follow-up is needed. Limit access to training records to people who need them for assignment or development. Do not put a copy of a private certificate into a shared roster or demo.",
+      "bullets": [
+        "Update the matrix when a role or task changes, not only at an annual review",
+        "Mark missing evidence as missing instead of assuming the guard completed the training",
+        "Give the guard a route to correct a record or ask what evidence is accepted",
+        "Use the same standard for people doing the same role"
+      ]
+    },
+    {
+      "h2": "Use the matrix to make assignments, not ratings",
+      "p": "The matrix should answer whether a person is ready for a defined task and what must happen before they take it. It is not a score of a guard's overall worth. See <a href='/resources/guard-onboarding/' style='color:var(--brand);font-weight:600'>the first-week onboarding guide</a> and <a href='/resources/scheduler-post-competency-matrix/' style='color:var(--brand);font-weight:600'>the scheduler's post-competency guide</a> for applying the information."
+    },
+    {
+      "kind": "band",
+      "h2": "What Patrovex records today",
+      "p": "Patrovex stores a guard's licence number and expiry date, but it does not hold training certificates, assessment evidence or a skills matrix. Keep those records in an approved system. OSHA's <a href='https://www.osha.gov/safety-management/education-training' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>education and training guidance</a> and ASIS's <a href='https://www.asisonline.org/security-management-magazine/articles/2020/07/guard-training-programs-a-development-guide/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>guard training program guide</a> are useful starting points; local licensing rules and contract terms still apply."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrovex stores a guard licence number and expiry date, but no training evidence or skills matrix.",
+      "screen": "App: Guards; Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/safety-management/education-training",
+    "https://www.asisonline.org/security-management-magazine/articles/2020/07/guard-training-programs-a-development-guide/",
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/guard-onboarding/"
+  ],
+  "excluded": [
+    {
+      "item": "A universal list of certificates for all posts",
+      "why": "Requirements depend on jurisdiction, contract and assigned duties."
+    },
+    {
+      "item": "A claim that a course certificate proves practical skill",
+      "why": "Course attendance and demonstrated ability are different records."
+    },
+    {
+      "item": "A claim that Patrovex stores training evidence",
+      "why": "That is not in the current product."
+    }
+  ]
+}

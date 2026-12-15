@@ -81,19 +81,76 @@ def _label(slug):
     return slug.replace("-", " ").capitalize()
 
 
+MENU_LABELS = {"schedule": "Schedule and cover", "pay": "Attendance and pay",
+               "incidents": "Patrols and reports", "site": "Run a site",
+               "people": "Guards and supervision", "buying": "Buying software",
+               "switching": "Switch and roll out"}
+
+TASK_GROUPS = [
+    ("schedule", "Schedule and cover the week",
+     "Build a roster that holds, cover short notice, and keep dates and sites straight.",
+     ["shift-scheduling", "recurring-roster-review", "roster-mistakes", "reducing-no-shows",
+      "last-minute-cover-availability", "shift-swap-approval", "multi-site-management",
+      "overnight-shift-dates", "site-time-zone-records"]),
+    ("pay", "Attendance, pay and cost",
+     "Turn clock-ins into a payrun, an invoice and a cost figure that agree with each other.",
+     ["geofenced-clock-in", "attendance-exception-queue", "overtime-and-pay-maths",
+      "guard-payroll-from-attendance", "invoice-query-triage", "timesheet-dispute-pack",
+      "weekly-operating-cost-review", "guard-company-kpis"]),
+    ("incidents", "Patrols, incidents and the client's report",
+     "Record what happened, prove the round was walked, and give the client a report they can use.",
+     ["proving-a-patrol-happened", "writing-incident-reports", "incident-correction-note",
+      "client-daily-report", "report-recipient-check", "client-security-report-review",
+      "monthly-client-service-review", "control-room-incident-triage"]),
+    ("site", "Run a site and keep its instructions current",
+     "Post orders, handovers, site changes and the daily checks a supervisor works through.",
+     ["security-supervisor-daily-checklist", "duty-checklist-review", "post-orders",
+      "post-orders-version-control", "policy-change-briefing", "site-manager-security-briefing",
+      "new-client-site-handoff", "guard-shift-handover", "closeout-open-items"]),
+    ("people", "Guards, supervision and the control room",
+     "The shift-level work around people: briefing, cover, fatigue, training and what a supervisor checks.",
+     ["guard-onboarding", "guard-radio-communication", "guard-near-miss-reporting",
+      "guard-fatigue-and-night-work", "guard-break-relief", "guard-equipment-readiness",
+      "guard-conflict-deescalation", "supervisor-post-review", "supervisor-shift-feedback",
+      "supervisor-night-shift-checks", "supervisor-training-follow-up", "supervisor-welfare-check",
+      "acting-supervisor-handoff", "corrective-action-verification", "guard-retention-review",
+      "licence-renewal-follow-up", "guard-training-matrix", "guard-drill-debrief",
+      "scheduler-post-competency-matrix", "scheduler-planned-absence-reserve",
+      "control-room-shift-readiness", "control-room-workload-rotation", "control-room-alarm-log-review"]),
+    ("buying", "Choose and buy guard software",
+     "Requirements, evaluation, due diligence and the agreement, from the buyer's side of the table.",
+     ["buying-guard-software", "security-guard-software-pricing", "guard-software-roi",
+      "in-house-vs-contract-security", "security-guard-contract-checklist",
+      "guard-software-requirements-brief", "guard-software-rfp-outline",
+      "guard-software-evaluation-scorecard", "guard-software-evaluation-evidence-log",
+      "guard-software-procurement-decision-note", "guard-software-demo-agenda",
+      "guard-software-reference-check", "guard-software-vendor-due-diligence",
+      "guard-software-vendor-risk-tier", "guard-software-data-security-review",
+      "guard-software-integration-checklist", "guard-software-contract-review",
+      "guard-software-support-model", "guard-software-continuity-review",
+      "guard-software-data-retention-terms"]),
+    ("switching", "Switch, pilot and roll out",
+     "Move from one system to another, or get a first site working before the rest follow.",
+     ["switching-guard-software", "pilot-one-site", "guard-software-implementation-plan",
+      "guard-software-buyer-readiness", "guard-software-rollout-communications"]),
+]
+
+
 def _menus():
-    """Industry and guide menus, built from the same content the pages come from."""
+    """Industry and guide menus. Guides are listed by task group, not one per page:
+    with a hundred guides a per-page menu stops being navigable, especially on a phone.
+    Every guide is still reachable from the hub, which the site check verifies."""
     inds = list(FOOTER_INDUSTRY)
-    guides = [("/resources/forms/", "Printable forms")]
+    guides = [(("/resources/#%s" % gid), MENU_LABELS.get(gid, label)) for gid, label, _blurb, _slugs in TASK_GROUPS]
+    guides.append(("/resources/#reporting", "Reporting and admin"))
     if any(item["path"].startswith("/operations/") for item in CONTENT):
         guides.append(("/operations/", "Site operating guides"))
+    guides.append(("/resources/forms/", "Printable forms"))
     for item in CONTENT:
         path = item.get("path", "")
         slug = path.strip("/").split("/")[-1]
         if path.startswith("/industries/"):
             inds.append((path, _label(slug)))
-        elif path.startswith("/resources/") and slug:
-            guides.append((path, _label(slug)))
     def dedupe(rows):
         seen, out = set(), []
         for href, label in rows:
@@ -199,13 +256,20 @@ def page(path, title, description, h1, lede, blocks, active, extra_head=""):
     body.append("</div></div>")
 
     for block in blocks:
+        if block.get("jump"):
+            body.append('<div class="wrap" style="padding:16px 0 2px"><nav aria-label="Jump to a group" style="display:flex;flex-wrap:wrap;gap:8px">')
+            for _jid, _jlabel in block["jump"]:
+                body.append('<a href="#%s" style="display:inline-block;padding:7px 13px;border:1px solid #d7dce5;border-radius:999px;font-size:14px;font-weight:600;color:var(--brand);text-decoration:none;background:#fff">%s</a>' % (_jid, _jlabel))
+            body.append('</nav></div>')
+            continue
         kind = block.get("kind", "section")
+        _sid = ' id="%s"' % block["id"] if block.get("id") else ""
         if kind == "band":
-            body.append('<div class="band"><section class="tight"><div class="wrap">')
+            body.append('<div class="band"><section class="tight"%s><div class="wrap">' % _sid)
         elif kind == "section":
-            body.append('<section class="tight"><div class="wrap">')
+            body.append('<section class="tight"%s><div class="wrap">' % _sid)
         else:
-            body.append('<section class="tight"><div class="wrap">')
+            body.append('<section class="tight"%s><div class="wrap">' % _sid)
         if block.get("h2"):
             body.append("<h2>%s</h2>" % block["h2"])
         if block.get("p"):
@@ -600,21 +664,63 @@ if _ops:
         "/operations/",
     )
 
-# The guides hub carries one card for the operating guides, added at render time so
-# the content file stays exactly what was written.
-if _ops:
-    for _c in CONTENT:
-        if _c.get("path") == "/resources/" and _c.get("blocks"):
-            _cards = _c["blocks"][0].setdefault("cards", [])
-            if not any((c.get("href") if isinstance(c, dict) else "") == "/operations/" for c in _cards):
-                _cards.append({"title": "Site operating guides", "body": "Seventeen kinds of site, from data centres to marinas, and the routine a guard and a supervisor work at each one.", "href": "/operations/"})
+# The guides hub is grouped by what the reader is trying to do, with jump links at
+# the top. Groups are defined by route so the page keeps working when a batch adds
+# pages: anything not listed falls into a final group rather than disappearing.
+
+def guides_hub_blocks(entry):
+    """Group the flat guide grid by reader task and add jump links."""
+    cards = list(entry["blocks"][0].get("cards") or [])
+    by_href = {}
+    for c in cards:
+        if isinstance(c, dict):
+            href = c.get("href") or TITLE_TO_PATH.get((c.get("title") or "").strip().lower(), "")
+        else:
+            href = c[2] if len(c) > 2 else TITLE_TO_PATH.get((c[0] or "").strip().lower(), "")
+        if href:
+            by_href[href] = c
+    if _ops and "/operations/" not in by_href:
+        by_href["/operations/"] = {"title": "Site operating guides",
+                                   "body": "Seventeen kinds of site, from data centres to marinas, and the routine a guard and a supervisor work at each one.",
+                                   "href": "/operations/"}
+    used, out, jump = set(), [], []
+    for gid, title, blurb, slugs in TASK_GROUPS:
+        group = []
+        for slug in slugs:
+            href = "/resources/%s/" % slug
+            if href in by_href and href not in used:
+                group.append(by_href[href])
+                used.add(href)
+        if group:
+            out.append({"id": gid, "h2": title, "p": blurb, "cards": group})
+            jump.append((gid, title))
+    leftover = [c for h, c in by_href.items() if h not in used and h != "/operations/"]
+    if leftover:
+        out.append({"id": "more", "h2": "More guides", "cards": leftover})
+        jump.append(("more", "More guides"))
+    if _ops and "/operations/" in by_href:
+        out.append({"id": "site-guides", "h2": "Guides by site type",
+                    "p": "One hub for the site operating guides: what a guard and a supervisor do at a data centre, a port, a cold store, a marina and fourteen other kinds of site.",
+                    "cards": [by_href["/operations/"]]})
+        jump.append(("site-guides", "Guides by site type"))
+    for i, block in enumerate(entry["blocks"][1:], start=1):
+        block = dict(block)
+        if block.get("h2", "").startswith("Reporting, records"):
+            block["id"] = "reporting"
+            jump.append(("reporting", "Reporting and client administration"))
+        elif block.get("h2") == "Printable forms":
+            block["id"] = "forms"
+            jump.append(("forms", "Printable forms"))
+        out.append(block)
+    return [{"jump": jump}] + out
 
 for _c in CONTENT:
     if _c["path"] == "/operations/":
         continue
+    _blocks = guides_hub_blocks(_c) if _c["path"] == "/resources/" else [b for b in _c["blocks"]]
     page(
         _c["path"], _c["title"], _c["description"], _c["h1"], _c["lede"],
-        [b for b in _c["blocks"]],
+        _blocks,
         "/operations/" if _c["path"].startswith("/operations/") else ("/industries/" if _c["path"].startswith("/industries/") else "/resources/"),
     )
 

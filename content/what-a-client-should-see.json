@@ -77,7 +77,7 @@
       "screen": "Site: /features/; App: Reports, Create client link"
     },
     {
-      "text": "Nothing is emailed to a client from inside the app, and there is no client login.",
+      "text": "Nothing is emailed to a client from inside the app; the client portal is read only.",
       "screen": "Site: /features/"
     }
   ],

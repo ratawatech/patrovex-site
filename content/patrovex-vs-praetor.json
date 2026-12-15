@@ -34,7 +34,7 @@
       "h2": "Where Patrovex is behind",
       "p": [
         "No map, no live tracking, no incident response workflow, no access control and no asset register. No AI of any kind, and no configurable reporting. A company that needs to watch a post in real time, or route an alarm to a responder, will not find it here.",
-        "Patrovex also has no client login, so the client-facing side is a link and not a view. The <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>client access guide</a> is the honest description of that limit."
+        "Patrovex also has no client login, but the client does get a read-only portal for their sites; the report link covers one day. The <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>client access guide</a> is the honest description of that limit."
       ]
     },
     {
@@ -56,8 +56,14 @@
     }
   ],
   "claims": [
-    {"text": "Praetor describes shifts and posts, patrol assurance, incident response, a common operating picture with a map, access control and client reporting.", "source": "https://praetor.ai/"},
-    {"text": "Patrovex has no map view, no live tracking and no incident escalation.", "source": "https://patrovex-site.netlify.app/features/"}
+    {
+      "text": "Praetor describes shifts and posts, patrol assurance, incident response, a common operating picture with a map, access control and client reporting.",
+      "source": "https://praetor.ai/"
+    },
+    {
+      "text": "Patrovex has no map view, no live tracking and no incident escalation.",
+      "source": "https://patrovex-site.netlify.app/features/"
+    }
   ],
   "sources": [
     "https://praetor.ai/",
@@ -66,8 +72,17 @@
     "https://patrovex-site.netlify.app/dashboard/"
   ],
   "excluded": [
-    {"item": "Praetor prices", "why": "Their pricing page exists but this batch does not compare prices."},
-    {"item": "AI capability claims", "why": "Not something a marketing page can verify, so nothing is asserted either way."},
-    {"item": "Customer names from their page", "why": "Not this site's evidence to repeat."}
+    {
+      "item": "Praetor prices",
+      "why": "Their pricing page exists but this batch does not compare prices."
+    },
+    {
+      "item": "AI capability claims",
+      "why": "Not something a marketing page can verify, so nothing is asserted either way."
+    },
+    {
+      "item": "Customer names from their page",
+      "why": "Not this site's evidence to repeat."
+    }
   ]
 }

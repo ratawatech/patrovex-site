@@ -33,7 +33,7 @@
     {
       "h2": "Where Patrovex is behind",
       "p": [
-        "Patrovex cannot show where a guard is now, cannot follow a route between checkpoints, cannot push an alert to a phone, and cannot arrange a dashboard. The patrol record is a QR scan with a time. The incident form is fixed. There is no client login, only a report link for one site and one day, and nothing is emailed or texted from the app.",
+        "Patrovex cannot show where a guard is now, cannot follow a route between checkpoints, cannot push an alert to a phone, and cannot arrange a dashboard. The patrol record is a QR scan with a time. The incident form is fixed. The client gets a report link for one site and one day, and a read-only portal; nothing is emailed or texted from the app.",
         "The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists each of those limits next to the feature it belongs to, so a demo does not turn into a surprise."
       ]
     },
@@ -56,9 +56,18 @@
     }
   ],
   "claims": [
-    {"text": "Novagems lists scheduling, task management, GPS tracking and geofencing, clock in and out, digital timesheet, alerts and notifications, task and post orders, client reports, timesheets and payroll management, and customizable dashboards.", "source": "https://www.novagems.com/"},
-    {"text": "Patrovex checks a clock-in against a site geofence and keeps no live location.", "source": "https://patrovex-site.netlify.app/attendance/"},
-    {"text": "Patrovex has no push notifications and its alerts are a board a person opens.", "source": "https://patrovex-site.netlify.app/alerts/"}
+    {
+      "text": "Novagems lists scheduling, task management, GPS tracking and geofencing, clock in and out, digital timesheet, alerts and notifications, task and post orders, client reports, timesheets and payroll management, and customizable dashboards.",
+      "source": "https://www.novagems.com/"
+    },
+    {
+      "text": "Patrovex checks a clock-in against a site geofence and keeps no live location.",
+      "source": "https://patrovex-site.netlify.app/attendance/"
+    },
+    {
+      "text": "Patrovex has no push notifications and its alerts are a board a person opens.",
+      "source": "https://patrovex-site.netlify.app/alerts/"
+    }
   ],
   "sources": [
     "https://www.novagems.com/",
@@ -67,8 +76,17 @@
     "https://patrovex-site.netlify.app/attendance/"
   ],
   "excluded": [
-    {"item": "Novagems prices and savings claims", "why": "Their page carries a savings estimate; this site does not repeat or compute it."},
-    {"item": "Customer counts and uptime", "why": "Vendor marketing numbers."},
-    {"item": "A claim that Novagems has no client portal", "why": "Not settled by the pages read, so it is left out rather than guessed."}
+    {
+      "item": "Novagems prices and savings claims",
+      "why": "Their page carries a savings estimate; this site does not repeat or compute it."
+    },
+    {
+      "item": "Customer counts and uptime",
+      "why": "Vendor marketing numbers."
+    },
+    {
+      "item": "A claim that Novagems has no client portal",
+      "why": "Not settled by the pages read, so it is left out rather than guessed."
+    }
   ]
 }

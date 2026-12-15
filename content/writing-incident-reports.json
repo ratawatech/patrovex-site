@@ -55,12 +55,30 @@
     }
   ],
   "claims": [
-    {"text": "An incident records a type, a severity, what was done and photos.", "screen": "App: Reports, Log an incident"},
-    {"text": "Incident types include unauthorised access, trespass, theft, property damage and vandalism.", "screen": "App: Reports, type filter"},
-    {"text": "Incident photos are stored per company, and the daily report link shows that day's incident photos.", "screen": "App: Reports; stated on /features/"},
-    {"text": "The daily activity report pulls the day's incidents for a site into a link a client can open without a login.", "screen": "App: Reports, Daily activity report"},
-    {"text": "The client link expires and can be revoked.", "screen": "App: Reports, Create client link"},
-    {"text": "Nothing is emailed to the client from inside the app.", "screen": "App: Reports; stated on /features/"}
+    {
+      "text": "An incident records a type, a severity, what was done and photos.",
+      "screen": "App: Reports, Log an incident"
+    },
+    {
+      "text": "Incident types include unauthorised access, trespass, theft, property damage and vandalism.",
+      "screen": "App: Reports, type filter"
+    },
+    {
+      "text": "Incident photos are stored per company, and the daily report link shows that day's incident photos.",
+      "screen": "App: Reports; stated on /features/"
+    },
+    {
+      "text": "The daily activity report pulls the day's incidents for a site into a link a client can open without a login.",
+      "screen": "App: Reports, Daily activity report"
+    },
+    {
+      "text": "The client link expires and can be revoked.",
+      "screen": "App: Reports, Create client link"
+    },
+    {
+      "text": "Nothing is emailed to the client from inside the app.",
+      "screen": "App: Reports; stated on /features/"
+    }
   ],
   "sources": [
     "https://patrovex.netlify.app/reports/",
@@ -68,9 +86,21 @@
     "https://patrovex-site.netlify.app/features/"
   ],
   "excluded": [
-    {"item": "A library of incident report templates", "why": "Not built. The app holds one incident form with a type and a severity."},
-    {"item": "Client sign off or acknowledgement on a report", "why": "Not built. There is no client login and no signature."},
-    {"item": "Advice on evidence handling, retention periods or police reporting duties", "why": "Jurisdiction and contract specific. The app does not set a retention period."},
-    {"item": "A sample report from a real site", "why": "Would expose a real company's data, and a made up one would be an invented customer."}
+    {
+      "item": "A library of incident report templates",
+      "why": "Not built. The app holds one incident form with a type and a severity."
+    },
+    {
+      "item": "Client sign off or acknowledgement on a report",
+      "why": "Not built. There is no signature from the client."
+    },
+    {
+      "item": "Advice on evidence handling, retention periods or police reporting duties",
+      "why": "Jurisdiction and contract specific. The app does not set a retention period."
+    },
+    {
+      "item": "A sample report from a real site",
+      "why": "Would expose a real company's data, and a made up one would be an invented customer."
+    }
   ]
 }

@@ -481,7 +481,8 @@ product_page(
         "A prepared-for line carrying the client's name",
         "Opens in a browser on a phone and prints to PDF from the same screen",
         "The link expires after thirty days, and can be revoked at any time. Revoking closes the report page; photo links a client already has can keep working until they expire",
-        "No client account, no password to forget",
+        "The same client can also open a read-only portal for their sites; the report link stays the way to send one day's record",
+        "No account needed to open a report link",
     ],
     [
         "Nothing is emailed from the app. You send the link yourself.",
@@ -596,19 +597,18 @@ product_page(
 
 product_page(
     "/clients/",
-    "Client records: contact, sites, report link | Patrovex",
-    "Each client record holds the contact, the sites you guard for them and the shifts booked in the last fourteen days. No client login, just a report link.",
-    "A client is a record, not a login",
-    "Patrovex keeps the client as a record the office uses, and gives the client a report link instead of an account: nothing to forget, nothing to reset.",
+    "Client records and a read-only client portal | Patrovex",
+    "Each client record holds the contact, the sites you guard for them and the shifts booked in the last fourteen days, plus a read-only portal the client can open.",
+    "A client is a record, and a read-only view",
+    "Patrovex keeps the client as a record the office uses, and gives the client a read-only portal for their sites alongside the report link for a single day.",
     [
         "A client record with the contact name, phone and email",
         "The sites you guard for that client, and the shifts booked on them in the last fourteen days",
         "The daily report for a client's site is a link: no account, opens on a phone, expires after thirty days, can be revoked",
         "Invoices read the same hours as the payrun, so the client's bill and the guard's pay come from one set of rows",
-        "The screen says it plainly: no client login yet",
+        "The portal is read only: shifts, patrols and invoices for the client's sites, with nothing they can change",
     ],
     [
-        "No client portal or login.",
         "No contract, rate card or service level fields on the client record.",
         "Nothing is emailed to a client from inside the app. You send the link yourself.",
     ],

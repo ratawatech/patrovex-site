@@ -93,10 +93,6 @@
   ],
   "excluded": [
     {
-      "item": "A client portal with logins",
-      "why": "Not built. The Clients screen says plainly that there is no client login yet."
-    },
-    {
       "item": "Automatic scheduled email of the report",
       "why": "Not built. No mail is sent from inside the app."
     },

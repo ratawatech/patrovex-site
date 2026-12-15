@@ -34,7 +34,7 @@
       "h2": "Where Patrovex is behind",
       "p": [
         "Everything a general app does beyond scheduling and clock-in is missing: no chat, no form builder, no HR records, no announcements, no read receipts, no labour cost view. A company that wants one app for messages, forms and hours will find Patrovex too narrow, and rightly so.",
-        "There is also no client login and no email or text from the app. The report link is the only client surface, and the <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>client access guide</a> explains what that can and cannot do."
+        "There is also no email or text from the app. The report link is the only client surface, and the <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>client access guide</a> explains what that can and cannot do."
       ]
     },
     {
@@ -56,8 +56,14 @@
     }
   ],
   "claims": [
-    {"text": "Connecteam describes scheduling, one-tap clock-ins with location verification, tasks and digital forms, team chat with read receipts, HR and a live attendance view.", "source": "https://www.connecteam.com/"},
-    {"text": "Patrovex has no chat, no push notifications and one fixed incident form.", "source": "https://patrovex-site.netlify.app/features/"}
+    {
+      "text": "Connecteam describes scheduling, one-tap clock-ins with location verification, tasks and digital forms, team chat with read receipts, HR and a live attendance view.",
+      "source": "https://www.connecteam.com/"
+    },
+    {
+      "text": "Patrovex has no chat, no push notifications and one fixed incident form.",
+      "source": "https://patrovex-site.netlify.app/features/"
+    }
   ],
   "sources": [
     "https://www.connecteam.com/",
@@ -66,8 +72,17 @@
     "https://patrovex-site.netlify.app/patrols/"
   ],
   "excluded": [
-    {"item": "Connecteam prices", "why": "Out of scope for this batch."},
-    {"item": "A statement that Connecteam cannot do patrols", "why": "Their pages do not describe one; the page says that and no more."},
-    {"item": "Industry comparisons of labour cost", "why": "No evidence this site can stand behind."}
+    {
+      "item": "Connecteam prices",
+      "why": "Out of scope for this batch."
+    },
+    {
+      "item": "A statement that Connecteam cannot do patrols",
+      "why": "Their pages do not describe one; the page says that and no more."
+    },
+    {
+      "item": "Industry comparisons of labour cost",
+      "why": "No evidence this site can stand behind."
+    }
   ]
 }

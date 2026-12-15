@@ -67,7 +67,7 @@
       "screen": "Site: /features/"
     },
     {
-      "text": "The app has no client portal login and sends no email itself.",
+      "text": "The app sends no email itself, and the client portal is read only.",
       "screen": "Site: /features/"
     }
   ],

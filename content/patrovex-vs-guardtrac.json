@@ -34,7 +34,7 @@
     {
       "h2": "Where Patrovex is behind",
       "p": [
-        "No automation of any kind: no call, no email, no text, no push. No client portal, no NFC, no live location, no asset register, no parking enforcement and no dispatch. A company that has built its margin on covering missed shifts quickly will find GuardTrac's assistant more valuable than anything on this page.",
+        "No automation of any kind: no call, no email, no text, no push. No NFC, no live location, no asset register, no parking enforcement and no dispatch. A company that has built its margin on covering missed shifts quickly will find GuardTrac's assistant more valuable than anything on this page.",
         "The <a href='/resources/reducing-no-shows/' style='color:var(--brand);font-weight:600'>guide to catching a no-show</a> describes the manual process that has to replace it, and it is more work than a rule in a product."
       ]
     },
@@ -57,9 +57,18 @@
     }
   ],
   "claims": [
-    {"text": "GuardTrac lists patrols with QR and NFC checkpoints, scheduling, a client portal, post orders, time, payroll and billing, asset tracking, parking enforcement and an assistant that calls a guard when a clock-in is missed.", "source": "https://www.guardtrac.com/"},
-    {"text": "GuardTrac emails clients automatic reports and offers in-app messaging and dispatch chat.", "source": "https://www.guardtrac.com/"},
-    {"text": "Patrovex sends nothing from the app and has no client portal.", "source": "https://patrovex-site.netlify.app/features/"}
+    {
+      "text": "GuardTrac lists patrols with QR and NFC checkpoints, scheduling, a client portal, post orders, time, payroll and billing, asset tracking, parking enforcement and an assistant that calls a guard when a clock-in is missed.",
+      "source": "https://www.guardtrac.com/"
+    },
+    {
+      "text": "GuardTrac emails clients automatic reports and offers in-app messaging and dispatch chat.",
+      "source": "https://www.guardtrac.com/"
+    },
+    {
+      "text": "Patrovex sends nothing from the app and has no client portal.",
+      "source": "https://patrovex-site.netlify.app/features/"
+    }
   ],
   "sources": [
     "https://www.guardtrac.com/",
@@ -68,8 +77,17 @@
     "https://patrovex-site.netlify.app/client-reports/"
   ],
   "excluded": [
-    {"item": "GuardTrac prices", "why": "Out of scope for this batch."},
-    {"item": "Claims about their AI assistant's accuracy", "why": "Nothing public to check it against."},
-    {"item": "Customer names from their page", "why": "Not this site's evidence to repeat."}
+    {
+      "item": "GuardTrac prices",
+      "why": "Out of scope for this batch."
+    },
+    {
+      "item": "Claims about their AI assistant's accuracy",
+      "why": "Nothing public to check it against."
+    },
+    {
+      "item": "Customer names from their page",
+      "why": "Not this site's evidence to repeat."
+    }
   ]
 }

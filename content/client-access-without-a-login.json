@@ -51,19 +51,31 @@
     {
       "kind": "band",
       "h2": "The honest version",
-      "p": "There is no client login in the product today. The daily report link opens without one, covers one site and one day, expires, and can be revoked. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> states that limit in the same words, and the <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>daily report guide</a> shows what goes inside the link.",
+      "p": "A client needs no account to open a report link, and the read-only portal is their view of their own sites. The daily report link opens without one, covers one site and one day, expires, and can be revoked. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> states that limit in the same words, and the <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>daily report guide</a> shows what goes inside the link.",
       "cta": true
     }
   ],
   "claims": [
-    {"text": "The client report link opens without a login, is limited to one site and one day, expires and can be revoked.", "screen": "Site: /features/; App: Reports, Create client link"},
-    {"text": "There is no client portal with accounts.", "screen": "Site: /features/"}
+    {
+      "text": "The client report link opens without a login, is limited to one site and one day, expires and can be revoked.",
+      "screen": "Site: /features/; App: Reports, Create client link"
+    },
+    {
+      "text": "The portal is read only, and the report link opens without an account.",
+      "screen": "Site: /features/"
+    }
   ],
   "sources": [
     "https://patrovex-site.netlify.app/features/"
   ],
   "excluded": [
-    {"item": "A client portal with user accounts and roles", "why": "Not built. Promising it would be a product claim the site cannot support."},
-    {"item": "Retention rules for report links", "why": "Depends on the contract and the client's own policy, so no period is stated."}
+    {
+      "item": "A client portal with user accounts and roles",
+      "why": "Not built. Promising it would be a product claim the site cannot support."
+    },
+    {
+      "item": "Retention rules for report links",
+      "why": "Depends on the contract and the client's own policy, so no period is stated."
+    }
   ]
 }

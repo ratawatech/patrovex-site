@@ -47,18 +47,39 @@
     {
       "h2": "What the app does not do",
       "p": [
-        "There is no map view of all your sites, no travel time calculation between them, and no client login. The client gets a report link for one site and one day, and nothing else."
+        "There is no map view of all your sites, no travel time calculation between them. The client gets a report link for one site and one day, and a read-only portal for their own sites."
       ]
     }
   ],
   "claims": [
-    {"text": "A site record holds the client, address, coordinates and geofence.", "screen": "App: Sites"},
-    {"text": "A client record holds contact details, the sites guarded and the shifts booked in the last 14 days.", "screen": "App: Clients"},
-    {"text": "The dashboard shows shifts today, coverage, gaps and late guards.", "screen": "App: Dashboard"},
-    {"text": "Patrol routes and tour history belong to a site, and each checkpoint gets one tag.", "screen": "App: Patrols, site selector"},
-    {"text": "Payrun hours are read per site, and an invoice is raised per site at its contract rate.", "screen": "App: Payroll, payrun detail and Invoices"},
-    {"text": "A site with hours and no client attached is flagged so its hours are not billed to nobody.", "screen": "App: Payroll, payrun detail"},
-    {"text": "The client report is per site and per day, opens without a login, and there is no client login.", "screen": "App: Reports, Daily activity report; Clients screen note"}
+    {
+      "text": "A site record holds the client, address, coordinates and geofence.",
+      "screen": "App: Sites"
+    },
+    {
+      "text": "A client record holds contact details, the sites guarded and the shifts booked in the last 14 days.",
+      "screen": "App: Clients"
+    },
+    {
+      "text": "The dashboard shows shifts today, coverage, gaps and late guards.",
+      "screen": "App: Dashboard"
+    },
+    {
+      "text": "Patrol routes and tour history belong to a site, and each checkpoint gets one tag.",
+      "screen": "App: Patrols, site selector"
+    },
+    {
+      "text": "Payrun hours are read per site, and an invoice is raised per site at its contract rate.",
+      "screen": "App: Payroll, payrun detail and Invoices"
+    },
+    {
+      "text": "A site with hours and no client attached is flagged so its hours are not billed to nobody.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "The client report is per site and per day and opens without a login; the client portal shows the client their own sites.",
+      "screen": "App: Reports, Daily activity report; Clients screen note"
+    }
   ],
   "sources": [
     "https://patrovex.netlify.app/sites/",
@@ -68,9 +89,21 @@
     "https://patrovex-site.netlify.app/features/"
   ],
   "excluded": [
-    {"item": "A map view of all sites or live guard positions", "why": "Not built. There is no position trail through a shift."},
-    {"item": "Travel time or route calculation between sites", "why": "Not built."},
-    {"item": "Per-site manager permissions", "why": "Unverified. I did not test role scoping, so the page makes no claim about who can see which site."},
-    {"item": "A per-site profit and loss", "why": "Only hours, billed, guard cost and margin per invoice exist. A full P and L is not in the app."}
+    {
+      "item": "A map view of all sites or live guard positions",
+      "why": "Not built. There is no position trail through a shift."
+    },
+    {
+      "item": "Travel time or route calculation between sites",
+      "why": "Not built."
+    },
+    {
+      "item": "Per-site manager permissions",
+      "why": "Unverified. I did not test role scoping, so the page makes no claim about who can see which site."
+    },
+    {
+      "item": "A per-site profit and loss",
+      "why": "Only hours, billed, guard cost and margin per invoice exist. A full P and L is not in the app."
+    }
   ]
 }

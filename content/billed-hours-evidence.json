@@ -50,7 +50,7 @@
     {
       "h2": "What the app does not do",
       "p": [
-        "There is no client portal, no export pack and no automated statement. Records are on screen and are pulled by hand, and <a href='/faq/'>the questions we get asked</a> describes how a data export works today: you ask, and it is extracted for you."
+        "There is no export pack and no automated statement. Records are on screen and are pulled by hand, and <a href='/faq/'>the questions we get asked</a> describes how a data export works today: you ask, and it is extracted for you."
       ]
     }
   ],
@@ -64,7 +64,7 @@
       "screen": "App: guard view, My timesheet"
     },
     {
-      "text": "There is no client portal or export pack in the app; data export is a manual request.",
+      "text": "There is no export pack in the app; data export is a manual request.",
       "screen": "/faq/"
     }
   ],

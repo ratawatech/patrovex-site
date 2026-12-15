@@ -34,7 +34,7 @@
     {
       "h2": "The line Patrovex does not cross",
       "p": [
-        "Everything after the invoice is outside Patrovex. There is no payment collection, no payslip, no tax filing, no accounting integration and no client portal. A company that wants one system to move money has to look at Belfry or at an accountant's tool alongside Patrovex.",
+        "Everything after the invoice is outside Patrovex. There is no payment collection, no payslip, no tax filing and no accounting integration. A company that wants one system to move money has to look at Belfry or at an accountant's tool alongside Patrovex.",
         "That is not a small gap. Payroll and payment carry obligations that a marketing page should not blur: tax rules, employment terms and the client contract all sit on top of the hours. Patrovex keeps the record those processes need and leaves the processing to whoever is licensed and paid to do it."
       ]
     },
@@ -57,9 +57,18 @@
     }
   ],
   "claims": [
-    {"text": "Belfry offers certification-based shift ranking, a shift marketplace, NFC or geofence patrols, invoicing with ACH or card payment, in-app payroll with direct deposit and tax filing, and a client portal.", "source": "https://www.belfrysoftware.com/"},
-    {"text": "Belfry flags a timecard that does not match the schedule.", "source": "https://www.belfrysoftware.com/"},
-    {"text": "Patrovex takes no payment, issues no payslip and has no client portal.", "source": "https://patrovex-site.netlify.app/payroll-and-invoices/"}
+    {
+      "text": "Belfry offers certification-based shift ranking, a shift marketplace, NFC or geofence patrols, invoicing with ACH or card payment, in-app payroll with direct deposit and tax filing, and a client portal.",
+      "source": "https://www.belfrysoftware.com/"
+    },
+    {
+      "text": "Belfry flags a timecard that does not match the schedule.",
+      "source": "https://www.belfrysoftware.com/"
+    },
+    {
+      "text": "Patrovex takes no payment, issues no payslip and has no client portal.",
+      "source": "https://patrovex-site.netlify.app/payroll-and-invoices/"
+    }
   ],
   "sources": [
     "https://www.belfrysoftware.com/",
@@ -69,8 +78,17 @@
     "https://patrovex-site.netlify.app/features/"
   ],
   "excluded": [
-    {"item": "Belfry prices", "why": "Not on the pages read, and a comparison should not guess at a quote."},
-    {"item": "Payroll tax rules in any country", "why": "That is advice for an accountant, not a software comparison."},
-    {"item": "A claim that Belfry is more accurate", "why": "No public evidence, and accuracy depends on the operation."}
+    {
+      "item": "Belfry prices",
+      "why": "Not on the pages read, and a comparison should not guess at a quote."
+    },
+    {
+      "item": "Payroll tax rules in any country",
+      "why": "That is advice for an accountant, not a software comparison."
+    },
+    {
+      "item": "A claim that Belfry is more accurate",
+      "why": "No public evidence, and accuracy depends on the operation."
+    }
   ]
 }

@@ -34,7 +34,7 @@
       "h2": "The client question is the real fork",
       "p": [
         "Silvertrac's client portal and Patrovex's report link answer different questions. A portal suits a client who wants to log in and look whenever they choose, and who will accept an account and a password. A link suits a client who wants the day's record sent to them, and who does not want another login.",
-        "Patrovex cannot offer the first. There is no client account, no client role and no portal. The link covers one site and one day, expires after thirty days, and can be revoked. If a client's procurement expects a login, that is a requirement Patrovex fails, and no amount of wording changes it. The <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>guide to client access without a login</a> sets out what to say when the question comes up."
+        "Patrovex cannot offer the first. There is no client account and no client role; the portal is read only. The link covers one site and one day, expires after thirty days, and can be revoked. If a client's procurement expects a login, that is a requirement Patrovex fails, and no amount of wording changes it. The <a href='/resources/client-access-without-a-login/' style='color:var(--brand);font-weight:600'>guide to client access without a login</a> sets out what to say when the question comes up."
       ]
     },
     {
@@ -56,9 +56,18 @@
     }
   ],
   "claims": [
-    {"text": "Silvertrac offers checkpoint scanning with per-checkpoint instructions, GPS and geofencing patrol alerts, incident reporting, daily activity reports, task management, a message board, shift pass-down, mobile patrol, parking management and a client portal.", "source": "https://www.trackforce.com/products/silvertrac/"},
-    {"text": "Silvertrac is part of the Trackforce group.", "source": "https://www.trackforce.com/products/silvertrac/"},
-    {"text": "Patrovex has no client portal or login, and the report link covers one site and one day.", "source": "https://patrovex-site.netlify.app/clients/"}
+    {
+      "text": "Silvertrac offers checkpoint scanning with per-checkpoint instructions, GPS and geofencing patrol alerts, incident reporting, daily activity reports, task management, a message board, shift pass-down, mobile patrol, parking management and a client portal.",
+      "source": "https://www.trackforce.com/products/silvertrac/"
+    },
+    {
+      "text": "Silvertrac is part of the Trackforce group.",
+      "source": "https://www.trackforce.com/products/silvertrac/"
+    },
+    {
+      "text": "Patrovex has no client portal or login, and the report link covers one site and one day.",
+      "source": "https://patrovex-site.netlify.app/clients/"
+    }
   ],
   "sources": [
     "https://www.trackforce.com/products/silvertrac/",
@@ -67,8 +76,17 @@
     "https://patrovex-site.netlify.app/features/"
   ],
   "excluded": [
-    {"item": "Silvertrac pricing", "why": "Not on the pages read, and a comparison should not guess."},
-    {"item": "Claims about ease of use ratings", "why": "Vendor marketing numbers, not evidence this site can stand behind."},
-    {"item": "A statement that Silvertrac has no scheduling", "why": "Scheduling may sit elsewhere in the Trackforce platform, so the page does not claim its absence."}
+    {
+      "item": "Silvertrac pricing",
+      "why": "Not on the pages read, and a comparison should not guess."
+    },
+    {
+      "item": "Claims about ease of use ratings",
+      "why": "Vendor marketing numbers, not evidence this site can stand behind."
+    },
+    {
+      "item": "A statement that Silvertrac has no scheduling",
+      "why": "Scheduling may sit elsewhere in the Trackforce platform, so the page does not claim its absence."
+    }
   ]
 }

@@ -1,0 +1,86 @@
+{
+  "path": "/resources/logistics-yard-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Logistics yard cover: the trailer that arrived early | Patrovex",
+  "description": "Logistics yard guard work: unbooked trailers, seals, yard capacity and the gate record that keeps a queue from turning into an argument.",
+  "h1": "Logistics yard cover: the trailer that arrived early",
+  "lede": "A logistics yard is a car park for somebody else's assets. Trailers arrive before their slot, get dropped, and are collected by a driver who has never seen the site, and the guard holds the only record of any of it.",
+  "blocks": [
+    {
+      "h2": "The yard fills up before anyone planned for it",
+      "p": "Bookings are made by the transport office, not by the guard, and drivers leave early to be safe. By nine in the evening the yard is full of trailers that are not due until morning, and the guard is the person standing between a full yard and a driver who has been on the road for six hours. A yard that runs on one notebook is a yard where the answer to a client question depends on which guard was on duty and whether they took the book home.",
+      "bullets": [
+        "Trailers arriving hours before the slot, with nowhere to put them",
+        "Trailers dropped and collected by different drivers and different companies",
+        "A yard with a fixed number of spaces and no reserve",
+        "An access road that is not the site's property, and neighbours who complain"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The gate: who came in, with what, and where it went",
+        "Yard allocation: which trailer sits where, and what is blocked by it",
+        "The trailer check at entry, including the seal where the client uses one",
+        "The round of the fence, the fuel bay and the gate area",
+        "Being able to say what was on the yard at a given hour"
+      ]
+    },
+    {
+      "h2": "The record that ends the argument",
+      "p": "Every yard dispute is settled by the same four facts: which trailer, what time, which slot, and who authorised it. A guard who writes those at the gate, as they happen, is doing the transport office a service it will not notice until the first trailer goes missing.",
+      "bullets": [
+        "Trailer identification, written as it appears on the unit",
+        "Arrival time, and the slot it was booked for",
+        "Where it was placed, in the yard's own terms, such as bay four or the north row",
+        "Who authorised a drop when the trailer was not booked",
+        "The seal number at entry and at exit, where seals are used"
+      ]
+    },
+    {
+      "h2": "Where yard cover goes wrong",
+      "bullets": [
+        "A trailer collected on paperwork that does not match the unit, and nobody checked",
+        "A fuel bay with no lock and no round after midnight",
+        "A queue on the access road at shift change, with the guard blamed for a traffic problem",
+        "A driver left in the yard for four hours with no information and no toilet",
+        "A gate record kept in a notebook that goes home in somebody's pocket"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "Whether the guard sees the booking list, and in what form",
+        "Who decides about an unbooked trailer, and how that person is reached at night",
+        "The yard plan, with the bays that must stay clear",
+        "The seal procedure, and what to do when a seal is broken",
+        "The fuel rule and who checks the pumps. <a href='/operations/container-terminal-security/' style='color:var(--brand);font-weight:600'>Container terminal gatehouse shifts</a> is the same discipline at a port"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records on a yard",
+      "p": "Patrovex records the shift and the clock-in at the yard, the round of the fence and the fuel bay checkpoint by checkpoint, and an incident with photos. It holds no booking list and no trailer register, so the gate record stays a separate document. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no booking list or trailer register.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A rule on vehicle queuing on a public road",
+      "why": "A matter for the local authority and the site's traffic plan; the page points at the access road problem rather than a rule."
+    }
+  ]
+}

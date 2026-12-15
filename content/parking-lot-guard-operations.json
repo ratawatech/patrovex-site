@@ -1,0 +1,89 @@
+{
+  "path": "/resources/parking-lot-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Patrolling a surface car park: rounds and records | Patrovex",
+  "description": "What a guard can and cannot do in a surface car park, how to build a round that means something, and the record that answers a driver's complaint.",
+  "h1": "Patrolling a surface car park",
+  "lede": "A car park is a large open area with repeated bays, weak lighting and almost nothing to break up a round. That is why so many car park patrols are the same twenty metres walked all night.",
+  "blocks": [
+    {
+      "h2": "Why this site type is hard to patrol",
+      "p": "Every other site gives the guard something to check: a door, a shutter, a gate. A car park gives rows of identical bays. Without checkpoints that mean something, the round becomes a walk and the record becomes a tick, and neither survives a question from a driver who says their car was damaged at eleven.",
+      "bullets": [
+        "Few natural landmarks, so a checkpoint has to be chosen rather than found",
+        "Lighting that fails quietly, in the parts of the site nobody uses",
+        "Drivers arriving and leaving all night, so the population changes constantly",
+        "Complaints that arrive days later, from someone who was never on site"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "p": "Presence at the busy times, a closing round, a check on the equipment the client owns, and a witness record when something happens. Enforcement is a separate question: clamping, ticketing or towing is only ever done where the client has the authority and the local rules allow it, and a guard who starts enforcing without that creates liability for the agency.",
+      "bullets": [
+        "Visible presence at the entry, the pay station and the pedestrian core",
+        "The closing round, after the last car has left or the barrier is down",
+        "The condition of barriers, ticket machines, lights and signage",
+        "An incident record when a person is involved, and a damage note when property is"
+      ]
+    },
+    {
+      "h2": "Build the round from the site",
+      "p": "Choose checkpoints where something can actually be wrong: the ramp, the pay station, the stair and lift core, the perimeter fence, the roof access, the bin store. Put a tag on each and scan it. A round of eight checkpoints that each test something beats a round of thirty that tests nothing. <a href='/resources/patrol-route-design/' style='color:var(--brand);font-weight:600'>Designing a patrol route</a> covers the spacing, and <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>Showing a patrol happened</a> covers what the record has to show."
+    },
+    {
+      "h2": "The record that answers a complaint",
+      "p": "When a driver says their car was hit on site, three questions decide the answer: was the guard there, when, and what did they see. The tour history answers the first two. The third only exists if the guard wrote it down at the time.",
+      "bullets": [
+        "The time of each scan, against the round that was scheduled",
+        "A note and a photo for any damage seen on the round, with the bay identified",
+        "The registration only where the client's policy and the local rules allow it, kept where the public cannot read it",
+        "Who was told, and when. A complaint answered a week later is a complaint that escalates"
+      ]
+    },
+    {
+      "h2": "Where the job goes wrong",
+      "bullets": [
+        "A guard who patrols the lit part of the site because the dark part is unpleasant",
+        "No check on lighting, so a failed lamp is discovered by a driver rather than by the round",
+        "A barrier left up overnight because the mechanism is broken and nobody logged it",
+        "One guard alone on a large site with no relief and no working radio",
+        "Enforcement carried out without written authority, which turns a patrol into a dispute"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "Whether the guard may ask anyone to leave, and on what authority",
+        "Who repairs a barrier, a machine or a light, and how fast",
+        "What the guard does with an abandoned vehicle, a sleeping person or a spill",
+        "Which areas are out of bounds after dark, and why",
+        "How the client wants a complaint handled, and who answers it. <a href='/industries/parking-garages/' style='color:var(--brand);font-weight:600'>Checkpoint patrols for parking garages</a> is the same job in a covered structure"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app keeps on a car park round",
+      "p": "Patrovex records the route as ordered checkpoints with a tag code each, the time of every scan, and an incident with photos and a severity. The tour history shows what was scanned against what was expected. The app does not record vehicle registrations or issue tickets, so those stay in the client's own system. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists the rest."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Patrol routes are ordered checkpoints with tag codes, and each scan is recorded with a time.",
+      "screen": "App: Patrols; Site: /features/"
+    },
+    {
+      "text": "The app does not record vehicle registrations or issue parking tickets.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Whether a guard may clamp or ticket a vehicle",
+      "why": "Depends on the client's authority and local rules; the page points at written authority rather than stating a rule."
+    }
+  ]
+}

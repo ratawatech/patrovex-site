@@ -1,0 +1,86 @@
+{
+  "path": "/resources/retail-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Retail cover where the guard is a witness | Patrovex",
+  "description": "Retail guard work: the door, the till area and the queue at closing. What the guard records, what they must not do, and why the note matters more than the presence.",
+  "h1": "Retail cover where the guard is a witness",
+  "lede": "Most retail incidents are small: a theft, a dispute at the till, someone who will not leave. The guard's value is not the size of the presence, it is the quality of the note written five minutes afterwards.",
+  "blocks": [
+    {
+      "h2": "A public building with a private client",
+      "p": "The store is open to anyone, staff change constantly, and the guard is visible to customers and to the client's team at the same time. Every decision is watched, and the store manager who gives instructions today may have moved to another branch by the time a complaint arrives.",
+      "bullets": [
+        "Public access, so the guard cannot control who is in the building",
+        "High staff turnover, so the same instruction is given differently every month",
+        "Small incidents, recorded badly, that become complaints weeks later"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "p": "Presence at the door, support at the till and the queue, the closing routine, and the car park after dark. Stopping or detaining a suspected thief is a legal question and a policy question, and it is never a guard's default. Where the client's policy and the local law allow it, the guard acts within the store's written instruction, with another person present, and with a supervisor told before anything happens.",
+      "bullets": [
+        "The door at opening and closing, and the queue at the till",
+        "The high-value area, at the times the store sets",
+        "The closing sweep: fitting rooms, toilets, stockroom doors, fire exits",
+        "The car park, where most staff incidents actually happen"
+      ]
+    },
+    {
+      "h2": "The note that decides a complaint",
+      "p": "A retail incident note is usually written after the person has gone, by a guard who is tired and wants to get home. Three lines written well are worth more than a paragraph written from memory an hour later.",
+      "bullets": [
+        "The time, and the place in the store by the store's own name for it",
+        "What was seen, and from where, in the order it happened",
+        "What was said, by whom, and in what words where the words matter",
+        "What was done, who was told, and who arrived",
+        "Descriptions of clothing and role, not guesses about a person",
+        "The CCTV time range and who holds the footage"
+      ]
+    },
+    {
+      "h2": "Where retail cover goes wrong",
+      "bullets": [
+        "A guard acting as a store detective without written authority or training",
+        "A guard named in a complaint and no record to answer it",
+        "The closing routine skipped on a busy night, with a fire exit left on the latch",
+        "Store staff asking the guard to do work that belongs to a manager",
+        "A guard detained by police procedure he did not understand, because nobody briefed him"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The store's policy on suspected theft, and who makes the decision to stop someone",
+        "What the guard may do if a person refuses to leave",
+        "The closing routine, in the order the store wants it walked",
+        "Who the guard calls for the store manager after hours, and who calls the police",
+        "How an incident reaches the client, and how quickly. <a href='/industries/retail-sites/' style='color:var(--brand);font-weight:600'>Retail security guard software</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app keeps on a retail post",
+      "p": "Patrovex records the shift and the clock-in at the store, the closing round checkpoint by checkpoint, and an incident with a severity and photos. It does not hold CCTV footage or produce a police statement, so the store's own systems and your written note stay the evidence. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with a severity and photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app does not store CCTV footage.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Powers to stop, search or detain a person",
+      "why": "Depends on local law and the store's policy; the page points at written authority rather than stating a power."
+    }
+  ]
+}

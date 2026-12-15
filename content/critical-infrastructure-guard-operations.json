@@ -1,0 +1,96 @@
+{
+  "path": "/resources/critical-infrastructure-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Cover at a site you are not allowed to photograph | Patrovex",
+  "description": "Guard cover at utility and infrastructure sites: remote posts, restricted records, and the rules that decide what a guard may write down and send.",
+  "h1": "Cover at a site you are not allowed to photograph",
+  "lede": "A water works, a substation or a telecom compound is usually remote, often unmanned, and covered by the operator's own security rules. The guard may be the only person there for days, and the record is more restricted than on any other site.",
+  "blocks": [
+    {
+      "h2": "Remote, quiet, and not yours to describe",
+      "p": "These sites are chosen for distance from people, which means poor phone signal, no neighbours and a long wait for help. They are also owned by operators who treat layout, equipment and photographs as sensitive. A guard who posts a picture of a control panel in a group chat has created a security incident, whatever the intention.",
+      "bullets": [
+        "Long shifts alone, with a welfare problem before a security one",
+        "Signal that fails exactly where the round goes",
+        "Equipment and layout the operator does not want described",
+        "Alarm calls that need someone on site quickly, often at night"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "Access control at a gate that may be the only entrance for kilometres",
+        "The perimeter round, on a route the operator has approved",
+        "Attendance at an alarm, as the operator's eyes until their engineer arrives",
+        "A visible presence at the times the operator has identified as a risk",
+        "Being the person who can say the gate was locked at a given time"
+      ]
+    },
+    {
+      "h2": "Ask what may be recorded before the first shift",
+      "p": "On a normal site the default is to write down more. Here the default is to write down less, and to ask where the record goes. Photographs may be prohibited entirely, personal phones may be banned on site, and an incident note may need to go to the operator's security team rather than to a client contact.",
+      "bullets": [
+        "Which records the operator wants, and in what form",
+        "Whether photographs are allowed, and where a phone must stay",
+        "Who receives an incident note, and by when",
+        "What must not be written: equipment detail, access arrangements, alarm behaviour",
+        "The app's own record, which is only as safe as the phone it sits on. <a href='/resources/guard-software-data-security-review/' style='color:var(--brand);font-weight:600'>A guard software data security review</a> covers the questions to ask"
+      ]
+    },
+    {
+      "h2": "Lone working is the main risk",
+      "p": "A guard alone at a remote site at two in the morning has three problems at once: nobody to help, no reliable way to call for help, and a routine that makes it easy to stop checking. The routine is the control. A check-in with a person, at an interval the operator agrees, and an escalation when it is missed.",
+      "bullets": [
+        "A check-in routine with a named person, not an automated message nobody reads. <a href='/resources/lone-worker-check-in/' style='color:var(--brand);font-weight:600'>Lone worker check-in</a> is the routine",
+        "Signal testing on the actual round, not at the gate",
+        "Welfare: shelter, water, toilet, and a rule about weather",
+        "A supervisor visit that happens at night, not only in daylight"
+      ]
+    },
+    {
+      "h2": "Where infrastructure cover goes wrong",
+      "bullets": [
+        "A guard photographing equipment and sharing it in a group chat",
+        "A remote post with no toilet and no shelter, and a guard who stops taking the job",
+        "A false alarm attended alone at night with no check-in",
+        "A contractor arriving without notice, and a gate opened on a familiar face",
+        "A round that has been shortened over months because the site is always quiet"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The operator's security plan, and the guard's role inside it",
+        "What may be recorded, photographed and sent, and to whom",
+        "The welfare arrangements, in writing",
+        "The alarm response, including who attends and how long it takes",
+        "The check-in interval, and what happens when it is missed. <a href='/operations/water-treatment-security/' style='color:var(--brand);font-weight:600'>Water works guard cover</a> is the same job at one kind of utility site"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records at a restricted site",
+      "p": "Patrovex records the shift and the clock-in against the site, the round checkpoint by checkpoint, and an incident with a severity and photos where the operator allows them. It does not encrypt anything beyond the account it belongs to, and it cannot stop a guard photographing a panel with a personal phone, so the rule has to come from the operator. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app does not control what a guard does with a personal phone camera.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Infrastructure protection requirements",
+      "why": "Set by the operator and, at some sites, the regulator; the page points at the operator's plan."
+    }
+  ]
+}

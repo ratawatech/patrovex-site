@@ -1,0 +1,81 @@
+{
+  "path": "/resources/gated-community-guard-operations/",
+  "group": "reporting-ops",
+  "title": "The gate house at a gated community | Patrovex",
+  "description": "Guard work at a gated community: the visitor at the barrier, the residents' rules, and the log that settles an argument about who was let in.",
+  "h1": "The gate house at a gated community",
+  "lede": "In a gated community the gate is the whole job and the whole risk. Everything the guard does happens in front of residents who know each other, and every decision is remembered by somebody.",
+  "blocks": [
+    {
+      "h2": "The problem in one line",
+      "p": "A gate house has to do three things at once: recognise the people who live there, stop the people who should not be there, and keep a record of both. Recognition is easy in month one and impossible in month six, when a guard is new, the residents have changed, and nobody wrote the rules down."
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "Control of entry for vehicles, pedestrians and deliveries",
+        "The visitor line: who they are visiting, which unit, the time in and the time out",
+        "A round of the perimeter, the amenities and the parking areas",
+        "Being the person who can say who is inside the community at two in the morning"
+      ]
+    },
+    {
+      "h2": "The log, and who can read it",
+      "p": [
+        "The visitor log is the most sensitive document on the site. It shows who visits whom, and it sits on a desk that residents, domestic staff and delivery drivers all walk past.",
+        "Keep it out of sight when it is not being written, write only what the community's rules require, and never leave a completed page in the gate house overnight. Who may see it, how long it is kept and what happens to it afterwards are questions for the residents' committee and the local rules, not for the guard.",
+        "A visitor log is also the record that settles an argument. When a resident says a stranger was let in, the log shows the entry and the person who authorised it, and that is the difference between a mistake and an accusation."
+      ]
+    },
+    {
+      "h2": "Where the gate house goes wrong",
+      "bullets": [
+        "The barrier left up for a delivery that never came back",
+        "A guard who recognises faces and stops writing, so the record dies quietly",
+        "Two committees giving different instructions to the same shift",
+        "Night cover of one guard with no relief, no toilet break and no radio",
+        "Domestic staff and contractors entering on a resident's word, with nothing written",
+        "A resident who is unhappy about a rule taking it out on the guard, with no route to the committee"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "Who may authorise a visitor, and how that authorisation is given when the resident does not answer",
+        "What happens to a taxi, a food delivery, a courier and a contractor",
+        "How long a guest may stay before the visit counts as a resident",
+        "Who the guard calls at three in the morning, and who that person is allowed to decide",
+        "Which amenity areas are patrolled, and at what times. <a href='/resources/guard-conflict-deescalation/' style='color:var(--brand);font-weight:600'>Dealing with a conflict at the gate</a> covers the conversation with an angry resident"
+      ]
+    },
+    {
+      "h2": "The record that protects the guard",
+      "p": "A guard at a gate is accused of two things: letting someone in, and keeping someone out. Both are answered by the same record, written at the time, with a clock against it. The attendance record shows the guard was on post. The visitor log shows the decision. An incident note, with the time and the person told, covers the argument that follows. <a href='/industries/residential/' style='color:var(--brand);font-weight:600'>Residential and condominium cover</a> covers the wider contract, and <a href='/resources/incident-severity-levels/' style='color:var(--brand);font-weight:600'>Incident severity levels</a> is how the community's own scale should be set before the first incident, not after it."
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app covers at a gate",
+      "p": "Patrovex records the shift and the clock-in at the gate, the perimeter round, and an incident with photos if a decision turns into a dispute. There is no visitor sign-in in the product, so the visitor log stays a paper or client system record, and nothing is sent to residents from the app. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no visitor sign-in or badge printing.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A rule on how long visitor records may be kept",
+      "why": "Depends on the community's policy and local data rules; the page points at the committee and the local rule."
+    }
+  ]
+}

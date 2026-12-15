@@ -1,0 +1,83 @@
+{
+  "path": "/resources/client-service-review-agenda/",
+  "group": "reporting-ops",
+  "title": "Client service review agenda for a guard contract | Patrovex",
+  "description": "What to put on a client service review agenda, the order to take it in, and the one item that decides whether the client renews the contract.",
+  "h1": "An agenda for the client service review",
+  "lede": "The review is an hour with the person who decides whether the contract continues. An agenda that opens with complaints and closes on a number nobody prepared wastes that hour.",
+  "blocks": [
+    {
+      "h2": "Send the pack before the meeting",
+      "p": "A review where the client sees the numbers for the first time turns into a defence. Send four things two working days before, short enough to read on a phone.",
+      "bullets": [
+        "Shifts scheduled and shifts covered, with the gaps named",
+        "Incidents logged, and which are closed",
+        "Patrol completion by site, and any tour that was not finished",
+        "Open actions from last month, with what happened to each",
+        "The hours billed and the hours worked, from the same record. <a href='/resources/what-a-client-should-see/' style='color:var(--brand);font-weight:600'>What a client should see</a> sets out the version a client can read without a login"
+      ]
+    },
+    {
+      "h2": "The order of the hour",
+      "p": [
+        "Clients remember the beginning and the end. Put the two things you control at those points.",
+        "Keep the hour to four topics. A review that covers everything covers nothing, and the client leaves with the impression that the contract is being watched rather than managed."
+      ],
+      "bullets": [
+        "Confirm the scope and the sites, so the rest of the hour is about the same thing",
+        "The month in numbers, read in the client's terms rather than yours",
+        "Incidents, and the change each one produced",
+        "The client's own issues, in their order, not yours",
+        "What is changing next month, and who owns each change",
+        "Commercial items last, and only if they are ready"
+      ]
+    },
+    {
+      "h2": "Numbers the client can check",
+      "p": "Use the same figures that appear on the daily reports and the invoice. If a number in the review cannot be traced to a report the client already has, expect the meeting to stop there. <a href='/resources/dashboard-vs-report-numbers/' style='color:var(--brand);font-weight:600'>When the dashboard and the report disagree</a> is the check to run the day before, and <a href='/resources/client-reporting-cadence/' style='color:var(--brand);font-weight:600'>the reporting cadence</a> is what stops the review being the first time the client sees a pattern."
+    },
+    {
+      "h2": "The part clients remember",
+      "p": "Most reviews end with a list of things the provider will look into. That list is why the client starts wondering about the contract. Finish with two changes, each with a name and a date, and open the next meeting with whether they worked. <a href='/resources/corrective-action-verification/' style='color:var(--brand);font-weight:600'>Verifying a corrective action</a> is the routine that makes the second meeting easy. A client who hears the same promise three months running stops reading the pack, so keep the list to what you can actually finish before the next meeting."
+    },
+    {
+      "h2": "What to leave out",
+      "bullets": [
+        "A pitch for more sites, unless the client asks what else you cover",
+        "Other clients, by name or by description",
+        "A guard blamed by name for a mistake the process allowed",
+        "Slides that repeat the pack you already sent",
+        "A promise about a feature the product does not have. <a href='/resources/guard-software-support-model/' style='color:var(--brand);font-weight:600'>The support model page</a> is the honest version of that conversation"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app gives you for the review",
+      "p": "Patrovex builds the daily client report as a link the client opens without a login, and the payrun and the invoice read the same attendance hours, so the numbers in a review can be traced back to one record. There is no client portal account and nothing is emailed from inside the app; you send the link yourself. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The daily client report is a link that needs no login and can be revoked.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "Payruns and invoices are built from the same approved attendance hours.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no client portal login and sends no email itself.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A review frequency written as a rule",
+      "why": "Depends on the contract and the client; the page describes the meeting, not a mandated cadence."
+    }
+  ]
+}

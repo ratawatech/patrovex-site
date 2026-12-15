@@ -1,0 +1,78 @@
+{
+  "path": "/resources/patrol-checklist-template/",
+  "group": "reporting-ops",
+  "title": "Patrol checklist template that matches the round | Patrovex",
+  "description": "How to build a patrol checklist from the route a guard actually walks, what to record at each stop, and the line that turns a tick into evidence.",
+  "h1": "A patrol checklist built from the round",
+  "lede": "A checklist copied from another site produces a page of ticks that prove nothing. Build it from the walk the guard makes, checkpoint by checkpoint, and let the exceptions carry the detail.",
+  "blocks": [
+    {
+      "h2": "Start from the route, not the page",
+      "p": "Walk the round with the guard who does it, in the order they do it, and time each leg. The list you end up with matches the building, not a template from a different site. <a href='/resources/patrol-route-design/' style='color:var(--brand);font-weight:600'>Designing a patrol route</a> covers the route itself; this page is the paper that goes with it."
+    },
+    {
+      "h2": "One line per checkpoint",
+      "p": "Each line is a question the guard can answer in five seconds, standing in front of the thing.",
+      "bullets": [
+        "The name of the checkpoint, written the way it is painted on the tag or the door",
+        "What a guard should see when the site is normal",
+        "What makes it a problem, in one short phrase",
+        "Where the tag or code is, so a relief guard does not search for it",
+        "The part of the round it belongs to, such as the first floor or the rear yard"
+      ]
+    },
+    {
+      "h2": "What the guard records at each stop",
+      "p": "A tick and a time is the minimum, and on its own it is weak evidence. Add a state to every stop: as expected, fault found, or not reached. The third state is the one that gets left out of paper checklists and the one a client asks about. <a href='/resources/proving-a-patrol-happened/' style='color:var(--brand);font-weight:600'>Showing a patrol happened</a> explains what the app keeps for the same round."
+    },
+    {
+      "h2": "The exception line",
+      "p": [
+        "Detail belongs on the exception, not on the tick. One block at the bottom of the page takes the fault, the photo reference, the person told and the action taken. A checklist where every line has room for a paragraph gets filled in at the end of the shift from memory.",
+        "Print it on one page. A checklist that runs to two pages gets separated in a folder, and a checklist with a missing page is worse than no checklist at all, because the ticks that remain look complete."
+      ],
+      "bullets": [
+        "What was wrong, described so a reader who was not there can picture it",
+        "The time it was found, and the time it was reported",
+        "Who was told, by name and role",
+        "What was done at the time, and what is still open"
+      ]
+    },
+    {
+      "h2": "Keeping the list honest",
+      "bullets": [
+        "Review it after the first month, with the guards who walk it",
+        "Remove any checkpoint that cannot be reached, or that has nothing to check",
+        "Add the places where an incident or a near miss happened",
+        "Keep a version date on the sheet and take the old copies out of the folder",
+        "Test it with a guard who has never worked the site. If they cannot follow it, the list is wrong",
+        "The monthly review in <a href='/resources/missed-patrol-tour-review/' style='color:var(--brand);font-weight:600'>reviewing a missed patrol tour</a> is where the list gets tested against what actually happened"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records on a round",
+      "p": "Patrovex builds a route as an ordered list of checkpoints, gives each checkpoint one tag code, and records the time of each scan on the guard's phone. The tour history shows what was scanned against what was expected and marks a tour incomplete. It does not carry a written question and answer for each checkpoint, so a paper checklist still runs alongside it for anything a scan cannot show. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists the rest."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A patrol route is an ordered list of checkpoints, each with a tag code, and each scan is recorded with a time.",
+      "screen": "App: Patrols; Site: /features/"
+    },
+    {
+      "text": "The app does not hold a written checklist question per checkpoint.",
+      "screen": "App: Patrols"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A required number of patrols for a site type",
+      "why": "Set by the client and the contract, not by a template."
+    }
+  ]
+}

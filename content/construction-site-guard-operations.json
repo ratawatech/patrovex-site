@@ -1,0 +1,105 @@
+{
+  "path": "/resources/construction-site-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Construction cover: the gate log and the plant | Patrovex",
+  "description": "Construction site guard work: the gate log, the plant list, and the night problem of a site that changes shape every week while the guard walks it alone.",
+  "h1": "Construction cover: the gate log and the plant",
+  "lede": "A construction site is the only site type that is different every Monday. The guard's round, the safe route and the list of who is allowed in all change with the build, and the paperwork has to change with them.",
+  "blocks": [
+    {
+      "h2": "A site that moves under the guard",
+      "p": "On a finished building the doors stay where they are. On a construction site the hoarding moves, the stairs change, the lighting arrives late and a hole appears where the round used to go. A guard working from last month's instructions is a guard walking into a hazard, and the agency is the one holding the risk.",
+      "bullets": [
+        "The safe route has to be agreed with the site manager and updated as the work moves",
+        "Plant, fuel and materials are the client's biggest loss risk, and the guard is the only person there at night",
+        "Trades arrive before the office opens, and the guard is the first person they meet"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The gate: who comes in, for which subcontractor, and for what",
+        "Vehicle movement in and out, including plant leaving the site",
+        "The night round of the hoarding, the compound and the stores",
+        "Fire risk checks, which matter more on a site with no working detection",
+        "Being the person who can say the site was locked and quiet at a given time"
+      ]
+    },
+    {
+      "h2": "The gate log",
+      "p": "A construction gate log is not a visitor book. It exists to answer two questions: who was on site, and what left with them. Keep it to one line per entry and do not let it turn into a sign-in sheet for the client's own staff, who have their own record.",
+      "bullets": [
+        "Name, company and the subcontractor they are working for",
+        "The purpose, in plain words, such as delivery, survey or collection",
+        "Time in and time out, written as it happens",
+        "Vehicle registration for anything with wheels",
+        "Who authorised the entry, when the person is not on the list"
+      ]
+    },
+    {
+      "h2": "The plant list",
+      "p": "Plant walks off sites in the back of a van at six in the evening, and the argument afterwards is always about whether it left at all. A short list of the plant and the fuel on site, checked against what leaves, turns a loss into a documented event. Photograph plant where the client wants it, and write the time and the location with the photo.",
+      "bullets": [
+        "What plant is on site, and which items the client cares about",
+        "What left, on which vehicle, at what time, with whose authority",
+        "Fuel and stores, counted on the handover rather than once a month",
+        "A discrepancy written up the same shift, in <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>an incident report</a> the client can act on"
+      ]
+    },
+    {
+      "h2": "The night problem",
+      "p": "One guard, a large dark site, no other person for eight hours. That is a lone working situation before it is a security one. The round has to be walkable safely, the phone has to work everywhere on it, and there has to be a check that the guard is fine.",
+      "bullets": [
+        "A check-in routine, with an escalation if the guard does not answer. <a href='/resources/lone-worker-check-in/' style='color:var(--brand);font-weight:600'>Lone worker check-in</a> is the routine",
+        "Lighting on the route, and a written instruction to stop and report if it fails",
+        "No guard asked to operate plant, climb, or enter an excavation to check something",
+        "A supervisor visit at night, not only in daylight"
+      ]
+    },
+    {
+      "h2": "Where construction cover goes wrong",
+      "bullets": [
+        "A guard walking a route the site manager changed three weeks ago",
+        "A subcontractor's driver who knows the guard by name and skips the log",
+        "A trailer of tools that left with the wrong van and no record of the check",
+        "A guard injured on an unlit site, with no lone worker record",
+        "A client who asks the guard to lock up a building that has no lock yet"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The safe route, and who updates it when the work moves",
+        "Who may authorise entry out of hours, and how",
+        "Which plant and stores the client wants recorded, and how often",
+        "The fire routine on a site with no working alarm",
+        "The site manager's night number, and who covers for them. <a href='/industries/construction/' style='color:var(--brand);font-weight:600'>Construction site security</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records on a construction site",
+      "p": "Patrovex records the shift and the clock-in against the site, the night round checkpoint by checkpoint, and an incident with photos and a severity. It does not hold the gate log or a plant register, so those stay on paper or in the client's own system. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no gate log or plant register.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Construction site safety duties",
+      "why": "Belongs to the principal contractor and the local rules; the page points at the site manager and the safe route."
+    }
+  ]
+}

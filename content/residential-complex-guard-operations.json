@@ -1,0 +1,86 @@
+{
+  "path": "/resources/residential-complex-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Cover at a residential complex with shared areas | Patrovex",
+  "description": "Guard work in a multi-block residential complex: shared areas, amenity rules, and the difference between a residents' committee and a client who signs.",
+  "h1": "Cover at a residential complex with shared areas",
+  "lede": "A complex of towers is not a large house. There are lifts, shared amenities, domestic staff, contractors and a residents' association that gives instructions without signing the contract.",
+  "blocks": [
+    {
+      "h2": "One gate, many households, no single client",
+      "p": "The person who signs the contract is often the developer, the facility manager or the association's secretary, and the people who give instructions every day are residents. That split is the source of most of the friction on this site type, and it is worth writing down before the first shift rather than after the first complaint. The association's rules and the guard's instructions have to be the same document, or the guard spends the shift explaining a decision somebody else made.",
+      "bullets": [
+        "Hundreds of households with different expectations and different hours",
+        "Shared amenities with their own rules and their own keys",
+        "Domestic help, drivers and contractors who come every day and are known by sight",
+        "A committee that meets monthly and remembers everything"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The gate and the vehicle entry, including visitor parking",
+        "The lobby of each tower, where the lift is the real boundary",
+        "The amenity checks: pool, gym, hall, terrace, with closing times",
+        "The night round of the podium, the basement and the stairwells",
+        "The register of who is on site out of hours"
+      ]
+    },
+    {
+      "h2": "The rules have to come from the association",
+      "p": "A guard who enforces a rule nobody wrote down is a guard in an argument. Ask for the association's rules in writing, with the date they were agreed, and keep them with the post orders. Where a rule does not exist, the guard records the situation and passes it to the manager rather than deciding on the spot. Keep a copy at the gate, dated, and a short list of the five rules that come up every week. A guard who can point at the line does not have to argue about it.",
+      "bullets": [
+        "Visitor and domestic staff rules, and who may authorise entry",
+        "Amenity hours, booking rules and who enforces them",
+        "Parking allocation, and what happens to an unauthorised vehicle",
+        "Contractor rules, including where they may work and when",
+        "The escalation route when two residents disagree. <a href='/resources/guard-conflict-deescalation/' style='color:var(--brand);font-weight:600'>Dealing with a conflict at the gate</a> covers the conversation"
+      ]
+    },
+    {
+      "h2": "Where complex cover goes wrong",
+      "bullets": [
+        "A guard caught between two committee members with different instructions",
+        "The pool gate left open after hours, with nobody owning the key",
+        "A lift breakdown at night with no contractor number on the post",
+        "A domestic worker turned away at the gate because a rule changed and nobody told the guard",
+        "A round that skips the basement because it is unpleasant"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The association's written rules, and who may change them",
+        "Who may give the guard an instruction, and who may not",
+        "The amenity schedule, and who closes each one",
+        "The contractor list and the hours they may work",
+        "The emergency contacts for each tower, and the lift and water contractors. <a href='/industries/residential/' style='color:var(--brand);font-weight:600'>Residential and condominium cover</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records in a complex",
+      "p": "Patrovex records the shift and the clock-in at the gate, a round per tower or area with a checkpoint at each, and an incident with photos and a severity. There is no visitor or domestic staff register in the product, and nothing is sent to residents from the app. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no visitor or domestic staff register.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A rule on who may enter a residential complex",
+      "why": "Set by the association and local law; the page points at the written rules."
+    }
+  ]
+}

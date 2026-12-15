@@ -1,0 +1,84 @@
+{
+  "path": "/resources/worship-venue-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Guard work at a place of worship: the quiet week | Patrovex",
+  "description": "The quiet week and the busy hour at a place of worship, what the guard is actually for, and the records that keep volunteers and contract staff apart.",
+  "h1": "The quiet week and the busy hour at a place of worship",
+  "lede": "A place of worship can be empty for six days and full for two hours. The guard is usually the only paid person on site, and the shift that matters is the one nobody wrote down.",
+  "blocks": [
+    {
+      "h2": "The shape of the problem",
+      "p": "The building is quiet most of the week and then a large crowd arrives at one time, on foot and by car, with volunteers who know the building and visitors who do not. The venue's own people hold the keys and decide when the doors open. The contract guard is there for the hours the venue pays for, which are rarely the hours the crowd arrives.",
+      "bullets": [
+        "Attendance follows the gathering times, so the roster and the calendar have to agree before the week starts",
+        "The people who give instructions on the day are often volunteers, not the person who signed the contract",
+        "The car park, the side gate and the back door are usually the places the crowd does not use and a thief does"
+      ]
+    },
+    {
+      "h2": "What the guard is for, and what they are not",
+      "p": "The guard controls the entrance, keeps the vehicle area moving, walks the building while it is occupied, and closes it afterwards. The guard does not usher, does not handle the collection, and does not decide who may enter for worship. Write that division into the post order, because on a busy morning it is the first thing that gets blurred.",
+      "bullets": [
+        "Entrance and vehicle control, including where people wait",
+        "The walk while the building is full, and the count of who is still inside at the end",
+        "The closing sequence: doors, windows, lights, appliances, alarm",
+        "One named contact from the venue who can decide anything the post order does not cover"
+      ]
+    },
+    {
+      "h2": "Keep the volunteer rota out of your record",
+      "p": "The venue will offer its volunteer rota, its key holders and its emergency plan. Take them as information, not as a record you maintain. If the guard's attendance record absorbs the volunteer rota, the first argument about a missing person or a locked door becomes your problem in writing. <a href='/resources/key-and-access-card-register/' style='color:var(--brand);font-weight:600'>A key and access card register</a> is where the keys you hold are written down, and the venue keeps its own list for its own people."
+    },
+    {
+      "h2": "The record that settles the late finish",
+      "p": "Gatherings overrun. The question afterwards is always the same: was the guard on site, and until when. An attendance record with a clock-in at the gate and a clock-out after the building was closed answers it without an argument, and a closing round with a time on each door answers the second question, which is whether the building was left secure. <a href='/industries/worship-venues/' style='color:var(--brand);font-weight:600'>Guard scheduling for places of worship</a> covers the rostering side of the same job."
+    },
+    {
+      "h2": "Where a small agency gets caught",
+      "bullets": [
+        "Rostering to the service calendar instead of the contracted hours, then arguing about the extra time",
+        "A guard pulled into car park marshalling for two hours and no round walked",
+        "The venue's caretaker opening a side door during the guard's break, which nobody records",
+        "One guard covering a large site alone with no relief and no radio",
+        "A change of venue contact mid-week, so the escalation number on the post is stale",
+        "A camera system the venue controls, so the guard cannot say what it recorded"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "p": "A short briefing with the venue contact, written down and dated, prevents most of the friction in the first month.",
+      "bullets": [
+        "Who holds keys, and who may open the building when the guard is not there",
+        "Who decides when the building closes, and what the guard does if people will not leave",
+        "What the guard does with a lost child, a medical emergency or a person who is not welcome",
+        "Whether photographs may be taken inside, and where they may not. <a href='/resources/incident-photo-standards/' style='color:var(--brand);font-weight:600'>Incident photo standards</a> covers the general rule",
+        "How a change to the hours is requested, and by whom"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records here",
+      "p": "Patrovex records the contracted shift and the clock-in at the gate, the closing round checkpoint by checkpoint, and an incident with photos if something happens. It does not manage visitors or volunteers, and it sends nothing to the venue by itself: the daily report is a link you send when you choose. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no visitor management and sends no messages itself.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Rules on who may enter a place of worship",
+      "why": "A matter for the venue and local law, not for a guard company page."
+    }
+  ]
+}

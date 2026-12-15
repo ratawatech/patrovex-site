@@ -1,0 +1,86 @@
+{
+  "path": "/resources/campus-guard-operations/",
+  "group": "reporting-ops",
+  "title": "One gate, many buildings: campus guard cover | Patrovex",
+  "description": "Campus cover where one contract is several different jobs: how to split the site record, set rounds per building, and keep the handover at gate level.",
+  "h1": "One gate, many buildings: campus guard cover",
+  "lede": "A campus is one address, one client and one contract, but it is not one job. The gate, the science block and the sports hall close at different times, and a single attendance line hides which of them was left open.",
+  "blocks": [
+    {
+      "h2": "One contract, several different jobs",
+      "p": "The client sees a campus. The guard sees a gate, a set of buildings with their own hours, a perimeter and a set of keys that grows every year. The office sees one line on the roster. That gap is where the arguments start, because a missed round at the far building looks identical to a quiet night at the gate.",
+      "bullets": [
+        "Buildings open and close on different schedules, and some are open to the public",
+        "The occupied building changes by term, by exam period and by vacation",
+        "Keys, fobs and access levels belong to the client's estate team, not to the guard",
+        "The person who gives instructions on a Saturday is often not the person who signed the contract"
+      ]
+    },
+    {
+      "h2": "Split the record before you split the guards",
+      "p": "Give each building or group of buildings its own post inside the site record, even when one guard covers all of them. The point is attribution: when the client asks what happened at the library on Thursday, the answer should come from a record with a name and a time on it, not from a night that is described as normal.",
+      "bullets": [
+        "A post for the gate, a post for each building the guard locks, a post for the perimeter",
+        "A round per building, so a missed building is visible as a missed round",
+        "A closing sequence written as a timed list for each building, in the order the guard walks them",
+        "One site with several posts is the same problem as <a href='/resources/one-client-several-sites/' style='color:var(--brand);font-weight:600'>one client with several sites</a>, and it is solved the same way"
+      ]
+    },
+    {
+      "h2": "The rounds that matter",
+      "p": "A campus round is a locking sequence with checks in between, not a lap of the grounds. The guard walks to the building, checks the doors the client listed, checks the areas where people gather, and records the time at each checkpoint. The interesting entries are the exceptions: a door that was found open, a window that would not close, a person in a building that should be empty.",
+      "bullets": [
+        "Checkpoints at the door of each building, not only at the perimeter",
+        "A separate check for the areas that attract people after hours",
+        "A note for anything that was open, with the time and who was told",
+        "The tour history in <a href='/resources/missed-patrol-tour-review/' style='color:var(--brand);font-weight:600'>a missed patrol tour review</a> is where a pattern of skipped buildings shows up"
+      ]
+    },
+    {
+      "h2": "Where campus cover goes wrong",
+      "bullets": [
+        "One clock-in for the whole campus, so nobody can tell which building was covered",
+        "A round that quietly drops the building nobody likes walking to",
+        "All the keys in one supervisor's pocket, with no register",
+        "Term-time hours carried into the vacation, so the client pays for cover nobody needs and the agency loses the contract at renewal",
+        "An event on the campus that nobody told the guard about",
+        "A guard expected to enforce parking or access rules that belong to the estate team"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The building list, with opening and closing times for each",
+        "Who authorises access after hours, and how the guard checks it",
+        "The vacation and exam pattern for the year, so the roster can follow it",
+        "Who is on call from the estate team, and what they can decide",
+        "How the guard reports a fault in a building, and who fixes it. <a href='/industries/campuses/' style='color:var(--brand);font-weight:600'>Campus security guard software</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app gives a campus contract",
+      "p": "Patrovex keeps one site record with a geofence, and the shifts, patrol routes and incidents hang off it, so a round per building is possible and the tour history shows what was scanned. It does not manage keys or access levels, and the client's estate system stays the record for those. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Shifts, patrol routes and incidents are attached to a site, and tour history shows scans against the expected round.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app does not manage keys or access control.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A rule on searching bags or checking identity on a campus",
+      "why": "Depends on the institution's policy and local law; the page leaves it to the post order."
+    }
+  ]
+}

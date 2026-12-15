@@ -1,0 +1,84 @@
+{
+  "path": "/resources/daily-activity-report-template/",
+  "group": "reporting-ops",
+  "title": "Daily activity report template for a guard post | Patrovex",
+  "description": "The sections of a daily activity report, what goes in each one, and the habits that make a site log worthless by the end of the week.",
+  "h1": "Filling in a daily activity report",
+  "lede": "A daily activity report is the post's own log, not the client's summary. The guard writes it during the shift, and it is the record you go back to when something is questioned a month later.",
+  "blocks": [
+    {
+      "h2": "Two logs get confused",
+      "p": [
+        "The client's daily report is a short summary you build at the end of the day: which shifts ran, who clocked in, what incidents were logged, shared as one link. It is written for the client to read in a minute.",
+        "The daily activity report is the guard's working record through the shift. It is written for you. When the client asks why a gate was open at three in the morning, the client report gives the summary and this log gives the sequence. <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>What belongs in a client daily report</a> covers the summary side."
+      ]
+    },
+    {
+      "h2": "The header that makes it usable",
+      "p": "A header missing the post name is the reason two guards argue about who was on the loading bay. Keep the header fixed and short.",
+      "bullets": [
+        "Site name written the way the client writes it, plus the post name inside the site",
+        "Date and the shift window, including the handover times at both ends",
+        "Guard name, and the supervisor on call for that shift",
+        "Page number, on every page, because a loose page with no number is a page that goes missing"
+      ]
+    },
+    {
+      "h2": "The body: entries in time order",
+      "p": "One line per event, in the order it happened: a time, what you saw or did, and where. Nothing else. The log is not a story, and it is not the place for opinion about a person.",
+      "bullets": [
+        "Use 24-hour times and write them as they happen, not from memory at the end",
+        "Name the place as the site names it, such as west loading door, not outside",
+        "Separate what you saw from what you concluded, in two lines if you have to",
+        "Record the quiet hours as well, with the round completed and the doors checked",
+        "Write an empty hour as an empty hour. That is a fact, and it is useful"
+      ]
+    },
+    {
+      "h2": "The close of shift section",
+      "p": "The last part of the sheet is the only part the next guard will read. Keep it to four lines.",
+      "bullets": [
+        "Open items, each with an owner and a time",
+        "Keys, cards and equipment handed over, and to whom",
+        "Anything the next guard must know before they walk in",
+        "Signature and the time the sheet was completed"
+      ]
+    },
+    {
+      "h2": "Mistakes that make the log useless",
+      "bullets": [
+        "Writing the whole shift at the end of it, which turns eight hours into four lines",
+        "All normal for eight hours, which tells a reader nothing about what was checked",
+        "Abbreviations only the guard who wrote them understands",
+        "Corrections scratched out instead of initialled and timed",
+        "A log that never reaches the office, because it stayed in the guard's bag. <a href='/resources/report-checks-before-sending/' style='color:var(--brand);font-weight:600'>Checks before a report goes out</a> applies to the internal copy too.",
+        "A log with no link to the incident reports it refers to, so the two records cannot be read together"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records instead",
+      "p": "Patrovex records the clock-in with the distance from the site, duties ticked with a time, patrol checkpoints scanned in order, and incidents with photos. It does not have a free-text daily log, so a paper sheet or a file in the site folder still runs alongside it for the narrative. The <a href='/resources/forms/' style='color:var(--brand);font-weight:600'>printable forms page</a> has the paper version, and <a href='/features/' style='color:var(--brand);font-weight:600'>the features page</a> says what else is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records clock-in position against the site, duties, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no free-text daily log screen.",
+      "screen": "App: no log screen; Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A required format for a log book",
+      "why": "Sites and clients differ; the page describes fields, not a mandated form."
+    }
+  ]
+}

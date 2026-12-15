@@ -1,0 +1,96 @@
+{
+  "path": "/resources/hospital-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Hospital cover where the door cannot be locked | Patrovex",
+  "description": "Hospital guard work happens in a building that stays open all night: what the post is for, how to record a difficult incident, and who decides on restraint.",
+  "h1": "Hospital cover where the door cannot be locked",
+  "lede": "A hospital cannot close. The guard has none of the control a factory gate gives, the people moving through at three in the morning are patients and their families, and the incidents that matter are about people rather than property.",
+  "blocks": [
+    {
+      "h2": "The problem is access without control",
+      "p": "At an industrial site the guard decides who comes in. At a hospital, the emergency department is open to anyone, visitors arrive at all hours, staff come and go on shifts, and the building has more entrances than any guard can watch. The job is not to stop people. It is to be present where the pressure is, to notice what is going wrong, and to know who to call.",
+      "bullets": [
+        "An open entrance that cannot be closed, only watched",
+        "A high emotional temperature, with people at the worst moment of their week",
+        "Many staff, many doors, and a site that is awake all night"
+      ]
+    },
+    {
+      "h2": "What the post is for",
+      "bullets": [
+        "The emergency department entrance and the queue outside it",
+        "The car park and the walk to it, especially after dark",
+        "The perimeter and the service entrances at night",
+        "A named ward or unit, where the clinical team leads and the guard supports",
+        "A response to a call for help, with a route and a time attached to it"
+      ]
+    },
+    {
+      "h2": "Where the guard's authority ends",
+      "p": "Clinical decisions, restraint and the care of a patient belong to clinical staff and to the hospital's own policy. A guard who is drawn into that work without training and written authority is exposed, and so is the agency. The useful position is a clear one: the guard observes, reports, calls for the person who can decide, and helps only within the hospital's policy.",
+      "bullets": [
+        "Ask the hospital's security lead what the guard may and may not do",
+        "Ask what training is required before a guard works a ward or a unit",
+        "Put the escalation route on the post order, with names and times",
+        "Never let a guard become the person who decides about a patient"
+      ]
+    },
+    {
+      "h2": "Recording a difficult incident",
+      "p": "A hospital incident record is read by people who did not see it and who know the patient. That makes the wording matter more than on any other site.",
+      "bullets": [
+        "Time, place and department, with the door or the bay named",
+        "People by role, not by diagnosis or condition",
+        "What was said and done, in order, and who was called",
+        "What the guard did, and what the guard deliberately did not do",
+        "Photos only where the hospital's policy allows them, and never of a patient",
+        "A record that is written before the end of the shift, not the next day. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>Writing an incident report a client can use</a> is the general standard"
+      ]
+    },
+    {
+      "h2": "Where hospital cover goes wrong",
+      "bullets": [
+        "A guard put into a clinical role because there was nobody else at four in the morning",
+        "An incident note that contains a patient's condition, visible on a desk",
+        "One guard alone at a back entrance with no radio coverage",
+        "A post order written for a factory, with a hospital address on it",
+        "A change of ward sister or security lead, and an escalation list that nobody updated"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The hospital's security policy, and the parts of it the guard is expected to apply",
+        "Who the guard calls at night, and how quickly they arrive",
+        "What the guard may do when a patient is violent, and who leads",
+        "What may be written in a record, and what must never be",
+        "Which entrances are watched, and which are covered by the hospital's own systems. <a href='/industries/healthcare/' style='color:var(--brand);font-weight:600'>Security for hospitals and clinics</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app keeps at a hospital post",
+      "p": "Patrovex records the shift and the clock-in at the site, the round checkpoint by checkpoint, and an incident with a severity and photos where the hospital allows them. It does not hold patient information, and it has no clinical or access control function. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with a severity and photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no clinical record or access control function.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Rules on restraint or on patient confidentiality",
+      "why": "Set by the hospital, the clinical profession and local law; the page points at the hospital's policy."
+    }
+  ]
+}

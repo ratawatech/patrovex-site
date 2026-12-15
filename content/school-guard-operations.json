@@ -1,0 +1,85 @@
+{
+  "path": "/resources/school-guard-operations/",
+  "group": "reporting-ops",
+  "title": "School cover: the gate at the start and end of the day | Patrovex",
+  "description": "School guard work: two busy hours, a long quiet middle, and the safeguarding rules that decide what a guard may do around children.",
+  "h1": "School cover: the gate at the start and end of the day",
+  "lede": "A school day is two crowded hours with a long quiet middle. The guard's work is at the gate and on the perimeter, and the rules about children decide what the guard may never do.",
+  "blocks": [
+    {
+      "h2": "Two peaks and a long middle",
+      "p": "Between eight and nine the gate is a traffic problem with children in it. Between three and four it happens again, in the other direction. In between, the site is quiet, the buildings are occupied by staff and children, and the guard's job moves to the perimeter, the car park and whatever the school asks for.",
+      "bullets": [
+        "Traffic at the gate, with parents, buses and children on foot",
+        "Visitors who arrive during the day, and contractors working on site",
+        "A quiet middle that is the right time for the perimeter round",
+        "Evening lettings, when the school is open to groups it does not control"
+      ]
+    },
+    {
+      "h2": "Safeguarding decides the boundaries",
+      "p": "A guard at a school works near children, and that changes the job. The school's safeguarding policy decides what a guard may do, and the guard should have it in writing before the first shift. The safe position is narrow and clear: the guard works in sight, does not take a child aside alone, does not transport a child, and passes any concern to the school's named safeguarding lead rather than handling it.",
+      "bullets": [
+        "The name of the safeguarding lead, and the number to reach them",
+        "Where a guard may and may not go inside the buildings",
+        "What to do when a child is alone at the gate or will not leave",
+        "Who to tell, and how, when a concern is about an adult on site"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The gate and the traffic at drop-off and pick-up",
+        "The perimeter, the car park and the out-of-hours entrances",
+        "Letting groups in the evening, against a booking list the school provides",
+        "The alarm response, and the person who attends when it goes off at night",
+        "A visible presence at events, where the school asks for one"
+      ]
+    },
+    {
+      "h2": "Where school cover goes wrong",
+      "bullets": [
+        "A guard left alone with a child because it seemed the kind thing to do",
+        "A letting group with no booking record, in a building they should not have",
+        "A gate left open after the morning peak, which nobody notices until the afternoon",
+        "Traffic management done by the guard without the school's plan or the council's agreement",
+        "A guard used as a caretaker, and the security job done in the gaps"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The safeguarding policy, the named lead, and the guard's limits in writing",
+        "The traffic plan at the gate, and who else is on it",
+        "The lettings schedule, and who confirms a booking",
+        "Who authorises access during the day, and how a visitor is recorded",
+        "Holiday hours, which are nothing like term hours. <a href='/industries/campuses/' style='color:var(--brand);font-weight:600'>Campus guard cover</a> is the same problem at a larger scale"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records at a school",
+      "p": "Patrovex records the shift and the clock-in at the site, the perimeter round checkpoint by checkpoint, and an incident with photos where the school allows them. It holds nothing about pupils, has no visitor sign-in, and does not replace the school's own safeguarding record. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app holds no pupil information and has no visitor sign-in.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Safeguarding duties and clearances for staff working with children",
+      "why": "Set by the school and local law; the page points at the school's policy and named lead."
+    }
+  ]
+}

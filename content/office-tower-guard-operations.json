@@ -1,0 +1,86 @@
+{
+  "path": "/resources/office-tower-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Office tower cover: the lobby and the tenancy list | Patrovex",
+  "description": "Office tower guard work: one lobby, many tenants, and a visitor policy that has to work for all of them without a guard inventing it at the desk.",
+  "h1": "Office tower cover: the lobby and the tenancy list",
+  "lede": "A tower has one front door and dozens of businesses behind it. The guard at the desk is expected to know which floor each visitor wants, which is fine until a tenant moves out and nobody updates the list.",
+  "blocks": [
+    {
+      "h2": "Many tenants, one entrance",
+      "p": "The building manager is the client, and the tenants are the public the guard deals with. Each tenant has its own hours, its own visitor habits and its own idea of what the lobby is for. The guard's authority comes from the building, not from any tenant, and that distinction needs saying out loud in the first week.",
+      "bullets": [
+        "Tenants with different opening hours and different security habits",
+        "Visitors who were told to come to the lobby and wait",
+        "Contractors working on one floor and needing access to plant rooms",
+        "Deliveries that arrive at the desk because the courier cannot go up"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The lobby: presence, direction, and the first call when something looks wrong",
+        "The loading bay, which is where most of the building's real traffic is",
+        "Roof and plant room access, which is always controlled",
+        "The round of stairwells, fire exits and the basement",
+        "After-hours access for tenants who work late"
+      ]
+    },
+    {
+      "h2": "The tenancy list is the document that matters",
+      "p": "A current list of tenants, floors, contacts and who may authorise a visitor prevents more arguments than any other page on the post. Keep it dated, ask the building manager to refresh it monthly, and mark the floors that are empty or under fit-out, because an empty floor is where a stranger can be somewhere they should not. Deliveries are the busiest traffic in a lobby and the least planned. Ask the building manager whether couriers go up or stop at the desk, and put the answer on the post order, because the guard will be asked the question a hundred times a week.",
+      "bullets": [
+        "Tenant name, floor and the person who authorises visitors",
+        "Floors that are vacant, under fit-out or closed",
+        "Contractors working in the building this week, and their permit",
+        "Out-of-hours tenants, and the days they usually work late",
+        "The building manager's number, and the deputy. <a href='/resources/key-and-access-card-register/' style='color:var(--brand);font-weight:600'>A key and access card register</a> is where the access cards sit"
+      ]
+    },
+    {
+      "h2": "Where tower cover goes wrong",
+      "bullets": [
+        "A visitor sent to a floor where the tenant moved out last month",
+        "A fire exit propped open by a tenant's cleaner, every night",
+        "The loading bay double-booked, with two vans and one lift",
+        "A guard inventing a rule for one tenant that another tenant then challenges",
+        "After-hours access granted on a name the guard half remembers"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The tenancy list, who maintains it and how often",
+        "The visitor policy, and what the guard does when a tenant cannot be reached",
+        "Loading bay booking rules, and who enforces them",
+        "After-hours access: who authorises it, and how the guard records it",
+        "The fire routine and the building's evacuation role for the guard. <a href='/industries/office-buildings/' style='color:var(--brand);font-weight:600'>Security guard software for office buildings</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records in a tower",
+      "p": "Patrovex records the shift and the clock-in at the building, the round of stairwells and fire exits, and an incident with photos. It holds no tenancy list, has no visitor sign-in, and does not integrate with the building's access control. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no visitor sign-in or access control integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A visitor management procedure for a multi-tenant building",
+      "why": "Belongs to the building manager and the tenants; the page points at the tenancy list and the written policy."
+    }
+  ]
+}

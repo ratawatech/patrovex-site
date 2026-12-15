@@ -1,0 +1,95 @@
+{
+  "path": "/resources/event-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Event cover: the hours that are not the event | Patrovex",
+  "description": "Event security is mostly the hours before and after: build-up, doors, the last guest out and the load-out. How to roster them, record them and invoice them.",
+  "h1": "Event cover: the hours that are not the event",
+  "lede": "The crowd is the part everybody plans for. The billable, dispute-prone part is the build-up in the afternoon and the load-out at two in the morning, when the client has gone home and the guard is still on site.",
+  "blocks": [
+    {
+      "h2": "A one-off job with a fixed date",
+      "p": "An event has no second chance. The positions are set once, the brief is given once, and the guards may never have worked the venue. That makes the written brief more important than on any regular site, and it makes the hours the thing most likely to be argued about afterwards.",
+      "bullets": [
+        "The client is often a promoter or a venue manager, not the property owner",
+        "Guards are often new to the site and to each other",
+        "Hours run late, and the end time is a guess until the doors close"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "p": "Doors and queue management, access to the backstage or the compound, the perimeter of the licensed area, and the last hour when the crowd leaves. The guard is not there to search people unless the brief says so and the local rules allow it, and not to eject anyone without the venue's authority behind the decision.",
+      "bullets": [
+        "One position for each guard, written down, with a relief time",
+        "A supervisor who can move people when the queue moves",
+        "An agreed route for anyone who has to be removed from the site",
+        "A closing sweep of the site before the load-out starts"
+      ]
+    },
+    {
+      "h2": "Roster positions, not the event",
+      "p": "A single shift for the whole event hides everything that matters. Give each position its own start and end time, because the door team finishes when the doors close and the load-out team starts then. The two are different jobs with different hours, and the client's invoice should show both.",
+      "bullets": [
+        "Build-up hours, which are usually paid but rarely planned",
+        "Door and queue positions, with the time each one stands down",
+        "The last hour, when the crowd leaves and the site is swept",
+        "Load-out, with a named person who signs the hours off on the night"
+      ]
+    },
+    {
+      "h2": "The record that settles the invoice",
+      "p": "Event disputes are about hours, not about service. The client remembers six guards at the door and does not remember the eight who arrived at two in the afternoon to set up. A shift record per position, with the clock-in and clock-out, answers the question without a conversation about memory.",
+      "bullets": [
+        "A clock-in at the site for each position, not one for the team",
+        "The name of the person who signed off the hours on the night",
+        "An incident note with the time and the position, if something happened",
+        "The relief times actually taken, which is where <a href='/resources/paid-breaks-and-relief-hours/' style='color:var(--brand);font-weight:600'>relief hours</a> become billable hours"
+      ]
+    },
+    {
+      "h2": "Where event cover goes wrong",
+      "bullets": [
+        "No written brief, so every guard interprets the job differently",
+        "A guard count that changes on the night without a written change",
+        "A relief that never arrives, and a door covered by nobody for twenty minutes",
+        "Guards sent home early and invoiced for a full shift, which the client will notice",
+        "The promoter's staff giving instructions that contradict the venue's",
+        "A load-out that runs until four with nobody recording the extra hours"
+      ]
+    },
+    {
+      "h2": "Agree these before the doors open",
+      "bullets": [
+        "The positions, the numbers and the relief plan, in writing",
+        "Who may remove a person from the site, and who decides",
+        "What the guard does about a queue that blocks a road or a fire exit",
+        "Who signs the hours off at the end of the night",
+        "The photography and filming rule, which venues often control. <a href='/industries/event-venues/' style='color:var(--brand);font-weight:600'>Event venue guard scheduling</a> covers the roster side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app gives an event night",
+      "p": "Patrovex records a shift for each guard with the clock-in checked against the site, which is how the door team and the load-out team end up on separate lines. Incidents are logged with photos. There is no event or ticketing integration, and the app does not produce a client invoice for the promoter without your own review. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Each guard's clock-in is checked against the site geofence, and shifts are recorded for each guard.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no ticketing or event integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Whether a guard may search a guest",
+      "why": "Depends on the venue's licence conditions and local law; the page leaves it to the brief and the venue."
+    }
+  ]
+}

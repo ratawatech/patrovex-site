@@ -1,0 +1,91 @@
+{
+  "path": "/resources/site-risk-assessment-template/",
+  "group": "reporting-ops",
+  "title": "Site risk assessment template for a guard post | Patrovex",
+  "description": "How to fill in a site risk assessment on a first visit: the order to walk the site, the columns that matter, and what to do with a risk you cannot fix.",
+  "h1": "A site risk assessment a guard can work from",
+  "lede": "A risk assessment that lives in a folder and never reaches the gate was written for an auditor. The useful version is short, specific to the post, and read by the guard who stands there.",
+  "blocks": [
+    {
+      "h2": "Decide who it is for",
+      "p": "Write it for the guard on the post and the supervisor who covers the site at night. That reader wants to know what to watch, where it goes wrong and who to call. A document written for a lawyer will be long, and the guard will not read it.",
+      "bullets": [
+        "One assessment for each post, not one for the company",
+        "Plain words for the hazard, the way a guard would say it out loud",
+        "A named owner for each action, because an action without an owner is a wish"
+      ]
+    },
+    {
+      "h2": "Walk the site in a fixed order",
+      "p": "The order matters, because a walk that follows the guard's round finds the risks the guard actually meets. Use the same order on every visit so a missing line stands out.",
+      "bullets": [
+        "Approach, gate and vehicle movement",
+        "Perimeter, fences, gates and gaps",
+        "Doors, locks and openings the guard is expected to check",
+        "Lighting, including the corners nobody walks at night",
+        "The post itself: shelter, water, toilet, radio coverage, phone signal",
+        "Places where a guard works alone, and how long they are alone for",
+        "The client's own hazards: forklifts, chemicals, water, traffic, machinery"
+      ]
+    },
+    {
+      "h2": "The columns that matter",
+      "p": "Seven columns fit on one landscape page. Anything wider becomes a spreadsheet somebody has to explain.",
+      "bullets": [
+        "Hazard, described in one line",
+        "Who is exposed: the guard, staff, visitors, contractors",
+        "What makes it worse, such as darkness, a lone shift or a fire door held open",
+        "What the post does about it now",
+        "What is needed, as a thing that can be bought, built or written",
+        "Owner, by name",
+        "Date it is due"
+      ]
+    },
+    {
+      "h2": "Score it without pretending it is science",
+      "p": "A three-level scale with a written reason beats a matrix that nobody applies twice. High means fix it before the post runs as designed. Medium means control it and review it. Low means note it and move on. Write the reason next to the level, so the next assessor can disagree with the reasoning rather than with the number. <a href='/resources/lone-worker-check-in/' style='color:var(--brand);font-weight:600'>Lone worker check-in</a> and <a href='/resources/guard-fatigue-and-night-work/' style='color:var(--brand);font-weight:600'>fatigue on night work</a> are the two risks most often scored too low on a first visit."
+    },
+    {
+      "h2": "What to do with a risk you cannot fix",
+      "p": [
+        "Most of what a guard meets belongs to the client: a broken gate, a dark yard, a fire door held open by staff. Your job is to put it in writing, name the person who owns it, and date the next chase.",
+        "Hand it over at the site briefing and keep the reply. <a href='/resources/site-manager-security-briefing/' style='color:var(--brand);font-weight:600'>A site manager security briefing</a> is the meeting where that happens, and <a href='/resources/new-client-site-handoff/' style='color:var(--brand);font-weight:600'>the new client site handoff</a> is where the assessment first gets used."
+      ]
+    },
+    {
+      "h2": "Review it when something changes",
+      "bullets": [
+        "A new instruction from the client, or a change to the post order",
+        "An incident or a near miss on the site. <a href='/resources/guard-near-miss-reporting/' style='color:var(--brand);font-weight:600'>Near miss reporting</a> is how the assessment hears about it",
+        "A change in the shift pattern, or a post that is now worked alone",
+        "New plant, a new contractor or building work",
+        "A new version goes in the site folder with a date, and the old one comes out"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "Where this sits in the app",
+      "p": "Patrovex keeps the site record, the geofence and the post's shifts, patrols and incidents, so the evidence an assessment refers to is in one place. It has no risk assessment screen, so the document itself stays in your site folder. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> says what is built, and <a href='/resources/site-document-file/' style='color:var(--brand);font-weight:600'>the site document file</a> is where the assessment belongs."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app keeps the site record, geofence, shifts, patrols and incidents.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no risk assessment screen.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A legal requirement to assess risk in a particular way",
+      "why": "Duties and formats vary by jurisdiction; the page describes a working method and tells the reader to check the local rule."
+    }
+  ]
+}

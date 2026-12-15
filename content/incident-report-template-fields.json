@@ -1,0 +1,84 @@
+{
+  "path": "/resources/incident-report-template-fields/",
+  "group": "reporting-ops",
+  "title": "Incident report template: the fields to fill | Patrovex",
+  "description": "A blank incident report is only as good as its fields. What each one is for, the order to write them in, and the entries that get a report sent back.",
+  "h1": "The fields an incident report needs",
+  "lede": "Most incident reports fail on the same three fields: the time, the sequence, and the action taken. A template that asks for them in the right order gets a usable report from a tired guard at four in the morning.",
+  "blocks": [
+    {
+      "h2": "Start with the five facts",
+      "p": [
+        "What happened, where, when, who was involved, and what was done about it. If the first box on the form is a large blank page, the guard writes a story and the facts arrive somewhere in the third paragraph. Put the five facts at the top as separate boxes, before any free text.",
+        "A guard filling a form in the dark reads the headings, not the guidance. So the heading has to carry the question: time of first observation, exact place, people involved, what you did, who you told. Anything the form does not ask for will be left out, however important it was, and the office will be ringing the site at nine to ask what the form should have asked at four."
+      ]
+    },
+    {
+      "h2": "What happened, in order",
+      "bullets": [
+        "Numbered steps, each with a time, from the first observation to the handover",
+        "Mark what the guard saw and what someone else told them, and say who told them",
+        "Use names and roles, not descriptions of character",
+        "Stop the account where the guard handed the matter on, and start a new entry if it continues",
+        "Leave a box for not known. A blank is read as an omission, the words not known are read as honest"
+      ]
+    },
+    {
+      "h2": "People, property and evidence",
+      "p": "This section is the one a client's insurer will read. It needs to identify people without describing them, and it needs to say where the evidence sits.",
+      "bullets": [
+        "Who was involved, and how they were identified, such as a staff pass or a contractor sign-in sheet",
+        "Injuries and first aid given, with who gave it",
+        "Damage to property, described and photographed, with the cost left to the client",
+        "What each photo shows, written next to it. <a href='/resources/incident-photo-standards/' style='color:var(--brand);font-weight:600'>Incident photo standards</a> covers framing and consent.",
+        "CCTV coverage, the time range, and who holds the footage"
+      ]
+    },
+    {
+      "h2": "Actions, notifications and the handover",
+      "p": "A report without this section reads as a description of a problem rather than a record of a response.",
+      "bullets": [
+        "Who was called, at what time, and what they decided",
+        "What the guard did at the time, and what was left undone and why",
+        "Severity set against the site's own scale, not the guard's judgement. <a href='/resources/incident-severity-levels/' style='color:var(--brand);font-weight:600'>Setting incident severity levels</a> explains why the scale belongs to the client.",
+        "The next owner and the date, recorded before the shift ends. <a href='/resources/incident-follow-up-owner/' style='color:var(--brand);font-weight:600'>Giving every incident one owner and a date</a> is the routine."
+      ]
+    },
+    {
+      "h2": "Where template versions fail",
+      "bullets": [
+        "A form with forty fields gets twelve filled in, and the twelve are the easy ones",
+        "A form that mixes observation with conclusion, so a reader cannot tell what was seen",
+        "A different form at every site, which makes a monthly review impossible",
+        "A form that is only on paper, so the photo and the write-up never sit together",
+        "A form with no field for the correction, so a wrong entry stays wrong. <a href='/resources/incident-correction-note/' style='color:var(--brand);font-weight:600'>Correcting an incident record</a> covers the fix."
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app asks for",
+      "p": "Patrovex logs an incident with a type, a severity, the action taken and photos, and shows open incidents on the alerts board. It does not manage the follow-up work, so the owner and the date live in your own list. <a href='/resources/forms/' style='color:var(--brand);font-weight:600'>A printable incident report</a> is available for posts that still write on paper, and <a href='/features/' style='color:var(--brand);font-weight:600'>the features page</a> lists the rest."
+    }
+  ],
+  "claims": [
+    {
+      "text": "An incident carries a type, severity, action taken and photos, and open incidents appear on the alerts board.",
+      "screen": "App: Incidents and Alerts; Site: /features/"
+    },
+    {
+      "text": "The app does not manage incident follow-up actions.",
+      "screen": "App: Incidents"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/forms/"
+  ],
+  "excluded": [
+    {
+      "item": "How long an incident record must be kept",
+      "why": "Set by the contract, the insurer or a local rule, not by this page."
+    }
+  ]
+}

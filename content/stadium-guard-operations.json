@@ -1,0 +1,85 @@
+{
+  "path": "/resources/stadium-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Stadium cover: the two hours either side | Patrovex",
+  "description": "Stadium guard work is a short event inside a long day: gates, concourses, the turnstile problem, and the hour when everyone leaves at once.",
+  "h1": "Stadium cover: the two hours either side",
+  "lede": "A stadium is empty for most of the year and then holds a crowd in a building designed to move people. The guard's job is crowd flow, not asset protection, and the hour after the final whistle is the hardest hour of the day.",
+  "blocks": [
+    {
+      "h2": "A crowd is not a queue",
+      "p": "People arrive over two hours and leave in twenty minutes. That asymmetry decides everything about the deployment: how many guards stand at the gates before the doors open, where they stand during the match, and why the exit routes must be clear of anyone whose job is to stand still. Walk the site on a day with no match, with the safety officer if you can. A gate that looks fine on a plan can be a bottleneck in a crowd, and the walk is the only way to see it.",
+      "bullets": [
+        "Arrivals spread out, departures do not",
+        "Alcohol, weather and the result change the mood of the same crowd",
+        "An away section needs its own route, agreed before the day",
+        "The pitch perimeter is a separate decision from the concourse"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The perimeter and the gates before the doors open",
+        "The concourse and the turnstile approach, where the queue actually forms",
+        "The boundary of the away section, on the route the venue agreed",
+        "The exits during egress, where the guard keeps the route clear rather than directing people",
+        "The load-out, after the crowd has gone and the hours are least noticed"
+      ]
+    },
+    {
+      "h2": "The venue's safety plan leads",
+      "p": "Crowd safety at a stadium sits under the venue's own safety management, run by a safety officer who is usually not your client. The guard supports that plan and takes direction from it on the day. Getting that line wrong, with a guard directing a crowd on his own judgement, is how a manageable situation becomes an inquiry.",
+      "bullets": [
+        "Ask for the venue's plan and the guard's role in it, in writing",
+        "Know who directs the guard on the day, by name and by radio channel",
+        "Stewards guide, guards support, and the safety officer decides",
+        "Any change to the plan on the day comes from that person, not from a supervisor on the phone"
+      ]
+    },
+    {
+      "h2": "Where stadium cover goes wrong",
+      "bullets": [
+        "A guard standing in an exit route because that was the only place with a view",
+        "A crowd outside before the gates open, with no plan for the queue",
+        "The away route agreed on paper and not walked before the gates opened",
+        "A pitch invasion with no written instruction about who intervenes",
+        "Load-out hours that nobody recorded, and an invoice the client disputes"
+      ]
+    },
+    {
+      "h2": "Agree these before the first match",
+      "bullets": [
+        "The venue's safety plan, and the guard's role inside it",
+        "The number of guards at each gate, and the time each gate opens",
+        "The away section route, walked on the day with the safety officer",
+        "The pitch perimeter rule, in writing",
+        "Who signs off the hours, including the load-out. <a href='/industries/event-venues/' style='color:var(--brand);font-weight:600'>Event venue guard scheduling</a> covers the roster side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records on a match day",
+      "p": "Patrovex records each guard's shift and clock-in against the site, which is how gate teams and load-out teams end up on separate lines, and an incident with photos and a severity. It has no crowd or ticketing system, and it does not replace the venue's safety plan. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts and clock-ins against the site, and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no crowd management or ticketing function.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Crowd safety requirements for a sports ground",
+      "why": "Set by the venue's safety management and local rules; the page points at the safety officer and their plan."
+    }
+  ]
+}

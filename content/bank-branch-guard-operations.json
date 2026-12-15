@@ -1,0 +1,95 @@
+{
+  "path": "/resources/bank-branch-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Bank branch cover: the opening and the queue | Patrovex",
+  "description": "Bank branch guard work: opening and closing routines, the queue at the door, and the records that matter when something happens at the counter.",
+  "h1": "Bank branch cover: the opening and the queue",
+  "lede": "A branch is a small site with a fixed routine and a high-value target. The two minutes that matter most are the ones before the doors open and the ones after they close.",
+  "blocks": [
+    {
+      "h2": "A routine site with two dangerous minutes",
+      "p": "For most of the day a branch is a quiet room with a queue in it. The risk sits at the edges: the arrival of staff in the morning, the cash movement, the last customer out, and the walk to the car park afterwards. A guard who is only present during opening hours is present for the easy part.",
+      "bullets": [
+        "Staff arrive before the doors open, often alone",
+        "Cash movements happen on a schedule the guard is not told about",
+        "Closing takes time, and the guard is usually the last person out"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The door: who comes in, and when the doors are locked",
+        "The queue and the lobby, including the argument about a queue number",
+        "The opening and closing sweep, in the order the branch wants it done",
+        "Presence when a cash-in-transit crew arrives, without touching the cash",
+        "The walk to the car park at closing, where staff feel the risk most"
+      ]
+    },
+    {
+      "h2": "What the guard must not do",
+      "p": "Bank work has procedures the guard is not part of: the vault, the cash, the alarm codes and the decisions about a suspicious transaction. A guard drawn into any of those is a liability to the branch and to the agency. The branch's own policy decides, and it should say so in writing before the first shift.",
+      "bullets": [
+        "No handling, counting or carrying of cash",
+        "No access to the vault, the safe or the alarm panel",
+        "No opinion given to a customer about a transaction or an account",
+        "No decision to unlock a door for someone who is not expected"
+      ]
+    },
+    {
+      "h2": "The record that matters afterwards",
+      "p": "If something happens at a counter, the branch will have its own report and the guard will be asked for a note. That note needs the time, the position in the lobby, what was seen and heard, and who was told. It does not need the customer's business, and it must not describe an account.",
+      "bullets": [
+        "Time, door or counter, and where the guard was standing",
+        "What was observed, in sequence, without conclusions about a person",
+        "What the guard did, and what the branch manager asked for",
+        "The CCTV time range, and who holds the footage",
+        "Who was notified, and when. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>Writing an incident report a client can use</a> is the standard"
+      ]
+    },
+    {
+      "h2": "Where branch cover goes wrong",
+      "bullets": [
+        "A guard asked to hold a cash bag for a moment, which becomes a statement later",
+        "A door unlocked for a contractor who arrived without notice",
+        "The closing sweep skipped because the manager was in a hurry",
+        "A guard who is not told about a change of opening hours, and arrives to a locked branch",
+        "A queue outside the door that blocks the pavement and the neighbour's entrance"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The branch's opening and closing procedures, in writing",
+        "Who may authorise entry outside hours, and how the guard verifies it",
+        "The cash-in-transit routine, and what the guard does when the crew arrives",
+        "What the guard does about a customer who refuses to leave",
+        "The alarm response, and who attends. <a href='/industries/banks/' style='color:var(--brand);font-weight:600'>Security for bank branches and offices</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records at a branch",
+      "p": "Patrovex records the shift and the clock-in at the branch, the opening and closing round if the branch sets one, and an incident with a severity and photos. It has no link to the branch's alarm or cash systems, and it records nothing about a customer's account. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no connection to bank alarm or cash systems.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Bank security procedures",
+      "why": "Owned by the branch and its group security function; the page points at their written procedure."
+    }
+  ]
+}

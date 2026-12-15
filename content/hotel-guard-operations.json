@@ -1,0 +1,85 @@
+{
+  "path": "/resources/hotel-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Hotel cover: guests, keys and the small hours | Patrovex",
+  "description": "Hotel guard work: the lobby at midnight, the corridor complaint, and the record that protects a guest, a staff member and the agency at once.",
+  "h1": "Hotel cover: guests, keys and the small hours",
+  "lede": "A hotel is a building full of strangers who are entitled to be there. The guard cannot tell a guest from a problem by looking, and the thing being protected is as much the hotel's name as its property.",
+  "blocks": [
+    {
+      "h2": "Everyone in the building belongs there",
+      "p": "On most sites the guard's first question is whether a person should be inside. In a hotel the answer is usually yes, and the guard has to work from behaviour and from the duty manager's instructions rather than from a list. That makes the job more about judgement and less about control, and it makes a written note more valuable than a firm stance.",
+      "bullets": [
+        "Guests, their visitors, staff on three shifts, contractors and delivery drivers",
+        "Areas where a guest is welcome and areas where they are not",
+        "A night manager who is the only person with authority until the morning"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The lobby and the entrance, where the night's first impression is made",
+        "The floors and back of house on a night round, without waking anyone",
+        "The car park, the service yard and the staff entrance",
+        "The bar or restaurant door at closing, where the hotel sets the policy",
+        "A response to a noise complaint or a guest who will not go to their room"
+      ]
+    },
+    {
+      "h2": "Discretion is part of the record",
+      "p": "What a guard writes about a guest can be read by people the guest never met. Keep the note about what happened and what was done, not about who the guest appeared to be. A room number is written only where the hotel needs it to act, and a note about a guest's personal life has no place in a shift record at all.",
+      "bullets": [
+        "Time, floor and area, without describing a guest beyond what is needed",
+        "What was observed and said, in sequence",
+        "Who was called, and what the duty manager decided",
+        "What the guard did, and where the guard stood while doing it",
+        "An incident that involves the police follows the hotel's process, not the guard's. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>Writing an incident report a client can use</a> is the standard"
+      ]
+    },
+    {
+      "h2": "Where hotel cover goes wrong",
+      "bullets": [
+        "A guard entering a room, or opening a door for someone who asks",
+        "A guard acting on a complaint without the duty manager, then being overruled in front of the guest",
+        "A night round that wakes guests and generates the complaint it was meant to prevent",
+        "A key card lost and not reported until the morning",
+        "A guard standing in the lobby all night because the round is unpleasant"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "Who holds authority at night, and how the guard reaches them",
+        "The door policy for the bar and restaurant, in writing",
+        "The rule on entering a room, which should be simple and absolute",
+        "What the hotel wants recorded, and what it does not want written down",
+        "The police and ambulance route in, and who speaks to them. <a href='/industries/hotels/' style='color:var(--brand);font-weight:600'>Hotel security guard software</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records on a hotel post",
+      "p": "Patrovex records the shift and the clock-in at the hotel, the night round checkpoint by checkpoint, and an incident with a severity and photos. It has no link to the hotel's booking or key card system, and it holds no guest information. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no booking or key card integration and holds no guest records.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Rules on guest privacy and on entering a room",
+      "why": "Set by the hotel and local law; the page points at the hotel's written rule."
+    }
+  ]
+}

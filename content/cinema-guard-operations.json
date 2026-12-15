@@ -1,0 +1,96 @@
+{
+  "path": "/resources/cinema-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Cinema cover: screens, tills and the last show | Patrovex",
+  "description": "Cinema guard work: the last screening, the tills at closing, and a building where most of the public leaves within twenty minutes of each other.",
+  "h1": "Cinema cover: screens, tills and the last show",
+  "lede": "A cinema empties several rooms at once, on a timetable, all evening. The last show ends when the rest of the building has gone quiet, and that is the shift the guard is really paid for.",
+  "blocks": [
+    {
+      "h2": "Staggered exits, one foyer",
+      "p": "Each screen empties on its own schedule, and the foyer fills with the outgoing audience while the next one queues. Late in the evening the gaps close, the audience thins, and the last show ends with a small number of people in a large building. The guard's job moves from the crowd to the quiet.",
+      "bullets": [
+        "Several hundred people crossing a small foyer in a few minutes",
+        "Young audiences at the late shows, with the parent question at the door",
+        "Cash and stock in tills and kiosks that close at different times",
+        "A building with many doors, most of them alarmed"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The foyer and the entrance, where the queue and the argument both happen",
+        "The door check on each screen, done with staff rather than alone",
+        "The last show: the walk through the screen, the corridor and the toilets",
+        "The till escort at closing, and the walk to the car park",
+        "The car park itself, after the last film"
+      ]
+    },
+    {
+      "h2": "Screens are not the guard's to police alone",
+      "p": "Walking into a dark screen during a film, to check on a disturbance, is how a guard ends up in a complaint with no witness. Go with a member of staff, put the house lights up, and let the manager make the decision about stopping the film. The guard's part is presence and the record.",
+      "bullets": [
+        "Two people into a screen, never one",
+        "The manager decides on stopping a film or ejecting a group",
+        "The corridor and the screen door checked between shows",
+        "Any refusal at the door recorded, with the reason and the time"
+      ]
+    },
+    {
+      "h2": "The record that matters after a late night",
+      "p": "The incidents that reach a complaint are usually about a refusal at the door, a group that would not leave, or damage found after the last show. All three are answered by a note written at the time with the screen number, the time and the decision.",
+      "bullets": [
+        "Screen number and time, in the cinema's own terms",
+        "What was seen, and from where",
+        "What was said, by whom, and to whom",
+        "Who was called, and what the manager decided",
+        "The CCTV time range, and who holds it. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>Writing an incident report a client can use</a> is the standard"
+      ]
+    },
+    {
+      "h2": "Where cinema cover goes wrong",
+      "bullets": [
+        "A guard alone in a screen during a disturbance",
+        "A group refused entry with no written policy, and a complaint the next day",
+        "Tills counted in the foyer, in front of the queue",
+        "The last show finishing with one staff member and no guard on the door",
+        "A fire exit propped open by staff for a cigarette, every night"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The entry policy: age ratings, outside food, bags, and who decides on a refusal",
+        "Who escorts the tills, and where the money goes",
+        "The closing routine, in the order the cinema wants it done",
+        "The last show arrangement, and who stays until the building is empty",
+        "The police contact for a refusal that turns into a public order problem. <a href='/industries/retail-sites/' style='color:var(--brand);font-weight:600'>Retail security guard software</a> covers the same public-facing discipline"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records in a cinema",
+      "p": "Patrovex records the shift and the clock-in at the site, a door check per screen with a time, and an incident with photos and a severity. It has no till or ticketing integration, and it holds no footage. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no till or ticketing integration.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Age verification rules for film admissions",
+      "why": "Set by the film certification and local rules; the page points at the cinema's policy."
+    }
+  ]
+}

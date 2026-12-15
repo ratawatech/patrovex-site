@@ -1,0 +1,93 @@
+{
+  "path": "/resources/airport-guard-operations/",
+  "group": "reporting-ops",
+  "title": "What a small agency can take on at an airport | Patrovex",
+  "description": "Aviation sites split into regulated work and ordinary guard work. What a small agency can hold, what belongs to the operator, and the records that keep it clean.",
+  "h1": "What a small agency can take on at an airport",
+  "lede": "An airport is several businesses inside one fence, and most of it is not available to a contract guard company. The work a small agency can hold is real, and it starts with knowing which part of the site you are allowed to work.",
+  "blocks": [
+    {
+      "h2": "The site is not one site",
+      "p": "Cargo sheds, car parks, the perimeter road, staff entrances, construction compounds and the terminal are different operations with different owners. The regulated parts, the screening of people and bags and the security restricted areas, sit under the airport operator's security programme and the local regulator. A guard company that treats the whole airport as one client will sooner or later put a guard somewhere they should not be.",
+      "bullets": [
+        "Ask the operator's security team which areas a contractor may work, in writing",
+        "Ask what training and clearance a guard needs before the first shift, and how long it takes",
+        "Assume nothing about access: a pass issued for one gate is not a pass for the apron"
+      ]
+    },
+    {
+      "h2": "The work that is usually available",
+      "bullets": [
+        "Staff and contractor entrances on the landside, where passes are checked",
+        "Cargo shed doors, yard gates and vehicle queues",
+        "The perimeter road and the car parks, on a round",
+        "Construction and maintenance compounds inside the fence, with their own access rules",
+        "Escorting a visitor or a contractor who has no unescorted access"
+      ]
+    },
+    {
+      "h2": "Clearance sets the roster, not the client",
+      "p": "A guard cannot start until the operator says so, and the clearance can take longer than the client expects. Build the lead time into the proposal, and keep a named reserve who is already cleared. A roster built on guards who are still waiting for a pass is a roster that fails in week one.",
+      "bullets": [
+        "Track each guard's clearance date and expiry in the same place as the licence",
+        "Keep a cleared reserve for sickness, because a replacement who is not cleared cannot cover",
+        "Record the pass check at the gate, so the site can show who entered and when. <a href='/resources/guard-document-register/' style='color:var(--brand);font-weight:600'>A guard document register</a> is where clearances sit beside licences"
+      ]
+    },
+    {
+      "h2": "The record that keeps the contract",
+      "p": "At an aviation site the record is read by people who do not work for your client: the operator, an auditor, sometimes the regulator. That changes what a good record looks like. It needs the time, the person, the pass or the authorisation, and the decision, and it needs to be written at the gate rather than reconstructed.",
+      "bullets": [
+        "Who entered, on what pass, and who authorised it",
+        "Who was escorted, by whom, and for how long",
+        "The round as scanned, with the time at each checkpoint",
+        "An incident with the time, the place and who was told, written before the shift ends"
+      ]
+    },
+    {
+      "h2": "Where a small agency gets caught",
+      "bullets": [
+        "A guard rostered before clearance, then sent home, with the client billed for a shift nobody worked",
+        "Photographs taken inside a restricted area because nobody said not to",
+        "An escort duty done properly but not written down, so it cannot be shown afterwards",
+        "A change of operator contact, so the escalation number on the post is months out of date",
+        "One guard covering a car park and a cargo gate at once, which is two jobs"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "Which areas the guard may work, and which are out of bounds",
+        "Training and clearance requirements, and who pays for the waiting time",
+        "What may be photographed, and where a phone must stay in a pocket",
+        "Who authorises access outside the published hours",
+        "The operator's incident process, which may not be the client's. <a href='/industries/aviation/' style='color:var(--brand);font-weight:600'>Security for airports and air cargo sites</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records at an aviation site",
+      "p": "Patrovex records the shift and the clock-in at the assigned site, the round checkpoint by checkpoint, and an incident with photos where photography is allowed. Pass checks, escorts and clearance records are not in the product, so they stay in the operator's system and your own register. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app does not manage passes, clearance or escorts.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Aviation security requirements",
+      "why": "Set by the operator's security programme and the local regulator; the page tells the reader to ask them rather than stating a rule."
+    }
+  ]
+}

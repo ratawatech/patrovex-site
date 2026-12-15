@@ -1,0 +1,82 @@
+{
+  "path": "/resources/site-inspection-report-template/",
+  "group": "reporting-ops",
+  "title": "Supervisor inspection report template | Patrovex",
+  "description": "How to write a supervisor inspection report a client will act on: the verdict first, the evidence behind it, and the short action list that gets read.",
+  "h1": "Writing a supervisor inspection report",
+  "lede": "An inspection report is not a diary of a visit. It is a short judgement with evidence behind it, and a list of things somebody is going to do by a date.",
+  "blocks": [
+    {
+      "h2": "Decide the verdict before you write",
+      "p": "Every inspection ends in one of three states, and the report should say which in the first line. A reader who has to work the verdict out from six paragraphs will not work it out at all.",
+      "bullets": [
+        "The post is being run as the current instruction says",
+        "The post is being run as instructed, with these exceptions",
+        "The post is not being run as instructed, and here is what is being done about it today"
+      ]
+    },
+    {
+      "h2": "Evidence you can point to",
+      "p": "A finding without a source is an opinion, and the supervisor will be asked for the source. Write down what you looked at before you write what you concluded.",
+      "bullets": [
+        "The post order version you checked against, and its date",
+        "The shifts and dates you reviewed, and which records you saw for them",
+        "The patrol history for the period, including any tour that was not finished",
+        "The people you spoke to, by role, and where",
+        "The times you were on site, including the handover you watched"
+      ]
+    },
+    {
+      "h2": "The findings table",
+      "p": "One line per finding, in the order that matters to the client, not the order you walked the site. Seven columns are enough, and a finding that cannot fill them is not yet a finding.",
+      "bullets": [
+        "The finding, in one sentence",
+        "What the instruction says should happen",
+        "What was actually found, with the record or the observation behind it",
+        "Who it exposes, and how serious that is against the site's own scale",
+        "The action, written as something that can be finished",
+        "The owner, by name",
+        "The date it is due. <a href='/resources/supervisor-post-review/' style='color:var(--brand);font-weight:600'>A supervisor post review</a> is the same visit written up for the office rather than the client"
+      ]
+    },
+    {
+      "h2": "The action list",
+      "p": "Five actions is the limit for a report a client will read. If the inspection produced twenty, four of them belong to the supervisor to fix before the report goes out, and the rest go into the next inspection's evidence. <a href='/resources/closeout-open-items/' style='color:var(--brand);font-weight:600'>Closing out open items</a> is how the list survives a change of supervisor, and <a href='/resources/corrective-action-verification/' style='color:var(--brand);font-weight:600'>verifying a corrective action</a> is how the next report shows the fix worked."
+    },
+    {
+      "h2": "What an inspection is not",
+      "bullets": [
+        "Not a disciplinary record. A conduct matter goes through the process the handbook describes",
+        "Not an incident report. An event with a time and a response belongs in <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>an incident report</a>",
+        "Not a sales visit, and not a chance to promise a change to the contract",
+        "Not a substitute for <a href='/resources/site-visit-log/' style='color:var(--brand);font-weight:600'>logging a site visit</a>, which records what was said and agreed",
+        "Not a surprise exercise unless the contract allows it. A guard who is inspected without warning learns to hide, not to improve"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app gives the inspection",
+      "p": "The records an inspection checks are in the app: the shifts scheduled, who clocked in and where, the patrol history against the expected round, and the incidents logged for the period. There is no inspection report screen, so the report is written in your own document. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app shows scheduled shifts, clock-ins with position, patrol history against the expected round, and incidents for a period.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no inspection report screen.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A required inspection frequency",
+      "why": "Set by the contract and the client, not by a template."
+    }
+  ]
+}

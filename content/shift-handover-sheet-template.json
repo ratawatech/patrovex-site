@@ -1,0 +1,83 @@
+{
+  "path": "/resources/shift-handover-sheet-template/",
+  "group": "reporting-ops",
+  "title": "Shift handover sheet template with a next action | Patrovex",
+  "description": "What a shift handover sheet needs on it, in what order, and why the line that says pending is the one that costs a guard company its client.",
+  "h1": "A handover sheet with room for the next action",
+  "lede": "The sheet is not the routine. It is the paper the routine is written on, and most versions leave a box for comments where they should leave a line for the next action.",
+  "blocks": [
+    {
+      "h2": "Three things the sheet has to carry",
+      "p": "A handover sheet is read by someone who has just walked into a site they may not know well. It has three jobs: say what state the post is in, list what is still open, and show who is holding each open item. Everything else on the page is optional.",
+      "bullets": [
+        "The state of the post at the changeover: doors, alarms, lights, vehicles, equipment",
+        "The open items, one line each, with an owner and a time",
+        "The name of the person taking over, and the time they took over"
+      ]
+    },
+    {
+      "h2": "The top of the sheet",
+      "bullets": [
+        "Site name as the client writes it, and the post name inside the site",
+        "Date and the shift window, including both handover times",
+        "Outgoing guard and incoming guard, by name",
+        "The supervisor on call for the next shift, with the number already written in",
+        "A single line on the state of the post, filled in before the relief arrives"
+      ],
+      "p": "Fill the state line in during the shift, not at the end of it. A guard who writes it at ten, at midnight and at four gives the relief something to compare against, and gives a supervisor a way to tell a quiet night from a night nobody looked."
+    },
+    {
+      "h2": "Open items, one line each",
+      "p": "An open item needs five parts, and a line missing any of them comes back as a question at the worst moment.",
+      "bullets": [
+        "What it is, in the site's own words, not a code",
+        "Where it is, named the way the site names it",
+        "What has already been done about it",
+        "Who owns the next step, by name or by role with one holder",
+        "By when, as a day and a time, not as soon as possible"
+      ]
+    },
+    {
+      "h2": "Signature and receipt",
+      "p": [
+        "The incoming guard signs to say they read the sheet, not that they agree with it. That distinction matters when a handover item turns into an argument three days later.",
+        "Where shifts do not overlap, the sheet still needs a receipt: a time the next guard confirmed reading it, and the channel they used. A message that was sent is not a message that was read. <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>A shift handover the next guard can use</a> covers the conversation around the sheet, and <a href='/resources/office-shift-handover/' style='color:var(--brand);font-weight:600'>the office side of handover</a> covers what the supervisor does with it."
+      ]
+    },
+    {
+      "h2": "What a handover sheet cannot do",
+      "bullets": [
+        "It cannot replace a call for a safety issue that will not wait for the next check",
+        "It is not an incident report. The event belongs in <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>an incident report</a>, and only the status belongs here",
+        "It is not a place for access codes. Keep those in the <a href='/resources/key-and-access-card-register/' style='color:var(--brand);font-weight:600'>key and access card register</a> and the site's approved system",
+        "It cannot prove the next guard understood an item unless they wrote a question or repeated it back"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app does, and what it does not",
+      "p": "Patrovex records the shift, the clock-in and the patrol scans, and it shows a supervisor which shifts started uncovered. It has no handover notes screen and no office to guard chat, so the sheet stays a document, printed or kept in the site folder. <a href='/resources/forms/' style='color:var(--brand);font-weight:600'>The printable handover sheet</a> is on the forms page, and <a href='/features/' style='color:var(--brand);font-weight:600'>the features page</a> lists the rest."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app has no in-app handover notes screen and no office to guard chat.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app records shifts, clock-ins and patrol scans and shows shifts that started uncovered.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/forms/"
+  ],
+  "excluded": [
+    {
+      "item": "A legal retention period for handover sheets",
+      "why": "Depends on the contract and local rules; the page points at the site document file instead."
+    }
+  ]
+}

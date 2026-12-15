@@ -1,0 +1,85 @@
+{
+  "path": "/resources/warehouse-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Warehouse cover: the loading bay sets the shift | Patrovex",
+  "description": "Warehouse guard work is shaped by the loading bay: drivers arriving early, trailers left on the yard, and a gate log that has to match the paperwork.",
+  "h1": "Warehouse cover: the loading bay sets the shift",
+  "lede": "On a warehouse post the guard does not control the building. The guard controls the gate, the yard and the queue, and the queue decides how the whole shift runs.",
+  "blocks": [
+    {
+      "h2": "The bay is the bottleneck",
+      "p": "A warehouse runs on vehicles arriving, waiting, loading and leaving. Every one of those steps happens where the guard can see it, and almost every argument on the site starts in the yard. A guard who understands the queue is worth more than one who walks the perimeter all night. A guard who knows the bay schedule can tell a driver where to wait, which is most of the job on a wet night in a yard with no shelter.",
+      "bullets": [
+        "Drivers arriving hours before their slot, with nowhere to wait",
+        "Trailers dropped on the yard and collected days later",
+        "Paperwork that does not match the trailer, at the gate, at eleven at night"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The gate: driver name, company, trailer number, bay, time in and out",
+        "The yard: where vehicles wait, and where they must not",
+        "The trailer check at the gate, including the seal where the client uses them",
+        "The round of the loading doors, the fire exits and the yard perimeter",
+        "Escorting a driver who is not allowed to walk the site alone"
+      ]
+    },
+    {
+      "h2": "The record that matches the paperwork",
+      "p": "The point of a warehouse gate record is to match the paper in the driver's hand to the trailer on the yard. When the two disagree, the disagreement is the record, and it goes to the shift manager before the vehicle moves.",
+      "bullets": [
+        "Trailer number and seal number, written as they appear",
+        "The bay the vehicle was sent to, and the time it was sent",
+        "Time in, time out, and the time spent waiting",
+        "The driver's name and the company on the paperwork",
+        "What was wrong, and who was told, when the two did not match"
+      ]
+    },
+    {
+      "h2": "Where warehouse cover goes wrong",
+      "bullets": [
+        "A trailer leaving without the seal check because the driver was in a hurry",
+        "A driver waiting four hours in a yard with no toilet and no information, and the complaint landing on the guard",
+        "The yard round skipped on a busy night, which is the night something is taken",
+        "One guard expected to cover the gate, the yard and the building alarm at once",
+        "Agency staff on site with no record of who they are or who they work for"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "Whether the guard may refuse a vehicle, and who decides when the paperwork is wrong",
+        "Where waiting vehicles go, and who tells the drivers",
+        "The seal procedure, if the client uses one",
+        "What the guard does when the fire exit is blocked by pallets, which is a nightly event",
+        "Who signs the gate record off, and how it reaches the client. <a href='/industries/warehousing/' style='color:var(--brand);font-weight:600'>Warehousing and logistics security</a> covers the contract side"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app keeps on a warehouse post",
+      "p": "Patrovex records the shift and the clock-in at the site, the round of the doors and the yard, and an incident with photos. It does not hold trailer or seal numbers, and it has no link to the client's warehouse management system, so the gate record stays separate. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no warehouse management integration and does not record trailer or seal numbers.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Cargo security requirements",
+      "why": "Set by the client, their insurer and the local rules; the page points at the seal procedure rather than a standard."
+    }
+  ]
+}

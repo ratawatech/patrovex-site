@@ -1,0 +1,87 @@
+{
+  "path": "/resources/licensed-premises-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Door and floor cover at licensed premises | Patrovex",
+  "description": "Guard work at bars, clubs and late venues: the door decision, the last hour, and the record that matters after an incident on the street.",
+  "h1": "Door and floor cover at licensed premises",
+  "lede": "At a licensed venue the door is a decision made a hundred times a night, and every refusal is remembered by the person refused. The guard's record is what the venue has when the complaint arrives.",
+  "blocks": [
+    {
+      "h2": "The licence decides what the venue can do",
+      "p": "A bar or club operates under conditions that decide its hours, its capacity and often how many door staff it must have. Those conditions belong to the licence holder, not to the guard, and the guard's instruction should come from the venue in writing. Where the conditions are unclear, the question goes to the venue, and in some places to the licensing authority, rather than being settled at the door.",
+      "bullets": [
+        "The venue's conditions, written down, and the guard's part in applying them",
+        "Capacity, where the venue counts people in",
+        "The closing time and the dispersal arrangement",
+        "Who at the venue can change a decision on the night"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "The door: the queue, the refusal, and the count if there is one",
+        "The floor: a visible presence, and a second pair of eyes on the room",
+        "The smoking area and the side door, which is where trouble usually starts",
+        "The last hour, when the room is thinning and the mood changes",
+        "Dispersal, which happens on the street, where the venue has least control"
+      ]
+    },
+    {
+      "h2": "Refusals need a policy, not a mood",
+      "p": "Inconsistent door decisions are the single biggest source of complaints against a venue, and they are also the hardest to defend. A written policy, applied the same way at nine and at midnight, with a refusal recorded as it happens, turns a hundred judgement calls into a pattern the venue can explain.",
+      "bullets": [
+        "The grounds for refusal, agreed with the venue, in plain words",
+        "The same words used by every guard on the door",
+        "A refusal written down with the time and the reason, in a form that does not humiliate anyone",
+        "No refusal on the basis of a protected characteristic, ever, and the venue's policy should say so",
+        "A record that survives the night. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>Writing an incident report a client can use</a> is the standard"
+      ]
+    },
+    {
+      "h2": "Where licensed cover goes wrong",
+      "bullets": [
+        "One guard alone on a door with a queue of fifty people",
+        "A refusal with no written reason, and an allegation the next week",
+        "An ejection decided by a guard rather than by the venue",
+        "Trouble in the smoking area because nobody walks through it",
+        "A closing that empties a hundred people onto a street with no plan",
+        "A capacity count that exists in a clicker and nowhere else"
+      ]
+    },
+    {
+      "h2": "Agree these before the first shift",
+      "bullets": [
+        "The venue's conditions and its own door policy, in writing",
+        "Who decides on an ejection, and who physically does it",
+        "How capacity is counted, and who owns the number",
+        "The dispersal plan: doors, taxis, the route away from the venue",
+        "Who the guard calls, and how the venue reports an incident afterwards. <a href='/resources/guard-conflict-deescalation/' style='color:var(--brand);font-weight:600'>Dealing with a conflict at the door</a> covers the conversation itself"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records at a venue",
+      "p": "Patrovex records the shift and the clock-in at the venue, a round of the floor and the smoking area if the venue sets one, and an incident with a severity and photos where they are allowed. It has no capacity counter, no refusal log and no ID scanning, so those stay with the venue. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app has no capacity counter, refusal log or ID scanner.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Licensing conditions and door staff requirements",
+      "why": "Set by the licence and the local authority; the page points at the venue and the authority."
+    }
+  ]
+}

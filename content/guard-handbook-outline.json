@@ -1,0 +1,88 @@
+{
+  "path": "/resources/guard-handbook-outline/",
+  "group": "reporting-ops",
+  "title": "Guard handbook outline for a small agency | Patrovex",
+  "description": "An outline for a guard handbook: the four parts that matter, what goes in each, and the pages that get skipped because nobody could keep them current.",
+  "h1": "An outline for a guard handbook",
+  "lede": "A handbook is not a policy library. It is what a guard reads in the first week and looks things up in later, and it earns its place only if the office can keep it current.",
+  "blocks": [
+    {
+      "h2": "Who reads it, and when",
+      "p": "Three readers, three moments. A new guard reads it before the first shift and again after the first payslip. A relief guard looks up one thing at eleven at night on a site they have never worked. A supervisor uses it when a guard says nobody told me. There is a fourth reader who matters later: a client or an inspector asking what you told your staff.",
+      "bullets": [
+        "Short sections, with a heading a guard can find in a hurry",
+        "One page at the front that says what changed since the last version",
+        "No paragraph that only makes sense to the person who wrote it"
+      ]
+    },
+    {
+      "h2": "Part one: the job",
+      "p": "This is the part a new guard needs in week one. Keep it practical, and keep it about the work rather than about the company.",
+      "bullets": [
+        "How shifts are published, and what to do when you cannot make one",
+        "Clock-in and clock-out rules, including the site boundary and what to do if the phone fails",
+        "Uniform, kit, and what the guard supplies themselves",
+        "Who to call, in order, for a late relief, an incident and a personal emergency",
+        "Where the payslip comes from and when. <a href='/resources/guard-onboarding/' style='color:var(--brand);font-weight:600'>A guard first week</a> covers the same ground in more detail",
+        "What training is required before a guard works a post alone. <a href='/resources/guard-training-matrix/' style='color:var(--brand);font-weight:600'>A training matrix</a> keeps that answer honest"
+      ]
+    },
+    {
+      "h2": "Part two: the site",
+      "p": [
+        "The handbook should not contain the site instructions. It should say where they are, who owns them, and that they win over the handbook when the two disagree.",
+        "That one sentence prevents most arguments about a post. The site folder holds the post orders, the risk assessment, the patrol route and the escalation contacts, and each carries a version date. <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>Turning a post order into timed duties</a> and <a href='/resources/site-document-file/' style='color:var(--brand);font-weight:600'>the site document file</a> are the two documents the handbook points at."
+      ]
+    },
+    {
+      "h2": "Part three: records and conduct",
+      "bullets": [
+        "What an incident report must contain, and that it is written during the shift",
+        "When a photo is taken, and when it is not. <a href='/resources/incident-photo-standards/' style='color:var(--brand);font-weight:600'>Incident photo standards</a> covers consent and framing",
+        "What personal information a guard may write down, and what stays out of a log",
+        "Phone use on post, and where the line sits between the site's rules and the agency's",
+        "How a guard raises a concern about a supervisor, and who receives it",
+        "That the client's site rules and the local rules decide anything the handbook does not cover"
+      ]
+    },
+    {
+      "h2": "Part four: pay and disputes",
+      "p": "Most grievances start with hours, not with the job. Put the arithmetic in writing: how hours are counted, when the cut-off falls, who approves a timesheet, and what a guard does when the figure looks wrong. <a href='/resources/timesheet-dispute-pack/' style='color:var(--brand);font-weight:600'>What to send when a guard disputes their hours</a> is the process. <a href='/resources/statutory-deductions-india/' style='color:var(--brand);font-weight:600'>Statutory deductions</a> covers the part that depends on the law where you operate, which your accountant confirms, not the handbook."
+    },
+    {
+      "h2": "Keeping it current",
+      "bullets": [
+        "One named owner, not a committee",
+        "A version date on the cover, and a change note that says what moved",
+        "A short briefing when something changes, with a signature to show it was read. <a href='/resources/policy-change-briefing/' style='color:var(--brand);font-weight:600'>A policy change briefing</a> is the routine",
+        "An annual read-through that removes a section rather than adding one",
+        "Old versions kept in the site folder, not in circulation"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app does for the handbook",
+      "p": "Patrovex records attendance against the site, the approved hours behind a payrun, and the incident and patrol records the handbook describes, so the handbook can point at a record instead of describing one. It does not publish or store the handbook itself. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records attendance against the site, approved hours for a payrun, and incident and patrol records.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app does not store or publish company documents such as a handbook.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Employment law content for the handbook",
+      "why": "Depends on the jurisdiction; the page says who to ask rather than stating rules."
+    }
+  ]
+}

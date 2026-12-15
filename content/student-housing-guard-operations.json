@@ -1,0 +1,86 @@
+{
+  "path": "/resources/student-housing-guard-operations/",
+  "group": "reporting-ops",
+  "title": "Cover at student housing and hostels | Patrovex",
+  "description": "Guard work in student accommodation: a building of young adults, a long night, and the balance between safety, privacy and being the person who says no.",
+  "h1": "Cover at student housing and hostels",
+  "lede": "Student housing is a building full of adults who have just left home. The guard is often the only staff member on site after eight, and the job sits between reception, welfare and security without being any of them.",
+  "blocks": [
+    {
+      "h2": "A building of adults, most of them new to it",
+      "p": "The residents are old enough to make their own decisions and young enough that some of those decisions go badly at three in the morning. Noise, guests, fire alarms, parcels, a locked-out resident and, occasionally, someone who is not coping. The guard meets all of it and has authority over almost none of it. The guard is also the person who sees the same resident every night, which makes it harder to report a concern and more important that the route is written down.",
+      "bullets": [
+        "A reception that closes and a building that stays open to residents",
+        "Guests who stay for a week without anyone deciding they are a guest",
+        "Fire alarms that are usually burnt toast and occasionally are not",
+        "An operator with a duty of care, and a guard with a shift"
+      ]
+    },
+    {
+      "h2": "What the guard is for",
+      "bullets": [
+        "Reception or the entrance during the evening, and the door after it closes",
+        "The night round of the building, including the shared kitchens and the stairwells",
+        "The fire alarm response: supporting an evacuation, not running it",
+        "A noise complaint, handled with the operator's rule rather than the guard's patience",
+        "Parcels and keys, if the operator has given the guard that job"
+      ]
+    },
+    {
+      "h2": "Boundaries that need writing down",
+      "p": "The guard is not a warden, not a counsellor and not the person who decides whether a resident is well enough to stay in their room. Entering a room, dealing with a vulnerable resident and handling a medical emergency all need the operator's instruction before the first night, not a judgement call at three in the morning.",
+      "bullets": [
+        "When a guard may enter a room, and with whom",
+        "Who the guard calls for a welfare concern, at any hour",
+        "Who is responsible for the fire evacuation, and where the list of residents is",
+        "What the guard may say to a resident about another resident, which is nothing",
+        "Where a concern is recorded, and who reads it. <a href='/resources/incident-photo-standards/' style='color:var(--brand);font-weight:600'>Incident photo standards</a> covers the photo question"
+      ]
+    },
+    {
+      "h2": "Where student housing cover goes wrong",
+      "bullets": [
+        "A guard entering a room to stop a noise and finding a medical emergency instead",
+        "A fire alarm at two in the morning with no evacuation list and no responsible person reachable",
+        "A vulnerable resident and an on-call number that rings out",
+        "Parcels signed for by a guard, and lost",
+        "A guest who has stayed for three weeks because nobody wrote a rule"
+      ]
+    },
+    {
+      "h2": "Agree these before the first night",
+      "bullets": [
+        "The operator's policies on guests, noise and room entry, in writing",
+        "The fire routine, and the person responsible for it",
+        "The on-call manager, the deputy, and the response time",
+        "The welfare escalation route, including out of hours",
+        "The parcel and key arrangements, if the guard holds them. <a href='/industries/residential/' style='color:var(--brand);font-weight:600'>Residential and condominium cover</a> covers the wider building contract"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app records in student housing",
+      "p": "Patrovex records the shift and the clock-in at the building, the night round checkpoint by checkpoint, and an incident with a severity and photos. It holds no resident information, has no parcel or key system, and does not manage an evacuation. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records shifts, clock-ins, patrol scans and incidents with photos.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app holds no resident records and has no parcel or key management.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Duties of care towards students in accommodation",
+      "why": "Set by the operator and local law; the page points at the operator's policy and on-call route."
+    }
+  ]
+}

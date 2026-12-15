@@ -1,0 +1,74 @@
+{
+  "path": "/resources/security-services-proposal-template/",
+  "group": "reporting-ops",
+  "title": "Security services proposal template and its sections | Patrovex",
+  "description": "The sections of a security services proposal, in the order a client reads them, and what to leave out so the price is not the only thing being compared.",
+  "h1": "The sections of a security services proposal",
+  "lede": "A proposal is read by someone holding two others. Most proposals describe the company. The one that wins describes the posts, the hours, and what the client will receive every month after the contract starts.",
+  "blocks": [
+    {
+      "h2": "Answer the brief on the first page",
+      "p": "The client wrote a brief, or said it on a call. Repeat it back in their words, then say what you have priced against it. A proposal that opens with a company history makes the reader hunt for the answer to the question they asked.",
+      "bullets": [
+        "The posts, the days and the hours you have priced",
+        "What you assumed where the brief was silent, such as relief cover or a second guard on Fridays",
+        "The one thing you are not proposing, said plainly, so nobody assumes it is included",
+        "The date the price holds until"
+      ]
+    },
+    {
+      "h2": "Scope written as posts and hours",
+      "p": "A scope paragraph that says professional security services is not a scope. Build a table: post name, days covered, start and end time, hours each week, relief arrangement, and the duties the guard is expected to complete. That table is what the client compares against the other proposals, and what a supervisor will be held to in month three. <a href='/resources/security-guard-contract-checklist/' style='color:var(--brand);font-weight:600'>What to define in a security guard services contract</a> is the longer version of the same list, and <a href='/resources/new-site-cost-estimate/' style='color:var(--brand);font-weight:600'>Building a new site cost estimate</a> is where the hours come from."
+    },
+    {
+      "h2": "What the client will receive",
+      "p": "This section is usually missing, and it is the one that separates proposals. Say what arrives, how often, and in what form.",
+      "bullets": [
+        "A daily report for each site, shared as a link the client can open without a login. <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>What belongs in a client daily report</a> shows the shape of it",
+        "Incident reports within the time the contract sets, with photos attached",
+        "A monthly review meeting, with the numbers sent in advance",
+        "A named contact for the contract, and a named contact for nights and weekends",
+        "What happens when a guard does not turn up, and who tells the client"
+      ]
+    },
+    {
+      "h2": "The commercial page",
+      "p": "Keep the money on one page and make the arithmetic visible: hours, rate, relief, overtime, and what is invoiced when a shift is cancelled late. A client who cannot follow the arithmetic assumes the worst. <a href='/resources/bill-rate-from-guard-cost/' style='color:var(--brand);font-weight:600'>Building a bill rate from guard cost</a> is the working behind the number, and <a href='/resources/contract-rate-escalation/' style='color:var(--brand);font-weight:600'>Contract rate escalation</a> is the clause to agree before the first anniversary, not after it."
+    },
+    {
+      "h2": "What to leave out",
+      "bullets": [
+        "Claims about how many guards you employ, or how long you have traded, unless the client asked",
+        "Client names, or a description of a client that identifies them",
+        "Any promise of an outcome you cannot control, such as no incidents",
+        "Phrases that claim a standard without naming it, which give the reader nothing to check",
+        "A feature list for software the client did not ask about. <a href='/resources/guard-software-buyer-readiness/' style='color:var(--brand);font-weight:600'>What a buyer should ask about guard software</a> belongs in the conversation after the contract"
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "Where the numbers come from afterwards",
+      "p": "Once the contract runs, Patrovex builds the payrun and the client invoice from the same approved attendance hours, with a margin against pay, so the hours in the proposal and the hours on the invoice trace back to one record. It does not send the proposal or the invoice for you, and nothing is emailed from inside the app. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Payruns and client invoices are built from the same approved attendance hours, with a margin against pay.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app does not send email.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A recommended contract term or notice period",
+      "why": "Commercial and legal, decided with the client and their adviser."
+    }
+  ]
+}

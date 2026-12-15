@@ -1,0 +1,78 @@
+{
+  "path": "/resources/guard-agency-paperwork-set/",
+  "group": "reporting-ops",
+  "title": "The paperwork set a guard agency keeps | Patrovex",
+  "description": "The documents a small guard company keeps for each site, what each one is for, which question it answers, and where the set usually breaks down.",
+  "h1": "The paperwork set a guard agency actually keeps",
+  "lede": "Every site ends up with a folder of forms. Most were copied from another company, renamed once, and never read again. This is the set that earns its place, and the question each document answers.",
+  "blocks": [
+    {
+      "h2": "What the set is for",
+      "p": [
+        "A guard company's paperwork does three jobs. It proves the shift happened as billed. It passes on what is still open. And it gives you an answer months later, when a client, an insurer or an inspector asks a question about a night nobody remembers.",
+        "A form that does none of those three is a form you can stop printing. The set below is written for one site at a time, because a company with twelve sites keeps twelve folders, not one shared folder with everything mixed together."
+      ]
+    },
+    {
+      "h2": "The documents and the question each answers",
+      "p": "Each document answers one question well. When two documents answer the same question you end up with two versions of the truth, and the client will quote the one that suits them.",
+      "bullets": [
+        "Daily activity report: what happened at the post today, in the order it happened. <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>What belongs in a client daily report</a> covers the summary you send out.",
+        "Incident report: what happened, who was told and what was done. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>Writing an incident report a client can use</a> sets the standard.",
+        "Shift handover sheet: what the next guard must know before taking over. The routine is in <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>a shift handover the next guard can use</a>.",
+        "Patrol checklist: which checkpoints the round must touch, and what to write when one is missed. Start from <a href='/resources/duty-checklist-review/' style='color:var(--brand);font-weight:600'>reviewing a site duty checklist</a>.",
+        "Site risk assessment: what on this site can hurt someone, and what the post does about it.",
+        "Timesheet pack: the records behind a disputed hours figure. <a href='/resources/timesheet-dispute-pack/' style='color:var(--brand);font-weight:600'>What to send when a guard disputes their hours</a> lists the four.",
+        "Service review pack: the month in numbers, plus what you are changing next. See <a href='/resources/monthly-client-service-review/' style='color:var(--brand);font-weight:600'>running a monthly service review</a>.",
+        "Proposal: what you will do, for how many hours, and what the client will receive.",
+        "Handbook: what a new guard is told before the first shift. <a href='/resources/guard-onboarding/' style='color:var(--brand);font-weight:600'>A guard's first week</a> starts in the same place.",
+        "Maintenance log: faults the client owns, and who is chasing each one.",
+        "Inspection report: what a supervisor found on a visit and what they want changed. <a href='/resources/site-visit-log/' style='color:var(--brand);font-weight:600'>Logging site visits</a> is the visit record behind it."
+      ]
+    },
+    {
+      "h2": "Keep one copy for each site, with a date",
+      "p": [
+        "The usual failure is not a missing form. It is three versions of the same form in circulation, and a guard filling in the one from two years ago because it was in the drawer.",
+        "Put every document in one place for each site, with the date it was issued and the name of the person who approved it. When the client changes a post order, issue the new version that week and take the old one out of the folder. A <a href='/resources/site-document-file/' style='color:var(--brand);font-weight:600'>site document file</a> lists what is current, and <a href='/resources/post-orders-version-control/' style='color:var(--brand);font-weight:600'>version control for post orders</a> keeps a change a numbered revision instead of a rewritten page."
+      ]
+    },
+    {
+      "h2": "Where the set usually breaks",
+      "bullets": [
+        "A form with no site name and no date, which cannot be filed and cannot be defended.",
+        "A handover entry that says pending, with no owner and no time against it.",
+        "An incident report written the next day from memory.",
+        "A checklist that asks for a tick at every point, so every point gets ticked.",
+        "A retention habit nobody has written down, so everything is kept forever or thrown out in one clear-out. <a href='/resources/record-retention-schedule/' style='color:var(--brand);font-weight:600'>A record retention schedule</a> gives the set a rule.",
+        "Forms held on one supervisor's phone, which leaves the company with the supervisor."
+      ]
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app covers, and what stays on paper",
+      "p": "Patrovex keeps the records that change most often: clock-ins checked against the site, patrol scans with a time on each checkpoint, incidents with photos, and a daily client report you share as a link. The rest of the set, the risk assessment, the proposal, the handbook and the maintenance log, stays yours to write and keep. Three of the documents above are also on the <a href='/resources/forms/' style='color:var(--brand);font-weight:600'>printable forms page</a> for posts that still work on paper. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built today."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app records clock-ins, patrol scans, incidents with photos and a shareable daily client report link.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "The app does not store a company's own documents such as proposals or handbooks.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/",
+    "https://patrovex-site.netlify.app/resources/forms/"
+  ],
+  "excluded": [
+    {
+      "item": "A retention period for each document",
+      "why": "Depends on the contract, the insurer and local rules, so the page points at a retention schedule instead."
+    }
+  ]
+}

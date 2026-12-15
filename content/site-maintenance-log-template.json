@@ -1,0 +1,76 @@
+{
+  "path": "/resources/site-maintenance-log-template/",
+  "group": "reporting-ops",
+  "title": "Site maintenance log template for guard posts | Patrovex",
+  "description": "A maintenance log that gets faults fixed: the columns, who owns each line, and how a guard's note at two in the morning becomes a job the client schedules.",
+  "h1": "A maintenance log the client will act on",
+  "lede": "Guards report faults every week and most of them disappear into a shift log. A maintenance log is the short list that turns a guard's note into a job with an owner and a date.",
+  "blocks": [
+    {
+      "h2": "Decide who owns the fault before you log it",
+      "p": "Every line in a maintenance log has one of three owners, and a line that does not say which one sits there for a month.",
+      "bullets": [
+        "The client owns the building: gates, doors, lighting, drains, the fabric of the site",
+        "The agency owns what it supplies: radios, torches, the phone the guard uses, uniforms",
+        "A contractor owns the systems: the lift, the fire panel, the alarm, the cameras",
+        "If nobody knows, the line is owned by the person who has to find out, with a date"
+      ]
+    },
+    {
+      "h2": "The columns",
+      "p": "Eight columns, one line per fault, and the log stays readable at a glance on a phone.",
+      "bullets": [
+        "Date and time the fault was found",
+        "Exact location, named the way the site names it",
+        "What is wrong, described so a reader can picture it without a photo",
+        "The photo reference, if there is one",
+        "Who was told, and when",
+        "The owner, and whether they have accepted it",
+        "The date it is due, and the date it closed",
+        "Who verified the fix"
+      ]
+    },
+    {
+      "h2": "Report it in the same shift",
+      "p": "A fault reported the next morning has lost a night of evidence and a night of risk. The guard records it where the work is, the supervisor passes it on before the shift ends, and the client hears about it while it is still news. <a href='/resources/site-updates-on-whatsapp/' style='color:var(--brand);font-weight:600'>Site updates a client can follow</a> covers the message itself; the log is the record the message came from."
+    },
+    {
+      "h2": "Following up without nagging",
+      "p": "The value of a log is the ageing list, not the entry. Once a week, read the open lines and sort them: closed, on track, late, and disputed. Late lines go to the client contact with the date they were first reported. A disputed line is one where the owner does not accept it is theirs, and that argument belongs in a call, not in the log.",
+      "bullets": [
+        "Keep the current month in front of the supervisor, and review the rest in <a href='/resources/corrective-action-verification/' style='color:var(--brand);font-weight:600'>a corrective action review</a>",
+        "Close a line only when someone has looked at the fix, not when someone says it is done",
+        "Carry unresolved lines into <a href='/resources/closeout-open-items/' style='color:var(--brand);font-weight:600'>the open items list</a> so a change of supervisor does not lose them"
+      ]
+    },
+    {
+      "h2": "When the client sends a contractor",
+      "p": "Most fixes at a client site are done by someone the client employs, and the guard's job is access, not repair. Log the visit: who came, which company, the time in and out, what they touched, and whether the area was left secure. <a href='/resources/contractor-attendance-record/' style='color:var(--brand);font-weight:600'>A contractor attendance record</a> is the same list, and <a href='/resources/key-and-access-card-register/' style='color:var(--brand);font-weight:600'>the key and access card register</a> is where the keys they were issued are written down."
+    },
+    {
+      "kind": "band",
+      "cta": true,
+      "h2": "What the app keeps, and what it does not",
+      "p": "Patrovex has no maintenance log screen. What it does keep is the incident record with photos, so damage found on a round can be logged with evidence attached, and the site record that ties the fault to a place. The maintenance log itself stays a document in the site folder. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The app has no maintenance log screen.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "An incident record can carry photos and is tied to a site.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "Who is legally responsible for a repair",
+      "why": "Depends on the lease, the contract and the jurisdiction; the page names the owners to agree, not a rule."
+    }
+  ]
+}

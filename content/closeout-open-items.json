@@ -1,0 +1,27 @@
+{
+  "path": "/resources/closeout-open-items/",
+  "title": "Carry open items across shift handovers | Patrovex",
+  "description": "Keep a small list of unresolved site items with the next action and a named owner.",
+  "h1": "Carry open items across shift handovers",
+  "lede": "A handover note is easy to leave unread if carried-over items look just like completed ones. A short open-items list makes the next action visible without asking each guard to reread the week's entire log.",
+  "blocks": [
+    {
+      "h2": "Write the next action, not only the problem",
+      "p": [
+        "For each item, note what is still open, who owns the next action and when to check it again. Link or refer to the original note. Keep the original time separate from the time of the last review. If nobody has accepted the work yet, say that rather than listing a guessed owner."
+      ]
+    },
+    {
+      "h2": "Work one ordinary example",
+      "p": [
+        "A maintenance request was reported during the afternoon, but there is no update at handover. The outgoing guard records who received it and when, along with the next check agreed with the supervisor. The incoming guard does not open a duplicate request unless asked. They carry the item until the named owner provides an update."
+      ]
+    },
+    {
+      "h2": "Close with a reason",
+      "p": [
+        "When an item is complete, write the result, who confirmed it and the time of confirmation. If it belongs with another team, record where it went instead of allowing it to disappear at a shift change. Start with the <a href=\"/resources/forms/\">printable handover sheet</a> or adapt the <a href=\"/resources/supervisor-post-review/\">supervisor review</a> to check for overdue follow-ups. This method does not require a work-order system."
+      ]
+    }
+  ]
+}

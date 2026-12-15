@@ -1,0 +1,27 @@
+{
+  "path": "/resources/attendance-exception-queue/",
+  "title": "Sort attendance exceptions before payroll | Patrovex",
+  "description": "Keep missing clock-outs, corrections and uncertain attendance in a small review queue with an owner and a decision.",
+  "h1": "Sort attendance exceptions before payroll",
+  "lede": "A missing punch should not quietly become a full scheduled shift. Put exceptions in a review queue so the pay reviewer can tell which hours were confirmed and which still need someone to check.",
+  "blocks": [
+    {
+      "h2": "Use a short set of reasons",
+      "p": [
+        "Separate missing start, missing finish, incorrect site and disputed time. Record the shift reference and what the original entry says. Then add what needs checking. Do not replace a missing time with a guessed number just to make the report look complete."
+      ]
+    },
+    {
+      "h2": "Work through one example",
+      "p": [
+        "A site shows a 06:00 clock-in and no clock-out. The roster says 14:00, but the next guard remembers that relief was late. Ask for the relevant handover record and confirm with the supervisor. If the actual finish is still unknown, mark it unresolved and give an owner the next check. Do not present the scheduled time as a verified finish."
+      ]
+    },
+    {
+      "h2": "Preserve the decision with the correction",
+      "p": [
+        "After review, record who confirmed the change, what they relied on and when. Keep raw details available internally without passing unnecessary employee information into a client report. Use the <a href=\"/resources/guard-payroll-from-attendance/\">payroll from attendance guide</a> when handing approved hours to payroll. This queue is a work practice, not a claim that the app automates exception approval."
+      ]
+    }
+  ]
+}

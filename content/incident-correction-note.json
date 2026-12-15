@@ -1,0 +1,27 @@
+{
+  "path": "/resources/incident-correction-note/",
+  "title": "Add a correction without obscuring the incident record | Patrovex",
+  "description": "Distinguish a corrected fact from later information and give the reader a clear record of both.",
+  "h1": "Add a correction without obscuring the incident record",
+  "lede": "An incident note may need an update after the shift ends. Write the update so a supervisor can tell what was known at the time and what someone confirmed later.",
+  "blocks": [
+    {
+      "h2": "Name what changed",
+      "p": [
+        "Quote only the part that needs correcting or identify the field by name. State the updated fact and how it was confirmed. If a witness supplies a new detail later, label it as new information rather than making the first report appear more certain than it was."
+      ]
+    },
+    {
+      "h2": "Keep the two times clear",
+      "p": [
+        "Example: an initial note puts a maintenance call at 20:10; a supervisor checks the call record and finds it was 20:16. Record the confirmed call time and when the correction was made. Do not change the recorded time of the original observation just because the contact time changed."
+      ]
+    },
+    {
+      "h2": "Decide who needs a corrected version",
+      "p": [
+        "If a client already received the report, check whether the difference matters to what they were told and follow your team's correction process. Avoid sending unrelated details while correcting one fact. Keep a local reference to the original and updated version under your records procedure; this guide does not assume the app has version history. For the initial note, use <a href=\"/resources/writing-incident-reports/\">writing an incident report</a>."
+      ]
+    }
+  ]
+}

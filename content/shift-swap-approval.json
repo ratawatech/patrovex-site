@@ -1,0 +1,27 @@
+{
+  "path": "/resources/shift-swap-approval/",
+  "title": "Approve a shift swap without losing track of it | Patrovex",
+  "description": "Use a simple review for guard shift swaps: check both people, both shifts and the final roster.",
+  "h1": "Approve a shift swap without losing track of it",
+  "lede": "Two guards can agree to swap and still leave a post uncovered if they mean different shifts. The office needs one confirmed version of the swap before either person treats it as final.",
+  "blocks": [
+    {
+      "h2": "Write out both sides",
+      "p": [
+        "Replace 'switch Friday' with both assignments as they stand and both assignments as proposed. Include the site, date and local start and finish for each. If only one shift is changing, record it as a replacement rather than a swap. That prevents the scheduler from waiting for a second half that does not exist."
+      ]
+    },
+    {
+      "h2": "Check the assignment, not only availability",
+      "p": [
+        "Confirm both people accepted the same proposal. Look at neighbouring shifts and whether each person can work the other post. A swap between two sites may need a handover the original assignments did not. If either person is waiting on transport or another obligation, keep the original roster as the working version until the answer is settled."
+      ]
+    },
+    {
+      "h2": "Tell people when the roster is final",
+      "p": [
+        "Update the agreed schedule once, then send both people the same final details. Tell the site contact only what they need for the change. If payroll uses a separate record, leave a dated note pointing to the roster change. The <a href=\"/resources/roster-mistakes/\">roster checklist</a> covers the clashes to look for before approving it."
+      ]
+    }
+  ]
+}

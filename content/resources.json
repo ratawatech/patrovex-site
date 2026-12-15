@@ -97,6 +97,76 @@
           "title": "Give feedback a guard can use next shift",
           "body": "Use an observed shift detail, a practical next step and a follow-up check instead of vague performance scores.",
           "href": "/resources/supervisor-shift-feedback/"
+        },
+        {
+          "title": "Review a recurring guard roster before copying it",
+          "body": "Run a weekly exception check before copying an established roster to the next week.",
+          "href": "/resources/recurring-roster-review/"
+        },
+        {
+          "title": "Keep a usable list for short-notice cover",
+          "body": "Make a small availability list that helps the office find cover without treating an old yes as a commitment.",
+          "href": "/resources/last-minute-cover-availability/"
+        },
+        {
+          "title": "Approve a shift swap without losing track of it",
+          "body": "Use a simple review for guard shift swaps: check both people, both shifts and the final roster.",
+          "href": "/resources/shift-swap-approval/"
+        },
+        {
+          "title": "Sort attendance exceptions before payroll",
+          "body": "Keep missing clock-outs, corrections and uncertain attendance in a small review queue with an owner and a decision.",
+          "href": "/resources/attendance-exception-queue/"
+        },
+        {
+          "title": "Record overnight shifts without a date mix-up",
+          "body": "Keep midnight from splitting a single shift into conflicting schedule, handover and client records.",
+          "href": "/resources/overnight-shift-dates/"
+        },
+        {
+          "title": "Agree a time zone for each client's records",
+          "body": "Avoid mixing site time, office time and device time when records travel between locations.",
+          "href": "/resources/site-time-zone-records/"
+        },
+        {
+          "title": "Follow up on licences before renewals become urgent",
+          "body": "Turn licence dates into a short follow-up routine without making the roster a substitute for verification.",
+          "href": "/resources/licence-renewal-follow-up/"
+        },
+        {
+          "title": "Review a site duty checklist before it becomes busywork",
+          "body": "Keep site duties useful by checking which entries need evidence, a time or a follow-up owner.",
+          "href": "/resources/duty-checklist-review/"
+        },
+        {
+          "title": "Check who should receive a client report",
+          "body": "Keep shared reports on the right account, at the right site and with the right recipient.",
+          "href": "/resources/report-recipient-check/"
+        },
+        {
+          "title": "Add a correction without obscuring the incident record",
+          "body": "Distinguish a corrected fact from later information and give the reader a clear record of both.",
+          "href": "/resources/incident-correction-note/"
+        },
+        {
+          "title": "Run a monthly service review with a client",
+          "body": "Use a small set of comparable site records to review service, settle questions and agree next month's actions.",
+          "href": "/resources/monthly-client-service-review/"
+        },
+        {
+          "title": "Work through a client query about an invoice",
+          "body": "Trace a specific invoice question back to the period, site, attendance and agreed rate before making a correction.",
+          "href": "/resources/invoice-query-triage/"
+        },
+        {
+          "title": "Brief guards on a change to site instructions",
+          "body": "Make a revised instruction easy to find, easy to repeat back and hard to confuse with the old version.",
+          "href": "/resources/policy-change-briefing/"
+        },
+        {
+          "title": "Carry open items across shift handovers",
+          "body": "Keep a small list of unresolved site items with the next action and a named owner.",
+          "href": "/resources/closeout-open-items/"
         }
       ]
     },

@@ -1,0 +1,27 @@
+{
+  "path": "/resources/site-time-zone-records/",
+  "title": "Agree a time zone for each client's records | Patrovex",
+  "description": "Avoid mixing site time, office time and device time when records travel between locations.",
+  "h1": "Agree a time zone for each client's records",
+  "lede": "When the office and the post are in different time zones, a number on a report can look precise and still point to the wrong hour. Make the time zone part of the record, not something the reader has to infer.",
+  "blocks": [
+    {
+      "h2": "Choose an anchor and mark exceptions",
+      "p": [
+        "Use the site's local time for instructions about when the guard should arrive, unless your process specifies otherwise. If a regional office needs a second time on a summary, label both. In a message about several sites, do not put one time-zone label at the end and assume it applies to every row."
+      ]
+    },
+    {
+      "h2": "Verify a sample rather than assuming the screen does it",
+      "p": [
+        "Compare a scheduled start and the same event on a supervisor's device. If the displayed times differ, record the original display and the site time you verified before deciding it is a late start. Where the local clock changes seasonally, test a shift that crosses the change before using it as a payroll or client reporting example."
+      ]
+    },
+    {
+      "h2": "Keep exports intelligible",
+      "p": [
+        "When exporting or typing a time into a document, carry over the date and time zone as well. Ask the recipient to confirm one sample when changing the format they receive. Use the <a href=\"/resources/overnight-shift-dates/\">overnight shift guide</a> for nights that also cross a date boundary. Do not assume a tool converts the times unless you have checked it."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "path": "/resources/overnight-shift-dates/",
+  "title": "Record overnight shifts without a date mix-up | Patrovex",
+  "description": "Keep midnight from splitting a single shift into conflicting schedule, handover and client records.",
+  "h1": "Record overnight shifts without a date mix-up",
+  "lede": "A night shift may run across two calendar dates but still be one assignment. If guards, supervisors and clients each use a different label for the night, the next morning's records become hard to match.",
+  "blocks": [
+    {
+      "h2": "Write the date at both ends",
+      "p": [
+        "On a roster or handover note, write 'Monday 22:00 to Tuesday 06:00' rather than 'Monday night until six'. When several sites use different time zones, identify the site time on each record. Agree whether the shift is listed under its start date or in some other way on your internal roster."
+      ]
+    },
+    {
+      "h2": "Distinguish shifts from report days",
+      "p": [
+        "An assignment may use its start date while the client report covers a calendar day. Check which period each document actually covers before copying its figures. If a Tuesday note mentions a 01:30 event, specify that it occurred Tuesday even when it belongs to the Monday night assignment."
+      ]
+    },
+    {
+      "h2": "Check at the handover",
+      "p": [
+        "Compare one overnight shift in the schedule, the attendance record and the client report before standardising the process. If one part is missing, find out whether it fell outside the report period or was never recorded. See <a href=\"/resources/client-daily-report/\">what belongs in a client daily report</a> for what to include once the reporting window has been agreed."
+      ]
+    }
+  ]
+}

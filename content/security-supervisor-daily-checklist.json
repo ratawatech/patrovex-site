@@ -1,0 +1,89 @@
+{
+  "path": "/resources/security-supervisor-daily-checklist/",
+  "title": "Security supervisor daily checklist for guard teams | Patrovex",
+  "description": "A field-ready daily checklist for security supervisors: verify coverage, confirm attendance, follow up on incidents and hand open work to an owner.",
+  "h1": "A security supervisor's daily checklist",
+  "lede": "A supervisor's day is a series of small checks before they become client calls. Start with the posts that need cover, confirm who actually arrived, then keep a short list of issues with an owner and a next check time.",
+  "blocks": [
+    {
+      "h2": "Before the first post starts",
+      "p": "Open the roster alongside the site instructions. A name on the schedule is a plan, not proof that the person arrived. Check the gap between planned coverage and what the site needs today, then make any change through the approved scheduling process.",
+      "bullets": [
+        "List every post that must be covered today, including start and end times",
+        "Check for an unassigned shift, a double booking or a shift that crosses an employee's other assignment",
+        "Confirm that the assigned guard is active and that required credentials are on file and current under the applicable rules",
+        "Check for unusual site conditions or work that changes the post, such as a closed entrance or contractor activity",
+        "Make sure the relief plan has a named person to contact if someone does not arrive"
+      ]
+    },
+    {
+      "h2": "At each shift start",
+      "p": "Compare attendance with the roster. If someone is late or absent, record the time, contact the guard using the approved channel, and decide who is responsible for maintaining cover while you work the replacement plan. Tell the client contact when the contract or site plan calls for it. Do not quietly edit the roster to make a missed start disappear.",
+      "bullets": [
+        "Record actual arrival and any difference from the scheduled start",
+        "Check whether the post has a relief guard and whether the handover happened",
+        "If cover changes, record who approved it and who is now assigned",
+        "Keep a separate list of issues that still need a call back or decision"
+      ]
+    },
+    {
+      "h2": "During the shift",
+      "p": "Spend time on exceptions, not on asking every guard to repeat the routine. Review open incidents, missed or late duties, incomplete patrols and equipment or site issues. Ask the guard what they observed before deciding what the record means, and make it easy for them to raise hazards and near misses. If an issue is urgent, use the site's escalation plan rather than waiting for an end-of-day summary. OSHA's worker participation guidance says workers are often well placed to identify job hazards and should have a clear way to report concerns: <a href='https://www.osha.gov/safety-management/worker-participation/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>Worker Participation</a>.",
+      "bullets": [
+        "Check new incidents for a clear time, place, observations, action and person notified",
+        "Assign each follow-up to one role or named person, with a next review time",
+        "Look for repeated missed checks or the same site condition appearing again",
+        "Tell the next supervisor what remains open before handing over"
+      ]
+    },
+    {
+      "h2": "Close the day with records that agree",
+      "p": "Before the last handoff, compare the roster, actual attendance and any approved changes. Resolve missing clock-outs through the normal review process. Confirm that the client has the report or update promised by the contract, and do not call an item complete if the next action is still waiting on someone else.",
+      "bullets": [
+        "Reconcile hours with the attendance record, not memory",
+        "Keep incident details in the incident record and the short status in the handover",
+        "Name the owner and the next deadline for every open item",
+        "Record a brief reason when a planned check or report could not be completed"
+      ]
+    },
+    {
+      "h2": "Use the board as a prompt, not as a substitute for a supervisor",
+      "p": "Patrovex's current dashboard and alerts can show schedule gaps, late clock-ins and licence dates, but the alerts board is a screen that someone opens. It does not send a phone push notification or decide who should be called. A supervisor still needs to check the right site, speak to the people involved and record the decision. Related guides: <a href='/resources/guard-company-kpis/' style='color:var(--brand);font-weight:600'>which numbers are worth checking</a>, <a href='/resources/reducing-no-shows/' style='color:var(--brand);font-weight:600'>what to do when a guard does not arrive</a>, and <a href='/resources/shift-scheduling/' style='color:var(--brand);font-weight:600'>building a week of shifts</a>."
+    },
+    {
+      "h2": "Further reading",
+      "p": "OSHA's recommended safety-program practices describe ongoing workplace inspections, incident and near-miss review, and prioritizing corrective actions. Use them as a starting point for a local checklist, not as a replacement for your site's rules: <a href='https://www.osha.gov/safety-management/hazard-Identification/' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>Hazard Identification and Assessment</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The alerts board shows license, shift, late clock-in and duty alerts, but does not push them to a phone.",
+      "screen": "Site: /alerts/ and /features/"
+    },
+    {
+      "text": "The dashboard, schedule and guard records are available in the product.",
+      "screen": "App: Dashboard, Schedule and Guards"
+    }
+  ],
+  "sources": [
+    "https://www.osha.gov/safety-management/hazard-Identification/",
+    "https://www.osha.gov/safety-management/worker-participation/",
+    "https://patrovex-site.netlify.app/alerts/",
+    "https://patrovex-site.netlify.app/resources/guard-company-kpis/",
+    "https://patrovex-site.netlify.app/resources/reducing-no-shows/"
+  ],
+  "excluded": [
+    {
+      "item": "A fixed checklist that applies to every country or contract",
+      "why": "Licensing, site duties and escalation rules vary by place and contract."
+    },
+    {
+      "item": "An alerting feature that is not in the app",
+      "why": "The board does not send push notifications or route alerts to a supervisor."
+    },
+    {
+      "item": "A score that treats every missed check as the same risk",
+      "why": "The site plan and current conditions determine priority."
+    }
+  ]
+}

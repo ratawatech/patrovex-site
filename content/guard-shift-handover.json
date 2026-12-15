@@ -1,0 +1,83 @@
+{
+  "path": "/resources/guard-shift-handover/",
+  "title": "Security guard shift handover checklist | Patrovex",
+  "description": "A practical security guard handover routine for passing on open incidents, site changes, unfinished patrols and the next action without relying on memory.",
+  "h1": "A shift handover the next guard can use",
+  "lede": "The outgoing guard knows what changed during the shift. The incoming guard does not. A good handover gives them the current picture, lets them check it, and names the next action instead of leaving a vague note.",
+  "blocks": [
+    {
+      "h2": "Write down what is still true",
+      "p": "A handover is not a second incident report or a diary of the whole shift. It is the short list the next guard needs in order to take responsibility safely. Keep each item tied to a site, post, time and next action.",
+      "bullets": [
+        "An incident that is still open, what has already been done, who was notified and who owns the next step",
+        "A door, light, alarm, vehicle or piece of equipment that is out of its usual state, described without including access codes or other secrets",
+        "A patrol or scheduled check that was not completed, with the reason and the person told",
+        "A change to the site today, such as a contractor still working, a closed area or an expected delivery",
+        "A follow-up that has a time or deadline, not just the word pending"
+      ]
+    },
+    {
+      "h2": "Use a two-way handover",
+      "p": "The UK Health and Safety Executive describes effective shift handover as preparation by the outgoing person, communication between both people, and a cross-check by the incoming person as they take responsibility. For a security post, that means the incoming guard should be able to ask what is unclear and confirm the facts that affect their first hour. A note left on a desk is not proof that anyone read it.",
+      "bullets": [
+        "Prepare the written notes before the relief arrives, while the times and details are fresh",
+        "Talk through the open items, especially anything that could affect a person's safety or access to the site",
+        "Let the incoming guard repeat the location, current status and next action for the important items",
+        "Record who received the handover and when, using the site's approved process"
+      ]
+    },
+    {
+      "h2": "A short handover log",
+      "p": "A useful line can fit in a small table: time noticed, place, what was observed, action taken, who was told, current status, next owner and due time. Keep observations separate from conclusions. If something is not known, mark it unknown rather than filling the gap with a guess.",
+      "bullets": [
+        "Use exact times where possible, and label an estimate as an estimate",
+        "Use the site's name for a location, such as west loading door, not just outside",
+        "Separate a completed action from an action that someone still needs to take",
+        "Include only personal details the next guard needs for the job, and use the approved reporting route for sensitive information"
+      ]
+    },
+    {
+      "h2": "When there is no overlap",
+      "p": "If shifts do not overlap, use the approved written log and have the incoming guard confirm receipt through the normal channel. Call the supervisor for a safety issue or an unresolved event that cannot wait for the next scheduled check. Do not assume a message was read just because it was sent. If a handover item changes, update the record and tell the person who now owns it."
+    },
+    {
+      "h2": "Keep handover notes separate from incident reports",
+      "p": "The handover points the next guard to an open matter. The incident report preserves the event details for later review. Record the event through the site's incident process, then put only the status and next action in the handover. <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>See the guide to writing an incident report</a> and <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>the guide to turning a post order into timed duties</a>."
+    },
+    {
+      "kind": "band",
+      "h2": "A printable sheet, not an in-app handover feature",
+      "p": "Patrovex includes a <a href='/resources/forms/' style='color:var(--brand);font-weight:600'>printable shift handover sheet</a>. The app does not have office-to-guard chat or a handover-notes screen, so a printed form or your site's approved log remains the record. For broader background, read the <a href='https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm' rel='noopener' target='_blank' style='color:var(--brand);font-weight:600'>HSE guidance on shift handover</a>."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The handover sheet is a printable form, not an in-app notes feature.",
+      "screen": "Site: /resources/forms/ and /features/"
+    },
+    {
+      "text": "The product has no in-app chat between office and guards.",
+      "screen": "Site: /features/"
+    }
+  ],
+  "sources": [
+    "https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm",
+    "https://www.hse.gov.uk/humanfactors/assets/docs/standards.pdf",
+    "https://patrovex-site.netlify.app/resources/forms/",
+    "https://patrovex-site.netlify.app/features/"
+  ],
+  "excluded": [
+    {
+      "item": "A universal legal handover requirement",
+      "why": "Requirements depend on the site, contract and local rules."
+    },
+    {
+      "item": "Confidential access details in a general shift log",
+      "why": "Access codes and other secrets belong only in approved protected systems."
+    },
+    {
+      "item": "A claim that Patrovex stores or sends handover notes",
+      "why": "The current product has a printable sheet but no in-app handover notes or chat."
+    }
+  ]
+}

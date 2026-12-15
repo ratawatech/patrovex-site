@@ -192,6 +192,31 @@
           "title": "How to calculate ROI for guard-management software",
           "body": "Use measured hours and real costs to test the case without assumed savings or vendor promises.",
           "href": "/resources/guard-software-roi/"
+        },
+        {
+          "title": "A shift handover the next guard can use",
+          "body": "A short, two-way handover for open incidents, site changes, unfinished checks and the next owner.",
+          "href": "/resources/guard-shift-handover/"
+        },
+        {
+          "title": "A security supervisor's daily checklist",
+          "body": "Check coverage, confirm attendance, follow up on incidents and hand open work to a named owner.",
+          "href": "/resources/security-supervisor-daily-checklist/"
+        },
+        {
+          "title": "A control room routine for the first report",
+          "body": "Capture the facts, follow the site plan, notify the right people and keep the event log current.",
+          "href": "/resources/control-room-incident-triage/"
+        },
+        {
+          "title": "A client's guide to reading a security report",
+          "body": "Check the scope, separate routine activity from open actions and ask for a clear follow-up.",
+          "href": "/resources/client-security-report-review/"
+        },
+        {
+          "title": "A site briefing guards can act on",
+          "body": "Brief guards on site changes, contractor activity, contacts, restrictions and when an update expires.",
+          "href": "/resources/site-manager-security-briefing/"
         }
       ]
     },

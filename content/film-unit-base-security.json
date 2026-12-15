@@ -35,7 +35,7 @@
       "kind": "band",
       "h2": "What Patrovex does not cover here",
       "bullets": [
-        "No crew list, pass or visitor register",
+        "No crew list or pass record",
         "No equipment or asset tracking",
         "No CCTV or alarm integration",
         "No push alerts to a phone; the alerts board is a browser page"

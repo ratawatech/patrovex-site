@@ -37,7 +37,6 @@
       "bullets": [
         "No temperature monitoring and no alarm panel integration",
         "No door-open sensor or dock scheduling records",
-        "No visitor or driver sign-in at the dock",
         "No cold-chain compliance reporting, and nothing that substitutes for the client's own food safety records"
       ],
       "cta": true

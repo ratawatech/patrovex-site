@@ -11,7 +11,7 @@
     },
     {
       "h2": "Two sets of records, and which one answers which question",
-      "p": "The operator's access control and visitor escort records answer who entered a hall, when, and who signed them in. The guard company's records answer who was on post, what they reported, and what the client was told. Patrovex holds the second set only: it has no visitor sign-in, no badge printing and no connection to a building access system. Keep the two apart on purpose, and say in the contract which record the client will be shown when a question comes up."
+      "p": "The operator's access control and visitor escort records answer who entered a hall, when, and who signed them in. The guard company's records answer who was on post, what they reported, and what the client was told. Patrovex holds the second set only: it has no badge printing and no connection to a building access system. Keep the two apart on purpose, and say in the contract which record the client will be shown when a question comes up."
     },
     {
       "h2": "Keep sensitive detail out of the shared report",
@@ -41,7 +41,7 @@
       "h2": "What Patrovex does not cover here",
       "p": "Worth settling with the client before a contract is signed, because a data centre buyer will ask.",
       "bullets": [
-        "No visitor, contractor or escort register; the operator's system holds that",
+        "No contractor escort register; the operator's system holds that",
         "No integration with access control, CCTV, alarms or a building management system",
         "No live guard tracking and no push alerts to a phone; alerts sit on the browser board",
         "No document upload, so clearance certificates and training records stay in your own files",

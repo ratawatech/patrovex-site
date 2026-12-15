@@ -11,7 +11,7 @@
     },
     {
       "h2": "Gate and site access",
-      "p": "Most depot posts are at a vehicle gate or a pedestrian entrance, with the operator's own access control doing the authorising. The guard confirms that the post is manned and that the site's rules are being followed. Where the depot runs a signing-in book, that book stays with the depot; Patrovex has no visitor register. Keep the two records separate and be clear which one the operator will produce in an investigation."
+      "p": "Most depot posts are at a vehicle gate or a pedestrian entrance, with the operator's own access control doing the authorising. The guard confirms that the post is manned and that the site's rules are being followed. Where the depot runs a signing-in book, that book stays with the depot. Keep the two records separate and be clear which one the operator will produce in an investigation."
     },
     {
       "h2": "A record of the shift, not of the railway",
@@ -38,7 +38,7 @@
         "No access control, gate interlock or barrier integration",
         "No track competence, permit or possession records",
         "No CCTV or alarm integration",
-        "No visitor, contractor or vehicle register"
+        "No contractor or vehicle register"
       ],
       "cta": true
     },

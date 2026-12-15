@@ -61,7 +61,7 @@
       "kind": "band",
       "cta": true,
       "h2": "What the app records in a complex",
-      "p": "Patrovex records the shift and the clock-in at the gate, a round per tower or area with a checkpoint at each, and an incident with photos and a severity. There is no visitor or domestic staff register in the product, and nothing is sent to residents from the app. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+      "p": "Patrovex records the shift and the clock-in at the gate, a round per tower or area with a checkpoint at each, and an incident with photos and a severity. Nothing is sent to residents from the app. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
     }
   ],
   "claims": [

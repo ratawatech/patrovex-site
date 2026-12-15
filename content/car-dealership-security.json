@@ -37,8 +37,7 @@
       "bullets": [
         "No key cabinet or key sign-out log",
         "No vehicle register, stock list or count",
-        "No CCTV, alarm or tracker integration",
-        "No visitor or customer sign-in at the showroom"
+        "No CCTV, alarm or tracker integration"
       ],
       "cta": true
     },

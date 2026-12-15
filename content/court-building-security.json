@@ -37,8 +37,7 @@
       "bullets": [
         "No screening or search records, and no prohibited-items log",
         "No case, hearing or list management",
-        "No access control, CCTV or alarm integration",
-        "No visitor register for the public queue"
+        "No access control, CCTV or alarm integration"
       ],
       "cta": true
     },

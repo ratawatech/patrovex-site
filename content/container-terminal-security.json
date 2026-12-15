@@ -35,7 +35,7 @@
       "h2": "What Patrovex does not cover here",
       "bullets": [
         "No driver, vehicle or container register, and no terminal operating system integration",
-        "No visitor badges, no seal verification workflow, no weighbridge records",
+        "No seal verification workflow and no weighbridge records",
         "No live guard tracking, no radio or dispatch function, no push alerts",
         "No document storage for port passes or training certificates"
       ],

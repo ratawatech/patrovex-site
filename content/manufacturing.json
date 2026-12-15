@@ -27,13 +27,13 @@
     },
     {
       "h2": "Traffic at the gate",
-      "p": "Patrovex does not keep a visitor or contractor register, and a factory page is the wrong place to pretend otherwise. What it keeps is the guard's record when something goes wrong at the gate: an unauthorised approach, a damaged barrier, a vehicle that should not have been in the yard. That record is an incident with a type, a severity, the action taken and a photo, and it sits next to the shift it happened on."
+      "p": "Patrovex does not keep a contractor or vehicle register, and a factory page is the wrong place to pretend otherwise. What it keeps is the guard's record when something goes wrong at the gate: an unauthorised approach, a damaged barrier, a vehicle that should not have been in the yard. That record is an incident with a type, a severity, the action taken and a photo, and it sits next to the shift it happened on."
     },
     {
       "h2": "What it does not cover",
       "p": "Worth knowing before it is promised to a plant manager.",
       "bullets": [
-        "No visitor, contractor or vehicle register",
+        "No contractor or vehicle register",
         "No weighbridge or dock scheduling, and no warehouse system integration",
         "No access control, turnstile or barrier integration",
         "No lone worker check-in timers"

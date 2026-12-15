@@ -63,21 +63,36 @@
     {
       "kind": "band",
       "h2": "What the app does today",
-      "p": "Patrovex builds a daily report for one site and one day: the shifts, who clocked in, and the incidents logged. You share it as a link the client opens without a login, and the link expires and can be revoked. Nothing is emailed to the client from inside the app, and there is no client login, so the report is a document you send yourself. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists the rest of what is built.",
+      "p": "Patrovex builds a daily report for one site and one day: the shifts, who clocked in, and the incidents logged. You share it as a link the client opens without a login, and the link expires and can be revoked. Nothing is emailed to the client from inside the app, so the report is a document you send yourself. The <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> lists the rest of what is built.",
       "cta": true
     }
   ],
   "claims": [
-    {"text": "A daily report covers one site and one day: shifts, who clocked in, incidents.", "screen": "App: Reports, Daily activity report"},
-    {"text": "The report link opens without a client login and can expire or be revoked.", "screen": "Site: /features/; App: Reports, Create client link"},
-    {"text": "Nothing is emailed to a client from inside the app, and there is no client login.", "screen": "Site: /features/"}
+    {
+      "text": "A daily report covers one site and one day: shifts, who clocked in, incidents.",
+      "screen": "App: Reports, Daily activity report"
+    },
+    {
+      "text": "The report link opens without a client login and can expire or be revoked.",
+      "screen": "Site: /features/; App: Reports, Create client link"
+    },
+    {
+      "text": "Nothing is emailed to a client from inside the app, and there is no client login.",
+      "screen": "Site: /features/"
+    }
   ],
   "sources": [
     "https://patrovex-site.netlify.app/features/",
     "https://patrovex.netlify.app/reports/daily/"
   ],
   "excluded": [
-    {"item": "A client portal with accounts", "why": "Not built. The product sends a link, not a login."},
-    {"item": "Benchmarks for how often clients read a report", "why": "Nothing measured."}
+    {
+      "item": "A client portal with accounts",
+      "why": "Not built. The product sends a link, not a login."
+    },
+    {
+      "item": "Benchmarks for how often clients read a report",
+      "why": "Nothing measured."
+    }
   ]
 }

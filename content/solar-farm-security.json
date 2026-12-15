@@ -15,7 +15,7 @@
     },
     {
       "h2": "Contractor attendance is the usual dispute",
-      "p": "On an operating site, most arrivals are contractors: cleaning, vegetation, inverter maintenance. The guard is often asked to confirm attendance for the operator's permit system. Keep that confirmation separate from your own records, and be clear that Patrovex has no permit-to-work or visitor register. What you can show is that a guard was on site during the window and what they reported."
+      "p": "On an operating site, most arrivals are contractors: cleaning, vegetation, inverter maintenance. The guard is often asked to confirm attendance for the operator's permit system. Keep that confirmation separate from your own records, and be clear that Patrovex has no permit-to-work record. What you can show is that a guard was on site during the window and what they reported."
     },
     {
       "h2": "Reporting an incident on a remote site",
@@ -37,7 +37,7 @@
       "bullets": [
         "No CCTV, fence or intruder alarm integration, and no alarm receiving",
         "No GPS breadcrumbs along a route, and no live guard tracking",
-        "No permit-to-work, contractor induction or visitor register",
+        "No permit-to-work or contractor induction record",
         "No lone worker timers or automatic escalation"
       ],
       "cta": true

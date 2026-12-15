@@ -35,7 +35,7 @@
     {
       "kind": "band",
       "h2": "Know what the software does not hold",
-      "p": "Patrovex can assign a timed duty to a site and guard, but it does not store the site's post order documents, keep a temporary change log or manage visitors. Keep the controlled site instructions in the approved location. See <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>how to separate timed duties from written post orders</a> and <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the guard handover checklist</a>."
+      "p": "Patrovex can assign a timed duty to a site and guard, but it does not store the site's post order documents, or keep a temporary change log. Keep the controlled site instructions in the approved location. See <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>how to separate timed duties from written post orders</a> and <a href='/resources/guard-shift-handover/' style='color:var(--brand);font-weight:600'>the guard handover checklist</a>."
     }
   ],
   "claims": [

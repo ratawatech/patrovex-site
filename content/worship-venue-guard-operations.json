@@ -59,7 +59,7 @@
       "kind": "band",
       "cta": true,
       "h2": "What the app records here",
-      "p": "Patrovex records the contracted shift and the clock-in at the gate, the closing round checkpoint by checkpoint, and an incident with photos if something happens. It does not manage visitors or volunteers, and it sends nothing to the venue by itself: the daily report is a link you send when you choose. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+      "p": "Patrovex records the contracted shift and the clock-in at the gate, the closing round checkpoint by checkpoint, and an incident with photos if something happens. It does not manage volunteers, and it sends nothing to the venue by itself: the daily report is a link you send when you choose. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
     }
   ],
   "claims": [

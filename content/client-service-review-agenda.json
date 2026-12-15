@@ -54,7 +54,7 @@
       "kind": "band",
       "cta": true,
       "h2": "What the app gives you for the review",
-      "p": "Patrovex builds the daily client report as a link the client opens without a login, and the payrun and the invoice read the same attendance hours, so the numbers in a review can be traced back to one record. There is no client portal account and nothing is emailed from inside the app; you send the link yourself. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
+      "p": "Patrovex builds the daily client report as a link the client opens without a login, and the payrun and the invoice read the same attendance hours, so the numbers in a review can be traced back to one record. Nothing is emailed from inside the app; you send the link yourself. <a href='/features/' style='color:var(--brand);font-weight:600'>The features page</a> lists what is built."
     }
   ],
   "claims": [

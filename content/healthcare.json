@@ -33,7 +33,7 @@
       "h2": "What it does not cover",
       "p": "Worth knowing before it is promised to a facilities team.",
       "bullets": [
-        "No patient, visitor or staff records. Nothing in the app is a clinical or medical record.",
+        "No patient or staff records. Nothing in the app is a clinical or medical record.",
         "No access control, badge or door system integration",
         "No alarm monitoring or dispatch",
         "No lone worker check-in timers for a guard working alone"

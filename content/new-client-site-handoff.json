@@ -1,0 +1,30 @@
+{
+  "path": "/resources/new-client-site-handoff/",
+  "title": "Hand over a new client site without losing the scope | Patrovex",
+  "description": "Turn the agreed service scope into a first-week roster, clear post instructions and a client reporting check.",
+  "h1": "Hand over a new client site without losing the scope",
+  "lede": "The person who agreed the job is not always the person who builds the first roster. Make the handoff explicit so the working plan matches what the client expects.",
+  "blocks": [
+    {
+      "h2": "Write down the first week, not the sales summary",
+      "p": [
+        "For each post, record where the shift starts, when it ends, who receives a handover and which duties are expected. Put assumptions in a separate list rather than turning them into instructions. If the intended entrance or reporting contact is unclear, give someone a due date to confirm it.",
+        "Identify the agreed source for the service scope. If an email, a quote and a site briefing differ, ask the contact who can settle the difference. Keep the agreed version where the office and supervisor can find it."
+      ]
+    },
+    {
+      "h2": "Run a paper rehearsal",
+      "p": [
+        "Take one shift and walk through it with the supervisor. Who hands over keys? Where does the incoming guard go? Which events are recorded in the daily report, and which go to a person as they happen? Do not wait until the first shift to find a missing answer.",
+        "Example: the roster says reception but the on-site contact expects the guard at the service desk after the doors close. Decide where the guard should report at the start and who can approve a change. Update the roster and instructions together."
+      ]
+    },
+    {
+      "h2": "Close the loop after day one",
+      "p": [
+        "Ask the outgoing guard what was unclear, then compare the first report with the agreed expectations. A small change to wording may be enough. If the client asks for extra coverage, confirm the scope through your normal process before changing the next roster.",
+        "For related steps, see the <a href=\"/resources/post-orders/\">post-order guide</a> and <a href=\"/resources/client-daily-report/\">client daily report guide</a>. This is an operations handoff, not a contract template."
+      ]
+    }
+  ]
+}

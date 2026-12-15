@@ -82,6 +82,21 @@
           "title": "Run a supervisor post review",
           "body": "Compare what a post was asked to do with the available records, document exceptions and give each follow-up an owner.",
           "href": "/resources/supervisor-post-review/"
+        },
+        {
+          "title": "A weekly cost review for guard operations",
+          "body": "Compare billed hours, paid hours and costs that sit outside payroll before drawing conclusions about a site.",
+          "href": "/resources/weekly-operating-cost-review/"
+        },
+        {
+          "title": "Hand over a new client site without losing the scope",
+          "body": "Turn the agreed service scope into a first-week roster, clear post instructions and a client reporting check.",
+          "href": "/resources/new-client-site-handoff/"
+        },
+        {
+          "title": "Give feedback a guard can use next shift",
+          "body": "Use an observed shift detail, a practical next step and a follow-up check instead of vague performance scores.",
+          "href": "/resources/supervisor-shift-feedback/"
         }
       ]
     },

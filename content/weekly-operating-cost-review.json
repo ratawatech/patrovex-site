@@ -1,0 +1,30 @@
+{
+  "path": "/resources/weekly-operating-cost-review/",
+  "title": "A weekly cost review for guard operations | Patrovex",
+  "description": "Compare billed hours, paid hours and costs that sit outside payroll before drawing conclusions about a site.",
+  "h1": "A weekly cost review for guard operations",
+  "lede": "A site can look healthy on a roster and still cost more to cover than the invoice suggests. A short weekly review catches differences while supervisors can still explain them.",
+  "blocks": [
+    {
+      "h2": "Use the same window for every number",
+      "p": [
+        "Pick one completed billing period and one site. Put the agreed billable hours beside approved attendance. Keep planned hours in a third column so you can see what changed instead of treating the schedule as a record of work.",
+        "Separate guard pay from other costs such as supervisor cover, transport or equipment. Use actual records for those costs, and mark estimates plainly. A payroll-to-invoice margin is not the same as profit after expenses."
+      ]
+    },
+    {
+      "h2": "Example: the relief shift costs more",
+      "p": [
+        "Suppose a site was rostered for 48 hours and approved attendance shows 50. The invoice shows 48 billable hours. Check the two additional hours with the supervisor and the agreed billing terms before changing the invoice. If the hours were used for handover, record that explanation so you can compare like with like next week.",
+        "Look for repeat differences, such as overlap every Friday or a recurring supervisor visit. Isolate the reason before changing staffing. A one-off shift swap can look just like a recurring cost in a single report."
+      ]
+    },
+    {
+      "h2": "Leave three decisions on the page",
+      "p": [
+        "Record which numbers agree, which need checking and who owns each check. If an issue changes the next invoice, record the correction before the invoice is sent. If it changes only your internal cost estimate, keep it out of the client report.",
+        "Use <a href=\"/payroll-and-invoices/\">Payroll and invoices</a> for the part that starts with attendance. Keep the rest of the cost review in the records your business already uses."
+      ]
+    }
+  ]
+}

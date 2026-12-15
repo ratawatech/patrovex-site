@@ -1,0 +1,29 @@
+{
+  "path": "/resources/supervisor-shift-feedback/",
+  "title": "Give feedback a guard can use next shift | Patrovex",
+  "description": "Use an observed shift detail, a practical next step and a follow-up check instead of vague performance scores.",
+  "h1": "Give feedback a guard can use next shift",
+  "lede": "Useful feedback tells the guard what to do differently and gives the supervisor a way to check whether the instruction helped. Start with an observed detail, not a label.",
+  "blocks": [
+    {
+      "h2": "State the detail without a verdict",
+      "p": [
+        "Pick one thing you can describe accurately: what the instruction said, what the record contains and what remains unknown. Ask the guard to explain their view before treating the record as a complete account. If two people remember it differently, note that rather than forcing agreement.",
+        "Example: the log has the time a maintenance issue was found, but the person notified is missing. Say which line you are looking at and ask whether anyone was told. The next action may be to clarify where that detail belongs, not to conclude the call never happened."
+      ]
+    },
+    {
+      "h2": "Agree one action for the next shift",
+      "p": [
+        "Ask for a change the guard can carry out on a real shift, such as noting the recipient and time when handing over an open issue. If the form has no obvious place for it, the supervisor owns clarifying that process. Avoid assigning the guard a fix they cannot make.",
+        "Keep the discussion separate from a client-facing report. The client needs the factual record for their site, not the private feedback conversation. Use your company’s existing route for sensitive issues."
+      ]
+    },
+    {
+      "h2": "Check the next record and report back",
+      "p": [
+        "Agree when you will look again. If the next record contains the missing detail, say so. If it does not, ask whether the instruction or the form still needs work. Use the <a href=\"/resources/supervisor-post-review/\">supervisor post review</a> for wider checks and the <a href=\"/resources/forms/\">printable handover sheet</a> when a simple handover record is enough."
+      ]
+    }
+  ]
+}

@@ -215,6 +215,7 @@ def main():
     if target_file.exists():
         targets = {line.strip() for line in target_file.read_text().splitlines() if line.strip()}
     existing = load_existing()
+    seen_this_run = []
     rejected = 0
     for path in files:
         try:
@@ -223,13 +224,14 @@ def main():
             print('REJECT  %s  unreadable JSON: %s' % (path.name, e))
             rejected += 1
             continue
-        problems = check(doc, path.name, existing, targets)
+        problems = check(doc, path.name, existing + seen_this_run, targets)
         if problems:
             rejected += 1
             print('REJECT  %s' % path.name)
             for p in problems:
                 print('        - %s' % p)
         else:
+            seen_this_run.append((path.name, doc))
             print('PASS    %s  %s' % (path.name, doc['path']))
     print('\n%d file(s): %d pass, %d reject' % (len(files), len(files) - rejected, rejected))
     return 1 if rejected else 0

@@ -1,0 +1,64 @@
+{
+  "path": "/resources/security-guard-contract-checklist/",
+  "title": "Security guard contract checklist: scope, reports and changes | Patrovex",
+  "description": "A practical checklist for defining guard-service scope, coverage, relief, incident reporting, records, change approval, billing and contract exit.",
+  "h1": "What to define in a security guard services contract",
+  "lede": "A contract should make the shift understandable before it starts. This checklist covers the operating details a buyer and provider can review together, without pretending one template fits every site or jurisdiction.",
+  "blocks": [
+    {
+      "h2": "Describe the service in terms a guard can follow",
+      "p": "A public example is the <a href='https://www.lasd.org/wp-content/uploads/2025/10/Solicitation_RFP692-SH_16_Exhibit_A_SOW.pdf' style='color:var(--brand);font-weight:600'>2025 Los Angeles County Sheriff's Department statement of work</a> for guard services. Its sections separately address the scope of work, changes to locations or hours, schedules, emergency services, quality control and reporting. It is an example to inspect, not a form to copy or a universal legal standard."
+    },
+    {
+      "h2": "Set the coverage and relief rules",
+      "bullets": [
+        "When does a shift begin and end, and how is a late arrival recorded?",
+        "Who is responsible for breaks, relief, call-outs and a post that cannot be filled?",
+        "How quickly must a supervisor respond to an uncovered shift or urgent site request?",
+        "What happens when work is added, removed, extended or moved to another site?",
+        "Who approves overtime, holidays, emergency call-outs and additional posts?"
+      ],
+      "p": "Put normal coverage and exceptional coverage in separate sections. The buyer should be able to see which hours are guaranteed, which require approval and how an additional hour will be billed."
+    },
+    {
+      "h2": "Name the people and responsibilities",
+      "p": "Do not assume the staffing plan is the same as the service plan. A buyer may have to provide access information, emergency contacts, site hazards and client-specific procedures, while the provider manages recruitment and supervision. Make each responsibility visible."
+    },
+    {
+      "h2": "Agree what gets reported, to whom and when",
+      "p": "Then define the review rhythm. For example, specify which coverage, attendance, patrol, incident and complaint records the customer reviews each week or month, and how an unresolved issue gets an owner and due date. For practical examples, see the guide to <a href='/resources/writing-incident-reports/' style='color:var(--brand);font-weight:600'>writing an incident report</a> and the notes on <a href='/resources/client-daily-report/' style='color:var(--brand);font-weight:600'>client daily reports</a>."
+    },
+    {
+      "h2": "Cover records, privacy and handover",
+      "p": "State what records are created, who may see them, how they are shared, how long they are retained under the applicable rules, and what happens at contract end. Decide how site instructions, open incidents, keys, devices and access permissions are handed over. If photos or personal data are involved, ask who can access them and which law or client policy applies. A contract should not promise a retention period or data transfer that the provider cannot meet."
+    },
+    {
+      "h2": "Make the money and exit terms readable",
+      "p": "For the matching operational detail behind a post, see <a href='/resources/post-orders/' style='color:var(--brand);font-weight:600'>from post order to duty</a> and <a href='/resources/guard-payroll-from-attendance/' style='color:var(--brand);font-weight:600'>payroll from attendance</a>. The <a href='https://assets.publishing.service.gov.uk/media/60a387d5e90e07357422eb45/Delivery_model_assessment_guidance_note_May_2021.pdf' style='color:var(--brand);font-weight:600'>UK Cabinet Office delivery-model guidance</a> recommends defining a service and its technical specification before comparing options. Have a qualified local lawyer review the agreement before signing; this page is an operations checklist, not legal advice."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A 2025 Los Angeles County Sheriff's Department SOW separates scope changes, schedules, overtime, emergency services, quality control and reporting.",
+      "screen": "LASD RFP 692-SH Exhibit A"
+    }
+  ],
+  "sources": [
+    "https://www.lasd.org/wp-content/uploads/2025/10/Solicitation_RFP692-SH_16_Exhibit_A_SOW.pdf",
+    "https://assets.publishing.service.gov.uk/media/60a387d5e90e07357422eb45/Delivery_model_assessment_guidance_note_May_2021.pdf"
+  ],
+  "excluded": [
+    {
+      "item": "Legal clauses to copy verbatim",
+      "why": "Requirements and enforceability depend on local law and the facts of the contract."
+    },
+    {
+      "item": "A promise that a software product satisfies a security-service contract",
+      "why": "The buyer and provider must confirm specific workflows and obligations in writing."
+    },
+    {
+      "item": "Universal record-retention durations",
+      "why": "Applicable rules and client contracts differ by location and record type."
+    }
+  ]
+}

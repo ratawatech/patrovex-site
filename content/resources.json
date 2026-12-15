@@ -167,6 +167,31 @@
           "title": "Carry open items across shift handovers",
           "body": "Keep a small list of unresolved site items with the next action and a named owner.",
           "href": "/resources/closeout-open-items/"
+        },
+        {
+          "title": "Security guard software pricing: compare the whole bill",
+          "body": "Compare pricing units, plan limits, setup, training, support and exit costs on the same operating scenario.",
+          "href": "/resources/security-guard-software-pricing/"
+        },
+        {
+          "title": "In-house security vs a contract guard provider",
+          "body": "Compare the service, responsibilities and whole-year cost before choosing an in-house, contracted or hybrid model.",
+          "href": "/resources/in-house-vs-contract-security/"
+        },
+        {
+          "title": "Switching guard-management software without losing the record",
+          "body": "A staged checklist for exports, field mapping, a pilot, parallel checks and a controlled changeover.",
+          "href": "/resources/switching-guard-software/"
+        },
+        {
+          "title": "What to define in a security guard services contract",
+          "body": "Scope, coverage, relief, incident reporting, records, change approval, billing and exit terms to review with local counsel.",
+          "href": "/resources/security-guard-contract-checklist/"
+        },
+        {
+          "title": "How to calculate ROI for guard-management software",
+          "body": "Use measured hours and real costs to test the case without assumed savings or vendor promises.",
+          "href": "/resources/guard-software-roi/"
         }
       ]
     },

@@ -1,0 +1,75 @@
+{
+  "path": "/resources/in-house-vs-contract-security/",
+  "title": "In-house vs contract security: compare the real operating cost | Patrovex",
+  "description": "Compare in-house security staff with a contracted guard provider using the same coverage plan, supervision duties and whole-life cost assumptions.",
+  "h1": "In-house security vs a contract guard provider",
+  "lede": "The decision is not simply wages versus an agency invoice. Compare the service you need, who owns each operating task, and the full cost of keeping every required post covered.",
+  "blocks": [
+    {
+      "h2": "Write the service before choosing who delivers it",
+      "p": "The <a href='https://assets.publishing.service.gov.uk/media/60a387d5e90e07357422eb45/Delivery_model_assessment_guidance_note_May_2021.pdf' style='color:var(--brand);font-weight:600'>UK Cabinet Office delivery-model assessment guidance</a> frames the question as a choice among in-house delivery, buying from the market, or a hybrid. It calls for defining the service, testing operational and strategic criteria, gathering evidence and comparing whole-life costs. That is a useful method, not a rule for private companies or a conclusion that one model is always best."
+    },
+    {
+      "h2": "What an in-house team needs around the guards",
+      "p": "An internal team gives the organization direct control over recruitment, local knowledge, priorities and day-to-day supervision. That can matter where the role is tightly connected to other staff or site operations. The comparison should still count the work behind the post: recruitment, licensing checks, onboarding, training, payroll, absence cover, scheduling, equipment, supervision and keeping records current.",
+      "bullets": [
+        "Who covers a sick call, a holiday and a vacant post?",
+        "Who checks credentials and makes sure site instructions reach relief staff?",
+        "Who owns supervisor visits, incident review and client or management reporting?",
+        "What happens when the site opens longer hours or needs another post?",
+        "Can the organization recruit and retain enough people for nights, weekends and relief?"
+      ]
+    },
+    {
+      "h2": "What a contract provider can bring, and what still stays with you",
+      "p": "A public example helps show how much detail can sit behind a service: the <a href='https://www.lasd.org/wp-content/uploads/2025/10/Solicitation_RFP692-SH_16_Exhibit_A_SOW.pdf' style='color:var(--brand);font-weight:600'>2025 Los Angeles County Sheriff's Department statement of work</a> has separate sections for scope changes, schedules, overtime, emergency services, personnel, quality control and reporting. It is one county's document, not a standard contract to copy."
+    },
+    {
+      "h2": "Compare costs on the same time horizon",
+      "p": "Use a full-year or contract-term view, not just the hourly rate. For each option, estimate the hours of coverage and include the costs that apply: wages or contract charges, employer costs, recruitment, training, supervision, relief, equipment, administration, overtime, holiday work and contract management. List one-time transition or setup costs separately. Mark uncertain numbers as estimates and test a higher-cost scenario.",
+      "bullets": [
+        "Use the same posts and hours for both models.",
+        "Show who pays for relief, overtime and short-notice changes.",
+        "Include management time on both sides, even if it is handled by an existing employee.",
+        "Record what is included in the quote and what is an assumption.",
+        "Keep service quality and continuity as separate criteria from price."
+      ]
+    },
+    {
+      "h2": "A hybrid may fit the work better",
+      "p": "For the software side of running an outside guard operation, see <a href='/resources/multi-site-management/' style='color:var(--brand);font-weight:600'>running several sites</a> and <a href='/resources/shift-scheduling/' style='color:var(--brand);font-weight:600'>building a week of shifts</a>. Patrovex describes scheduling and attendance workflows; it does not decide which workforce model a buyer should choose."
+    },
+    {
+      "h2": "Decide with evidence, then review it",
+      "p": "Score each option against the service requirements you wrote at the start. Use records from a pilot or current operation where possible: posts covered, late relief, overtime, report completion, incident handoff and supervisor review. Set a review date and name the person who will collect the evidence. If the choice depends on local employment, licensing, privacy or procurement rules, get advice for that jurisdiction before signing."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The UK Cabinet Office delivery-model assessment describes in-house, market-procured and hybrid options and includes cost and operational evaluation steps.",
+      "screen": "UK Cabinet Office Delivery Model Assessment Guidance, May 2021"
+    },
+    {
+      "text": "A public Los Angeles County Sheriff's Department security services SOW separates scope, schedule, overtime, emergency services, quality control and reporting sections.",
+      "screen": "LASD RFP 692-SH Exhibit A, October 2025"
+    }
+  ],
+  "sources": [
+    "https://assets.publishing.service.gov.uk/media/60a387d5e90e07357422eb45/Delivery_model_assessment_guidance_note_May_2021.pdf",
+    "https://www.lasd.org/wp-content/uploads/2025/10/Solicitation_RFP692-SH_16_Exhibit_A_SOW.pdf"
+  ],
+  "excluded": [
+    {
+      "item": "A recommendation that every buyer should outsource or insource",
+      "why": "The right model depends on service needs, workforce, jurisdiction and cost evidence."
+    },
+    {
+      "item": "Legal or licensing advice",
+      "why": "Rules vary by country and region; a local adviser should review the specific plan."
+    },
+    {
+      "item": "A guaranteed cost comparison",
+      "why": "No buyer-specific wages, contract quote or coverage plan was supplied."
+    }
+  ]
+}

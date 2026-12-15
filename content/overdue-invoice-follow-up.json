@@ -1,0 +1,82 @@
+{
+  "path": "/resources/overdue-invoice-follow-up/",
+  "group": "payroll",
+  "title": "Following up an overdue invoice | Patrovex",
+  "description": "A sequence for chasing a late invoice, how to tell a slow payer from a disputed one, and the point at which the conversation becomes a decision.",
+  "h1": "Following up an overdue invoice",
+  "lede": "Chasing money is uncomfortable, so it gets left until it is urgent. A short, boring sequence run on time is easier on the relationship than one angry call in week six.",
+  "blocks": [
+    {
+      "h2": "Know what is late before the client does",
+      "p": [
+        "Keep one list: invoice, client, period, amount, date sent, date due, and what has happened since. The list is the whole system. A company that cannot say which invoices are overdue without opening three mailboxes cannot chase any of them consistently.",
+        "Check it on a fixed day each week. The check is not the chase; it is what makes the chase possible without reconstructing the month."
+      ]
+    },
+    {
+      "h2": "The sequence, in order",
+      "bullets": [
+        "On the due date, a short note to the person who receives invoices, asking whether it is scheduled for the next payment run. No accusation, one question.",
+        "A week later, the same note to the same person, copied to the client contact you deal with day to day.",
+        "Two weeks later, a call rather than a message. Ask what is blocking it, because by then there is usually a reason.",
+        "After that, a written summary of the position to the client's signatory, with the dates and the amounts, and a question about when it will be paid."
+      ]
+    },
+    {
+      "h2": "Slow payer or disputed invoice",
+      "p": [
+        "Those two need different responses and they look the same on an ageing list. A slow payer says the invoice is with accounts and gives no date. A disputed invoice produces a question, eventually, about hours or a rate.",
+        "If it is a query, answer it with records rather than with reassurance. <a href='/resources/invoice-query-triage/'>Working through a client query about an invoice</a> sets out the order to check the period, the site, the attendance and the agreed rate, and <a href='/resources/client-record-request/'>what to send when a client asks for the records behind a charge</a> is the same pack."
+      ]
+    },
+    {
+      "h2": "The decision point",
+      "p": [
+        "At some point chasing becomes a commercial decision: keep supplying, change the terms, or stop. Set that point in advance, by age and by amount, so the decision is not made in a bad mood on a Friday.",
+        "Whatever the decision, it is a conversation with the person who signed the contract, not with the accounts team. And it is worth having before the next period is worked, because work already done is money already owed and the position only gets worse with time.",
+        "Write down who makes that decision and at what age, so it is a rule rather than a reaction. A rule that says nothing older than a set number of days goes to the owner, agreed in a quiet week, is the one that gets applied in a bad one."
+      ]
+    },
+    {
+      "h2": "Keep the tone boring",
+      "p": [
+        "Every message in the sequence says the same three things: the invoice, the amount, the date it was due, and one question about payment. No adjectives, no escalation in language, no threats that will not be carried out.",
+        "That matters when the client is also the person you speak to about incidents at two in the morning. A chase that reads as a threat makes every other conversation harder, and a chase that reads as admin gets paid."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Nothing in Patrovex chases a client. Invoices are raised from a final payrun and are sent by you. There is no ageing report, no reminder and no statement, so the list on this page is kept in your own sheet. <a href='/payroll-and-invoices/'>Payroll and invoices</a> is where the document comes from."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Client invoices are raised from a final payrun at the contract rate for each site.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "Nothing is emailed to a client from inside the app and no payment is taken.",
+      "screen": "/payroll-and-invoices/"
+    },
+    {
+      "text": "The invoice reads the same hours as the payrun, so a query about hours can be traced to attendance.",
+      "screen": "App: Payroll, Invoices"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/invoice-query-triage/",
+    "https://patrovex-site.netlify.app/resources/weekly-operating-cost-review/"
+  ],
+  "excluded": [
+    {
+      "item": "Interest or penalties for late payment",
+      "why": "Depends on the contract and on local commercial law, and the page does not state either."
+    },
+    {
+      "item": "An ageing or reminder feature in the app",
+      "why": "Not built."
+    }
+  ]
+}

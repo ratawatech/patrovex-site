@@ -1,0 +1,85 @@
+{
+  "path": "/resources/billed-hours-evidence/",
+  "group": "payroll",
+  "title": "The evidence behind the hours you billed | Patrovex",
+  "description": "The pack to assemble when a client asks how the hours on an invoice were arrived at, and the order to put it in so the answer is one message.",
+  "h1": "The evidence behind the hours you billed",
+  "lede": "A client asking about hours is not usually accusing anyone. They are trying to close their own month. The company that answers in one message with the records attached keeps the contract easy to renew.",
+  "blocks": [
+    {
+      "h2": "What the pack contains",
+      "bullets": [
+        "The invoice line in question, with the period and the site.",
+        "The roster for the period, so the planned hours are visible.",
+        "The approved attendance rows: guard, site, clock-in, clock-out, hours.",
+        "The exception list for the period, with a one line note on each exception and how it was resolved.",
+        "The rate that applies to the site and the hours it is charged against.",
+        "Where relevant, the client report for the days in question, because it shows the post was covered."
+      ]
+    },
+    {
+      "h2": "Lead with the line, not the file",
+      "p": [
+        "A pack that arrives as a payroll export is a pack the client will not read. Start with the answer: this line, this many hours, from these shifts, at this rate. Then attach the records that support it.",
+        "If the client asked about one weekend, send the weekend. Sending a month of attendance to settle a two day question makes the answer look like it is hiding something.",
+        "Keep the covering message to a few lines and put the detail in the attachments. A client reading on a phone should be able to see the number they asked about without opening anything."
+      ]
+    },
+    {
+      "h2": "Where the records come from",
+      "p": [
+        "The invoice is raised from a final payrun, and the payrun is built from approved attendance, so the hours on the invoice and the hours in the attendance are the same rows. That is the sentence that answers most queries before the attachments are opened.",
+        "For a disputed shift, the records are the same four that settle a dispute with a guard: the rostered shift, the clock times, the timesheet and the payrun row. <a href='/resources/timesheet-dispute-pack/'>The records for a dispute about hours</a> sets them out, and they work for a client as well as for a guard."
+      ]
+    },
+    {
+      "h2": "The exceptions note is the part that matters",
+      "p": [
+        "Most hour queries come from a period with an exception in it: a missing clock-out, a clock-in refused outside the geofence, a shift added after the roster was published. The client does not need the story, they need to know the number is deliberate.",
+        "So write one line for each exception: what happened, what was done, and which hours it produced. Three lines of that is worth more than a page of explanation, and it is the same note the approver should have written before the payrun closed. <a href='/resources/attendance-exception-queue/'>Working the attendance exception queue</a> is where those notes are made."
+      ]
+    },
+    {
+      "h2": "Keep the pack, not just the reply",
+      "p": [
+        "Save the pack against the invoice. The next query about the same period is usually a different person in the same accounts team, and the answer should not be rebuilt from scratch.",
+        "A client who asks for records regularly is also telling you something useful. <a href='/resources/client-record-request/'>Handling a request for records from a client</a> covers the version of this that arrives as a formal request rather than a question about an invoice.",
+        "Name the pack by invoice number and period, so it is findable later without opening files to see what is inside."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no client portal, no export pack and no automated statement. Records are on screen and are pulled by hand, and <a href='/faq/'>the questions we get asked</a> describes how a data export works today: you ask, and it is extracted for you."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Invoices are raised from a final payrun, and the payrun is built from approved attendance.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "Each guard has a seven day timesheet showing site, in, out, hours and the difference from the roster.",
+      "screen": "App: guard view, My timesheet"
+    },
+    {
+      "text": "There is no client portal or export pack in the app; data export is a manual request.",
+      "screen": "/faq/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/invoice-query-triage/",
+    "https://patrovex-site.netlify.app/faq/"
+  ],
+  "excluded": [
+    {
+      "item": "A client-facing invoice portal",
+      "why": "Not built. Client links exist for daily reports, not for invoices."
+    },
+    {
+      "item": "How long to keep an invoice pack",
+      "why": "Depends on local tax and contract requirements. Ask the accountant; the page states no period."
+    }
+  ]
+}

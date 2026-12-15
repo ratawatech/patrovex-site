@@ -1,0 +1,83 @@
+{
+  "path": "/resources/payrun-corrections-and-rerun/",
+  "group": "payroll",
+  "title": "Correcting a payrun you already finalised | Patrovex",
+  "description": "What to correct in the record, what to correct in the next payrun, who signs the change, and how to keep the invoice and the pay figure telling the same story.",
+  "h1": "Correcting a payrun you already finalised",
+  "lede": "The mistake is found after the payrun is final and after the invoice has gone. The instinct is to edit the payrun. Most of the time the cleaner answer is a correction in the next period, with the reason written down.",
+  "blocks": [
+    {
+      "h2": "Decide what is actually wrong",
+      "p": [
+        "Three different problems look the same on a payrun. The attendance is wrong, because a clock-out was missed or a shift was recorded against the wrong guard. The rate is wrong, because a pay rule or a contract rate changed and the payrun used the old one. Or the arithmetic was right and the expectation was wrong, because the guard counted a shift that was cancelled.",
+        "The fix is different for each. Attendance is corrected at the source, a rate change is applied to the period it belongs to, and a wrong expectation gets an explanation with the records attached."
+      ]
+    },
+    {
+      "h2": "Correct the record before the money",
+      "p": [
+        "A payrun reads attendance. Editing the payrun on its own leaves two numbers in the system that disagree, and the next person who opens the period finds the disagreement without the reason.",
+        "So correct the clock record, then rebuild. If the period has already been finalised and the invoice raised, rebuild into a new period rather than reopening the closed one, and note which period the hours belong to."
+      ]
+    },
+    {
+      "h2": "What the next cycle line has to say",
+      "bullets": [
+        "The guard, the date worked and the hours, with the direction: added or taken back.",
+        "The period the hours belong to, not just the period they are paid in.",
+        "The original shift or attendance row, so the correction can be traced back to a record.",
+        "One signature, from whoever approves the payrun rather than whoever found the mistake."
+      ]
+    },
+    {
+      "h2": "Taking money back",
+      "p": [
+        "An overpayment is harder than an underpayment. Recovering it in one go can leave a guard short for a week, and in many places you cannot deduct it without agreement. Agree the amount and the number of periods with the guard in writing before the next payrun, then follow that schedule exactly.",
+        "If the amount is small and the guard has left, write it off deliberately and record the decision. A debt chased for three months over a few hours costs more in manager time than it recovers.",
+        "Where the guard has not agreed, the honest route is a conversation about the record, not a deduction on the next payslip. <a href='/resources/timesheet-dispute-pack/'>The records for a dispute about hours</a> are the same four you would need to show the overpayment happened."
+      ]
+    },
+    {
+      "h2": "Keep the invoice in step",
+      "p": [
+        "The client invoice came from the same payrun. If the correction changes billed hours, the invoice needs the same treatment: a credit note and a reissued invoice, not a quietly edited total.",
+        "If the correction does not change billed hours, say so on the internal note. The next person to compare the payrun with the invoice will otherwise assume one of them is wrong, and <a href='/resources/invoice-query-triage/'>working through a client query about an invoice</a> starts with exactly that comparison."
+      ]
+    },
+    {
+      "h2": "Write the reason once",
+      "p": [
+        "One line per correction: what was wrong, who found it, what was done, which period carries it. Ten corrections a year is a short page, and it is the page that answers a question six months later when the guard, the accountant and the client all ask the same thing in different words.",
+        "Keep it beside the payrun summary for the period, not in a chat thread. <a href='/resources/guard-payroll-from-attendance/'>How a payrun is built from attendance</a> explains which rows the correction has to reach before the next rebuild."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "A payrun reads approved attendance, and its detail shows where each guard's hours came from.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "Client invoices are raised from a final payrun, so the hours on the invoice are the hours in that payrun.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "No payment is taken and no payslip is issued by the app.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/guard-payroll-from-attendance/",
+    "https://patrovex-site.netlify.app/resources/timesheet-dispute-pack/"
+  ],
+  "excluded": [
+    {
+      "item": "Rules on deducting an overpayment from wages",
+      "why": "Set by local employment law and the contract. The page says to agree it in writing; it does not state a legal limit."
+    },
+    {
+      "item": "Reopening a finalised payrun inside the app",
+      "why": "The workflow described is a correction in the next period, which is what the product supports cleanly."
+    }
+  ]
+}

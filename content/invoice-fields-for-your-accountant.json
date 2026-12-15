@@ -1,0 +1,83 @@
+{
+  "path": "/resources/invoice-fields-for-your-accountant/",
+  "group": "payroll",
+  "title": "The invoice fields your accountant will ask about | Patrovex",
+  "description": "The fields on a guard invoice that decide how it is filed and taxed, who confirms them, and what to settle before the first invoice goes out.",
+  "h1": "The invoice fields your accountant will ask about",
+  "lede": "An invoice with the right hours and the wrong reference is an invoice that comes back. The fields are boring, they are decided once, and they cost a week when they are decided late.",
+  "blocks": [
+    {
+      "h2": "The fields that are not about hours",
+      "bullets": [
+        "The invoice number, from a series that does not repeat and does not skip without a note.",
+        "The client's legal name and billing address, as the client's accounts team holds them.",
+        "The client's purchase order or contract reference, where they require one to pay.",
+        "The period the invoice covers, stated as dates rather than as a month name.",
+        "The service described in the client's own words for it, since that is what their accounts code will be checked against.",
+        "Your own registration details, in the form the accountant confirms they should appear."
+      ]
+    },
+    {
+      "h2": "Decide the series once",
+      "p": [
+        "One series for invoices, one for credit notes, and no reuse of a number. If a number is issued and cancelled, the credit note carries the reference rather than the number being reused.",
+        "This is the field that causes the most work later, because a gap in a series is a question from an accountant or an auditor, and the answer has to be a document rather than a memory. <a href='/resources/invoice-query-triage/'>Working through a client query about an invoice</a> assumes the number is stable."
+      ]
+    },
+    {
+      "h2": "The registration questions",
+      "p": [
+        "Whether a registration number appears on the invoice, which one, and where it sits on the page, depends on where the service is delivered and where the company is registered. That is a question for the accountant, and the answer changes when the rules change.",
+        "Ask it before the first invoice, write the answer down with the date, and check it once a year. A field that was right two years ago is the kind of error that surfaces during a reconciliation rather than at the time. <a href='/resources/guard-payroll-from-attendance/'>How the payrun the invoice comes from is built</a> is the payroll side of the same conversation."
+      ]
+    },
+    {
+      "h2": "Match the client's paperwork, not your template",
+      "p": [
+        "A client with a purchase order process will not pay an invoice without the number on it. A client with a cost centre wants it in a named field, not in a note. Ask for one of their invoices or a sample of what they accept, and copy the layout of the fields.",
+        "That single step prevents most of the back and forth that makes a thirty day term behave like sixty. <a href='/resources/security-guard-contract-checklist/'>The contract checklist</a> covers the timing side; this page is the paperwork that decides whether the timing works."
+      ]
+    },
+    {
+      "h2": "What to keep with each invoice",
+      "p": [
+        "The invoice as sent, the credit notes against it, the purchase order or contract reference, and the payrun it came from. Four items, in one place, for each invoice.",
+        "That is what makes a query answerable in a day and a reconciliation possible at year end. <a href='/resources/guard-payroll-from-attendance/'>How the payrun the invoice came from is built</a> explains why the fourth item is the one that proves the hours."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "The invoice is raised from a final payrun with the client, site, period and hours. It does not hold a client's purchase order, a registration field or a numbering series you can configure, and it does not send anything. <a href='/payroll-and-invoices/'>Payroll and invoices</a> is the document; the fields around it are added in your own process."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "An invoice is raised from a final payrun, at the contract rate for the site, for the period it covers.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "Invoices are downloaded or printed and sent by the company; nothing is emailed from the app.",
+      "screen": "/payroll-and-invoices/"
+    },
+    {
+      "text": "The app does not hold client purchase orders or a configurable invoice number series.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/payroll-and-invoices/",
+    "https://patrovex-site.netlify.app/resources/invoice-query-triage/"
+  ],
+  "excluded": [
+    {
+      "item": "Which registration number is required and where",
+      "why": "Depends on local tax rules and on the company's registrations. The page tells the reader to confirm it with the accountant and states no requirement."
+    },
+    {
+      "item": "A configurable invoice template",
+      "why": "Not built."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "path": "/resources/payroll-cash-flow-cycle/",
+  "group": "payroll",
+  "title": "Paying guards before the client pays you | Patrovex",
+  "description": "How to work out the gap between the pay date and the client payment date, and the three levers that shorten it without breaking the contract.",
+  "h1": "Paying guards before the client pays you",
+  "lede": "Every guard company funds its own payroll for some part of the month. The number that matters is how many days of wages that is, and whether it is growing.",
+  "blocks": [
+    {
+      "h2": "Work out the gap in days",
+      "p": [
+        "Take the date guards are paid. Take the date the client's payment actually lands, not the date the contract says it should. The difference is the gap, and multiplied by a day of wages it is the amount the company has to have available.",
+        "Do it for each client rather than for the company as a whole. A single average hides the client who pays in sixty days behind the three who pay in fifteen, and the average is not the one that causes the problem."
+      ]
+    },
+    {
+      "h2": "Three levers, in order of how easy they are",
+      "p": [
+        "Invoice earlier. If the contract allows an invoice mid period, or on the day the period closes rather than at month end, the whole cycle moves forward by however many days that is, and it costs nothing to ask.",
+        "Shorten the terms at renewal. This is the durable fix, and <a href='/resources/security-guard-contract-checklist/'>the contract checklist</a> is where to work out what to ask for.",
+        "Reduce the pay lag rather than the payment lag. Paying on a shorter cycle after the period closes is a benefit to guards, and it makes the gap worse. The reverse, paying later, moves the cost onto the people least able to carry it."
+      ]
+    },
+    {
+      "h2": "The early warning signs",
+      "bullets": [
+        "One client's payment date slipping by a few days each month, which never looks like a problem in any single month.",
+        "A growing list of small credit notes, which usually means invoices are being raised before the exceptions are settled.",
+        "A month where the payrun is built late because the attendance was not approved, which pushes the invoice later and the payment with it.",
+        "Overtime rising at the same time as the gap widens, because both are symptoms of a roster that is being held together at short notice."
+      ]
+    },
+    {
+      "h2": "What the gap is not",
+      "p": [
+        "It is not the same as profit. A company can be profitable on paper and short of cash every month, because the invoices are earned before they are paid. Confusing the two is how a healthy contract ends up in a cash crisis.",
+        "It is also not fixed by working harder. More sites with the same terms means a bigger gap, not a smaller one, unless the terms or the invoicing rhythm change with them."
+      ]
+    },
+    {
+      "h2": "Keep the two numbers in front of you",
+      "p": [
+        "Days of wages funded, and the payroll figure for the period. Both come from records the app already has: the payrun gives the wage figure, and the invoice and payment dates give the other side.",
+        "Review them monthly, in the same sitting as <a href='/resources/weekly-operating-cost-review/'>the cost review</a>, because a site that is losing money and paying late is the same problem arriving from two directions. <a href='/resources/guard-company-kpis/'>The numbers worth checking every morning</a> covers the daily version of the same discipline."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Patrovex does not track payments received, hold an ageing report or forecast cash. It holds the payrun and the invoice, which are the two figures the calculation starts from. <a href='/payroll-and-invoices/'>Payroll and invoices</a> is the screen, and the tracking is your own sheet."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun gives the wage figure for the period, and the invoice is raised from the same hours.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "The app does not record payments received and has no ageing or cash forecast report.",
+      "screen": "/payroll-and-invoices/"
+    },
+    {
+      "text": "Nothing is emailed to a client and no payment is taken by the app.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/weekly-operating-cost-review/",
+    "https://patrovex-site.netlify.app/resources/invoice-query-triage/"
+  ],
+  "excluded": [
+    {
+      "item": "Borrowing or credit options to cover the gap",
+      "why": "A commercial decision with real cost. The page does not recommend a finance product."
+    },
+    {
+      "item": "A cash flow or ageing report in the app",
+      "why": "Not built."
+    }
+  ]
+}

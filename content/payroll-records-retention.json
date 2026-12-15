@@ -1,0 +1,84 @@
+{
+  "path": "/resources/payroll-records-retention/",
+  "group": "payroll",
+  "title": "The payroll records to keep, and who decides for how long | Patrovex",
+  "description": "An inventory of the payroll records a guard company holds, who owns each one, and how to get a retention period that is sourced rather than guessed.",
+  "h1": "The payroll records to keep, and who decides for how long",
+  "lede": "Nobody regrets keeping a payrun summary. Companies regret not being able to say why they kept one for nine years, or why they deleted one after two.",
+  "blocks": [
+    {
+      "h2": "The records this work produces",
+      "bullets": [
+        "Payrun summaries by period, with hours, overtime and totals for each guard and each site.",
+        "Approved attendance behind each payrun, including the clock times and the exceptions that were resolved.",
+        "The pay rules in force for each period: threshold, multiplier, currency.",
+        "Client invoices raised from those payruns, and any credit note that corrected one.",
+        "Advance and recovery schedules, with the signed agreements behind them.",
+        "The change log, if you keep one, because it explains why two periods used different figures."
+      ]
+    },
+    {
+      "h2": "Ask three people, get three answers",
+      "p": [
+        "The accountant will give you a period set by tax law. The labour authority's requirement may be different and may be longer. The contract with the client may require records to be available for the length of the contract plus a period after it.",
+        "Where they differ, the longest applies for the records that fall under all three, and the others apply to the rest. That is a decision to write down once, with the source for each period named. <a href='/resources/record-retention-schedule/'>Building a record retention schedule</a> is the general version of this exercise, and the payroll records are the part of it with the clearest legal driver."
+      ]
+    },
+    {
+      "h2": "One inventory, one owner",
+      "p": [
+        "List the records, the format they exist in, where they are kept, who can open them, and the period with its source. One line each. The inventory is more useful than the policy, because it can be checked against what is actually on a disk.",
+        "Give the whole inventory one owner. Records split between an accountant, an office manager and a folder on somebody's laptop are records that will be incomplete at the moment they are needed."
+      ]
+    },
+    {
+      "h2": "The two questions a period has to answer",
+      "p": [
+        "Can we produce this record if it is asked for inside the period? That is a test of access, not of storage. A backup nobody can restore is not a record.",
+        "Can we show it was not altered after the fact? For payroll, that means the approved attendance and the payrun that was built from it are kept together, so a later reader can see both rather than a total on its own."
+      ]
+    },
+    {
+      "h2": "Deleting on purpose",
+      "p": [
+        "A retention schedule that never deletes anything is a storage policy. When a period expires, delete the record deliberately, log the deletion, and keep the log for as long as the schedule says.",
+        "The exception is anything under a dispute, a query or an investigation, which stays until that is closed. Write that exception into the schedule, because it is the one everybody forgets under pressure."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no retention setting, no archive and no automatic deletion in Patrovex. Records stay until somebody removes them, and a data export is a manual request rather than a button, as <a href='/faq/'>the questions we get asked</a> describes.",
+        "The app also holds the records in one place rather than several, which is the part that makes a schedule enforceable. <a href='/resources/guard-document-register/'>The register of guard documents</a> is the same idea for licences and identity records."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Payruns, approved attendance and invoices stay in the app until somebody removes them; there is no retention setting.",
+      "screen": "/payroll-and-invoices/"
+    },
+    {
+      "text": "Data export is a manual request rather than a button in the app.",
+      "screen": "/faq/"
+    },
+    {
+      "text": "The payrun detail shows where each guard's hours came from, so the approved attendance can be read beside the total.",
+      "screen": "App: Payroll, payrun detail"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/record-retention-schedule/",
+    "https://patrovex-site.netlify.app/faq/"
+  ],
+  "excluded": [
+    {
+      "item": "Retention periods",
+      "why": "Set by tax law, labour rules and the client contract, and they differ by place and by record. The page explains how to source a period, and states none."
+    },
+    {
+      "item": "A retention or archive feature in the app",
+      "why": "Not built."
+    }
+  ]
+}

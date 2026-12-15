@@ -1,0 +1,86 @@
+{
+  "path": "/resources/new-site-cost-estimate/",
+  "group": "payroll",
+  "title": "Costing a new site before you quote it | Patrovex",
+  "description": "The site walk, the hours model, the costs that are easy to miss, and the questions to ask a client before a number leaves your desk.",
+  "h1": "Costing a new site before you quote it",
+  "lede": "A quote takes an hour and the contract lasts a year. Most of the difference between a good contract and a bad one is decided in that hour, by what was asked and what was assumed.",
+  "blocks": [
+    {
+      "h2": "Walk the site, or send someone who will",
+      "p": [
+        "A post is not a number of hours. It is a gate, a lobby, a yard, a distance between checkpoints, and a walk from the nearest place a guard can park. Two sites with the same hours can need different numbers of guards.",
+        "What the walk is for: how many posts there are, whether one guard can cover them, where a relief guard would sit, whether there is a break room, and how long handover actually takes at that site rather than in general."
+      ]
+    },
+    {
+      "h2": "Build the hours model before the rate",
+      "bullets": [
+        "Post hours the client wants: which posts, which days, which hours, including weekends and public holidays.",
+        "Rest days and leave, and who covers them. This is where relief comes from, and it is the line most quotes leave out.",
+        "Breaks: paid on post, or covered by relief. If relief covers them, the relief hours are a cost.",
+        "Handover: inside the shift or paid on top of it.",
+        "Travel time between sites for a mobile or multi-site post, where the guard is paid for it.",
+        "The supervisor visits the site will need each month, with travel."
+      ]
+    },
+    {
+      "h2": "The one-off costs nobody quotes",
+      "p": [
+        "Recruitment. Guards for a new site may need to be hired, and hiring costs money before the first invoice. If existing guards move across, the site they left needs cover.",
+        "Licences and checks. Every guard on the site needs a current licence and whatever checks the client requires. That is time and fees, and a delay if a check is not already in place.",
+        "Kit. Uniforms, radios, torches, a phone, keys and a logbook. Small for one guard, multiplied by the number of guards and by turnover.",
+        "Setup and training. Site induction, post orders, patrol routes, and the supervisor time to write them. This happens before the contract earns anything."
+      ]
+    },
+    {
+      "h2": "Ask the client the awkward questions early",
+      "p": [
+        "Who covers breaks, and does the client expect the post covered during them? What happens on a public holiday, and is it billed at the normal rate? Who does the client call at two in the morning, and does that person expect a written report afterwards?",
+        "The most useful question is about the previous provider: what went wrong, and what did the client think of the price. A client who left over price will leave over price again, and a client who left over reporting will pay for reporting. <a href='/resources/site-manager-security-briefing/'>Briefing the site manager</a> is where those expectations become a shared document."
+      ]
+    },
+    {
+      "h2": "Write the assumptions into the quote",
+      "p": [
+        "Every quote rests on assumptions: this many posts, this pattern, this break arrangement, this notice for changes. Put them in the quote as a short list. When the client later asks for an extra post on Saturdays, the conversation starts from an agreed assumption instead of from an argument about what the original price included.",
+        "Then check the first month of payruns at the site against the model. If paid hours for each covered hour came in above the assumption, you have a year to fix the roster or reprice, and you will know in month one rather than month twelve. <a href='/resources/new-client-site-handoff/'>The handover of a new site</a> is the moment to set that baseline."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no quoting, estimating or contract modelling in Patrovex. The app starts once there is a site, a client, a roster and attendance. Everything on this page happens before that, in your own sheet.",
+        "<a href='/resources/weekly-operating-cost-review/'>The weekly cost review</a> is where the model meets the real payrun for the first time."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "A site record holds the client, address and geofence radius, and shifts, attendance, patrols and reports all point at it.",
+      "screen": "App: Sites"
+    },
+    {
+      "text": "Once a site is running, the payrun shows hours for the site and the invoice is raised from the same hours.",
+      "screen": "App: Payroll"
+    },
+    {
+      "text": "The app does not produce quotes or cost estimates.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/weekly-operating-cost-review/",
+    "https://patrovex-site.netlify.app/resources/new-client-site-handoff/"
+  ],
+  "excluded": [
+    {
+      "item": "Standard pricing for a post",
+      "why": "No verified figures. Any number would be invented."
+    },
+    {
+      "item": "A quote template",
+      "why": "Belongs in the company's own commercial documents, not in a product guide."
+    }
+  ]
+}

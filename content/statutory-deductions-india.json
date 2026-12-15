@@ -1,0 +1,86 @@
+{
+  "path": "/resources/statutory-deductions-india/",
+  "group": "payroll",
+  "title": "Statutory deductions in a guard payrun: what to record | Patrovex",
+  "description": "The records a guard company needs for retirement, medical and state levies on pay, who confirms the current rule, and why the payrun does not calculate any of it.",
+  "h1": "Statutory deductions in a guard payrun: what to record",
+  "lede": "The payrun calculates what the company owes a guard. What is withheld from that figure is a different calculation, run on different rules, and it belongs to your accountant's process.",
+  "blocks": [
+    {
+      "h2": "Three kinds of deduction sit outside the payrun",
+      "p": [
+        "Contributions to retirement and medical schemes that apply to an establishment of your size. A state levy on employment, where one applies. And tax withheld at source from the wage.",
+        "Each has its own rules about who is covered, what counts as wages for the calculation, and when it is due. Those rules change, and they change without asking whether your payrun template has been updated. This page does not state any of the rates or thresholds, on purpose: the current rule is confirmed with the accountant or the authority that administers it."
+      ]
+    },
+    {
+      "h2": "What the payrun gives the accountant",
+      "p": [
+        "The figure the deductions are calculated from is the wage, and the wage comes from approved attendance. That is the useful output: a period, a guard, the hours, the overtime and the gross figure, in a form that can be checked against attendance rather than taken on trust.",
+        "Overtime matters here more than it looks. If overtime is part of what the rule counts as wages, then a payrun that hides overtime in a total produces a deduction that is wrong in the same direction every month. <a href='/resources/overtime-and-pay-maths/'>The arithmetic behind the payrun</a> explains why the overtime line is kept separate."
+      ]
+    },
+    {
+      "h2": "The records to keep beside the payrun",
+      "bullets": [
+        "The payrun summary for the period, with hours, overtime and gross for each guard.",
+        "The deduction schedule the accountant worked from, with its own totals.",
+        "Enrolment records: who is covered, from which date, and the identifier the scheme issued.",
+        "The remittance evidence for each period, kept with the payrun it relates to.",
+        "Any guard who is excluded from a scheme, with the reason, because the reason is what gets questioned later."
+      ]
+    },
+    {
+      "h2": "Where guard companies get caught",
+      "p": [
+        "Coverage changing when the headcount crosses a line, and nobody noticing until a notice arrives. New guards enrolled a month late because the joining paperwork was completed after the first payrun. A guard working at two sites in the same period, counted twice or not at all.",
+        "None of these are payrun errors. They are administrative gaps that appear as a payrun problem because that is where the number shows up. A monthly check of who joined, who left and who is covered catches all three."
+      ]
+    },
+    {
+      "h2": "Keep the calculation and the record apart",
+      "p": [
+        "It is tempting to put a deduction column into the payrun and be done with it. The risk is that the rule changes and the column quietly keeps applying last year's figure, because nobody owns the number.",
+        "Keeping the calculation in the accountant's process and the record beside the payrun means the rule has an owner, and the payrun stays a record of what was earned. <a href='/resources/record-retention-schedule/'>Building a record retention schedule</a> is where the periods for both are decided."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Patrovex does not calculate contributions, withhold tax, produce a payslip or file anything. The payrun is the arithmetic from attendance and the record of it. <a href='/resources/guard-payroll-from-attendance/'>How a payrun is built</a> sets out exactly what it does cover, and the honest list is short."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun shows hours, overtime and total pay for each guard, and its detail shows where the hours came from.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "The app does not calculate deductions, withhold tax, issue payslips or file returns.",
+      "screen": "/payroll-and-invoices/"
+    },
+    {
+      "text": "Amounts are in one currency for the company, set once on the pay rules screen.",
+      "screen": "App: Payroll, pay rules"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/payroll-and-invoices/",
+    "https://patrovex-site.netlify.app/resources/guard-payroll-from-attendance/"
+  ],
+  "excluded": [
+    {
+      "item": "Rates, thresholds, coverage limits and due dates",
+      "why": "These change and are jurisdiction specific. Stating them as fact would be wrong within a year, and the page is about the record rather than the rate."
+    },
+    {
+      "item": "Which scheme applies to a given company",
+      "why": "Depends on size, state and registration. That is a question for the accountant, not a product guide."
+    },
+    {
+      "item": "A deductions feature in the app",
+      "why": "Not built."
+    }
+  ]
+}

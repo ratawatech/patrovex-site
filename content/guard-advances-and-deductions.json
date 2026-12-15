@@ -1,0 +1,82 @@
+{
+  "path": "/resources/guard-advances-and-deductions/",
+  "group": "payroll",
+  "title": "Advances, kit and deductions from pay | Patrovex",
+  "description": "How to record an advance, a uniform charge or a recovery against a guard's pay so the figure on the payrun can be explained months later.",
+  "h1": "Advances, kit and deductions from pay",
+  "lede": "A deduction is the fastest way to turn a routine payday into a dispute, and the slowest to untangle afterwards. What makes the difference is whether there was a written agreement before the money moved.",
+  "blocks": [
+    {
+      "h2": "Three things companies deduct for",
+      "p": [
+        "An advance paid before a wage is due, recovered over one or more periods. This is the most common, and the one most often handled on a message and a memory.",
+        "Kit: a uniform, a torch, a phone, or a deposit held against equipment coming back. Sometimes charged up front, sometimes recovered when an item is lost.",
+        "A recovery: an overpayment, a fine the guard has agreed to, or damage where the guard has accepted responsibility."
+      ]
+    },
+    {
+      "h2": "Write the agreement before the money moves",
+      "p": [
+        "For an advance, the agreement is simple: the amount, the number of periods it is recovered over, and what happens if the guard leaves before it is repaid. Written and signed before the money is handed over, not after.",
+        "For kit, the agreement is the issue sheet: what was given, when, its condition, and what it costs if it is not returned. A guard signing for a uniform on day one is normal and takes a minute. Reconstructing that conversation in month eight does not work at all.",
+        "For a recovery, the agreement is the guard's written acceptance of the amount. Without it, the deduction is an argument with a payslip attached."
+      ]
+    },
+    {
+      "h2": "Keep the recovery schedule where the payrun can see it",
+      "p": [
+        "A recovery of a fixed amount over a fixed number of periods needs a schedule, not a memory. Keep a line for each open advance: guard, amount, amount recovered so far, periods remaining, and the date it closes.",
+        "The payrun itself does not know about advances. It calculates pay from attendance, so an advance recovery is an adjustment made after the payrun and recorded beside it. That is exactly why the schedule has to be its own document. <a href='/resources/guard-payroll-from-attendance/'>How the payrun is built from attendance</a> explains what it does and does not read."
+      ]
+    },
+    {
+      "h2": "The end of employment case",
+      "p": [
+        "Most problems with advances appear when a guard leaves mid recovery. The remaining balance either comes out of the final pay, with the guard's written agreement, or it is written off.",
+        "Decide which before it happens, and put it in the offer letter. A clause that says any outstanding advance is recovered from the final settlement, signed at the start, is a different conversation from a deduction discovered on the last day. What you can actually deduct, and how much, is set by local employment law, so confirm the wording with the accountant or the authority before it is used."
+      ]
+    },
+    {
+      "h2": "What not to deduct",
+      "p": [
+        "Anything that is a cost of doing business. A client's penalty passed on to the guard, a shortfall in a cash count nobody investigated, or equipment that wore out in normal use are company costs, not deductions.",
+        "Deducting them produces a complaint that costs more than the amount, and it gives every other guard a reason to distrust the payslip. If a guard has genuinely caused a loss and accepted it in writing, that is a recovery with an agreement behind it. If not, it is a company cost with a bad temper attached."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no advance, loan or deduction field in Patrovex, and the payrun does not apply one. Pay is calculated from approved attendance at the rules you set. Advances and recoveries are tracked in your own schedule and reflected in what you pay, and <a href='/resources/guard-equipment-readiness/'>checking equipment back in</a> is where the kit side of the same record starts.",
+        "Where a recovery turns into a disagreement, <a href='/resources/timesheet-dispute-pack/'>the records for a dispute about hours</a> is the shape of the answer: the agreement, the amounts, and the dates, in one message."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun calculates pay from approved attendance at the overtime threshold and multiplier set for the company.",
+      "screen": "App: Payroll, pay rules"
+    },
+    {
+      "text": "There is no advance or deduction field in the app and the payrun does not apply one.",
+      "screen": "/payroll-and-invoices/"
+    },
+    {
+      "text": "No payment is taken and no payslip is issued by the app.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/guard-equipment-readiness/",
+    "https://patrovex-site.netlify.app/payroll-and-invoices/"
+  ],
+  "excluded": [
+    {
+      "item": "How much may lawfully be deducted from a wage",
+      "why": "Set by local employment law and it changes. The page says to confirm with the accountant or the authority and states no limit."
+    },
+    {
+      "item": "An advances or deductions feature in the app",
+      "why": "Not built."
+    }
+  ]
+}

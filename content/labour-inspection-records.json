@@ -1,0 +1,84 @@
+{
+  "path": "/resources/labour-inspection-records/",
+  "group": "payroll",
+  "title": "What a labour inspection asks for, and where it lives | Patrovex",
+  "description": "The employment records a guard company is usually asked to produce, which of them the app already holds, and the gaps to close before anybody asks.",
+  "h1": "What a labour inspection asks for, and where it lives",
+  "lede": "An inspection is a records exercise with a deadline attached. The company that can produce the register, the wage record and the attendance in an afternoon has a short visit; the one that cannot has a long one.",
+  "blocks": [
+    {
+      "h2": "The shape of the request",
+      "p": [
+        "Whatever the local rules are called, an inspector is usually asking three things: who works here and on what terms, what each of them was paid and for which hours, and whether the records required by the applicable rules are being kept.",
+        "The list of registers and their formats is set locally, and it changes. Take the current list from the authority or the labour consultant rather than from a template found online, and check it once a year."
+      ]
+    },
+    {
+      "h2": "What the app already holds",
+      "bullets": [
+        "The guard record: name, phone, role, licence number and expiry, active status.",
+        "The roster: who was scheduled, at which site, for which hours.",
+        "Attendance: clock-in and clock-out times, the minutes late or early, and refusals where a guard was outside the site geofence.",
+        "The payrun: hours, overtime and totals for each guard for the period.",
+        "The site record: client, address and geofence, which shows where the work was performed."
+      ]
+    },
+    {
+      "h2": "What it does not hold",
+      "p": [
+        "Employment contracts, identity and address records, qualification certificates, wage payment evidence and the statutory registers themselves. Those live in the company's files, and the app is not a substitute for them.",
+        "The gap is worth writing down before an inspector finds it. A one page list of what is held where, with the gaps marked, is the difference between a prepared company and a surprised one. <a href='/resources/guard-document-register/'>The register of guard documents</a> is where the identity, licence and certificate records belong."
+      ]
+    },
+    {
+      "h2": "The three that are usually thin",
+      "p": [
+        "Wage evidence. The payrun shows what was calculated, not what was paid. Bank transfer records or signed acknowledgements are the other half, and they are usually kept somewhere else.",
+        "Attendance for periods before the app was in use. If the company moved from paper, the paper still has to exist for as long as the rule requires, and somebody has to know which box it is in.",
+        "Guards who work across several sites. Attendance is recorded for each site, so a single guard's total for a period has to be assembled from more than one place. That is a query, not a report."
+      ]
+    },
+    {
+      "h2": "Prepare the pack, not the panic",
+      "p": [
+        "Build the pack once, keep it current, and name the person who assembles it. The pack is a contents page and the records behind it: guard list, roster, attendance and payruns for the period in question, plus the company's own statutory records.",
+        "Keep it in a form that can be produced in a day. An inspection that arrives on a Monday should not need a week of searching, and the same pack answers a client audit and a dispute with a guard. <a href='/resources/client-record-request/'>A request for records from a client</a> is the commercial version of the same request."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no inspection pack, no statutory register and no report built for an authority. The records are on screen and are pulled by hand, and a data export is a manual request as <a href='/faq/'>the questions we get asked</a> describes.",
+        "What the app does give you is the half of the pack that is hardest to reconstruct: what was worked, where, and what it was paid at."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Guard records hold name, phone, role, licence number and expiry, and active status.",
+      "screen": "App: Guards"
+    },
+    {
+      "text": "Attendance records the clock times, the minutes against the rostered start, and a refused clock-in with the distance from the site.",
+      "screen": "App: Attendance"
+    },
+    {
+      "text": "There is no statutory register or inspection pack in the app; data export is a manual request.",
+      "screen": "/faq/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/guard-records/",
+    "https://patrovex-site.netlify.app/faq/"
+  ],
+  "excluded": [
+    {
+      "item": "The registers and formats required by law",
+      "why": "Set locally and they change. The page says to take the current list from the authority or the labour consultant and states none of them."
+    },
+    {
+      "item": "Retention periods for employment records",
+      "why": "Jurisdiction specific. The page points at the schedule rather than stating a period."
+    }
+  ]
+}

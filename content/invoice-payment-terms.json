@@ -1,0 +1,79 @@
+{
+  "path": "/resources/invoice-payment-terms/",
+  "group": "payroll",
+  "title": "Payment terms that fit a payroll cycle | Patrovex",
+  "description": "Set terms that line up with the date guards are paid, decide how often to invoice, and put the deposit question to a new client before the first shift.",
+  "h1": "Payment terms that fit a payroll cycle",
+  "lede": "Guards are paid on a date. The client pays on a date. When the second date is later than the first, the company funds the gap, and the size of that gap is decided by the terms in the contract.",
+  "blocks": [
+    {
+      "h2": "Start from the pay date, not from habit",
+      "p": [
+        "Write down the date guards are paid and the date the client is expected to pay. The difference is how long the company carries the cost of the work, and it is the single most useful number in a contract negotiation.",
+        "Most companies inherit terms from a template and never check them against the pay cycle. A contract with thirty days from invoice, invoiced at month end, pays for work that is already a month old. That is a longer gap than it looks when it is written as a number on a page."
+      ]
+    },
+    {
+      "h2": "Decide how often you invoice",
+      "p": [
+        "Invoicing each month is the simplest to administer and the longest to wait for. Invoicing every two weeks shortens the gap and doubles the admin, and some clients will not process an invoice mid month at all.",
+        "Whichever you choose, invoice on the same day each period. A client's accounts department pays what arrives on a predictable schedule faster than what arrives whenever the payrun is finished, and <a href='/resources/guard-payroll-from-attendance/'>the payrun</a> is what the invoice is built from in any case."
+      ]
+    },
+    {
+      "h2": "Put the terms in the contract, not the covering email",
+      "p": [
+        "Payment terms belong in the contract: the period covered, when the invoice is raised, how long the client has to pay, and what happens when a query is raised. An email that says payment within thirty days is not a term, it is a hope.",
+        "The same clause should say what happens to a disputed line. If the whole invoice waits for one query, one argument stops all the money. The better arrangement is that undisputed lines are paid and the queried line is settled separately, and that has to be agreed in advance."
+      ]
+    },
+    {
+      "h2": "The deposit question for a new client",
+      "p": [
+        "A new client with a large site is a company funding a month of wages before it has been paid anything. A deposit or an advance for the first period is normal in that situation, and asking for it before the first shift is a different conversation from asking after the first invoice.",
+        "If the client will not agree to one, that is information. It may be a finance process that cannot pay in advance, or it may be a company that pays late. Ask what happened with the previous provider and listen to the answer. <a href='/resources/security-guard-contract-checklist/'>The contract checklist</a> has a line for it."
+      ]
+    },
+    {
+      "h2": "What to do when the terms are already signed",
+      "p": [
+        "Most companies read this page with a contract already running. The terms are what they are until renewal, so the work is to make the current terms behave: invoice on the earliest day the contract allows, send to the address the accounts team actually reads, and know which invoices are overdue before the client tells you.",
+        "That last habit is worth building even when the terms are generous. <a href='/resources/invoice-query-triage/'>Answering a query about an invoice</a> is easier in week one than in week six, and a client who raises a query is usually a client who will pay once it is settled."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Invoices are raised from a final payrun and nothing is emailed to the client from inside the app. There is no payment collection, no reminder schedule and no statement run. <a href='/payroll-and-invoices/'>Payroll and invoices</a> produces the document; sending it, and chasing it, is your process."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Client invoices are raised from a final payrun at the contract rate for each site, and are downloaded or printed to send.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "No payment is taken and nothing is emailed to a client from inside the app.",
+      "screen": "/payroll-and-invoices/"
+    },
+    {
+      "text": "Invoices read the same hours as the payrun, so the hours on the invoice can be traced to attendance.",
+      "screen": "App: Payroll, Invoices"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/payroll-and-invoices/",
+    "https://patrovex-site.netlify.app/resources/invoice-query-triage/"
+  ],
+  "excluded": [
+    {
+      "item": "Statutory limits on payment terms between businesses",
+      "why": "Set by local commercial law and it changes. The page describes how to set terms, not what a court would enforce."
+    },
+    {
+      "item": "A collections or reminder feature",
+      "why": "Not built."
+    }
+  ]
+}

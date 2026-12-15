@@ -1,0 +1,86 @@
+{
+  "path": "/resources/payroll-change-log/",
+  "group": "payroll",
+  "title": "A change log for pay rules and rates | Patrovex",
+  "description": "Who changed the pay rules, when it took effect and which period it applies to: a short log that answers the question a payrun raises months later.",
+  "h1": "A change log for pay rules and rates",
+  "lede": "Every payrun that looks wrong six months later was usually right when it was built. What is missing is the note saying which rule was in force on the day.",
+  "blocks": [
+    {
+      "h2": "What goes in the log",
+      "bullets": [
+        "The setting or rate that changed: the overtime threshold, the multiplier, a site's contract rate, the currency.",
+        "The old figure and the new one.",
+        "The date it took effect, and the pay period it lands in.",
+        "Who made the change, and who approved it.",
+        "Why, in one line, because the why is the part nobody remembers."
+      ],
+      "p": [
+        "Five fields, one line for each change. The line takes less time to write than the conversation it prevents."
+      ]
+    },
+    {
+      "h2": "The settings that change quietly",
+      "p": [
+        "The pay rules screen holds the overtime threshold and multiplier, and one currency for the company. Those three settings decide every payrun that follows, and a change to any of them does not announce itself on the screen or in the next payrun.",
+        "That is the argument for the log. A threshold that moves from eight hours to nine changes the overtime line on every long shift in the company, and the first person to notice is usually a guard looking at a payslip."
+      ]
+    },
+    {
+      "h2": "Contract rates belong in the same log",
+      "p": [
+        "A site's contract rate is set with the client, not in the pay rules screen, but it decides the invoice from the same payrun. When the rate and the wage move in the same month, the log is where the two are read together.",
+        "It is also the answer to a client query about a rate change. One line with a date and a name settles a question that would otherwise need the contract, the emails and a phone call. <a href='/resources/invoice-query-triage/'>Working through a client query about an invoice</a> starts from the same record."
+      ]
+    },
+    {
+      "h2": "Keep it where the payrun can be read with it",
+      "p": [
+        "A log in a shared document that nobody opens is a log that does not exist. Keep it beside the payrun summaries, one page for the year, newest at the top, and read it before building the first payrun after any change.",
+        "One page a year is enough. If it grows past that, the problem is not the log, it is the number of changes, and <a href='/resources/guard-payroll-from-attendance/'>how a payrun is built from attendance</a> explains which of them reach the money.",
+        "Write the entry on the day of the change, not at the end of the period. The date is the part that gets lost, and without it the log only says something changed, which is the part everybody already knew."
+      ]
+    },
+    {
+      "h2": "Why an approver reads it",
+      "p": [
+        "The person who approves the payrun is the last check before the figures leave the company. They should be able to see, on one page, whether anything changed since the last period and whether the change was meant to apply now.",
+        "That is a two minute read. Without it, the approver is checking arithmetic and not decisions, which is the part a machine already does. <a href='/resources/attendance-exception-queue/'>The exception queue</a> is the other two minute read before a payrun."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no audit trail of settings changes and no version history on the pay rules screen. The app applies what is set when the payrun is built. The log is a document you keep, and <a href='/payroll-and-invoices/'>payroll and invoices</a> is where the figures it explains are produced."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The pay rules screen holds the overtime threshold, the multiplier and the currency, and the payrun applies them.",
+      "screen": "App: Payroll, pay rules"
+    },
+    {
+      "text": "The app does not keep a history of changes to those settings.",
+      "screen": "/payroll-and-invoices/"
+    },
+    {
+      "text": "Invoices are raised from a final payrun at the contract rate for each site.",
+      "screen": "App: Payroll, Invoices"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/overtime-and-pay-maths/",
+    "https://patrovex-site.netlify.app/payroll-and-invoices/"
+  ],
+  "excluded": [
+    {
+      "item": "A settings audit trail in the app",
+      "why": "Not built. The page describes a document the company keeps."
+    },
+    {
+      "item": "How long to keep the log",
+      "why": "Follows the retention period the accountant sets for payroll records, which the page does not state."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "path": "/resources/paid-breaks-and-relief-hours/",
+  "group": "payroll",
+  "title": "Breaks, relief and the hours nobody bills | Patrovex",
+  "description": "Which breaks are paid, how relief cover appears in the roster and the payrun, and why the hours a guard is on site and the hours a client is billed rarely match.",
+  "h1": "Breaks, relief and the hours nobody bills",
+  "lede": "A twelve hour shift is not twelve hours of work, and a client paying for a covered post is not paying for a guard's dinner. The gap between the two is where margin quietly goes missing.",
+  "blocks": [
+    {
+      "h2": "Start with the contract, not the roster",
+      "p": [
+        "Two questions decide everything on this page. Does the client pay for the hours the post is covered, or the hours the guard is present? And is a break paid or unpaid?",
+        "Most security contracts bill coverage: the post is covered for twelve hours, so twelve hours are invoiced. Whether the guard is paid for all twelve depends on the break rule, and that difference is either the company's cost or the company's margin."
+      ]
+    },
+    {
+      "h2": "The three break arrangements",
+      "p": [
+        "A paid break on post means the guard eats at the desk and stays available. The hours are paid and billed, and the post is never uncovered.",
+        "An unpaid break with relief means another guard covers the post. The break is unpaid, the relief hours are paid, and the site costs more than the roster suggests at first reading.",
+        "An unpaid break with the post closed is rare on a security post. The guard leaves, the post is uncovered, and either the client agreed to it in writing or the client will complain the first time it happens."
+      ]
+    },
+    {
+      "h2": "Relief hours are real hours",
+      "p": [
+        "A relief guard who covers four breaks a night is working hours that appear on the payrun and may not appear on the invoice. If the contract bills one post for twelve hours, the relief hours come out of the margin unless the contract prices them in.",
+        "So relief has to be visible in two places before the period closes: on the roster, as its own shift or as cover recorded against the shift, and in the payrun, where the hours show against the site. Hours that are paid but not attributed to a site are the ones nobody can explain three months later.",
+        "The same hours are the reason <a href='/resources/weekly-operating-cost-review/'>the weekly cost review</a> compares paid hours with billed hours before drawing a conclusion about a site."
+      ]
+    },
+    {
+      "h2": "Handover is work",
+      "p": [
+        "The twenty minutes between shifts, where the outgoing guard walks the incoming one through what happened, is work even when it is not rostered. If it is not on the roster, it is not in the payrun unless the guard clocked in early, and an early clock-in shows as early rather than as handover.",
+        "Either put handover in the shift length or expect to pay for it as an exception every month. The second is not wrong, it is just harder to forecast. <a href='/resources/guard-shift-handover/'>What a shift handover has to carry</a> is worth deciding at the same time, because a handover with nothing in it is the easiest one to cut.",
+        "Who covers a post when the relief does not arrive is a scheduling problem, and <a href='/resources/guard-break-relief/'>covering breaks and relief</a> is where that side of it belongs. This page only decides whether the hours are paid."
+      ]
+    },
+    {
+      "h2": "What to check before the payrun",
+      "bullets": [
+        "Sites where paid hours exceed rostered hours by a consistent amount each week. That is relief or handover, and it should be named as one of them.",
+        "Breaks recorded as unpaid where no relief guard appears in the roster. Either somebody covered the post or nobody took a break.",
+        "Guards whose hours sit just under the overtime threshold every week. A break rule that shaves twenty minutes is also a rule that hides overtime.",
+        "A site with no client attached, where the hours cannot be invoiced to anybody at all."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no break field, no unpaid time deduction and no relief shift type. A shift is a guard, a site, a start and an end, and the payrun pays the attendance it is given. Break arrangements live in your contract and your roster, and the payrun reflects whichever of them you recorded.",
+        "<a href='/attendance/'>The attendance screen</a> shows what was clocked and the difference from the roster, which is the raw material for this decision rather than the decision itself."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun shows hours for each guard and each site, and its detail shows where each guard's hours came from.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "An early clock-in is shown as early, so handover time is visible rather than absorbed.",
+      "screen": "App: Attendance; guard timesheet"
+    },
+    {
+      "text": "A site with no client attached is flagged on the payrun, because its hours cannot be invoiced.",
+      "screen": "App: Payroll, payrun detail"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/guard-break-relief/",
+    "https://patrovex-site.netlify.app/resources/weekly-operating-cost-review/"
+  ],
+  "excluded": [
+    {
+      "item": "Break entitlements required by law",
+      "why": "Set by local employment law and by the contract. The page describes arrangements, not entitlements."
+    },
+    {
+      "item": "A break or unpaid time setting in the app",
+      "why": "Not built."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "path": "/resources/overtime-pre-approval/",
+  "group": "payroll",
+  "title": "Overtime you approve before it is worked | Patrovex",
+  "description": "Who can authorise extra hours, how a cover gap becomes a decision instead of a surprise on the payrun, and what to do about the hours nobody approved.",
+  "h1": "Overtime you approve before it is worked",
+  "lede": "Overtime is easy to authorise at three in the morning and hard to explain at month end. The difference between the two is whether anybody wrote down that they said yes.",
+  "blocks": [
+    {
+      "h2": "Extra hours arrive in three shapes",
+      "bullets": [
+        "A shift runs long because the relief did not arrive. Nobody chose it; the post had to stay covered.",
+        "A guard is asked to stay on, or to come in on a rest day. Somebody chose it.",
+        "A second site needs cover and the nearest guard is already at the end of a long week. Somebody chose it with less information than they needed."
+      ]
+    },
+    {
+      "h2": "Decide who can say yes",
+      "p": [
+        "If every supervisor can authorise overtime, the cost is set by whoever is on shift. If nobody can, guards stay on without authorisation and the payrun shows the hours anyway.",
+        "A workable rule is two levels. A supervisor can authorise to the end of the shift in front of them, and anything beyond that goes to the operations manager. Written down, that is enough for most companies, and it gives the operations manager a list to look at on Monday."
+      ]
+    },
+    {
+      "h2": "Make the authorisation visible in the record",
+      "p": [
+        "The payrun reads attendance, and attendance does not know whether anyone approved the extra hours. So the approval has to live somewhere a manager reads before the period closes: a note on the shift, a line in the supervisor's handover, or a short list kept for the week.",
+        "Whichever you use, it needs three things: the guard, the hours, and who authorised them. A note that says cover arranged is not an authorisation.",
+        "The handover is the natural place for it, because the supervisor writing it is the person who saw the shift run long. <a href='/resources/guard-shift-handover/'>What a shift handover should carry</a> lists the rest of what belongs in that note."
+      ]
+    },
+    {
+      "h2": "The unapproved hours",
+      "p": [
+        "Some overtime will always be unapproved. A relief guard does not arrive and the post cannot be left. That is a decision made under pressure, and the useful response is to record it as one and look at why the relief failed, not to refuse the hours.",
+        "Refusing to pay hours that were worked is the one response that turns a staffing problem into a dispute. <a href='/resources/timesheet-dispute-pack/'>The records for a dispute about hours</a> are also the records that show an unapproved long shift was real.",
+        "Where the same site produces unapproved long shifts every month, the cause is usually the cover plan rather than the guards. <a href='/resources/reducing-no-shows/'>Reducing no-shows before the client calls</a> is the other end of the same problem."
+      ]
+    },
+    {
+      "h2": "What the payrun shows you",
+      "p": [
+        "Overtime appears after the threshold and multiplier set on the pay rules screen. A company set to eight hours and one and a half times pays four overtime hours on a twelve hour shift, on top of eight ordinary ones.",
+        "Read overtime for each guard and each site, not as a company total. A total tells you the month was expensive. A site tells you which contract is being subsidised by long shifts, and that is the number that changes a roster.",
+        "<a href='/resources/overtime-and-pay-maths/'>The arithmetic between a clock-out and a payrun</a> sets out where the threshold comes from and the three errors that make the overtime line wrong."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no approval step for overtime and no notification when a shift runs past its rostered end. The payrun calculates what the attendance says, at the threshold you set. Who can authorise extra hours is a management rule, kept in the roster and the handover, not a setting."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Overtime applies after a threshold and at a multiplier set on the pay rules screen; the demo company is set to eight hours and 1.5x.",
+      "screen": "App: Payroll, pay rules"
+    },
+    {
+      "text": "The payrun shows hours and overtime for each guard and each site, and its detail shows where the hours came from.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "A shift with nobody clocked in appears on the alerts board, which is where an unplanned long shift usually starts.",
+      "screen": "App: Alerts"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/overtime-and-pay-maths/",
+    "https://patrovex-site.netlify.app/resources/reducing-no-shows/"
+  ],
+  "excluded": [
+    {
+      "item": "Overtime rules and legal limits",
+      "why": "Set by local law. The app applies the threshold you enter and does not decide what you owe."
+    },
+    {
+      "item": "An overtime approval feature",
+      "why": "Not built."
+    }
+  ]
+}

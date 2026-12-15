@@ -1,0 +1,83 @@
+{
+  "path": "/resources/invoice-correction-and-credit-note/",
+  "group": "payroll",
+  "title": "Correcting an invoice already sent | Patrovex",
+  "description": "Why a sent invoice is cancelled rather than edited, what a credit note has to reference, and how to keep the client's records and yours agreeing.",
+  "h1": "Correcting an invoice already sent",
+  "lede": "The invoice has gone, the client has booked it, and now a line is wrong. The fix is a paper trail, not a new number quietly replacing the old one.",
+  "blocks": [
+    {
+      "h2": "Why the sent invoice is not edited",
+      "p": [
+        "An invoice is a document that exists outside the company. The client has a copy, their accounts system has a copy, and the tax return may have it too. Editing the original leaves two versions of the same invoice number in the world, and only one of them is in your system.",
+        "So the sent invoice stands. It is cancelled by a credit note and replaced by a new invoice with a new number. Every copy of the old document is then accounted for, including the copy the client filed."
+      ]
+    },
+    {
+      "h2": "What the credit note carries",
+      "bullets": [
+        "Its own number, from the same series your accountant has agreed for credit notes.",
+        "The invoice it cancels, by number and date.",
+        "The period and the site the correction relates to.",
+        "The reason, in one line: hours corrected after a clock-out was fixed, rate applied from the wrong date, duplicate line.",
+        "The amount, in the same form as the invoice it cancels."
+      ]
+    },
+    {
+      "h2": "Then the replacement invoice",
+      "p": [
+        "The replacement is a new invoice for the corrected amount, referencing the credit note so the two are read together. If the correction is small and the client agrees, some companies credit the difference and leave the original invoice standing, which avoids a replacement entirely.",
+        "Either route works if it is consistent. What does not work is one correction done each way in the same year, because the next person reconciling the account cannot tell which method applied to which period."
+      ]
+    },
+    {
+      "h2": "Fix the cause before you send the correction",
+      "p": [
+        "An invoice is wrong because something upstream was wrong: attendance that was not approved, a contract rate that changed without reaching the payrun, or a payrun built before the exceptions were read.",
+        "Correct the record first, then the invoice. A credit note that fixes the invoice while the attendance stays wrong produces the same correction next month, and the client notices that pattern faster than they notice the amount. <a href='/resources/guard-payroll-from-attendance/'>How the invoice is built from attendance</a> shows where the correction has to land."
+      ]
+    },
+    {
+      "h2": "Tell the client before they find it",
+      "p": [
+        "A credit note that arrives with a short message saying what changed and why is admin. One that arrives after the client has queried the invoice is a problem. The difference is entirely in the order of the two messages.",
+        "Say what the original figure was, what the corrected figure is, and what happens to the payment already scheduled. If the client has already paid the original, the credit sits on the account and comes off the next invoice, and that should be stated rather than left to be discovered. <a href='/resources/invoice-query-triage/'>Working through a client query about an invoice</a> is the other side of the same conversation.",
+        "Keep the credit note and the replacement invoice in the same place as the original, so a later review of the period finds all three documents without a search through mail."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Patrovex raises an invoice from a final payrun. It does not issue credit notes, hold an invoice register or send anything to a client. The credit note is a document your accountant's process produces, and <a href='/payroll-and-invoices/'>payroll and invoices</a> is where the corrected payrun comes from."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Client invoices are raised from a final payrun at the contract rate for each site.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "Invoices are downloaded or printed and sent by the company; nothing is emailed from the app.",
+      "screen": "/payroll-and-invoices/"
+    },
+    {
+      "text": "No payment is taken and no credit note is issued by the app.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/invoice-query-triage/",
+    "https://patrovex-site.netlify.app/payroll-and-invoices/"
+  ],
+  "excluded": [
+    {
+      "item": "Tax treatment of a credit note",
+      "why": "Depends on local tax rules and on the accountant's process. The page describes the document trail, not the tax position."
+    },
+    {
+      "item": "A credit note feature in the app",
+      "why": "Not built."
+    }
+  ]
+}

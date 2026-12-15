@@ -1,0 +1,87 @@
+{
+  "path": "/resources/payrun-cutoff-and-late-hours/",
+  "group": "payroll",
+  "title": "Hours that land after the payrun cut-off | Patrovex",
+  "description": "How to set a payrun cut-off, what to do with a clock-out that arrives late, and why a correction in the next cycle beats an edit to a closed period.",
+  "h1": "Hours that land after the payrun cut-off",
+  "lede": "Every payrun has a moment when the numbers stop moving. Guards do not stop working at that moment, and a forgotten clock-out is usually reported the next morning. The question is what happens to those hours.",
+  "blocks": [
+    {
+      "h2": "Put the cut-off where the clock is",
+      "p": [
+        "A cut-off is two things: a time and a date. The period ends on Sunday at midnight and the payrun closes on Monday at nine. That is a cut-off a supervisor can work to. Closed when the manager gets to it is not a cut-off, it is a mood.",
+        "Write it down once and use the same boundary for the roster week, the attendance you approve and the payrun you build. When the three disagree, the argument at the end of the month is about which boundary was real."
+      ]
+    },
+    {
+      "h2": "The three kinds of late hours",
+      "bullets": [
+        "A clock-out nobody tapped. The guard worked the shift, the row stopped early, and the guard messages the supervisor the next morning.",
+        "A shift added after the period closed. Someone covered a no-show on Sunday night and the roster was updated on Monday.",
+        "A correction a supervisor made after reading the timesheet. The record was wrong on the night and right on Tuesday."
+      ]
+    },
+    {
+      "h2": "Pay them next cycle, and say so",
+      "p": [
+        "Once a payrun is final, the invoice for those hours is usually out. Reopening it to add two hours moves the invoice as well, and now a client has a number that changed without explanation.",
+        "The cleaner route is a line in the next period: the hours, the date they were worked, and a note that they belong to the earlier period. The guard sees the money, the client sees one invoice, and the paper trail explains the gap. Tell the guard the date before they ask, not after."
+      ]
+    },
+    {
+      "h2": "When the hours belong to the client invoice too",
+      "p": [
+        "In Patrovex the client invoice is raised from a final payrun at the contract rate for each site. That is convenient at month end and unforgiving afterwards, because a payrun reopened to fix two hours also changes the hours that were billed.",
+        "If the invoice has already gone out, correct the invoice rather than the payrun. <a href='/resources/invoice-query-triage/'>Working through a client query about an invoice</a> covers the order to check things in, and <a href='/resources/guard-payroll-from-attendance/'>payroll built from attendance</a> explains why the two documents share their hours in the first place."
+      ]
+    },
+    {
+      "h2": "A cut-off that survives a busy week",
+      "bullets": [
+        "Publish the cut-off with the roster week, so supervisors see it before they need it.",
+        "Name the person who closes the period. Two people closing it means nobody has.",
+        "Read the exception list before closing: late clock-ins, shifts with no clock-in, and shifts with no clock-out. These are the rows that become next month's dispute.",
+        "Keep a note of what you held back and why. A list of six held rows is a two minute answer in three weeks."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Nothing in the app stops you building a payrun before the cut-off, and nothing pays anybody. There is no payslip, no payment file and no email to a guard. The cut-off is a discipline you keep with the screens, not a lock the software turns for you.",
+        "The same applies to the exceptions list. <a href='/resources/attendance-exception-queue/'>Reading the attendance exception queue</a> is a habit somebody has to keep each week, and <a href='/resources/timesheet-dispute-pack/'>the records to send when a guard disputes their hours</a> are the ones the same person has already been reading."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Payruns are built from approved attendance, with hours for each guard and each site.",
+      "screen": "App: Payroll"
+    },
+    {
+      "text": "Client invoices are raised from a final payrun at the contract rate for each site.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "Late clock-ins are recorded in minutes against the rostered start, and a shift with no clock-in appears on the alerts board.",
+      "screen": "App: Alerts; guard timesheet"
+    },
+    {
+      "text": "No payslip is issued, no payment is taken and nothing is emailed to a guard or a client from inside the app.",
+      "screen": "/features/ and /payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/payroll-and-invoices/",
+    "https://patrovex-site.netlify.app/resources/guard-payroll-from-attendance/"
+  ],
+  "excluded": [
+    {
+      "item": "A number of days a guard can wait for late hours",
+      "why": "Set by local pay law and by the contract, and it differs by place. Any figure here would be wrong somewhere."
+    },
+    {
+      "item": "An automatic cut-off inside the app",
+      "why": "The app does not enforce one."
+    }
+  ]
+}

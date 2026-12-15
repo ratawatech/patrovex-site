@@ -1,0 +1,84 @@
+{
+  "path": "/resources/night-shift-and-shift-differentials/",
+  "group": "payroll",
+  "title": "Night shifts and the differential you promised | Patrovex",
+  "description": "How a night allowance or shift differential is defined, recorded and paid without turning into a monthly argument, and what the payrun can and cannot do with it.",
+  "h1": "Night shifts and the differential you promised",
+  "lede": "A guard who works nights remembers what you said the night rate would be. A company that cannot show which shifts qualified will lose that argument, whatever the truth is.",
+  "blocks": [
+    {
+      "h2": "Define the rule in hours, not in words",
+      "p": [
+        "Night shift usually means one of three things: a shift that starts after a certain time, a shift that ends before a certain time, or hours worked inside a window. Those three rules pay differently on the same roster.",
+        "Pick one, write it down with the window, and say what happens to a shift that straddles the boundary. A shift from six in the evening to six in the morning is night work under one rule and part night work under another, and the guard will have a view about which one applies to them."
+      ]
+    },
+    {
+      "h2": "Decide whether it is an allowance or a rate",
+      "p": [
+        "An allowance is a fixed amount for each qualifying shift. It is simple to explain and simple to check, and it does not change when a shift runs long.",
+        "A rate is an uplift on the hourly figure for qualifying hours. It is fairer on long nights and harder to reconcile once the hours are already split into ordinary and overtime, because somebody has to decide which figure the overtime hours carry.",
+        "A third option is a separate night rate, a distinct hourly figure for qualifying hours. It reads cleanly on a payslip and it is the most work to keep current every time pay changes."
+      ]
+    },
+    {
+      "h2": "Make the qualifying shifts visible before payday",
+      "p": [
+        "The payrun reads attendance and overtime. It does not know which shifts your company treats as night work, because that is a policy and not a clock reading. So the list of qualifying shifts has to be built from the roster and the attendance before the period closes, while the supervisor still remembers the swaps.",
+        "A useful habit is a weekly read of the roster with the night shifts marked, checked against who actually clocked in. Two shifts a week change hands, and the marked list is what keeps the allowance attached to the guard who worked them rather than the guard who was originally rostered."
+      ]
+    },
+    {
+      "h2": "The boundary cases that cause the argument",
+      "bullets": [
+        "A guard arrives ten minutes early, so the clock-in falls before the night window opens. The rule has to say whether it uses the rostered start or the clock time.",
+        "A shift swapped between two guards, where the roster still shows the original name and the attendance shows the other one.",
+        "Overtime on a night shift. If the uplift applies to the hourly figure, it applies to the overtime hours at that figure, and somebody has to say so before the payrun rather than after.",
+        "A public holiday that falls on a night shift. Two rules, one shift, and no line in the handbook that says which one comes first."
+      ]
+    },
+    {
+      "h2": "Write it into the offer, not the induction",
+      "p": [
+        "The night rate belongs in the offer letter and the contract, in the same words used on the payrun. A rule explained at induction is a rule that half the guards will describe differently by month three.",
+        "When the rule changes, change it from a stated date and pay the old rule up to that date. A change applied backwards to shifts already worked is the fastest way to make a fair change look like a cut. <a href='/resources/overtime-and-pay-maths/'>The arithmetic behind a payrun</a> shows how a change to the pay rules reaches the next period rather than the one already closed."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no night shift field, no allowance setting and no differential in the payrun. The payrun applies the hours, the overtime threshold and the multiplier you set, in one currency for the company. A night allowance is calculated outside it and added to pay, or built into the rate you enter.",
+        "Either way, the qualifying shifts need a list somebody keeps. <a href='/resources/overnight-shift-dates/'>Getting the dates right on overnight shifts</a> is the related problem, because a night shift that crosses midnight belongs to two dates in the roster and one in the pay period.",
+        "The other half of night work is what it does to people, which is a supervision question rather than a payroll one. <a href='/resources/supervisor-night-shift-checks/'>The checks a supervisor makes on a night shift</a> covers it."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The pay rules screen holds the overtime threshold and multiplier, and the payrun applies them to attendance.",
+      "screen": "App: Payroll, pay rules"
+    },
+    {
+      "text": "The roster shows the guard, site, start and end of each shift, and the guard's own view shows the next seven days.",
+      "screen": "App: Schedule; guard view"
+    },
+    {
+      "text": "Amounts are in one currency for the company, set once.",
+      "screen": "App: Payroll, pay rules"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/overtime-and-pay-maths/",
+    "https://patrovex-site.netlify.app/resources/overnight-shift-dates/"
+  ],
+  "excluded": [
+    {
+      "item": "Night work premiums required by law",
+      "why": "Varies by country and state, and changes. The page describes how to run a company rule, not what the law requires."
+    },
+    {
+      "item": "A night allowance feature in the app",
+      "why": "Not built."
+    }
+  ]
+}

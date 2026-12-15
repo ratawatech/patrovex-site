@@ -1,0 +1,88 @@
+{
+  "path": "/resources/timesheet-approval-and-signoff/",
+  "group": "payroll",
+  "title": "Who approves the hours before they become pay | Patrovex",
+  "description": "A sign-off that means something: one named approver for each site, a deadline, an exception list read before the payrun, and nobody approving their own attendance.",
+  "h1": "Who approves the hours before they become pay",
+  "lede": "Approval is not a tick at the end of a list. It is one person saying the hours in front of them are the hours that were worked, before those hours become money.",
+  "blocks": [
+    {
+      "h2": "One approver for each site, named",
+      "p": [
+        "A payrun built from approved attendance is only as good as the approval. If a supervisor, the operations manager and the owner can all approve the same site, then the hours are approved by whoever is at a desk when the period closes.",
+        "Name one approver for each site and one deputy, and write both into the roster week so the deputy knows the week they are covering."
+      ]
+    },
+    {
+      "h2": "Nobody approves their own attendance",
+      "p": [
+        "A supervisor who works a shift and then approves the hours for the same site is checking their own work, and everybody involved knows it. The fix is structural rather than moral: the approval for that site goes to the next person up for the period the supervisor worked.",
+        "This is also the check that catches the more common problem, which is a supervisor covering a shift at short notice and forgetting to note it. When the same person approves and worked, nothing surfaces."
+      ]
+    },
+    {
+      "h2": "What the approver actually reads",
+      "bullets": [
+        "Shifts on the roster with no clock-in. Somebody was rostered and the record shows nothing.",
+        "Clock-ins outside the site geofence that were refused, and how those hours were recorded instead.",
+        "Clock-outs that are missing, and the hours that stopped early because of it.",
+        "Long shifts, where the overtime line will be larger than the manager expects.",
+        "Guards with hours at a site they are not normally rostered to. Cover is normal; cover nobody recorded is not."
+      ]
+    },
+    {
+      "h2": "Give the approval a deadline",
+      "p": [
+        "Approval without a deadline happens after the payrun, which makes it an argument instead of a check. Put the approval deadline a clear day before the payrun is built, and treat a missing approval as an exception to chase rather than a reason to hold up everybody's pay.",
+        "The exception list is the useful part. A site that misses the deadline every month has a staffing problem, not a paperwork problem, and <a href='/resources/shift-record-gaps/'>the gaps in a shift record</a> are the first thing to read when the same site misses it twice."
+      ]
+    },
+    {
+      "h2": "What approval is not",
+      "p": [
+        "Approval is not a judgement about whether the guard was any good, and it is not the moment a shift gets changed. If the roster was wrong, the roster gets fixed and the attendance follows the work that happened.",
+        "It is also not the moment to discover that a site has no client attached. The payrun flags that, because hours at a site with no client cannot be invoiced to anyone.",
+        "It is also not a second chance to rewrite the roster. A shift that was planned and not worked is a coverage fact, and a shift that was worked and not planned is a pay fact. Both can be true in the same week, and the approver writes down which one they are looking at."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no signature, no approval workflow and no reminder email. The app holds the attendance, the timesheet and the payrun; the discipline of somebody reading them is yours to run.",
+        "Where an exception needs a decision before the period closes, <a href='/resources/attendance-exception-queue/'>working the attendance exception queue</a> is the order to take them in. <a href='/resources/guard-payroll-from-attendance/'>The chain from a clock-in to an invoice</a> shows what each unreviewed row does further down."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Payruns are built from approved attendance.",
+      "screen": "App: Payroll"
+    },
+    {
+      "text": "A shift that started with nobody clocked in appears on the alerts board, and a refused clock-in shows the distance from the site.",
+      "screen": "App: Alerts; guard clock-in"
+    },
+    {
+      "text": "The payrun flags a site with no client attached, because those hours cannot be invoiced.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "Roles on a guard record are supervisor or guard, and the roster, alerts and payroll all read the same record.",
+      "screen": "App: Guards"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/attendance/",
+    "https://patrovex-site.netlify.app/resources/attendance-exception-queue/"
+  ],
+  "excluded": [
+    {
+      "item": "An approval workflow inside the app",
+      "why": "Not built. The page describes a discipline, not a feature."
+    },
+    {
+      "item": "How many hours a supervisor should review each week",
+      "why": "Depends on site count and shift pattern. A number here would be invented."
+    }
+  ]
+}

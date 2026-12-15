@@ -1,0 +1,84 @@
+{
+  "path": "/resources/relief-hours-and-billable-hours/",
+  "group": "payroll",
+  "title": "Relief hours: the gap between rostered and paid | Patrovex",
+  "description": "Why paid hours run above rostered hours on a guard contract, how to measure the gap from your own payruns, and how to decide who pays for it.",
+  "h1": "Relief hours: the gap between rostered and paid",
+  "lede": "A site rostered for every hour of the week does not cost exactly that many hours of pay. The difference is relief, and it is the first number to understand before quoting a contract.",
+  "blocks": [
+    {
+      "h2": "What actually creates the gap",
+      "bullets": [
+        "Rest days. Seven posts covered every day need more guards than seven posts covered five days, and the guards covering the weekend are extra paid hours unless the roster spreads them.",
+        "Leave and sickness. Somebody covers the post, and cover is paid hours.",
+        "Breaks covered by a relief guard, where the break itself is unpaid.",
+        "Handover at shift change, if it is paid and not inside the shift length.",
+        "A shift that runs long because the relief was late. This one is not planned, and it is the one that grows quietly."
+      ]
+    },
+    {
+      "h2": "Measure it from your own records",
+      "p": [
+        "Take paid hours at the site for a month from the payrun and divide by the hours the contract says were covered. The result is how many paid hours you spend for each covered hour. A site where the figure is a tenth above one spends a tenth more in pay than it bills in hours. A site a third above one is paying for a third more.",
+        "Do it for three months before drawing a conclusion. A single month with two sicknesses and a public holiday tells you about that month, not about the site."
+      ]
+    },
+    {
+      "h2": "The decision the figure forces",
+      "p": [
+        "If the contract rate was built with relief in mind, the gap is already paid for and the figure is a health check. This is the cleanest place to be, and it is worth confirming by reading the rate build rather than assuming it.",
+        "If the rate was built on post hours alone, every relief hour comes out of margin. That is survivable on a short contract and fatal over a year.",
+        "Some of the gap is avoidable: relief guards rostered in advance, handover inside the shift, break arrangements that suit the site. Fixing those is cheaper than renegotiating, and <a href='/resources/shift-scheduling/'>building a week of shifts that holds</a> is where that work starts."
+      ]
+    },
+    {
+      "h2": "Where the hours hide in the payrun",
+      "p": [
+        "Paid hours at a site appear in the payrun for each guard and each site, and the payrun detail shows where each guard's hours came from. That is enough to see the gap, but not to explain it: the explanation is in the roster and in the cover notes for the weeks when the gap widened.",
+        "Keep the two side by side. A gap you cannot explain in one line for the week will not be explainable at the renewal meeting either."
+      ]
+    },
+    {
+      "h2": "The new contract question",
+      "p": [
+        "Before quoting a site, ask what the post actually needs: hours each day, days each week, whether the client expects cover on public holidays, and who covers breaks. Then build the hours model with rest days and leave in it, and quote from that model rather than from post hours multiplied by a rate.",
+        "Most contracts that lose money were priced on post hours and costed on paid hours. The two numbers were never the same, and nobody wrote down which one the rate was for. <a href='/resources/security-guard-contract-checklist/'>The checklist before signing a guard contract</a> is where that gets settled."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "The app holds the roster, the attendance, the payrun and the invoice. It does not calculate a relief factor, model a contract or forecast. The figure on this page is arithmetic you do from two numbers the app gives you.",
+        "Where the gap keeps landing on one site across a group, <a href='/resources/multi-site-management/'>running several sites without losing the week</a> is the other half of the problem."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun shows hours for each guard and each site, and its detail shows where each guard's hours came from.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "Invoices are raised from a final payrun at the contract rate for each site, so billed hours and paid hours come from the same rows.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "The app does not calculate a relief factor or forecast contract cost.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/weekly-operating-cost-review/",
+    "https://patrovex-site.netlify.app/resources/site-cost-to-serve/"
+  ],
+  "excluded": [
+    {
+      "item": "A typical relief factor for the industry",
+      "why": "It depends on the roster pattern, leave entitlement and site count. Any single figure would be invented."
+    },
+    {
+      "item": "A relief or cover report in the app",
+      "why": "Not built. Hours for each site come from the payrun."
+    }
+  ]
+}

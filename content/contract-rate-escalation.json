@@ -1,0 +1,80 @@
+{
+  "path": "/resources/contract-rate-escalation/",
+  "group": "payroll",
+  "title": "When the contract rate rises after pay does | Patrovex",
+  "description": "How to map a wage revision onto client rates, give notice that stands up, and avoid carrying the increase yourself until the next renewal.",
+  "h1": "When the contract rate rises after pay does",
+  "lede": "The wage revision takes effect on a date whether or not the client has agreed to anything. The only question is how many weeks of the increase the company pays for out of its own margin.",
+  "blocks": [
+    {
+      "h2": "Find the clause before you need it",
+      "p": [
+        "Most security contracts have a rate review clause, and the ones that do not are the problem. Read it and answer three questions: when can the rate change, what evidence has to be given, and how much notice.",
+        "If the answer to any of the three is that nothing is written, the next renewal is the opportunity. Add the clause then, while both sides are signing something. <a href='/resources/security-guard-contract-checklist/'>The checklist before signing a guard contract</a> lists the other clauses that are painful to be missing."
+      ]
+    },
+    {
+      "h2": "Map the change line by line",
+      "p": [
+        "A wage revision changes the cost of a paid hour. What the client pays is the cost of a covered post hour, which includes relief. So the increase on the invoice is larger than the increase on the wage, and that difference needs explaining before the client finds it.",
+        "Build the same lines you used for the original rate, with the new wage in place: paid hours for each covered hour, wage, supervision, overhead, margin. Present the old and the new side by side for the site, with the hours each line is based on."
+      ]
+    },
+    {
+      "h2": "Give the notice in writing, with a date",
+      "p": [
+        "A notice that says costs have risen invites a discussion about whether they have. A notice that says, from this date, at this site, the rate for a covered post hour moves from one figure to another, with these records attached, asks for a decision.",
+        "Attach the payrun summary for the site and the wage change it reflects. Not the whole payroll file: the hours at that site and the rate that applies to them. <a href='/resources/guard-payroll-from-attendance/'>How a payrun is built from attendance</a> explains which rows the summary is drawn from."
+      ]
+    },
+    {
+      "h2": "Stagger the sites, not the truth",
+      "p": [
+        "If a company covers many sites, the revisions land at different times because contracts have different review dates. That is normal. What is not normal is telling one client the increase is effective immediately and another that it can wait until renewal, without a written reason.",
+        "Keep a short table: site, contract date, notice period, and whether the increase is being absorbed until the review. A table of thirty rows is the difference between a policy and a set of favours."
+      ]
+    },
+    {
+      "h2": "When the client says no",
+      "p": [
+        "Three outcomes are possible. The client accepts the increase. The client accepts part of it and the company changes the roster to reduce cost, for example a shorter handover or a different break arrangement. Or the contract ends.",
+        "The third outcome is not a failure if the site was already losing money. What makes it a failure is discovering that at renewal, after a year of absorbing increases, instead of at the notice date with the numbers in hand. <a href='/resources/guard-software-contract-review/'>Reviewing the software contract</a> is the same exercise for a different supplier, and the questions are close to identical."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "There is no contract register, no escalation schedule and no notice template in the app. It holds the payrun and the invoice for each site, which is the evidence a rate review needs. The dates and the letters live in your own contract file.",
+        "<a href='/payroll-and-invoices/'>Payroll and invoices</a> is where the two figures the notice quotes come from."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun shows hours and pay for each site, and invoices are raised from it at the contract rate for the site.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "The pay rules screen holds the overtime threshold and multiplier, so a change to pay terms is visible in the next payrun.",
+      "screen": "App: Payroll, pay rules"
+    },
+    {
+      "text": "The app does not store contracts, review dates or send notices.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/security-guard-contract-checklist/",
+    "https://patrovex-site.netlify.app/resources/weekly-operating-cost-review/"
+  ],
+  "excluded": [
+    {
+      "item": "Notice periods that are legally required",
+      "why": "Set by the contract and by local law. The page says to read the clause, not what the clause should say."
+    },
+    {
+      "item": "A contract or escalation feature in the app",
+      "why": "Not built."
+    }
+  ]
+}

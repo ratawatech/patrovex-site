@@ -1,0 +1,83 @@
+{
+  "path": "/resources/bill-rate-from-guard-cost/",
+  "group": "payroll",
+  "title": "Building a bill rate from guard cost | Patrovex",
+  "description": "A method for turning paid hours, relief, supervision and overhead into a rate for a covered post hour, with the assumptions written down where a client can see them.",
+  "h1": "Building a bill rate from guard cost",
+  "lede": "Most rate arguments are really arguments about assumptions. Put the assumptions on one page, and the number stops being a negotiating position and becomes a sum somebody can check.",
+  "blocks": [
+    {
+      "h2": "Start from the hour that has to be covered",
+      "p": [
+        "The unit is one covered post hour: one guard, at one post, for one hour, with the post still covered when that guard takes a break or goes on leave. Everything else in the build is a multiple of that unit.",
+        "The framing matters because a guard's wage is not the cost of a covered post hour. It is the cost of one paid hour, and a covered post needs more paid hours than it has post hours. <a href='/resources/weekly-operating-cost-review/'>The gap between paid and billed hours</a> is where that difference is measured."
+      ]
+    },
+    {
+      "h2": "The five lines in the build",
+      "bullets": [
+        "Paid hours for each covered hour, taken from your own payruns rather than assumed.",
+        "The wage itself, including any additions you are required to make where you operate.",
+        "Supervision: a share of supervisor hours and travel, allocated to the site.",
+        "Operating overhead: uniforms, equipment, phones, insurance, admin time, software. Whatever your own accounts say.",
+        "Margin: the part that lets the company survive a bad month. It is a decision, and it belongs on the page."
+      ]
+    },
+    {
+      "h2": "A worked example, with the figures as placeholders",
+      "p": [
+        "Take a post covered every hour of the week. Suppose paid hours run a tenth above covered hours because of relief, the guard's cost for a paid hour is some figure you know, and supervision and overhead add a further share on top of the guard cost. Margin is added last, on the total.",
+        "The numbers are placeholders; the structure is the point. Each line can be traced to a record or to a decision, and each one can be argued with separately. A client who thinks the margin is too high can be shown the relief figure, which is not a matter of opinion."
+      ]
+    },
+    {
+      "h2": "What not to hide in the rate",
+      "p": [
+        "Two things go wrong when a rate is built quietly. A rate that absorbs relief and overtime without saying so looks generous until the first bad month, when the company starts looking for savings in the wrong place. A rate that leaves relief out looks cheap and then produces invoices the client queries every month.",
+        "Say which hours the rate covers. If the contract prices post hours and relief is billed separately, the invoice has to show relief as its own line, and the client has to have agreed to it before the first invoice arrives. <a href='/resources/invoice-query-triage/'>Answering a query about an invoice</a> is much easier when that agreement is on file."
+      ]
+    },
+    {
+      "h2": "Check the rate against the payrun after three months",
+      "p": [
+        "A quoted rate is a forecast. Three months of payruns at the site is the answer. Compare paid hours for each covered hour with the assumption you priced on, and compare overtime with what you expected.",
+        "If the assumption was wrong, there are two honest options: reprice at the next review with the records in hand, or change the roster so the assumption becomes true. What does not work is carrying a wrong assumption for a year and discovering it at renewal. <a href='/resources/weekly-operating-cost-review/'>The weekly cost review</a> is the cheap early warning."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Patrovex does not calculate rates, hold a cost model or produce a quote. It gives you paid hours for each site from the payrun and the margin on the same hours in the invoice, which is what the three month check needs. The build itself belongs in your own sheet.",
+        "If the contract is being compared with an in-house team, <a href='/resources/in-house-vs-contract-security/'>the cost comparison between the two</a> is the page that keeps the comparison fair."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun gives paid hours for each guard and each site, and the invoice is raised from the same hours at the contract rate for the site.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "Margin shown beside an invoice is billed minus guard pay on the same hours.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "The app does not calculate rates, quotes or forecasts.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/relief-hours-and-billable-hours/",
+    "https://patrovex-site.netlify.app/resources/in-house-vs-contract-security/"
+  ],
+  "excluded": [
+    {
+      "item": "Market rates for guard contracts",
+      "why": "No verified figures for any market. The worked example is labelled as placeholders."
+    },
+    {
+      "item": "A pricing or quoting tool in the app",
+      "why": "Not built."
+    }
+  ]
+}

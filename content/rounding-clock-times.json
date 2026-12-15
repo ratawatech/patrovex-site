@@ -1,0 +1,80 @@
+{
+  "path": "/resources/rounding-clock-times/",
+  "group": "payroll",
+  "title": "Rounding clock times without inventing hours | Patrovex",
+  "description": "Pick one rounding rule, apply it the same way in both directions, keep it out of the payrun, and tell guards before it changes a payslip.",
+  "h1": "Rounding clock times without inventing hours",
+  "lede": "Rounding is where a fair company and an unfair one look identical on paper. The rule matters less than whether it is written down, applied both ways, and visible to the guard.",
+  "blocks": [
+    {
+      "h2": "Why anyone rounds at all",
+      "p": [
+        "Clock times come in at odd minutes: two minutes to seven, four minutes past six. Rounding makes a payrun readable and stops a small early clock-in becoming a conversation every week. The problem starts when rounding only ever moves in the company's direction."
+      ]
+    },
+    {
+      "h2": "The three rules companies actually use",
+      "bullets": [
+        "Nearest unit. A clock-in two minutes before the hour rounds to the hour, and two minutes after rounds back to it. Errors cancel over a month and nobody gains systematically.",
+        "Always up at the start, always up at the end. The guard is paid from the later time to the later time. This is the rule that quietly shortens every shift.",
+        "Never round. The minutes are paid as recorded. The fairest of the three and the noisiest, because a payrun then carries times that do not look tidy."
+      ]
+    },
+    {
+      "h2": "Decide where rounding happens",
+      "p": [
+        "There are two places it can happen and only one of them is safe. Rounding in the policy and applying it to the recorded times keeps one version of the truth. Rounding inside the payrun only means the attendance record and the pay figure disagree by a few minutes on every shift, which nobody notices until somebody adds them up.",
+        "Keep the raw clock time. If a guard asks, the answer should be the time they tapped, not the time the rule produced."
+      ]
+    },
+    {
+      "h2": "A worked example",
+      "p": [
+        "A guard taps in four minutes before seven in the evening and out one minute before seven in the morning, and the rule is the nearest quarter hour. In becomes seven, out becomes seven, and the shift pays eleven hours rather than twelve.",
+        "That is most of an hour gone from a single shift, which is why a quarter hour rule needs a reason and a written agreement rather than a habit. The same shift under a nearest five minute rule pays eleven hours and fifty five minutes. The difference between the two rules over a month of night shifts is the difference between a deduction a guard accepts and a complaint that reaches the labour office."
+      ]
+    },
+    {
+      "h2": "Tell guards before it changes anything",
+      "p": [
+        "A rounding rule announced after a payday reads as a cut. Put it in the handbook and the offer, show it on a payslip note, and apply it from the start of a period so the first payslip under the new rule is the first one affected.",
+        "The guard's own timesheet is the other half of this. A guard who can see the site, the clock times, the hours and the difference from the roster every day will raise a rounding question in week one rather than month six. <a href='/resources/geofenced-clock-in/'>Why a clock-in is checked against the site</a> explains what the guard sees when a tap is refused."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Patrovex records the clock time the guard tapped and the minutes late or early against the rostered start. There is no rounding setting and no unit to choose. If you round, you round in the policy and in how you read the timesheet, and the record keeps the minutes.",
+        "That has one useful consequence. When a guard disputes a payslip, the raw time is still there to compare with the rule, which is the first thing <a href='/resources/timesheet-dispute-pack/'>the records for a dispute about hours</a> asks you to put side by side. The record itself is on <a href='/attendance/'>the attendance screen</a>, where the minutes against the rostered start are kept as they were tapped."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Clock-in and clock-out are recorded with the time the guard tapped, and lateness is recorded in minutes against the rostered start.",
+      "screen": "App: Attendance; guard timesheet"
+    },
+    {
+      "text": "Each guard has a seven day timesheet showing site, in, out, hours and the difference from the roster.",
+      "screen": "App: guard view, My timesheet"
+    },
+    {
+      "text": "The payrun is built from approved attendance, so a rounded figure applied outside the record will not appear in it.",
+      "screen": "App: Payroll"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/attendance/",
+    "https://patrovex-site.netlify.app/resources/geofenced-clock-in/"
+  ],
+  "excluded": [
+    {
+      "item": "Whether rounding is lawful where you operate",
+      "why": "Depends on local employment law and on the contract. The page describes practice and flags the risk; it does not give a legal answer."
+    },
+    {
+      "item": "A rounding setting in the app",
+      "why": "Not built."
+    }
+  ]
+}

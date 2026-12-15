@@ -1,0 +1,86 @@
+{
+  "path": "/resources/site-cost-to-serve/",
+  "group": "payroll",
+  "title": "What one site costs you to run for a month | Patrovex",
+  "description": "Build a monthly cost figure for a single site from paid hours and the costs that sit outside payroll, so the invoice is compared with something real.",
+  "h1": "What one site costs you to run for a month",
+  "lede": "The invoice tells you what a site earns. It does not tell you what the site costs, and the difference between those two numbers is the only reason to keep the contract.",
+  "blocks": [
+    {
+      "h2": "Start with paid hours, not rostered ones",
+      "p": [
+        "The roster is a plan. The payrun is what the site actually cost in guard hours, and the two differ every month: cover, handover, long shifts, a guard who stayed an hour late because the relief was stuck in traffic.",
+        "Pull paid hours for the period for that site from the payrun. That is the base of the cost figure, and everything else is added to it. Starting from the roster instead gives you a number that describes the plan and not the month."
+      ]
+    },
+    {
+      "h2": "Add the costs that are not on the payrun",
+      "bullets": [
+        "Supervisor visits and the hours they take, including travel. If a supervisor spends a day at a site, that day belongs in the site's cost.",
+        "Relief and standby. A guard on standby for a site is a cost of that site even in a week when nothing happens.",
+        "Transport, fuel or a vehicle allowance where the contract includes it.",
+        "Equipment and consumables: radios, torches, uniforms, protective equipment, logbooks.",
+        "Recruitment and training for a site with high turnover. A site that loses two guards a quarter pays for that twice.",
+        "The admin hours of reporting to the client, which are real time even when they are not billed."
+      ]
+    },
+    {
+      "h2": "Compare it with the invoice, not with the roster",
+      "p": [
+        "In Patrovex the invoice comes from a final payrun at the contract rate for the site, and the margin shown beside it is billed minus guard pay. That margin is a payroll margin. It is useful, and it is not the site's profit.",
+        "A site with a healthy payroll margin and heavy supervisor travel can be a losing contract. A site with a thin margin and no travel can be the best one you have. The monthly cost figure is what tells the two apart, and <a href='/resources/weekly-operating-cost-review/'>the weekly cost review</a> is the shorter version of the same comparison."
+      ]
+    },
+    {
+      "h2": "The four lines that explain most surprises",
+      "p": [
+        "Paid hours against billed hours. Any gap here is relief, handover, or an invoicing error, and all three are worth knowing before the client asks.",
+        "Overtime as a share of paid hours at that site. A rising share usually means the roster is short rather than that guards are expensive.",
+        "Supervisor and travel hours, counted in hours and valued at cost. This is the line companies forget and then discover when they review a contract.",
+        "How many guards worked the site in the period. Every new guard is induction time and a licence check, and <a href='/resources/licence-renewal-follow-up/'>chasing a licence renewal</a> is time that lands on somebody."
+      ]
+    },
+    {
+      "h2": "Do it monthly, for the same sites",
+      "p": [
+        "A monthly cost figure for each site, built the same way every time, is worth more than a detailed annual review. The value is in the trend: a site whose cost has crept up for three months is a contract to reprice at renewal, and you will know that in month three instead of month eleven.",
+        "It also makes a rate rise conversation concrete. You are not asking for more because costs went up. You are showing four lines that did."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "Patrovex holds the hours, the payrun and the invoice. It does not track supervisor time, travel, equipment or recruitment, and it does not compute profit. The margin it shows is billed minus guard pay on the same hours, and the rest of the cost figure is assembled by you.",
+        "<a href='/payroll-and-invoices/'>Payroll and invoices</a> is the screen where those two numbers live, and <a href='/resources/guard-company-kpis/'>the numbers worth checking every morning</a> covers the daily version of the same habit."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "Invoices are raised from a final payrun at the contract rate for each site, with the margin against guard pay shown.",
+      "screen": "App: Payroll, Invoices"
+    },
+    {
+      "text": "The payrun shows hours for each site, and its detail shows where the hours came from.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "The app does not track costs outside payroll and does not calculate profit.",
+      "screen": "/payroll-and-invoices/"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/payroll-and-invoices/",
+    "https://patrovex-site.netlify.app/resources/weekly-operating-cost-review/"
+  ],
+  "excluded": [
+    {
+      "item": "Typical cost figures for a site",
+      "why": "No measured figures from real contracts. Numbers here would be invented."
+    },
+    {
+      "item": "A cost or profitability report in the app",
+      "why": "Not built. The payroll margin is the only margin figure the app produces."
+    }
+  ]
+}

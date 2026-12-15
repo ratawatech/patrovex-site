@@ -1,0 +1,81 @@
+{
+  "path": "/resources/grandfathered-attendance/",
+  "group": "payroll",
+  "title": "Attendance recorded under the old rules | Patrovex",
+  "description": "What to do when a rate or a rule changes partway through a pay period, and how to show which hours were paid under which version.",
+  "h1": "Attendance recorded under the old rules",
+  "lede": "Pay changes on a date. Pay periods do not always fall on that date. The hours in between are where a fair change turns into an argument about which rule applied on a Tuesday.",
+  "blocks": [
+    {
+      "h2": "Three ways a rule changes mid period",
+      "bullets": [
+        "A wage revision with an effective date that falls inside the pay period.",
+        "A change to the overtime threshold or the multiplier, set in the pay rules screen, applied from a date rather than from the start of a period.",
+        "A change to how attendance is captured, for example a site whose geofence moves when the client's boundary changes, so the same shift records differently before and after.",
+        "A client's contract rate changing at renewal, where the invoice follows the new rate but the payrun for the same days was built at the old one."
+      ]
+    },
+    {
+      "h2": "Split the period, do not average it",
+      "p": [
+        "The temptation is to apply the new rule to the whole period because most of the days fall after the change. That is a decision to overpay or underpay the days before it, and the guard will notice either way.",
+        "Split the period at the effective date. The hours before it are paid under the old rule and the hours after under the new one, and the payrun shows two lines for the same guard. Two lines is not a complication, it is the record of a change."
+      ]
+    },
+    {
+      "h2": "Say which version each line used",
+      "p": [
+        "A split period needs a note: the old figure, the new figure, the date, and the authority for the change. Without that note, the two lines look like an error to whoever reads the payrun next, and errors get corrected by people who are trying to help.",
+        "The note is also what answers the guard's question. A guard who sees two lines and a date does not need to ask. A guard who sees one line at a figure they were not expecting will ask, and the answer will be harder to give a month later. <a href='/resources/timesheet-dispute-pack/'>The records for a dispute about hours</a> assumes this note exists."
+      ]
+    },
+    {
+      "h2": "The attendance side is usually the harder half",
+      "p": [
+        "A rate change is arithmetic. An attendance change is a record. If a site's geofence moved and clock-ins before the move were accepted at a different radius, the hours are what they are and the question is only whether they were approved under the rule in force at the time.",
+        "That is why the change has to be written down with a date at the moment it is made, not reconstructed at month end. <a href='/resources/shift-record-gaps/'>Reading the gaps in a shift record</a> is where the exceptions that the change produced will show up."
+      ]
+    },
+    {
+      "h2": "Count what was affected, and keep the count",
+      "p": [
+        "When a change is made mid period, write down how many guards and how many shifts fall on each side of the date. That count is the answer to the question the owner asks two weeks later, and it is the check on the first payrun after the change.",
+        "Keep it with the period, not in a message thread. A pay period that produced a correction six months ago should be readable on its own, and the count is part of what makes it readable."
+      ]
+    },
+    {
+      "h2": "What the app does not do",
+      "p": [
+        "The payrun applies the rule that is set when it is built. There is no effective date on a pay rule and no automatic split of a period, so a mid period change is handled by building the period in two parts and keeping the note. <a href='/resources/overtime-and-pay-maths/'>The arithmetic behind a payrun</a> explains which settings the payrun reads."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The payrun is built from approved attendance at the overtime threshold and multiplier set on the pay rules screen.",
+      "screen": "App: Payroll, pay rules"
+    },
+    {
+      "text": "The payrun detail shows where each guard's hours came from.",
+      "screen": "App: Payroll, payrun detail"
+    },
+    {
+      "text": "The pay rules screen holds one currency for the company, set once.",
+      "screen": "App: Payroll, pay rules"
+    }
+  ],
+  "sources": [
+    "https://patrovex-site.netlify.app/resources/overtime-and-pay-maths/",
+    "https://patrovex-site.netlify.app/resources/guard-payroll-from-attendance/"
+  ],
+  "excluded": [
+    {
+      "item": "Rules on when a wage change takes effect",
+      "why": "Set by local employment law and by the contract. The page describes how to record a change, not when it is owed."
+    },
+    {
+      "item": "Effective dates on pay rules in the app",
+      "why": "Not built. A mid period change is handled by building the period in two parts."
+    }
+  ]
+}

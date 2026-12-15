@@ -788,7 +788,7 @@ page(
             "The main contractor gets a daily report link for their site, no login",
         ]},
         {"kind": "band", "h2": "What it does not cover", "p": "Worth knowing before you promise it to a client.", "bullets": [
-            "No visitor or delivery register at the gate",
+            "No delivery or vehicle register at the gate",
             "No plant or key sign-out log",
             "No lone worker check-in timers",
         ], "cta": True},

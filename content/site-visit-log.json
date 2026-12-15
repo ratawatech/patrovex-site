@@ -45,19 +45,31 @@
     {
       "kind": "band",
       "h2": "Where this sits in the product",
-      "p": "Patrovex has no visitor management and no visit log: there is no sign-in, badge or front desk record, which the <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> states plainly. The log is a sheet in the site file or a document in the office. What the app gives you is the post orders as timed duties and the site's incident and patrol records, which is what a visit is usually asking about.",
+      "p": "Patrovex has a visitor register for visitors signing in at a site, but it keeps no log of supervisor site visits: no visit record, checklist or sign-off against the visit. The log is a sheet in the site file or a document in the office. What the app gives you is the post orders as timed duties and the site's incident and patrol records, which is what a visit is usually asking about.",
       "cta": true
     }
   ],
   "claims": [
-    {"text": "There is no visitor management: no visitor sign-in, badges or front desk log.", "screen": "Site: /features/"},
-    {"text": "A duty is a site, a guard and a due time, ticked off on the phone.", "screen": "App: Duties; Site: /features/"}
+    {
+      "text": "There is no visitor management: no visitor sign-in, badges or front desk log.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "A duty is a site, a guard and a due time, ticked off on the phone.",
+      "screen": "App: Duties; Site: /features/"
+    }
   ],
   "sources": [
     "https://patrovex-site.netlify.app/features/"
   ],
   "excluded": [
-    {"item": "A visitor book template", "why": "The site's own process and the client's rules decide the fields."},
-    {"item": "A rule on escorting contractors", "why": "Set by the site's safety rules, not by a general guide."}
+    {
+      "item": "A visitor book template",
+      "why": "The site's own process and the client's rules decide the fields."
+    },
+    {
+      "item": "A rule on escorting contractors",
+      "why": "Set by the site's safety rules, not by a general guide."
+    }
   ]
 }

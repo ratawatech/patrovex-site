@@ -58,19 +58,31 @@
     {
       "kind": "band",
       "h2": "What the product covers",
-      "p": "Patrovex has no visitor or contractor register, which the <a href='/features/' style='color:var(--brand);font-weight:600'>features page</a> states plainly. The book stays at the post and the incident record is where anything that goes wrong is written up, with photos. Duties with due times can carry the end-of-shift sweep, so the check appears on the guard's phone rather than in memory.",
+      "p": "Patrovex keeps a visitor register, but it does not tie a contractor's attendance to a job or a work order. The book stays at the post and the incident record is where anything that goes wrong is written up, with photos. Duties with due times can carry the end-of-shift sweep, so the check appears on the guard's phone rather than in memory.",
       "cta": true
     }
   ],
   "claims": [
-    {"text": "There is no visitor management, including a contractor register.", "screen": "Site: /features/"},
-    {"text": "A duty is a site, a guard and a due time, ticked off on the phone.", "screen": "App: Duties; Site: /features/"}
+    {
+      "text": "There is no visitor management, including a contractor register.",
+      "screen": "Site: /features/"
+    },
+    {
+      "text": "A duty is a site, a guard and a due time, ticked off on the phone.",
+      "screen": "App: Duties; Site: /features/"
+    }
   ],
   "sources": [
     "https://patrovex-site.netlify.app/features/"
   ],
   "excluded": [
-    {"item": "Permit-to-work rules", "why": "Set by the site's own safety management, not by a content page."},
-    {"item": "A contractor induction checklist", "why": "The client owns the induction; the guard only checks it happened."}
+    {
+      "item": "Permit-to-work rules",
+      "why": "Set by the site's own safety management, not by a content page."
+    },
+    {
+      "item": "A contractor induction checklist",
+      "why": "The client owns the induction; the guard only checks it happened."
+    }
   ]
 }

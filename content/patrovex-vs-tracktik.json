@@ -36,7 +36,7 @@
         "No NFC tags, no GPS trail along a route, and no photo required at a checkpoint.",
         "No configurable report templates and no custom incident fields.",
         "No post orders on the phone beyond a duty with a due time, and no office to guard chat.",
-        "No lone worker monitoring, visitor register, dispatch board or alarm response.",
+        "No lone worker monitoring, dispatch board or alarm response.",
         "No feed into payroll or accounting software, and no map of sites or guards.",
         "No offline capture. A phone without a signal cannot clock in or scan."
       ]
@@ -61,9 +61,18 @@
     }
   ],
   "claims": [
-    {"text": "TrackTik records checkpoints by QR code, NFC tag or geolocation, and offers configurable report templates, post orders, lone worker, visitor management and dispatch.", "source": "https://www.trackforce.com/products/tracktik/guard-management/"},
-    {"text": "TrackTik connects guard activity to payroll preparation and billing for an ERP.", "source": "https://www.trackforce.com/products/tracktik/"},
-    {"text": "Patrovex has a QR only patrol record, a fixed incident form, no chat, no client login and no offline capture.", "source": "https://patrovex-site.netlify.app/features/"}
+    {
+      "text": "TrackTik records checkpoints by QR code, NFC tag or geolocation, and offers configurable report templates, post orders, lone worker, visitor management and dispatch.",
+      "source": "https://www.trackforce.com/products/tracktik/guard-management/"
+    },
+    {
+      "text": "TrackTik connects guard activity to payroll preparation and billing for an ERP.",
+      "source": "https://www.trackforce.com/products/tracktik/"
+    },
+    {
+      "text": "Patrovex has a QR only patrol record, a fixed incident form, no chat, no client login and no offline capture.",
+      "source": "https://patrovex-site.netlify.app/features/"
+    }
   ],
   "sources": [
     "https://www.trackforce.com/products/tracktik/",
@@ -73,8 +82,17 @@
     "https://patrovex-site.netlify.app/patrols/"
   ],
   "excluded": [
-    {"item": "TrackTik prices and plan tiers", "why": "Not published on the pages read, and a comparison should not guess at a quote."},
-    {"item": "Customer counts and uptime figures", "why": "Vendor marketing numbers that this site does not repeat."},
-    {"item": "Any claim about TrackTik support quality", "why": "No public evidence, and not something a page can settle."}
+    {
+      "item": "TrackTik prices and plan tiers",
+      "why": "Not published on the pages read, and a comparison should not guess at a quote."
+    },
+    {
+      "item": "Customer counts and uptime figures",
+      "why": "Vendor marketing numbers that this site does not repeat."
+    },
+    {
+      "item": "Any claim about TrackTik support quality",
+      "why": "No public evidence, and not something a page can settle."
+    }
   ]
 }
